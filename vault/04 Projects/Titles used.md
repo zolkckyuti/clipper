@@ -276,3 +276,7 @@
 - Bro says he was BORN with this physique 💀 (Boeshi muscle → fit_c physique reveal, v2941120302 ~22:20)
 - WoW: Forever hat jetzt einen OGER-FIGHT-CLUB 😳 (WoW DE, English VO + German subtitles, Riverglades ogres / Blood Master's Ring)
 - Why he never gives a tribe anything valuable (Dulude vending machine / dopamine vs relationship)
+
+## 2026-11-30 (Summer Breaks batch 2)
+- Emma Roberts knew every street in Miami… because of GTA 😳 (Summer Breaks vice.mp4, "And yes, Vice City" → GTA 6 tie-in)
+- Emma Roberts got Steph Curry to sign a napkin… then THIS happened 😭 (Summer Breaks "10 - Steph Signed a Napkin")

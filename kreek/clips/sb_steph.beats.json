@@ -1,0 +1,72 @@
+{
+ "pops": [
+  [
+   [
+    "s",
+    "hook",
+    0.1
+   ],
+   "Steph Curry's autograph 😭"
+  ],
+  [
+   [
+    "s",
+    "s1",
+    0.05
+   ],
+   "⏪ the US Open"
+  ],
+  [
+   [
+    "w",
+    "s6",
+    "Steph,",
+    0
+   ],
+   "Steph… we need a new napkin 🙏"
+  ]
+ ],
+ "freeze": [
+  [
+   "w",
+   "s5",
+   "ripped",
+   0
+  ],
+  "THEY RIPPED IT 😭"
+ ],
+ "react": [],
+ "chip": [
+  [
+   "s",
+   "s1",
+   0.4
+  ],
+  "SUMMER BREAKS · FANATICS LIVE"
+ ],
+ "drop": [
+  "s",
+  "s1",
+  0
+ ],
+ "focus": [
+  [
+   [
+    "s",
+    "hook",
+    0
+   ],
+   360,
+   330,
+   1.67
+  ]
+ ],
+ "flash": [
+  [
+   "s",
+   "hook",
+   0.02
+  ]
+ ],
+ "sfx": []
+}

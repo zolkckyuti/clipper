@@ -1,0 +1,78 @@
+{
+ "pops": [
+  [
+   [
+    "s",
+    "hook",
+    0.15
+   ],
+   "Emma = GTA kid 🎮"
+  ],
+  [
+   [
+    "s",
+    "s1",
+    0.05
+   ],
+   "⏪ how this started"
+  ],
+  [
+   [
+    "w",
+    "s4",
+    "Vice",
+    0
+   ],
+   "GTA 6 = Vice City 👀"
+  ]
+ ],
+ "freeze": [
+  [
+   "w",
+   "hook",
+   "familiar?",
+   0
+  ],
+  "GTA TAUGHT HER MIAMI 😳"
+ ],
+ "react": [],
+ "chip": [
+  [
+   "s",
+   "s1",
+   0.4
+  ],
+  "SUMMER BREAKS · FANATICS LIVE"
+ ],
+ "drop": [
+  "s",
+  "s1",
+  0
+ ],
+ "focus": [
+  [
+   [
+    "s",
+    "hook",
+    0
+   ],
+   360,
+   330,
+   1.67
+  ]
+ ],
+ "flash": [
+  [
+   "s",
+   "hook",
+   0.02
+  ],
+  [
+   "w",
+   "s4",
+   "Vice",
+   0
+  ]
+ ],
+ "sfx": []
+}

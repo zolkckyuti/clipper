@@ -1,0 +1,106 @@
+{
+ "name": "sb_vice",
+ "top": "Emma Roberts knew every street in Miami\u2026 because of GTA \ud83d\ude33",
+ "seg": [
+  [
+   "hook",
+   10.9,
+   18.1
+  ],
+  [
+   "s1",
+   0.0,
+   10.47
+  ],
+  [
+   "s2",
+   18.12,
+   19.25
+  ],
+  [
+   "s3",
+   21.7,
+   23.08
+  ],
+  [
+   "s4",
+   44.0,
+   45.5
+  ]
+ ],
+ "hl": [
+  "MIAMI,",
+  "MIAMI",
+  "GRAND",
+  "THEFT",
+  "AUTO.",
+  "AUTO",
+  "VICE",
+  "CITY,",
+  "FAMILIAR?"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "VICE",
+   "CITY,"
+  ],
+  "punch": [
+   "STREET",
+   "FAMILIAR?",
+   "CITY,"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   720,
+   1280
+  ],
+  "brand": [
+   "\ud83c\udccf Summer Breaks",
+   " \u00b7 live on Fanatics Live"
+  ],
+  "cap_word": true,
+  "endcta": "Follow for more Summer Breaks \ud83c\udccf",
+  "music": "landing",
+  "flash_color": "blue",
+  "pops": [
+   [
+    0.15,
+    "Emma = GTA kid \ud83c\udfae"
+   ],
+   [
+    7.25,
+    "\u23ea how this started"
+   ],
+   [
+    20.96,
+    "GTA 6 = Vice City \ud83d\udc40"
+   ]
+  ],
+  "freeze": [
+   6.82,
+   "GTA TAUGHT HER MIAMI \ud83d\ude33"
+  ],
+  "react": [],
+  "chip": [
+   7.6,
+   "SUMMER BREAKS \u00b7 FANATICS LIVE"
+  ],
+  "drop": 7.2,
+  "focus": [
+   [
+    0.0,
+    360,
+    330,
+    1.67
+   ]
+  ],
+  "flash": [
+   0.02,
+   20.96
+  ],
+  "sfx": []
+ }
+}

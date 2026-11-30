@@ -1,0 +1,113 @@
+{
+ "name": "sb_steph",
+ "top": "Emma Roberts got Steph Curry to sign a napkin\u2026 then THIS happened \ud83d\ude2d",
+ "seg": [
+  [
+   "hook",
+   29.45,
+   31.74
+  ],
+  [
+   "s1",
+   0.0,
+   12.02
+  ],
+  [
+   "s2",
+   15.5,
+   19.13
+  ],
+  [
+   "s3",
+   19.3,
+   24.27
+  ],
+  [
+   "s4",
+   24.7,
+   27.6
+  ],
+  [
+   "s5",
+   29.45,
+   31.74
+  ],
+  [
+   "s6",
+   33.6,
+   36.88
+  ]
+ ],
+ "hl": [
+  "NAPKIN",
+  "NAPKIN.",
+  "STEPH",
+  "STEPH,",
+  "RIPPED",
+  "FOLDED",
+  "FRAMED",
+  "AUTOGRAPH."
+ ],
+ "vv": {
+  "red": [
+   "RIPPED"
+  ],
+  "green": [],
+  "punch": [
+   "RIPPED",
+   "NAPKIN.",
+   "FOLDED"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   720,
+   1280
+  ],
+  "brand": [
+   "\ud83c\udccf Summer Breaks",
+   " \u00b7 live on Fanatics Live"
+  ],
+  "cap_word": true,
+  "endcta": "Follow for more Summer Breaks \ud83c\udccf",
+  "music": "essence",
+  "flash_color": "red",
+  "pops": [
+   [
+    0.1,
+    "Steph Curry's autograph \ud83d\ude2d"
+   ],
+   [
+    2.34,
+    "\u23ea the US Open"
+   ],
+   [
+    28.22,
+    "Steph\u2026 we need a new napkin \ud83d\ude4f"
+   ]
+  ],
+  "freeze": [
+   26.22,
+   "THEY RIPPED IT \ud83d\ude2d"
+  ],
+  "react": [],
+  "chip": [
+   2.69,
+   "SUMMER BREAKS \u00b7 FANATICS LIVE"
+  ],
+  "drop": 2.29,
+  "focus": [
+   [
+    0.0,
+    360,
+    330,
+    1.67
+   ]
+  ],
+  "flash": [
+   0.02
+  ],
+  "sfx": []
+ }
+}
