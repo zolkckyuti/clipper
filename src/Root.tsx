@@ -1,4 +1,5 @@
 import {Composition} from 'remotion';
+import {SetupGuide, SETUP_S} from './ytsetup/SetupGuide';
 import {LieShort, LIE_MS} from './blocky/LieShort';
 import {GravityShort, GRAVITY_MS} from './blocky/GravityShort';
 import {RainShort, RAIN_MS} from './blocky/RainShort';
@@ -120,6 +121,7 @@ export const RemotionRoot = () => (
   <Composition id="Max2Test" component={Max2Test} fps={30} width={1920} height={1080} durationInFrames={30} />
   <Composition id="RoadsterShort" component={RoadsterShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((ROADSTER_MS / 1000) * 30)} />
   <Composition id="RoadsterStills" component={RoadsterStills} fps={30} width={1080} height={1920} durationInFrames={18} />
+  <Composition id="SetupGuide" component={SetupGuide} fps={30} width={1080} height={1920} durationInFrames={Math.ceil(SETUP_S * 30)} />
   <Composition id="WingTest" component={WingTest} fps={30} width={1080} height={1920} durationInFrames={10} />
   <Composition id="FlyShort" component={FlyShort} fps={30} width={1080} height={1920} durationInFrames={Math.round((FLY_MS / 1000) * 30)} />
   <Composition id="GumShort" component={GumShort} fps={30} width={1080} height={1920} durationInFrames={Math.round((GUM_MS / 1000) * 30)} />
