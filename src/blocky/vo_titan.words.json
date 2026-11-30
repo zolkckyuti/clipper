@@ -1,0 +1,1046 @@
+[
+{
+"text": "In",
+"startMs": 0,
+"endMs": 220,
+"p": 0.92
+},
+{
+"text": "this",
+"startMs": 220,
+"endMs": 400,
+"p": 1.0
+},
+{
+"text": "town,",
+"startMs": 400,
+"endMs": 740,
+"p": 1.0
+},
+{
+"text": "everybody",
+"startMs": 1320,
+"endMs": 1600,
+"p": 0.97
+},
+{
+"text": "goes",
+"startMs": 1600,
+"endMs": 1940,
+"p": 1.0
+},
+{
+"text": "out",
+"startMs": 1940,
+"endMs": 2180,
+"p": 1.0
+},
+{
+"text": "partying.",
+"startMs": 2180,
+"endMs": 2560,
+"p": 1.0
+},
+{
+"text": "Except",
+"startMs": 3080,
+"endMs": 3360,
+"p": 0.97
+},
+{
+"text": "me.",
+"startMs": 3360,
+"endMs": 3720,
+"p": 0.99
+},
+{
+"text": "Huss.",
+"startMs": 4420,
+"endMs": 4420,
+"p": 0.01
+},
+{
+"text": "Huss.",
+"startMs": 5020,
+"endMs": 5160,
+"p": 0.71
+},
+{
+"text": "Huss.",
+"startMs": 5720,
+"endMs": 5980,
+"p": 0.56
+},
+{
+"text": "We",
+"startMs": 6560,
+"endMs": 6660,
+"p": 0.98
+},
+{
+"text": "live",
+"startMs": 6660,
+"endMs": 6820,
+"p": 0.99
+},
+{
+"text": "behind",
+"startMs": 6820,
+"endMs": 7180,
+"p": 0.99
+},
+{
+"text": "three",
+"startMs": 7180,
+"endMs": 7660,
+"p": 0.89
+},
+{
+"text": "giant",
+"startMs": 7660,
+"endMs": 8220,
+"p": 1.0
+},
+{
+"text": "walls.",
+"startMs": 8220,
+"endMs": 8660,
+"p": 0.99
+},
+{
+"text": "Wall",
+"startMs": 9300,
+"endMs": 9320,
+"p": 0.19
+},
+{
+"text": "Marie,",
+"startMs": 9320,
+"endMs": 9660,
+"p": 0.35
+},
+{
+"text": "Wall",
+"startMs": 10220,
+"endMs": 10260,
+"p": 0.98
+},
+{
+"text": "Rosie,",
+"startMs": 10260,
+"endMs": 10780,
+"p": 0.89
+},
+{
+"text": "and",
+"startMs": 11040,
+"endMs": 11120,
+"p": 1.0
+},
+{
+"text": "Wall",
+"startMs": 11120,
+"endMs": 11300,
+"p": 0.76
+},
+{
+"text": "Tina.",
+"startMs": 11300,
+"endMs": 11600,
+"p": 0.86
+},
+{
+"text": "Outside?",
+"startMs": 12180,
+"endMs": 12500,
+"p": 0.99
+},
+{
+"text": "Giants.",
+"startMs": 13200,
+"endMs": 13400,
+"p": 0.95
+},
+{
+"text": "Big,",
+"startMs": 14160,
+"endMs": 14400,
+"p": 0.98
+},
+{
+"text": "smiling,",
+"startMs": 14580,
+"endMs": 15240,
+"p": 0.98
+},
+{
+"text": "hungry",
+"startMs": 15440,
+"endMs": 15860,
+"p": 1.0
+},
+{
+"text": "giants.",
+"startMs": 15860,
+"endMs": 16500,
+"p": 0.83
+},
+{
+"text": "Nobody",
+"startMs": 17080,
+"endMs": 17260,
+"p": 0.99
+},
+{
+"text": "cares.",
+"startMs": 17260,
+"endMs": 17680,
+"p": 1.0
+},
+{
+"text": "Every",
+"startMs": 18220,
+"endMs": 18480,
+"p": 1.0
+},
+{
+"text": "night",
+"startMs": 18480,
+"endMs": 18720,
+"p": 1.0
+},
+{
+"text": "there's",
+"startMs": 18720,
+"endMs": 18980,
+"p": 0.76
+},
+{
+"text": "a",
+"startMs": 18980,
+"endMs": 19180,
+"p": 1.0
+},
+{
+"text": "party",
+"startMs": 19180,
+"endMs": 19360,
+"p": 1.0
+},
+{
+"text": "somewhere.",
+"startMs": 19360,
+"endMs": 19960,
+"p": 1.0
+},
+{
+"text": "Wall",
+"startMs": 20500,
+"endMs": 20580,
+"p": 1.0
+},
+{
+"text": "Marie",
+"startMs": 20580,
+"endMs": 20880,
+"p": 1.0
+},
+{
+"text": "has",
+"startMs": 20880,
+"endMs": 21120,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 21120,
+"endMs": 21280,
+"p": 1.0
+},
+{
+"text": "rave.",
+"startMs": 21280,
+"endMs": 21560,
+"p": 0.99
+},
+{
+"text": "Wall",
+"startMs": 22060,
+"endMs": 22160,
+"p": 0.98
+},
+{
+"text": "Rosie",
+"startMs": 22160,
+"endMs": 22600,
+"p": 0.99
+},
+{
+"text": "does",
+"startMs": 22600,
+"endMs": 22800,
+"p": 0.99
+},
+{
+"text": "karaoke.",
+"startMs": 22800,
+"endMs": 23300,
+"p": 0.99
+},
+{
+"text": "Even",
+"startMs": 23800,
+"endMs": 24000,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 24000,
+"endMs": 24200,
+"p": 0.97
+},
+{
+"text": "wall",
+"startMs": 24200,
+"endMs": 24440,
+"p": 0.91
+},
+{
+"text": "guards",
+"startMs": 24440,
+"endMs": 24720,
+"p": 0.94
+},
+{
+"text": "bring",
+"startMs": 24720,
+"endMs": 25000,
+"p": 0.99
+},
+{
+"text": "snacks.",
+"startMs": 25000,
+"endMs": 25420,
+"p": 1.0
+},
+{
+"text": "My",
+"startMs": 25880,
+"endMs": 26020,
+"p": 1.0
+},
+{
+"text": "best",
+"startMs": 26020,
+"endMs": 26240,
+"p": 1.0
+},
+{
+"text": "friend",
+"startMs": 26240,
+"endMs": 26460,
+"p": 1.0
+},
+{
+"text": "Armen",
+"startMs": 26460,
+"endMs": 26780,
+"p": 0.02
+},
+{
+"text": "goes",
+"startMs": 26780,
+"endMs": 27100,
+"p": 0.99
+},
+{
+"text": "to",
+"startMs": 27100,
+"endMs": 27400,
+"p": 1.0
+},
+{
+"text": "every",
+"startMs": 27400,
+"endMs": 27760,
+"p": 0.05
+},
+{
+"text": "party.",
+"startMs": 27760,
+"endMs": 28160,
+"p": 0.96
+},
+{
+"text": "Mikaso",
+"startMs": 28720,
+"endMs": 29140,
+"p": 0.75
+},
+{
+"text": "goes",
+"startMs": 29140,
+"endMs": 29280,
+"p": 1.0
+},
+{
+"text": "to",
+"startMs": 29280,
+"endMs": 29480,
+"p": 1.0
+},
+{
+"text": "every",
+"startMs": 29480,
+"endMs": 29700,
+"p": 1.0
+},
+{
+"text": "party.",
+"startMs": 29700,
+"endMs": 30040,
+"p": 1.0
+},
+{
+"text": "Even",
+"startMs": 30500,
+"endMs": 30660,
+"p": 0.99
+},
+{
+"text": "Captain",
+"startMs": 30660,
+"endMs": 31040,
+"p": 0.92
+},
+{
+"text": "Leevi",
+"startMs": 31040,
+"endMs": 31500,
+"p": 0.11
+},
+{
+"text": "goes,",
+"startMs": 31500,
+"endMs": 31740,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 32060,
+"endMs": 32180,
+"p": 0.99
+},
+{
+"text": "he",
+"startMs": 32180,
+"endMs": 32400,
+"p": 0.99
+},
+{
+"text": "hates",
+"startMs": 32400,
+"endMs": 32660,
+"p": 1.0
+},
+{
+"text": "everyone.",
+"startMs": 32660,
+"endMs": 33340,
+"p": 0.99
+},
+{
+"text": "But",
+"startMs": 33740,
+"endMs": 33800,
+"p": 0.98
+},
+{
+"text": "not",
+"startMs": 33800,
+"endMs": 34000,
+"p": 0.99
+},
+{
+"text": "me.",
+"startMs": 34000,
+"endMs": 34500,
+"p": 1.0
+},
+{
+"text": "Huss.",
+"startMs": 35060,
+"endMs": 35060,
+"p": 0.0
+},
+{
+"text": "Huss.",
+"startMs": 35500,
+"endMs": 35820,
+"p": 0.84
+},
+{
+"text": "Huss.",
+"startMs": 36400,
+"endMs": 36720,
+"p": 0.92
+},
+{
+"text": "Huss.",
+"startMs": 37220,
+"endMs": 37480,
+"p": 0.84
+},
+{
+"text": "Day",
+"startMs": 38060,
+"endMs": 38220,
+"p": 0.52
+},
+{
+"text": "by",
+"startMs": 38220,
+"endMs": 38480,
+"p": 0.95
+},
+{
+"text": "day.",
+"startMs": 38480,
+"endMs": 38840,
+"p": 0.99
+},
+{
+"text": "Huss.",
+"startMs": 39340,
+"endMs": 39700,
+"p": 0.94
+},
+{
+"text": "Huss.",
+"startMs": 40140,
+"endMs": 40480,
+"p": 0.98
+},
+{
+"text": "Then",
+"startMs": 40900,
+"endMs": 41180,
+"p": 0.96
+},
+{
+"text": "came",
+"startMs": 41180,
+"endMs": 41480,
+"p": 0.96
+},
+{
+"text": "the",
+"startMs": 41480,
+"endMs": 41660,
+"p": 1.0
+},
+{
+"text": "biggest",
+"startMs": 41660,
+"endMs": 42100,
+"p": 0.99
+},
+{
+"text": "party",
+"startMs": 42100,
+"endMs": 42440,
+"p": 0.99
+},
+{
+"text": "of",
+"startMs": 42440,
+"endMs": 42640,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 42640,
+"endMs": 42760,
+"p": 1.0
+},
+{
+"text": "year.",
+"startMs": 42760,
+"endMs": 43080,
+"p": 1.0
+},
+{
+"text": "A",
+"startMs": 43500,
+"endMs": 43640,
+"p": 0.77
+},
+{
+"text": "hundred",
+"startMs": 43640,
+"endMs": 44040,
+"p": 0.97
+},
+{
+"text": "years",
+"startMs": 44040,
+"endMs": 44400,
+"p": 1.0
+},
+{
+"text": "of",
+"startMs": 44400,
+"endMs": 44660,
+"p": 1.0
+},
+{
+"text": "peace.",
+"startMs": 44660,
+"endMs": 45020,
+"p": 0.99
+},
+{
+"text": "At",
+"startMs": 45540,
+"endMs": 45680,
+"p": 1.0
+},
+{
+"text": "midnight,",
+"startMs": 45680,
+"endMs": 46080,
+"p": 1.0
+},
+{
+"text": "a",
+"startMs": 46360,
+"endMs": 46580,
+"p": 1.0
+},
+{
+"text": "giant",
+"startMs": 46580,
+"endMs": 46940,
+"p": 1.0
+},
+{
+"text": "head",
+"startMs": 46940,
+"endMs": 47300,
+"p": 1.0
+},
+{
+"text": "peeked",
+"startMs": 47300,
+"endMs": 47740,
+"p": 0.83
+},
+{
+"text": "over",
+"startMs": 47740,
+"endMs": 47880,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 47880,
+"endMs": 48040,
+"p": 1.0
+},
+{
+"text": "wall.",
+"startMs": 48040,
+"endMs": 48320,
+"p": 1.0
+},
+{
+"text": "The",
+"startMs": 48720,
+"endMs": 48840,
+"p": 1.0
+},
+{
+"text": "music",
+"startMs": 48840,
+"endMs": 49100,
+"p": 1.0
+},
+{
+"text": "stopped.",
+"startMs": 49100,
+"endMs": 49600,
+"p": 1.0
+},
+{
+"text": "Everybody",
+"startMs": 50140,
+"endMs": 50460,
+"p": 0.99
+},
+{
+"text": "screamed.",
+"startMs": 50460,
+"endMs": 51020,
+"p": 1.0
+},
+{
+"text": "Then",
+"startMs": 51660,
+"endMs": 51840,
+"p": 1.0
+},
+{
+"text": "I",
+"startMs": 51840,
+"endMs": 52220,
+"p": 0.52
+},
+{
+"text": "grabbed",
+"startMs": 52220,
+"endMs": 52500,
+"p": 1.0
+},
+{
+"text": "my",
+"startMs": 52500,
+"endMs": 52840,
+"p": 1.0
+},
+{
+"text": "swords.",
+"startMs": 52840,
+"endMs": 53320,
+"p": 0.32
+},
+{
+"text": "Huss.",
+"startMs": 53960,
+"endMs": 53960,
+"p": 0.0
+},
+{
+"text": "Huss.",
+"startMs": 54600,
+"endMs": 54780,
+"p": 0.93
+},
+{
+"text": "Huss.",
+"startMs": 55360,
+"endMs": 55700,
+"p": 0.92
+},
+{
+"text": "I",
+"startMs": 56200,
+"endMs": 56280,
+"p": 0.98
+},
+{
+"text": "ran",
+"startMs": 56280,
+"endMs": 56520,
+"p": 0.99
+},
+{
+"text": "up",
+"startMs": 56520,
+"endMs": 56680,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 56680,
+"endMs": 56800,
+"p": 1.0
+},
+{
+"text": "wall",
+"startMs": 56800,
+"endMs": 57100,
+"p": 0.99
+},
+{
+"text": "and",
+"startMs": 57100,
+"endMs": 57420,
+"p": 0.92
+},
+{
+"text": "swung.",
+"startMs": 57420,
+"endMs": 57880,
+"p": 0.99
+},
+{
+"text": "Ahh,",
+"startMs": 58600,
+"endMs": 59200,
+"p": 1
+},
+{
+"text": "Almost.",
+"startMs": 59480,
+"endMs": 59480,
+"p": 0.49
+},
+{
+"text": "Almost.",
+"startMs": 60200,
+"endMs": 60520,
+"p": 0.99
+},
+{
+"text": "Got",
+"startMs": 61160,
+"endMs": 61420,
+"p": 0.97
+},
+{
+"text": "him.",
+"startMs": 61420,
+"endMs": 61640,
+"p": 0.92
+},
+{
+"text": "Armen",
+"startMs": 62140,
+"endMs": 62220,
+"p": 0.04
+},
+{
+"text": "walked",
+"startMs": 62220,
+"endMs": 62500,
+"p": 0.99
+},
+{
+"text": "up",
+"startMs": 62500,
+"endMs": 62720,
+"p": 1.0
+},
+{
+"text": "to",
+"startMs": 62720,
+"endMs": 62860,
+"p": 1.0
+},
+{
+"text": "me",
+"startMs": 62860,
+"endMs": 62980,
+"p": 1.0
+},
+{
+"text": "and",
+"startMs": 62980,
+"endMs": 63080,
+"p": 0.99
+},
+{
+"text": "asked,",
+"startMs": 63080,
+"endMs": 63360,
+"p": 1.0
+},
+{
+"text": "when",
+"startMs": 63860,
+"endMs": 63900,
+"p": 0.31
+},
+{
+"text": "did",
+"startMs": 63900,
+"endMs": 64020,
+"p": 1.0
+},
+{
+"text": "you",
+"startMs": 64020,
+"endMs": 64160,
+"p": 1.0
+},
+{
+"text": "get",
+"startMs": 64160,
+"endMs": 64300,
+"p": 1.0
+},
+{
+"text": "so",
+"startMs": 64300,
+"endMs": 64540,
+"p": 1.0
+},
+{
+"text": "good?",
+"startMs": 64540,
+"endMs": 64840,
+"p": 1.0
+},
+{
+"text": "I",
+"startMs": 65300,
+"endMs": 65380,
+"p": 1.0
+},
+{
+"text": "told",
+"startMs": 65380,
+"endMs": 65560,
+"p": 1.0
+},
+{
+"text": "him",
+"startMs": 65560,
+"endMs": 65700,
+"p": 0.94
+},
+{
+"text": "the",
+"startMs": 65700,
+"endMs": 65820,
+"p": 1.0
+},
+{
+"text": "truth.",
+"startMs": 65820,
+"endMs": 66120,
+"p": 1.0
+},
+{
+"text": "While",
+"startMs": 66560,
+"endMs": 66680,
+"p": 0.98
+},
+{
+"text": "you",
+"startMs": 66680,
+"endMs": 66840,
+"p": 1.0
+},
+{
+"text": "were",
+"startMs": 66840,
+"endMs": 66960,
+"p": 0.98
+},
+{
+"text": "out",
+"startMs": 66960,
+"endMs": 67120,
+"p": 1.0
+},
+{
+"text": "partying.",
+"startMs": 67120,
+"endMs": 67500,
+"p": 1.0
+},
+{
+"text": "The",
+"startMs": 67960,
+"endMs": 68060,
+"p": 0.99
+},
+{
+"text": "next",
+"startMs": 68060,
+"endMs": 68260,
+"p": 1.0
+},
+{
+"text": "night,",
+"startMs": 68260,
+"endMs": 68560,
+"p": 1.0
+},
+{
+"text": "the",
+"startMs": 68820,
+"endMs": 68900,
+"p": 1.0
+},
+{
+"text": "whole",
+"startMs": 68900,
+"endMs": 69200,
+"p": 1.0
+},
+{
+"text": "town",
+"startMs": 69200,
+"endMs": 69600,
+"p": 1.0
+},
+{
+"text": "was",
+"startMs": 69600,
+"endMs": 69840,
+"p": 1.0
+},
+{
+"text": "training.",
+"startMs": 69840,
+"endMs": 70200,
+"p": 0.98
+},
+{
+"text": "And",
+"startMs": 70620,
+"endMs": 70700,
+"p": 0.99
+},
+{
+"text": "outside",
+"startMs": 70700,
+"endMs": 71000,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 71000,
+"endMs": 71200,
+"p": 1.0
+},
+{
+"text": "walls?",
+"startMs": 71200,
+"endMs": 71500,
+"p": 0.99
+},
+{
+"text": "the",
+"startMs": 72000,
+"endMs": 72100,
+"p": 0.99
+},
+{
+"text": "giants",
+"startMs": 72100,
+"endMs": 72500,
+"p": 0.43
+},
+{
+"text": "were",
+"startMs": 72500,
+"endMs": 72860,
+"p": 1.0
+},
+{
+"text": "partying.",
+"startMs": 72860,
+"endMs": 73260,
+"p": 1.0
+},
+{
+"text": "Huss.",
+"startMs": 73760,
+"endMs": 74000,
+"p": 0.91
+}
+]

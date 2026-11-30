@@ -76,7 +76,9 @@ export const plastic = (color: string, rough = 0.55) => {
 
 // ---------------------------------------------------------------- avatar
 export type Hair = 'short' | 'cap' | 'long' | 'bun' | 'none' | 'spiky';
-export type Look = {skin?: string; shirt: string; pants: string; hair?: Hair; hairColor?: string; shoes?: string; capColor?: string; glasses?: boolean; tie?: string};
+export type Look = {skin?: string; shirt: string; pants: string; hair?: Hair; hairColor?: string; shoes?: string; capColor?: string; glasses?: boolean; tie?: string;
+  /** bandana over the lower face */ mask?: string; /** horizontal shirt stripes (colors top to bottom) */ stripes?: string[]; /** cross-body strap + front pouch */ strap?: string;
+  /** bag on the back */ bag?: string; /** hair sticking out under a cap */ capHair?: string; /** hood around the neck */ hood?: string; /** party hat */ partyHat?: string};
 export type Pose = {
   walk?: number;        // walk phase (radians); amplitude via swing
   swing?: number;       // 0..1 limb swing amplitude
@@ -105,6 +107,13 @@ export const Avatar = ({look, pose = {}, expr = 'smile', blink = false, name, po
       </group>)}
       {/* torso */}
       <mesh position={[0, 1, 0]} material={shirt} castShadow><boxGeometry args={[2, 2, 1]} /></mesh>
+      {look.stripes && look.stripes.map((c, i, a) => <mesh key={'st' + i} position={[0, 2 - (i + 0.5) * (2 / a.length), 0]} material={plastic(c)}><boxGeometry args={[2.02, 2 / a.length, 1.02]} /></mesh>)}
+      {look.hood && <mesh position={[0, 2.05, -0.15]} material={plastic(look.hood, 0.9)}><boxGeometry args={[1.7, 0.45, 1.05]} /></mesh>}
+      {look.strap && <>
+        <mesh position={[0, 1.15, 0.53]} rotation={[0, 0, 0.75]} material={plastic(look.strap)}><boxGeometry args={[2.75, 0.22, 0.06]} /></mesh>
+        <mesh position={[-0.45, 0.75, 0.6]} rotation={[0, 0, 0.75]} material={plastic(look.strap)}><boxGeometry args={[0.95, 0.5, 0.28]} /></mesh>
+      </>}
+      {look.bag && <mesh position={[0, 1.1, -0.75]} rotation={[0, 0, 0.4]} material={plastic(look.bag, 0.8)} castShadow><boxGeometry args={[2.2, 0.8, 0.6]} /></mesh>}
       <mesh position={[0, 0.1, 0]} material={pants}><boxGeometry args={[2.02, 0.22, 1.02]} /></mesh>
       {look.tie && <mesh position={[0, 1.15, 0.52]} material={plastic(look.tie)}><boxGeometry args={[0.26, 1.3, 0.04]} /></mesh>}
       {/* arms (pivot at shoulder) */}
@@ -124,6 +133,11 @@ export const Avatar = ({look, pose = {}, expr = 'smile', blink = false, name, po
           <mesh><boxGeometry args={[0.2, 0.04, 0.04]} /><meshStandardMaterial color="#222" /></mesh>
         </group>}
         <HairMesh hair={look.hair ?? 'short'} m={hairM} cap={plastic(look.capColor ?? '#d22')} />
+        {look.mask && <mesh position={[0, 0.55, 0.62]} material={plastic(look.mask, 0.85)}><boxGeometry args={[1.3, 0.62, 0.08]} /></mesh>}
+        {look.capHair && <group>{[-0.62, 0.62].map((x, i) => <mesh key={i} position={[x, 1.08, -0.05]} material={plastic(look.capHair, 0.8)}><boxGeometry args={[0.16, 0.55, 1.1]} /></mesh>)}
+          <mesh position={[0, 1.05, -0.64]} material={plastic(look.capHair, 0.8)}><boxGeometry args={[1.3, 0.6, 0.14]} /></mesh>
+          {[-0.35, 0.1].map((x, i) => <mesh key={'f' + i} position={[x, 1.22, 0.63]} rotation={[0, 0, 0.5]} material={plastic(look.capHair, 0.8)}><boxGeometry args={[0.45, 0.22, 0.08]} /></mesh>)}</group>}
+        {look.partyHat && <mesh position={[0.15, 1.85, 0]} rotation={[0, 0, -0.2]} material={plastic(look.partyHat)}><coneGeometry args={[0.38, 1.0, 16]} /></mesh>}
         {headProp}
       </group>
     </group>
