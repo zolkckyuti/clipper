@@ -10,7 +10,7 @@ import * as THREE from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {Music, SfxTrack, SpeechTrack, sfx, timeline} from '../e3/kit';
 import {MONT} from '../e3/bars';
-import {wordsFrom} from '../jorho/kit';
+import {wordsFrom} from './words';
 import goatWords from '../plans/data/nba_goat.words.json';
 import env from './speech_env.json';
 import {HERO, LAUGH_BACK, LAUGH_FWD, SIT, THINK} from './poses';

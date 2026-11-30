@@ -1,5 +1,8 @@
 # VverPaldo style
 
+> **Merged 2026-11-30:** the VverPaldo rules now live in [[One pipeline]]; its old engine was retired. This note is kept as reference for the measurements and reasoning.
+
+
 The style used for the "Guess the fake millionaire" and Trevor stream edits (Nov 2026). Reference build: **Redemption v2**
 (`viral-short` → comp `Guess-tvredeem2`, plan in `viral-short/plan7.py`, template `viral-short/src/Guess.tsx`).
 

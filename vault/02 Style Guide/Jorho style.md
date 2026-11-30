@@ -2,6 +2,8 @@
 tags: [style, podcast, jorho]
 date: 2026-10-31
 ---
+> **Merged 2026-11-30:** the Jorho rules now live in [[One pipeline]]; its old engine was retired. This note is kept as reference for the measurements and reasoning.
+
 # Jorho style (v2, measured from the real videos)
 
 **Sources:** four Backyard Breaks Daily Trevor Lawrence Shorts that the user shared on Drive (360x640, 30 fps, about 15.1 s each). All are from the same wig session as our footage:
