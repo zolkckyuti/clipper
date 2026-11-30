@@ -28,7 +28,7 @@ Follow [[Hooks and retention]] and [[Editing playbook]].
 - `npm run studio` (local preview).
 - `npm run render` → `out/edited.mp4`. In the cloud box add `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`.
 - Check frames: `ffmpeg -i out/edited.mp4 -vf "select='eq(n\,100)+eq(n\,300)',scale=270:-1,tile=2x1" -vsync 0 -frames:v 1 check.jpg`.
-- Copy to `edited.mp4` at repo root, commit, push.
+- Send the render to the user (SendUserFile). Never commit renders or media to git (the old root `edited.mp4` / `flagg_edit.mp4` were removed 2026-11-30).
 
 ## 5. Log feedback
 Add what the user said to the project note in `04 Projects/` so the next session doesn't repeat mistakes.
