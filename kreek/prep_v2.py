@@ -8,9 +8,10 @@ src, words_f, cfg_f = sys.argv[1:4]
 W = json.load(open(words_f)); CFG = json.load(open(cfg_f)); NAME = CFG['name']
 SEG = [tuple(x) for x in CFG['seg']]
 SWEAR = ('fuck', 'shit', 'bitch', 'damn', 'ass', 'dick', 'hell')
+SUFFIX = ('', 's', 'es', 'ed', 'er', 'ers', 'in', "in'", 'ing', 'y', 'ty', 'hole', 'holes')  # fucking, shitty, asshole; not hello/assume
 def is_swear(t):
-    k = t.lower().strip(',.?!')
-    return any(k.startswith(x) and len(k) <= len(x) + 3 for x in SWEAR)
+    k = t.lower().strip(',.?!"')
+    return any(k.startswith(x) and k[len(x):] in SUFFIX for x in SWEAR)
 def star(t):
     k = t.strip(',.?!'); return k[0] + '*' * (len(k) - 2) + k[-1] if is_swear(t) and len(k) > 2 else t
 MUTE = [tuple(m) for m in CFG.get('mute', [])] + [(w[0] - 0.03, w[1] + 0.03) for w in W if is_swear(w[2]) and any(a <= w[0] < b for _, a, b in SEG)]

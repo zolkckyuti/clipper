@@ -49,6 +49,7 @@ Back to [[START HERE]] · style: [[VverPaldo style]] (hook + hard cut)
   **reaction cutaway** on his loudest lines (`react` windows), **freeze-frame + red stamp** on the payoff (`freeze`), context chip ("HOUR 11 OF THE GTA 6 STREAM"),
   karaoke captions (3 words, active word yellow / red for key words), title visible from frame 0, grade + flicker + tints + punch-ins + cut flashes,
   phonk at 40 % until the `drop` then full, ducked under voice; whoosh on cutaway in/out. Logo pill bottom-center always.
+- **2026-11-30: build every v2 clip with `python3 kreek/build.py <name> --src <clip.mp4> --render`** (whole chain + auto-register + check sheet; see [[Edit workflow]]).
 
 ## 2026-11-20 — Day 2 batch (2 clips, native 4K60)
 - Source: Twitch VOD **v2933758895** "GTA 6 LIVE (FULL GAME) ALL ENDINGS | DAY 2" (10.6 h). Fetch: `kreek/fetch_audio.sh` (audio) + `kreek/fetch_vid.sh <dir> <a> <b> <out>` (1080p60 window).

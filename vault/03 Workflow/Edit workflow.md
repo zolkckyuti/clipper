@@ -5,6 +5,11 @@ tags: [workflow]
 
 Back to [[START HERE]] · Environment gotchas: [[Environment notes]]
 
+> **KreekV2 clips (all stream campaigns): ONE command, don't run the steps by hand (saves usage, 2026-11-30):**
+> `python3 kreek/build.py <name> --src <clip.mp4> --render` — snap_segs → finish_cuts → beats → prep_v2 → music_gain → registers the clip in `src/kreek/KreekV2.tsx` → render_1080.sh → 6-frame check sheet `renders/check_<comp>.jpg`.
+> Only write `kreek/clips/<name>.cfg.json` (+ optional `.beats.json`) yourself. `--no-snap --words <w.json>` for cold-open hooks, `--dry-run` to preview.
+> The steps below are the older single-video Remotion flow (`src/edit.ts` no longer exists).
+
 ## 1. Get the footage
 - Put the source at `public/input.mp4`. (Not committed: `.gitignore` skips `public/*.mp4`.)
 - From Google Drive: `curl -L -o public/input.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
