@@ -3,7 +3,12 @@
 
 Credentials come from environment variables (set them in the cloud environment's
 settings, never in git or chat):
-    YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN   (scope: youtube.upload)
+    YT_CLIENT_ID, YT_CLIENT_SECRET            one Google Cloud OAuth client for every channel
+    YT_REFRESH_TOKEN                          default channel
+    YT_REFRESH_TOKEN_<NAME>                   one per extra channel, used with --channel <name>
+                                              (e.g. YT_REFRESH_TOKEN_BLOCKY -> --channel blocky)
+Scopes when making a token in the OAuth Playground: youtube.upload (+ youtube.readonly to let
+--check-auth print the channel name).
 
 Metadata comes from a JSON file (one per video, e.g. inside-impossible/videos/<slug>/upload.json):
     {
@@ -19,6 +24,8 @@ Usage:
     python3 scripts/yt_upload.py out/video.mp4 --meta m.json --privacy private --publish-at 2026-12-01T17:00:00Z
     python3 scripts/yt_upload.py out/video.mp4 --meta m.json --dry-run     # check everything, upload nothing
     python3 scripts/yt_upload.py --check-auth                              # only test the credentials
+    python3 scripts/yt_upload.py --check-auth --channel blocky             # test one channel's token
+    python3 scripts/yt_upload.py --list-channels                           # which channel tokens are set
 
 Note: until the Google Cloud project passes YouTube's API compliance audit, YouTube
 locks every API upload to private, whatever --privacy says.
@@ -35,8 +42,13 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 LOG = os.path.join(os.path.dirname(__file__), "..", "inside-impossible", "UPLOADS.md")
 
 
-def creds():
-    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+def token_var(channel):
+    return "YT_REFRESH_TOKEN" + (f"_{channel.upper().replace('-', '_')}" if channel else "")
+
+
+def creds(channel=None):
+    tv = token_var(channel)
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", tv) if not os.environ.get(k)]
     if missing:
         sys.exit(f"Missing environment variables: {', '.join(missing)}. Add them in the cloud environment settings.")
     from google.oauth2.credentials import Credentials
@@ -44,7 +56,7 @@ def creds():
 
     c = Credentials(
         token=None,
-        refresh_token=os.environ["YT_REFRESH_TOKEN"],
+        refresh_token=os.environ[tv],
         client_id=os.environ["YT_CLIENT_ID"],
         client_secret=os.environ["YT_CLIENT_SECRET"],
         token_uri="https://oauth2.googleapis.com/token",
@@ -89,12 +101,22 @@ def validate(path, meta):
     return errs, (w, h, dur)
 
 
-def upload(path, meta, privacy, publish_at):
+def channel_name(c):
+    """Channel title, if the token also has youtube.readonly; else None."""
+    try:
+        from googleapiclient.discovery import build
+        r = build("youtube", "v3", credentials=c, cache_discovery=False).channels().list(part="snippet", mine=True).execute()
+        return r["items"][0]["snippet"]["title"] if r.get("items") else None
+    except Exception:
+        return None
+
+
+def upload(path, meta, privacy, publish_at, channel=None):
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
     from googleapiclient.errors import HttpError
 
-    yt = build("youtube", "v3", credentials=creds(), cache_discovery=False)
+    yt = build("youtube", "v3", credentials=creds(channel), cache_discovery=False)
     status = {
         "privacyStatus": "private" if publish_at else privacy,
         "selfDeclaredMadeForKids": False,
@@ -130,14 +152,14 @@ def upload(path, meta, privacy, publish_at):
     return resp
 
 
-def log(resp, path, meta):
+def log(resp, path, meta, channel=None):
     vid = resp["id"]
-    line = (f"| {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC | {meta['title']} | "
+    line = (f"| {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC | {channel or 'default'} | {meta['title']} | "
             f"https://youtube.com/shorts/{vid} | {resp['status']['privacyStatus']} | {os.path.basename(path)} |\n")
     new = not os.path.exists(LOG)
     with open(LOG, "a") as f:
         if new:
-            f.write("# Inside the Impossible: uploads\n\n| When | Title | Link | Privacy | File |\n|---|---|---|---|---|\n")
+            f.write("# YouTube uploads\n\n| When | Channel | Title | Link | Privacy | File |\n|---|---|---|---|---|---|\n")
         f.write(line)
 
 
@@ -149,11 +171,21 @@ def main():
     ap.add_argument("--publish-at", help="RFC3339 UTC time, e.g. 2026-12-01T17:00:00Z (forces private until then)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check-auth", action="store_true")
+    ap.add_argument("--channel", help="use YT_REFRESH_TOKEN_<CHANNEL> instead of YT_REFRESH_TOKEN")
+    ap.add_argument("--list-channels", action="store_true", help="list which channel tokens are set (names only)")
     a = ap.parse_args()
 
+    if a.list_channels:
+        names = sorted(k for k in os.environ if k.startswith("YT_REFRESH_TOKEN"))
+        for k in names:
+            print(("default" if k == "YT_REFRESH_TOKEN" else k[len("YT_REFRESH_TOKEN_"):].lower()), f"({k})")
+        if not names:
+            print("No YT_REFRESH_TOKEN* variables set.")
+        return
     if a.check_auth:
-        creds()
-        print("YouTube credentials OK (token refreshed).")
+        c = creds(a.channel)
+        name = channel_name(c)
+        print(f"YouTube credentials OK for {a.channel or 'default'} (token refreshed)" + (f": channel \"{name}\"" if name else "."))
         return
     if not a.video or not a.meta:
         ap.error("video and --meta are required")
@@ -165,8 +197,8 @@ def main():
     if a.dry_run:
         print("Dry run OK: nothing uploaded.")
         return
-    resp = upload(a.video, meta, a.privacy, a.publish_at)
-    log(resp, a.video, meta)
+    resp = upload(a.video, meta, a.privacy, a.publish_at, a.channel)
+    log(resp, a.video, meta, a.channel)
     print(f"Uploaded: https://youtube.com/shorts/{resp['id']} ({resp['status']['privacyStatus']})")
 
 
