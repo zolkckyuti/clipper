@@ -5,6 +5,7 @@
 | `../.claude/skills/watch/` | https://github.com/bradautomates/claude-video (`skills/watch` only) | 03ceb42f7fa2c4439aca01752118044baabffb8f (2026-09-25) | MIT (see `LICENSE` in the skill folder) |
 | `../.claude/skills/paper-lookup/` | https://github.com/K-Dense-AI/scientific-agent-skills (`skills/paper-lookup` only) | 4c84072e38c381581b8217a314211d24cc20a4d3 (2026-11-30) | MIT (see `LICENSE.md` in the skill folder) |
 | `video-shotcraft/` | https://github.com/Vincentwei1021/video-shotcraft (partial) | 28c4648da7ad101cfdce7dd0576d646dca8dc439 (2026-11-29) | Apache-2.0 (see `video-shotcraft/LICENSE`) |
+| `../.claude/skills/last30days/` | https://github.com/mvanhorn/last30days-skill (`skills/last30days`, demo `assets/` left out) | 2107c767942af0e3b15c387f6ef3509179c5e91d (2026-11-28) | MIT (see `LICENSE` in the skill folder) |
 
 `watch` (from claude-video) is the **/watch** skill: give it a video URL or local file and it returns timestamped frames plus a
 transcript (native captions first, then local WhisperX or Groq/OpenAI Whisper; with a `GEMINI_API_KEY`, Google's video model watches
@@ -26,3 +27,8 @@ upstream paths so the cards' links resolve:
 - `assets/scripts/sfx-source.py` — searches/downloads Freesound SFX (stdlib only, no API key). Check each sound's license
   (prefer CC0) before using it in a client clip.
 Left out: the 31 MB `assets/` (BGM of unclear rights, brand art), `template/`, `gallery/`, `videos/`, `workbench/`.
+
+`last30days` researches what people said about a topic in the last 30 days. Free with no keys: Reddit (with top comments), Hacker
+News, GitHub, Polymarket. X / TikTok / YouTube / Instagram need paid keys (ScrapeCreators, xAI, …), not set up. Use it to find
+trending angles, hooks and comment questions before clipping (e.g. `/last30days GTA 6`, `/last30days WoW Forever`). When it runs
+inside Claude Code the host must pass a JSON plan (`--plan -`, see the skill's LAW 7). Always run with `--no-browser-cookies`.
