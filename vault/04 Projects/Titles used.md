@@ -280,3 +280,9 @@
 ## 2026-11-30 (Summer Breaks batch 2)
 - Emma Roberts knew every street in Miami… because of GTA 😳 (Summer Breaks vice.mp4, "And yes, Vice City" → GTA 6 tie-in)
 - Emma Roberts got Steph Curry to sign a napkin… then THIS happened 😭 (Summer Breaks "10 - Steph Signed a Napkin")
+
+## 2026-12-01 (SB x2, L3VEL3, Kitsch)
+- There's still a $500,000 bounty on this ONE card 😳 (Summer Breaks "18 - The Last Brady Pack", "$1M = 12,500 GTA 6s 💀")
+- This card break turned into a 90s movie debate 😂 (Summer Breaks "33 - Judy Blume to Three Ninjas")
+- The barber tool hack nobody told you about 👀 (L3VEL3 silicone station mat, j_2610092377723.mov)
+- Love Island's Nic just named Kitsch his family's Chief Gifting Officer 🎁 (Kitsch Saint Nic, new angle)
