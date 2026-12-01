@@ -1,0 +1,90 @@
+{
+ "name": "lv3_mat",
+ "top": "The barber tool hack nobody told you about \ud83d\udc40",
+ "seg": [
+  [
+   "hook",
+   3.55,
+   7.64
+  ],
+  [
+   "s1",
+   0.0,
+   3.51
+  ],
+  [
+   "s2",
+   7.66,
+   12.4
+  ]
+ ],
+ "hl": [
+  "TOOLS",
+  "TOOLS?",
+  "SILICONE",
+  "STATION",
+  "MAT",
+  "EASIER",
+  "L3VEL3"
+ ],
+ "vv": {
+  "red": [],
+  "green": [],
+  "punch": [
+   "TOOLS",
+   "MAT",
+   "EASIER"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   1080,
+   1920
+  ],
+  "music": "thelema",
+  "brand": [
+   "\ud83d\udc88 Shop LV3.com",
+   " \u00b7 Ad"
+  ],
+  "flash_color": "blue",
+  "cap_word": true,
+  "endcta": "Follow @lv3pro for more \ud83d\udc88",
+  "pops": [
+   [
+    0.15,
+    "no more dropped tools \u2702\ufe0f"
+   ],
+   [
+    4.14,
+    "\u23ea the problem"
+   ],
+   [
+    8.44,
+    "clean station \ud83d\udc88"
+   ]
+  ],
+  "freeze": [
+   67.6,
+   ""
+  ],
+  "react": [],
+  "chip": [
+   4.49,
+   "L3VEL3 \u00b7 SILICONE STATION MAT"
+  ],
+  "drop": 4.09,
+  "focus": [
+   [
+    0.0,
+    540,
+    860,
+    1.67
+   ]
+  ],
+  "flash": [
+   0.02
+  ],
+  "sfx": []
+ }
+}

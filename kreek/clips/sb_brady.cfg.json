@@ -1,0 +1,105 @@
+{
+ "name": "sb_brady",
+ "top": "There's still a $500,000 bounty on this ONE card \ud83d\ude33",
+ "seg": [
+  [
+   "hook",
+   37.1,
+   41.56
+  ],
+  [
+   "s1",
+   0.0,
+   8.88
+  ],
+  [
+   "s2",
+   27.7,
+   33.98
+  ],
+  [
+   "s3",
+   41.6,
+   46.02
+  ],
+  [
+   "s4",
+   51.4,
+   55.72
+  ]
+ ],
+ "hl": [
+  "BRADY.",
+  "BRADY",
+  "BOUNTY",
+  "MILLION",
+  "MILLION.",
+  "AUCTION,",
+  "TOM",
+  "AUTOGRAPH"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "MILLION."
+  ],
+  "punch": [
+   "BOUNTY",
+   "MILLION.",
+   "TOM"
+  ]
+ },
+ "fix": {
+  "caller.": "Caleb."
+ },
+ "v2": {
+  "src_wh": [
+   720,
+   1280
+  ],
+  "brand": [
+   "\ud83c\udccf Summer Breaks",
+   " \u00b7 live on Fanatics Live"
+  ],
+  "cap_word": true,
+  "endcta": "Follow for more Summer Breaks \ud83c\udccf",
+  "music": "br2049",
+  "flash_color": "green",
+  "pops": [
+   [
+    0.15,
+    "$500,000 bounty \ud83d\ude33"
+   ],
+   [
+    4.51,
+    "\u23ea the last packs"
+   ],
+   [
+    23.38,
+    "$1M = 12,500 copies of GTA 6 \ud83d\udc80"
+   ]
+  ],
+  "freeze": [
+   27.4,
+   "WOULD TOM WANT IT? \ud83d\udc40"
+  ],
+  "react": [],
+  "chip": [
+   4.86,
+   "SUMMER BREAKS \u00b7 FANATICS LIVE"
+  ],
+  "drop": 4.46,
+  "focus": [
+   [
+    0.0,
+    360,
+    383,
+    1.67
+   ]
+  ],
+  "flash": [
+   0.02
+  ],
+  "sfx": []
+ }
+}

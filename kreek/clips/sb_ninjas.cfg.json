@@ -1,0 +1,108 @@
+{
+ "name": "sb_ninjas",
+ "top": "This card break turned into a 90s movie debate \ud83d\ude02",
+ "seg": [
+  [
+   "hook",
+   64.2,
+   69.55
+  ],
+  [
+   "s1",
+   17.45,
+   28.22
+  ],
+  [
+   "s2",
+   29.7,
+   33.6
+  ],
+  [
+   "s3",
+   42.3,
+   46.9
+  ],
+  [
+   "s4",
+   69.95,
+   71.7
+  ],
+  [
+   "s5",
+   73.5,
+   76.49
+  ]
+ ],
+ "hl": [
+  "NINJAS",
+  "NINJAS.",
+  "MIGHTY",
+  "DUCKS.",
+  "BLUME,",
+  "MARGARET",
+  "BIRDIE",
+  "TUM"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "NINJAS"
+  ],
+  "punch": [
+   "NINJAS",
+   "DUCKS.",
+   "MARGARET"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   720,
+   1280
+  ],
+  "brand": [
+   "\ud83c\udccf Summer Breaks",
+   " \u00b7 live on Fanatics Live"
+  ],
+  "cap_word": true,
+  "endcta": "Follow for more Summer Breaks \ud83c\udccf",
+  "music": "essence",
+  "flash_color": "blue",
+  "pops": [
+   [
+    0.15,
+    "90s kids know \ud83d\ude02"
+   ],
+   [
+    5.4,
+    "\u23ea how it started"
+   ],
+   [
+    24.69,
+    "Three Ninjas \ud83e\udd77"
+   ]
+  ],
+  "freeze": [
+   26.79,
+   "SHOUT OUT TUM TUM \ud83e\udd77"
+  ],
+  "react": [],
+  "chip": [
+   5.75,
+   "SUMMER BREAKS \u00b7 FANATICS LIVE"
+  ],
+  "drop": 5.35,
+  "focus": [
+   [
+    0.0,
+    360,
+    383,
+    1.67
+   ]
+  ],
+  "flash": [
+   0.02
+  ],
+  "sfx": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "pops": [
+  [
+   [
+    "s",
+    "hook",
+    0.15
+   ],
+   "no more dropped tools ✂️"
+  ],
+  [
+   [
+    "s",
+    "s1",
+    0.05
+   ],
+   "⏪ the problem"
+  ],
+  [
+   [
+    "w",
+    "s2",
+    "organizing",
+    0
+   ],
+   "clean station 💈"
+  ]
+ ],
+ "freeze": [
+  [
+   "s",
+   "s2",
+   60
+  ],
+  ""
+ ],
+ "react": [],
+ "chip": [
+  [
+   "s",
+   "s1",
+   0.4
+  ],
+  "L3VEL3 · SILICONE STATION MAT"
+ ],
+ "drop": [
+  "s",
+  "s1",
+  0
+ ],
+ "focus": [
+  [
+   [
+    "s",
+    "hook",
+    0
+   ],
+   540,
+   860,
+   1.67
+  ]
+ ],
+ "flash": [
+  [
+   "s",
+   "hook",
+   0.02
+  ]
+ ],
+ "sfx": []
+}

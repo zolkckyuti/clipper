@@ -1,0 +1,72 @@
+{
+ "pops": [
+  [
+   [
+    "s",
+    "hook",
+    0.15
+   ],
+   "Chief Gifting Officer 🎁"
+  ],
+  [
+   [
+    "s",
+    "s1",
+    0.05
+   ],
+   "⏪ meet Saint Nic"
+  ],
+  [
+   [
+    "w",
+    "s6",
+    "did",
+    0
+   ],
+   "mom's reaction 🥹"
+  ]
+ ],
+ "freeze": [
+  [
+   "w",
+   "s4",
+   "cute.",
+   0
+  ],
+  "SISTER APPROVED ✅"
+ ],
+ "react": [],
+ "chip": [
+  [
+   "s",
+   "s1",
+   0.4
+  ],
+  "KITSCH · SAINT NIC"
+ ],
+ "drop": [
+  "s",
+  "s1",
+  0
+ ],
+ "focus": [
+  [
+   [
+    "s",
+    "hook",
+    0
+   ],
+   540,
+   820,
+   1.67
+  ]
+ ],
+ "flash": [
+  [
+   "s",
+   "hook",
+   0.02
+  ]
+ ],
+ "sfx": []
+}

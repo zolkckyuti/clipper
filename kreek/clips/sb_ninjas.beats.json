@@ -1,0 +1,72 @@
+{
+ "pops": [
+  [
+   [
+    "s",
+    "hook",
+    0.15
+   ],
+   "90s kids know 😂"
+  ],
+  [
+   [
+    "s",
+    "s1",
+    0.05
+   ],
+   "⏪ how it started"
+  ],
+  [
+   [
+    "w",
+    "s4",
+    "Three",
+    0
+   ],
+   "Three Ninjas 🥷"
+  ]
+ ],
+ "freeze": [
+  [
+   "w",
+   "s5",
+   "Tum",
+   0
+  ],
+  "SHOUT OUT TUM TUM 🥷"
+ ],
+ "react": [],
+ "chip": [
+  [
+   "s",
+   "s1",
+   0.4
+  ],
+  "SUMMER BREAKS · FANATICS LIVE"
+ ],
+ "drop": [
+  "s",
+  "s1",
+  0
+ ],
+ "focus": [
+  [
+   [
+    "s",
+    "hook",
+    0
+   ],
+   360,
+   383,
+   1.67
+  ]
+ ],
+ "flash": [
+  [
+   "s",
+   "hook",
+   0.02
+  ]
+ ],
+ "sfx": []
+}
