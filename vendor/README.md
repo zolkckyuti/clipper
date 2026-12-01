@@ -32,3 +32,6 @@ Left out: the 31 MB `assets/` (BGM of unclear rights, brand art), `template/`, `
 News, GitHub, Polymarket. X / TikTok / YouTube / Instagram need paid keys (ScrapeCreators, xAI, …), not set up. Use it to find
 trending angles, hooks and comment questions before clipping (e.g. `/last30days GTA 6`, `/last30days WoW Forever`). When it runs
 inside Claude Code the host must pass a JSON plan (`--plan -`, see the skill's LAW 7). Always run with `--no-browser-cookies`.
+
+`caveman` (https://github.com/JuliusBrussee/caveman @ 41d4d9afb04a62a4ced3285326998b44895493b1, `skills/caveman` only, MIT) is installed at
+`.claude/skills/caveman/`; `CLAUDE.md` makes it the default reply style for every session.
