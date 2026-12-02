@@ -67,6 +67,7 @@ type P = {name: string; dur: number; top: string; cuts: {a: number; b: number}[]
   sfx?: [number, string, number][];                      // [t, file in public/sfx2 (no ext), volume]
   flash_color?: 'blue' | 'green' | 'red'; flash?: number[];   // ONE colour per clip (user), flashed on the hits
   brand?: [string, string];   // bottom pill text [main, accent]; default @BackyardBreaks · Whatnot
+  logo?: [string, number];    // official brand logo under the panel for the whole clip, replaces the pill: [public path, width px] (Tyr brief)
   music: string; music_gain?: number; vv: {red?: string[]; green?: string[]; punch?: string[]; music_vol?: number};
   cap_word?: boolean;   // viral style: one word at a time, cleared as soon as the speaker stops
 } & Omit<FX, 'dur'>;
@@ -191,9 +192,11 @@ export const TrevClip: React.FC<{clip: string}> = ({clip}) => {
           color: active ? (hl.has(norm(w.t)) ? '#FF3B3B' : '#FFE135') : '#fff', WebkitTextStroke: '11px #000', paintOrder: 'stroke fill', transform: `scale(${kk})`}}>{w.t.replace(/[.,!?]$/, '')}</span>; })}
     </div>}
     {/* brand pill */}
+    {P.logo ? <div style={{position: 'absolute', top: PANEL.top + PANEL.h + 36, left: 0, width: 1080, display: 'flex', justifyContent: 'center'}}>
+      <Img src={staticFile(P.logo[0])} style={{width: P.logo[1]}} /></div> :
     <div style={{position: 'absolute', top: PANEL.top + PANEL.h + 60, left: 0, width: 1080, display: 'flex', justifyContent: 'center'}}>
       <div style={{background: '#111', color: '#fff', fontSize: 40, fontWeight: 800, padding: '14px 34px', borderRadius: 50, border: '4px solid #fff', letterSpacing: 1}}>
-        {P.brand ? <>{P.brand[0]} <span style={{color: '#FFE135'}}>{P.brand[1]}</span></> : <><span style={{color: '#2BE36B'}}>@</span>BackyardBreaks <span style={{color: '#FFE135'}}>· Whatnot</span></>}</div></div>
+        {P.brand ? <>{P.brand[0]} <span style={{color: '#FFE135'}}>{P.brand[1]}</span></> : <><span style={{color: '#2BE36B'}}>@</span>BackyardBreaks <span style={{color: '#FFE135'}}>· Whatnot</span></>}</div></div>}
     <AbsoluteFill style={{background: `rgba(0,0,0,${flicker})`}} />
     <AbsoluteFill style={{background: `rgba(255,255,255,${white})`}} />
     {/* audio: real audio, phonk ducked under it, sfx */}
