@@ -1,7 +1,7 @@
 {
  "name": "tyr_win",
  "dur": 17.0,
- "top": "5 vs 1… this match was OVER 😳",
+ "top": "5 vs 1\u2026 this match was OVER \ud83d\ude33",
  "cuts": [
   {
    "id": "hook",
@@ -18,54 +18,122 @@
  ],
  "words": [
   {
-   "t": "5 VS 1",
-   "a": 0.1,
-   "b": 1.1,
-   "seg": "hook"
+   "t": "Five",
+   "a": 0.09,
+   "b": 0.41,
+   "seg": "vo"
   },
   {
-   "t": "LAST STAND",
-   "a": 1.2,
-   "b": 2.1,
-   "seg": "hook"
+   "t": "versus",
+   "a": 0.57,
+   "b": 0.97,
+   "seg": "vo"
   },
   {
-   "t": "BOOM",
-   "a": 2.2,
-   "b": 3.1,
-   "seg": "hook"
+   "t": "one.",
+   "a": 1.13,
+   "b": 1.69,
+   "seg": "vo"
   },
   {
-   "t": "1 ATLAS LEFT",
-   "a": 5.1,
-   "b": 6.5,
-   "seg": "s1"
+   "t": "Last",
+   "a": 2.01,
+   "b": 2.25,
+   "seg": "vo"
   },
   {
-   "t": "93% CAPTURED",
-   "a": 8.3,
-   "b": 9.7,
-   "seg": "s1"
+   "t": "stand.",
+   "a": 2.33,
+   "b": 3.01,
+   "seg": "vo"
   },
   {
-   "t": "ALMOST...",
-   "a": 10.3,
-   "b": 11.7,
-   "seg": "s1"
+   "t": "One",
+   "a": 5.19,
+   "b": 5.35,
+   "seg": "vo"
   },
   {
-   "t": "VICTORY",
-   "a": 15.6,
-   "b": 16.8,
-   "seg": "s1"
+   "t": "Atlas",
+   "a": 5.43,
+   "b": 5.75,
+   "seg": "vo"
+  },
+  {
+   "t": "left...",
+   "a": 5.91,
+   "b": 6.71,
+   "seg": "vo"
+  },
+  {
+   "t": "and",
+   "a": 6.75,
+   "b": 6.79,
+   "seg": "vo"
+  },
+  {
+   "t": "the",
+   "a": 6.87,
+   "b": 6.95,
+   "seg": "vo"
+  },
+  {
+   "t": "base",
+   "a": 7.03,
+   "b": 7.27,
+   "seg": "vo"
+  },
+  {
+   "t": "is",
+   "a": 7.31,
+   "b": 7.35,
+   "seg": "vo"
+  },
+  {
+   "t": "at",
+   "a": 7.43,
+   "b": 7.51,
+   "seg": "vo"
+  },
+  {
+   "t": "93",
+   "a": 7.67,
+   "b": 8.15,
+   "seg": "vo"
+  },
+  {
+   "t": "percent.",
+   "a": 8.23,
+   "b": 8.79,
+   "seg": "vo"
+  },
+  {
+   "t": "Almost",
+   "a": 10.64,
+   "b": 10.96,
+   "seg": "vo"
+  },
+  {
+   "t": "there...",
+   "a": 11.04,
+   "b": 11.84,
+   "seg": "vo"
+  },
+  {
+   "t": "Victory.",
+   "a": 15.79,
+   "b": 16.544,
+   "seg": "vo"
   }
  ],
  "hl": [
-  "OVER",
-  "5VS1",
-  "BOOM",
+  "FIVE",
+  "ONE",
+  "LAST",
+  "ATLAS",
+  "93",
   "VICTORY",
-  "1ATLASLEFT"
+  "OVER"
  ],
  "src_wh": [
   1920,
@@ -96,7 +164,7 @@
  ],
  "freeze": [
   15.75,
-  "GG 🏆"
+  "GG \ud83c\udfc6"
  ],
  "drop": 0,
  "chip": [
@@ -107,12 +175,12 @@
  "pops": [
   [
    7.6,
-   "teamwork 🤝"
+   "teamwork \ud83e\udd1d"
   ]
  ],
  "cta": [
   5.2,
-  "*what's your go-to tank? 👇*"
+  "*what's your go-to tank? \ud83d\udc47*"
  ],
  "vv": {
   "red": [],
@@ -120,9 +188,9 @@
    "VICTORY"
   ],
   "punch": [
-   "BOOM",
-   "5VS1"
+   "FIVE",
+   "ATLAS"
   ]
  },
- "music_gain": 0.1567
+ "music_gain": 0.2113
 }

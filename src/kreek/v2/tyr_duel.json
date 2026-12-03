@@ -24,49 +24,133 @@
  ],
  "words": [
   {
-   "t": "TOO CLOSE",
-   "a": 0.1,
-   "b": 1.1,
-   "seg": "hook"
+   "t": "This",
+   "a": 0.09,
+   "b": 0.25,
+   "seg": "vo"
   },
   {
-   "t": "POINT BLANK",
-   "a": 1.2,
-   "b": 2.4,
-   "seg": "hook"
+   "t": "is",
+   "a": 0.33,
+   "b": 0.49,
+   "seg": "vo"
   },
   {
-   "t": "BANG",
-   "a": 2.5,
-   "b": 3.7,
-   "seg": "hook"
+   "t": "way",
+   "a": 0.73,
+   "b": 0.97,
+   "seg": "vo"
   },
   {
-   "t": "TAKING HITS",
-   "a": 9.4,
-   "b": 10.6,
-   "seg": "s2"
+   "t": "too",
+   "a": 1.05,
+   "b": 1.21,
+   "seg": "vo"
   },
   {
-   "t": "LINE IT UP",
-   "a": 11.9,
-   "b": 13.4,
-   "seg": "s2"
+   "t": "close.",
+   "a": 1.29,
+   "b": 1.93,
+   "seg": "vo"
   },
   {
-   "t": "GOT HIM",
-   "a": 14.8,
-   "b": 16.3,
-   "seg": "s2"
+   "t": "One",
+   "a": 3.94,
+   "b": 4.1,
+   "seg": "vo"
+  },
+  {
+   "t": "eighty-seven",
+   "a": 4.18,
+   "b": 4.74,
+   "seg": "vo"
+  },
+  {
+   "t": "damage,",
+   "a": 4.82,
+   "b": 5.42,
+   "seg": "vo"
+  },
+  {
+   "t": "point",
+   "a": 5.54,
+   "b": 5.78,
+   "seg": "vo"
+  },
+  {
+   "t": "blank.",
+   "a": 5.86,
+   "b": 6.5,
+   "seg": "vo"
+  },
+  {
+   "t": "Taking",
+   "a": 9.34,
+   "b": 9.393,
+   "seg": "vo"
+  },
+  {
+   "t": "hits...",
+   "a": 9.473,
+   "b": 9.993,
+   "seg": "vo"
+  },
+  {
+   "t": "lining",
+   "a": 10.193,
+   "b": 10.433,
+   "seg": "vo"
+  },
+  {
+   "t": "up",
+   "a": 10.513,
+   "b": 10.593,
+   "seg": "vo"
+  },
+  {
+   "t": "the",
+   "a": 10.633,
+   "b": 10.673,
+   "seg": "vo"
+  },
+  {
+   "t": "shot...",
+   "a": 10.753,
+   "b": 11.233,
+   "seg": "vo"
+  },
+  {
+   "t": "Got",
+   "a": 14.94,
+   "b": 14.98,
+   "seg": "vo"
+  },
+  {
+   "t": "him.",
+   "a": 15.18,
+   "b": 15.42,
+   "seg": "vo"
+  },
+  {
+   "t": "One",
+   "a": 15.46,
+   "b": 15.62,
+   "seg": "vo"
+  },
+  {
+   "t": "left.",
+   "a": 15.7,
+   "b": 16.26,
+   "seg": "vo"
   }
  ],
  "hl": [
-  "CLOSE",
   "WAY",
-  "TOOCLOSE",
-  "POINTBLANK",
-  "BANG",
-  "GOTHIM"
+  "CLOSE",
+  "DAMAGE",
+  "BLANK",
+  "GOT",
+  "HIM"
  ],
  "src_wh": [
   1920,
@@ -120,9 +204,9 @@
    "GOTHIM"
   ],
   "punch": [
-   "BANG",
-   "POINTBLANK"
+   "CLOSE",
+   "BLANK"
   ]
  },
- "music_gain": 0.1514
+ "music_gain": 0.2089
 }

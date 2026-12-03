@@ -1,7 +1,7 @@
 {
  "name": "tyr_last",
  "dur": 23.7,
- "top": "4 vs 1… the LAST tank didn't make it 😳",
+ "top": "4 vs 1\u2026 the LAST tank didn't make it \ud83d\ude33",
  "cuts": [
   {
    "id": "hook",
@@ -24,67 +24,169 @@
  ],
  "words": [
   {
-   "t": "LAST ENEMY",
-   "a": 0.05,
-   "b": 1.5,
-   "seg": "hook"
+   "t": "The",
+   "a": 0.09,
+   "b": 0.117,
+   "seg": "vo"
   },
   {
-   "t": "GONE",
-   "a": 0.7,
-   "b": 1.6,
-   "seg": "hook"
+   "t": "last",
+   "a": 0.277,
+   "b": 0.437,
+   "seg": "vo"
   },
   {
-   "t": "4 VS 1",
-   "a": 1.7,
-   "b": 3.0,
-   "seg": "s1"
+   "t": "enemy",
+   "a": 0.517,
+   "b": 0.757,
+   "seg": "vo"
   },
   {
-   "t": "LAST STAND",
-   "a": 3.2,
-   "b": 4.6,
-   "seg": "s1"
+   "t": "tank",
+   "a": 0.837,
+   "b": 1.077,
+   "seg": "vo"
   },
   {
-   "t": "LAST ENEMY",
-   "a": 18.45,
-   "b": 19.9,
-   "seg": "s2"
+   "t": "in",
+   "a": 1.117,
+   "b": 1.157,
+   "seg": "vo"
   },
   {
-   "t": "LINED UP",
-   "a": 15.9,
-   "b": 17.3,
-   "seg": "s2"
+   "t": "this",
+   "a": 1.237,
+   "b": 1.397,
+   "seg": "vo"
   },
   {
-   "t": "GONE",
-   "a": 19.1,
-   "b": 20.0,
-   "seg": "s2"
+   "t": "match...",
+   "a": 1.477,
+   "b": 2.037,
+   "seg": "vo"
   },
   {
-   "t": "0 LEFT",
-   "a": 20.3,
-   "b": 21.7,
-   "seg": "s2"
+   "t": "Four",
+   "a": 2.34,
+   "b": 2.58,
+   "seg": "vo"
   },
   {
-   "t": "VICTORY",
-   "a": 22.5,
-   "b": 23.6,
-   "seg": "s2"
+   "t": "versus",
+   "a": 2.66,
+   "b": 2.98,
+   "seg": "vo"
+  },
+  {
+   "t": "one.",
+   "a": 3.22,
+   "b": 3.74,
+   "seg": "vo"
+  },
+  {
+   "t": "Last",
+   "a": 4.02,
+   "b": 4.26,
+   "seg": "vo"
+  },
+  {
+   "t": "stand.",
+   "a": 4.34,
+   "b": 4.98,
+   "seg": "vo"
+  },
+  {
+   "t": "The",
+   "a": 9.34,
+   "b": 9.352,
+   "seg": "vo"
+  },
+  {
+   "t": "Tricera",
+   "a": 9.363,
+   "b": 9.923,
+   "seg": "vo"
+  },
+  {
+   "t": "goes",
+   "a": 10.003,
+   "b": 10.243,
+   "seg": "vo"
+  },
+  {
+   "t": "hunting.",
+   "a": 10.323,
+   "b": 10.883,
+   "seg": "vo"
+  },
+  {
+   "t": "Lined",
+   "a": 15.94,
+   "b": 16.26,
+   "seg": "vo"
+  },
+  {
+   "t": "up...",
+   "a": 16.34,
+   "b": 16.74,
+   "seg": "vo"
+  },
+  {
+   "t": "Gone.",
+   "a": 19.19,
+   "b": 19.75,
+   "seg": "vo"
+  },
+  {
+   "t": "Zero",
+   "a": 19.91,
+   "b": 20.15,
+   "seg": "vo"
+  },
+  {
+   "t": "left.",
+   "a": 20.23,
+   "b": 20.71,
+   "seg": "vo"
+  },
+  {
+   "t": "Check",
+   "a": 21.29,
+   "b": 21.317,
+   "seg": "vo"
+  },
+  {
+   "t": "out",
+   "a": 21.397,
+   "b": 21.557,
+   "seg": "vo"
+  },
+  {
+   "t": "Tyr",
+   "a": 21.677,
+   "b": 21.797,
+   "seg": "vo"
+  },
+  {
+   "t": "on",
+   "a": 21.837,
+   "b": 21.877,
+   "seg": "vo"
+  },
+  {
+   "t": "Steam.",
+   "a": 22.037,
+   "b": 22.677,
+   "seg": "vo"
   }
  ],
  "hl": [
   "LAST",
-  "LASTENEMY",
+  "FOUR",
+  "TRICERA",
   "GONE",
-  "0LEFT",
-  "VICTORY",
-  "4VS1"
+  "ZERO",
+  "TYR"
  ],
  "src_wh": [
   1920,
@@ -115,23 +217,23 @@
  ],
  "freeze": [
   19.15,
-  "0 LEFT 💀"
+  "0 LEFT \ud83d\udc80"
  ],
  "drop": 0,
  "chip": [
   0.3,
-  "TRICERA · SCORCH"
+  "TRICERA \u00b7 SCORCH"
  ],
  "react": [],
  "pops": [
   [
    16.0,
-   "wait for it…"
+   "wait for it\u2026"
   ]
  ],
  "cta": [
   9.3,
-  "*rate this play 1-10 👇*"
+  "*rate this play 1-10 \ud83d\udc47*"
  ],
  "vv": {
   "red": [],
@@ -140,8 +242,8 @@
   ],
   "punch": [
    "GONE",
-   "4VS1"
+   "FOUR"
   ]
  },
- "music_gain": 0.0804
+ "music_gain": 0.1189
 }
