@@ -30,3 +30,15 @@ into the user's own Drive with the Drive connector, set the copy to link-view, d
 
 ## Clips made
 See Titles used (2026-12-03): tyr_jet, tyr_win, tyr_last, tyr_duel (configs in kreek/clips/).
+
+## Narrator voiceover (2026-12-03, user: "add narrator voiceover to all 4")
+- The brief allows voiceover (it gives the pronunciation rule) and says nothing about AI voices either way. Narration must only
+  describe what is on screen, never first-person reactions ("Do not invent reactions"). Turn on the platform AI-content label.
+- ElevenLabs, workspace voice "Alex" `tZEvztCqUteWskYtEb5e`, eleven_v4, 1 take per clip (~150–220 credits each). Spell the game
+  "Tier" in the script; `kreek/tyr_vo.py` places each line at a set time, ducks the game audio under the voice, and turns the
+  narration into one-word captions with "Tier" shown as "Tyr". Re-runs are safe (the clean game audio is kept in .work/tyr/vo/).
+- Scripts: jet "This is a tank. Watch. / Yeah... it's a jet now. / And it switches back and forth, mid-match. / This is the VTOL in
+  Tier. / Tank or jet? Check out Tier on Steam." · win "Five versus one. Last stand. / One Atlas left... and the base is at
+  ninety-three percent. / Almost there... / Victory." · last "The last enemy tank in this match... / Four versus one. Last stand. /
+  The Tricera goes hunting. / Lined up... / Gone. Zero left. / Check out Tier on Steam." · duel "This is way too close. / One
+  eighty-seven damage, point blank. / Taking hits... lining up the shot... / Got him. One left."
