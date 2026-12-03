@@ -1,7 +1,7 @@
 {
  "name": "tyr_win",
  "dur": 17.0,
- "top": "5 vs 1\u2026 this match was OVER \ud83d\ude33",
+ "top": "5 vs 1… this match was OVER 😳",
  "cuts": [
   {
    "id": "hook",
@@ -86,11 +86,17 @@
    960,
    560,
    1.0
+  ],
+  [
+   15.72,
+   560,
+   540,
+   1.0
   ]
  ],
  "freeze": [
   15.75,
-  "GG \ud83c\udfc6"
+  "GG 🏆"
  ],
  "drop": 0,
  "chip": [
@@ -101,12 +107,12 @@
  "pops": [
   [
    7.6,
-   "teamwork \ud83e\udd1d"
+   "teamwork 🤝"
   ]
  ],
  "cta": [
   5.2,
-  "*what's your go-to tank? \ud83d\udc47*"
+  "*what's your go-to tank? 👇*"
  ],
  "vv": {
   "red": [],

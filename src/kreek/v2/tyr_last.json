@@ -1,7 +1,7 @@
 {
  "name": "tyr_last",
  "dur": 23.7,
- "top": "4 vs 1\u2026 the LAST tank didn't make it \ud83d\ude33",
+ "top": "4 vs 1… the LAST tank didn't make it 😳",
  "cuts": [
   {
    "id": "hook",
@@ -105,27 +105,33 @@
    960,
    560,
    1.0
+  ],
+  [
+   22.78,
+   560,
+   540,
+   1.0
   ]
  ],
  "freeze": [
   19.15,
-  "0 LEFT \ud83d\udc80"
+  "0 LEFT 💀"
  ],
  "drop": 0,
  "chip": [
   0.3,
-  "TRICERA \u00b7 SCORCH"
+  "TRICERA · SCORCH"
  ],
  "react": [],
  "pops": [
   [
    16.0,
-   "wait for it\u2026"
+   "wait for it…"
   ]
  ],
  "cta": [
   9.3,
-  "*rate this play 1-10 \ud83d\udc47*"
+  "*rate this play 1-10 👇*"
  ],
  "vv": {
   "red": [],
