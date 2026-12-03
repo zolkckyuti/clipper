@@ -57,6 +57,10 @@ import lv3_mat from '../kreek/v2/lv3_mat.json';
 import kitsch_cgo from '../kreek/v2/kitsch_cgo.json';
 import wow_uk from '../kreek/v2/wow_uk.json';
 import wow_de from '../kreek/v2/wow_de.json';
+import tyr_jet from '../kreek/v2/tyr_jet.json';
+import tyr_win from '../kreek/v2/tyr_win.json';
+import tyr_last from '../kreek/v2/tyr_last.json';
+import tyr_duel from '../kreek/v2/tyr_duel.json';
 
 loadFont({family: 'Montserrat', url: staticFile('Montserrat-Black.woff2'), weight: '800'});
 type W = {t: string; a: number; b: number};
@@ -71,7 +75,7 @@ type P = {name: string; dur: number; top: string; cuts: {a: number; b: number}[]
   music: string; music_gain?: number; vv: {red?: string[]; green?: string[]; punch?: string[]; music_vol?: number};
   cap_word?: boolean;   // viral style: one word at a time, cleared as soon as the speaker stops
 } & Omit<FX, 'dur'>;
-export const TREV: Record<string, P> = {tl_goat, tl_celly, tl_josh, tl_ticket, tl_sig, tl2_goat, tl_left, tl_presnap, tl_peyton, tl_redeem, wiz_cool, tl_golf, tl_coen, tl_packs, tl_mills, tl_tiger, wow_uk, wow_de, gd_anx, gd_rel, gd_trust, gd_hier, gd_money, dp_scooter, dp_orca, gd_olymp, wow_crow, wow_thanes, wow_pal, wow_lord, wow_mount, gd_special, tl_redeem2, wow_zahlen, gd_respect, lv3_gel, sb_skenes, sb_kaiju, gd_food, wow_prison, wow_oath, wow_oger, gd_vending, sb_vice, sb_steph, sb_brady, sb_ninjas, lv3_mat, kitsch_cgo} as unknown as Record<string, P>;
+export const TREV: Record<string, P> = {tl_goat, tl_celly, tl_josh, tl_ticket, tl_sig, tl2_goat, tl_left, tl_presnap, tl_peyton, tl_redeem, wiz_cool, tl_golf, tl_coen, tl_packs, tl_mills, tl_tiger, wow_uk, wow_de, gd_anx, gd_rel, gd_trust, gd_hier, gd_money, dp_scooter, dp_orca, gd_olymp, wow_crow, wow_thanes, wow_pal, wow_lord, wow_mount, gd_special, tl_redeem2, wow_zahlen, gd_respect, lv3_gel, sb_skenes, sb_kaiju, gd_food, wow_prison, wow_oath, wow_oger, gd_vending, sb_vice, sb_steph, sb_brady, sb_ninjas, lv3_mat, kitsch_cgo, tyr_jet, tyr_win, tyr_last, tyr_duel} as unknown as Record<string, P>;
 const FPS = 60;
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const norm = (t: string) => t.replace(/[^A-Za-z0-9*'$]/g, '').toUpperCase();

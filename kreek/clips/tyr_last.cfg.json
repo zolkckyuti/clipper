@@ -1,0 +1,83 @@
+{
+ "name": "tyr_last",
+ "top": "4 vs 1… the LAST tank didn't make it 😳",
+ "seg": [
+  [
+   "hook",
+   249.3,
+   250.9
+  ],
+  [
+   "s1",
+   231.0,
+   238.5
+  ],
+  [
+   "s2",
+   240.0,
+   254.6
+  ]
+ ],
+ "hl": [
+  "LAST",
+  "LASTENEMY",
+  "GONE",
+  "0LEFT",
+  "VICTORY",
+  "4VS1"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "VICTORY"
+  ],
+  "punch": [
+   "GONE",
+   "4VS1"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   1920,
+   1080
+  ],
+  "flash_color": "blue",
+  "cap_word": true,
+  "logo": [
+   "tyr/logo_white_h.png",
+   420
+  ],
+  "endcta": "Check out Tyr on Steam",
+  "endcta_dur": 2.4,
+  "music": "dragonfly",
+  "focus": [
+   [
+    0,
+    960,
+    560,
+    1.0
+   ]
+  ],
+  "freeze": [
+   19.15,
+   "0 LEFT 💀"
+  ],
+  "drop": 0,
+  "chip": [
+   0.3,
+   "TRICERA · SCORCH"
+  ],
+  "react": [],
+  "pops": [
+   [
+    16.0,
+    "wait for it…"
+   ]
+  ],
+  "cta": [
+   9.3,
+   "*rate this play 1-10 👇*"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "name": "tyr_win",
+ "dur": 17.0,
+ "top": "5 vs 1\u2026 this match was OVER \ud83d\ude33",
+ "cuts": [
+  {
+   "id": "hook",
+   "a": 0.0,
+   "b": 5.0,
+   "src": 224.8
+  },
+  {
+   "id": "s1",
+   "a": 5.0,
+   "b": 17.0,
+   "src": 236.3
+  }
+ ],
+ "words": [
+  {
+   "t": "5 VS 1",
+   "a": 0.1,
+   "b": 1.1,
+   "seg": "hook"
+  },
+  {
+   "t": "LAST STAND",
+   "a": 1.2,
+   "b": 2.1,
+   "seg": "hook"
+  },
+  {
+   "t": "BOOM",
+   "a": 2.2,
+   "b": 3.1,
+   "seg": "hook"
+  },
+  {
+   "t": "1 ATLAS LEFT",
+   "a": 5.1,
+   "b": 6.5,
+   "seg": "s1"
+  },
+  {
+   "t": "93% CAPTURED",
+   "a": 8.3,
+   "b": 9.7,
+   "seg": "s1"
+  },
+  {
+   "t": "ALMOST...",
+   "a": 10.3,
+   "b": 11.7,
+   "seg": "s1"
+  },
+  {
+   "t": "VICTORY",
+   "a": 15.6,
+   "b": 16.8,
+   "seg": "s1"
+  }
+ ],
+ "hl": [
+  "OVER",
+  "5VS1",
+  "BOOM",
+  "VICTORY",
+  "1ATLASLEFT"
+ ],
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "flash_color": "blue",
+ "cap_word": true,
+ "logo": [
+  "tyr/logo_white_h.png",
+  420
+ ],
+ "endcta": "Check out Tyr on Steam",
+ "endcta_dur": 2.4,
+ "music": "insomnia",
+ "focus": [
+  [
+   0,
+   960,
+   560,
+   1.0
+  ]
+ ],
+ "freeze": [
+  15.75,
+  "GG \ud83c\udfc6"
+ ],
+ "drop": 0,
+ "chip": [
+  0.4,
+  "FINAL SECONDS"
+ ],
+ "react": [],
+ "pops": [
+  [
+   7.6,
+   "teamwork \ud83e\udd1d"
+  ]
+ ],
+ "cta": [
+  5.2,
+  "*what's your go-to tank? \ud83d\udc47*"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "VICTORY"
+  ],
+  "punch": [
+   "BOOM",
+   "5VS1"
+  ]
+ },
+ "music_gain": 0.1567
+}

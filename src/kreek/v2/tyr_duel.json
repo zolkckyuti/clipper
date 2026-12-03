@@ -1,0 +1,128 @@
+{
+ "name": "tyr_duel",
+ "dur": 16.4,
+ "top": "This tank duel was WAY too close \ud83d\ude33",
+ "cuts": [
+  {
+   "id": "hook",
+   "a": 0.0,
+   "b": 3.8,
+   "src": 201.5
+  },
+  {
+   "id": "s1",
+   "a": 3.8,
+   "b": 7.2,
+   "src": 180.0
+  },
+  {
+   "id": "s2",
+   "a": 7.2,
+   "b": 16.4,
+   "src": 213.8
+  }
+ ],
+ "words": [
+  {
+   "t": "TOO CLOSE",
+   "a": 0.1,
+   "b": 1.1,
+   "seg": "hook"
+  },
+  {
+   "t": "POINT BLANK",
+   "a": 1.2,
+   "b": 2.4,
+   "seg": "hook"
+  },
+  {
+   "t": "BANG",
+   "a": 2.5,
+   "b": 3.7,
+   "seg": "hook"
+  },
+  {
+   "t": "TAKING HITS",
+   "a": 9.4,
+   "b": 10.6,
+   "seg": "s2"
+  },
+  {
+   "t": "LINE IT UP",
+   "a": 11.9,
+   "b": 13.4,
+   "seg": "s2"
+  },
+  {
+   "t": "GOT HIM",
+   "a": 14.8,
+   "b": 16.3,
+   "seg": "s2"
+  }
+ ],
+ "hl": [
+  "CLOSE",
+  "WAY",
+  "TOOCLOSE",
+  "POINTBLANK",
+  "BANG",
+  "GOTHIM"
+ ],
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "flash_color": "blue",
+ "cap_word": true,
+ "logo": [
+  "tyr/logo_white_h.png",
+  420
+ ],
+ "endcta": "Check out Tyr on Steam",
+ "endcta_dur": 2.4,
+ "music": "vampire",
+ "focus": [
+  [
+   0,
+   960,
+   540,
+   1.0
+  ]
+ ],
+ "freeze": [
+  14.95,
+  "1 LEFT \ud83d\udc40"
+ ],
+ "drop": 0,
+ "chip": [
+  0.3,
+  "KESTREL \u00b7 FIELDS"
+ ],
+ "react": [
+  [
+   0.3,
+   1.6
+  ]
+ ],
+ "pops": [
+  [
+   5.6,
+   "187 dmg \ud83d\udca5"
+  ]
+ ],
+ "cta": [
+  4.0,
+  "*would you have pushed? \ud83d\udc47*"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "GOTHIM"
+  ],
+  "punch": [
+   "BANG",
+   "POINTBLANK"
+  ]
+ },
+ "music_gain": 0.1514
+}

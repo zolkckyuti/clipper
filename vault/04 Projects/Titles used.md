@@ -286,3 +286,9 @@
 - This card break turned into a 90s movie debate 😂 (Summer Breaks "33 - Judy Blume to Three Ninjas")
 - The barber tool hack nobody told you about 👀 (L3VEL3 silicone station mat, j_2610092377723.mov)
 - Love Island's Nic just named Kitsch his family's Chief Gifting Officer 🎁 (Kitsch Saint Nic, new angle)
+
+## 2026-12-03 (Tyr x ClipLaunch, 4 gameplay clips)
+- Wait… this TANK can FLY?! 😳 (Tyr VTOL on Fields: tank-to-jet transforms at 0:26 and 3:38, flight at 1:44)
+- 5 vs 1… this match was OVER 😳 (Tyr VTOL on Fields: spectating allies in Last Stand, base 93% captured, VICTORY at 4:07)
+- 4 vs 1… the LAST tank didn't make it 😳 (Tyr Tricera on Scorch: last enemy HP 1361 → 0 at 4:10, VICTORY)
+- This tank duel was WAY too close 😳 (Tyr Kestrel on Fields: point-blank duel 3:21, 187 dmg hit 3:02, kill at 3:41.5 → 1 enemy left)

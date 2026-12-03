@@ -1,0 +1,87 @@
+{
+ "name": "tyr_jet",
+ "top": "Wait… this TANK can FLY?! 😳",
+ "seg": [
+  [
+   "hook",
+   25.4,
+   31.6
+  ],
+  [
+   "s1",
+   218.4,
+   221.5
+  ],
+  [
+   "s2",
+   104.0,
+   111.6
+  ]
+ ],
+ "hl": [
+  "TANK",
+  "FLY",
+  "NOPEJET",
+  "TANKTOJET",
+  "NOWAY",
+  "AGAIN",
+  "VTOL"
+ ],
+ "vv": {
+  "red": [],
+  "green": [],
+  "punch": [
+   "NOPEJET",
+   "AGAIN",
+   "NOWAY"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   1920,
+   1080
+  ],
+  "flash_color": "blue",
+  "cap_word": true,
+  "logo": [
+   "tyr/logo_white_h.png",
+   420
+  ],
+  "endcta": "Check out Tyr on Steam",
+  "endcta_dur": 2.4,
+  "music": "gigachad",
+  "focus": [
+   [
+    0,
+    960,
+    560,
+    1.0
+   ]
+  ],
+  "freeze": [
+   1.95,
+   "TANK → JET"
+  ],
+  "drop": 0,
+  "chip": [
+   0.4,
+   "VTOL · FIELDS"
+  ],
+  "react": [],
+  "pops": [
+   [
+    3.3,
+    "it FLIES 😳"
+   ],
+   [
+    12.8,
+    "tank game btw"
+   ]
+  ],
+  "cta": [
+   6.5,
+   "*tank or jet? comment 👇*"
+  ]
+ }
+}

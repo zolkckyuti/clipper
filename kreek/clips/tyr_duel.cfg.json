@@ -1,0 +1,88 @@
+{
+ "name": "tyr_duel",
+ "top": "This tank duel was WAY too close 😳",
+ "seg": [
+  [
+   "hook",
+   201.5,
+   205.3
+  ],
+  [
+   "s1",
+   180.0,
+   183.4
+  ],
+  [
+   "s2",
+   213.8,
+   223.0
+  ]
+ ],
+ "hl": [
+  "CLOSE",
+  "WAY",
+  "TOOCLOSE",
+  "POINTBLANK",
+  "BANG",
+  "GOTHIM"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "GOTHIM"
+  ],
+  "punch": [
+   "BANG",
+   "POINTBLANK"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   1920,
+   1080
+  ],
+  "flash_color": "blue",
+  "cap_word": true,
+  "logo": [
+   "tyr/logo_white_h.png",
+   420
+  ],
+  "endcta": "Check out Tyr on Steam",
+  "endcta_dur": 2.4,
+  "music": "vampire",
+  "focus": [
+   [
+    0,
+    960,
+    540,
+    1.0
+   ]
+  ],
+  "freeze": [
+   14.95,
+   "1 LEFT 👀"
+  ],
+  "drop": 0,
+  "chip": [
+   0.3,
+   "KESTREL · FIELDS"
+  ],
+  "react": [
+   [
+    0.3,
+    1.6
+   ]
+  ],
+  "pops": [
+   [
+    5.6,
+    "187 dmg 💥"
+   ]
+  ],
+  "cta": [
+   4.0,
+   "*would you have pushed? 👇*"
+  ]
+ }
+}

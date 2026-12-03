@@ -1,0 +1,145 @@
+{
+ "name": "tyr_jet",
+ "dur": 16.9,
+ "top": "Wait\u2026 this TANK can FLY?! \ud83d\ude33",
+ "cuts": [
+  {
+   "id": "hook",
+   "a": 0.0,
+   "b": 6.2,
+   "src": 25.4
+  },
+  {
+   "id": "s1",
+   "a": 6.2,
+   "b": 9.3,
+   "src": 218.4
+  },
+  {
+   "id": "s2",
+   "a": 9.3,
+   "b": 16.9,
+   "src": 104.0
+  }
+ ],
+ "words": [
+  {
+   "t": "THIS IS A TANK",
+   "a": 0.05,
+   "b": 1.0,
+   "seg": "hook"
+  },
+  {
+   "t": "RIGHT?",
+   "a": 1.05,
+   "b": 1.75,
+   "seg": "hook"
+  },
+  {
+   "t": "NOPE. JET.",
+   "a": 1.8,
+   "b": 3.1,
+   "seg": "hook"
+  },
+  {
+   "t": "FULL SEND",
+   "a": 3.2,
+   "b": 4.6,
+   "seg": "hook"
+  },
+  {
+   "t": "AGAIN?!",
+   "a": 6.3,
+   "b": 7.1,
+   "seg": "s1"
+  },
+  {
+   "t": "TANK TO JET",
+   "a": 7.2,
+   "b": 8.4,
+   "seg": "s1"
+  },
+  {
+   "t": "WAIT FOR IT",
+   "a": 9.5,
+   "b": 10.3,
+   "seg": "s2"
+  },
+  {
+   "t": "NO WAY",
+   "a": 10.5,
+   "b": 11.7,
+   "seg": "s2"
+  },
+  {
+   "t": "IT'S A VTOL",
+   "a": 12.7,
+   "b": 14.1,
+   "seg": "s2"
+  }
+ ],
+ "hl": [
+  "TANK",
+  "FLY",
+  "NOPEJET",
+  "TANKTOJET",
+  "NOWAY",
+  "AGAIN",
+  "VTOL"
+ ],
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "flash_color": "blue",
+ "cap_word": true,
+ "logo": [
+  "tyr/logo_white_h.png",
+  420
+ ],
+ "endcta": "Check out Tyr on Steam",
+ "endcta_dur": 2.4,
+ "music": "gigachad",
+ "focus": [
+  [
+   0,
+   960,
+   560,
+   1.0
+  ]
+ ],
+ "freeze": [
+  1.95,
+  "TANK \u2192 JET"
+ ],
+ "drop": 0,
+ "chip": [
+  0.4,
+  "VTOL \u00b7 FIELDS"
+ ],
+ "react": [],
+ "pops": [
+  [
+   3.3,
+   "it FLIES \ud83d\ude33"
+  ],
+  [
+   12.8,
+   "tank game btw"
+  ]
+ ],
+ "cta": [
+  6.5,
+  "*tank or jet? comment \ud83d\udc47*"
+ ],
+ "vv": {
+  "red": [],
+  "green": [],
+  "punch": [
+   "NOPEJET",
+   "AGAIN",
+   "NOWAY"
+  ]
+ },
+ "music_gain": 0.1641
+}

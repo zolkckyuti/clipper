@@ -1,0 +1,141 @@
+{
+ "name": "tyr_last",
+ "dur": 23.7,
+ "top": "4 vs 1\u2026 the LAST tank didn't make it \ud83d\ude33",
+ "cuts": [
+  {
+   "id": "hook",
+   "a": 0.0,
+   "b": 1.6,
+   "src": 249.3
+  },
+  {
+   "id": "s1",
+   "a": 1.6,
+   "b": 9.1,
+   "src": 231.0
+  },
+  {
+   "id": "s2",
+   "a": 9.1,
+   "b": 23.7,
+   "src": 240.0
+  }
+ ],
+ "words": [
+  {
+   "t": "LAST ENEMY",
+   "a": 0.05,
+   "b": 1.5,
+   "seg": "hook"
+  },
+  {
+   "t": "GONE",
+   "a": 0.7,
+   "b": 1.6,
+   "seg": "hook"
+  },
+  {
+   "t": "4 VS 1",
+   "a": 1.7,
+   "b": 3.0,
+   "seg": "s1"
+  },
+  {
+   "t": "LAST STAND",
+   "a": 3.2,
+   "b": 4.6,
+   "seg": "s1"
+  },
+  {
+   "t": "LAST ENEMY",
+   "a": 18.45,
+   "b": 19.9,
+   "seg": "s2"
+  },
+  {
+   "t": "LINED UP",
+   "a": 15.9,
+   "b": 17.3,
+   "seg": "s2"
+  },
+  {
+   "t": "GONE",
+   "a": 19.1,
+   "b": 20.0,
+   "seg": "s2"
+  },
+  {
+   "t": "0 LEFT",
+   "a": 20.3,
+   "b": 21.7,
+   "seg": "s2"
+  },
+  {
+   "t": "VICTORY",
+   "a": 22.5,
+   "b": 23.6,
+   "seg": "s2"
+  }
+ ],
+ "hl": [
+  "LAST",
+  "LASTENEMY",
+  "GONE",
+  "0LEFT",
+  "VICTORY",
+  "4VS1"
+ ],
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "flash_color": "blue",
+ "cap_word": true,
+ "logo": [
+  "tyr/logo_white_h.png",
+  420
+ ],
+ "endcta": "Check out Tyr on Steam",
+ "endcta_dur": 2.4,
+ "music": "dragonfly",
+ "focus": [
+  [
+   0,
+   960,
+   560,
+   1.0
+  ]
+ ],
+ "freeze": [
+  19.15,
+  "0 LEFT \ud83d\udc80"
+ ],
+ "drop": 0,
+ "chip": [
+  0.3,
+  "TRICERA \u00b7 SCORCH"
+ ],
+ "react": [],
+ "pops": [
+  [
+   16.0,
+   "wait for it\u2026"
+  ]
+ ],
+ "cta": [
+  9.3,
+  "*rate this play 1-10 \ud83d\udc47*"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "VICTORY"
+  ],
+  "punch": [
+   "GONE",
+   "4VS1"
+  ]
+ },
+ "music_gain": 0.0804
+}

@@ -1,0 +1,77 @@
+{
+ "name": "tyr_win",
+ "top": "5 vs 1… this match was OVER 😳",
+ "seg": [
+  [
+   "hook",
+   224.8,
+   229.8
+  ],
+  [
+   "s1",
+   236.3,
+   248.3
+  ]
+ ],
+ "hl": [
+  "OVER",
+  "5VS1",
+  "BOOM",
+  "VICTORY",
+  "1ATLASLEFT"
+ ],
+ "vv": {
+  "red": [],
+  "green": [
+   "VICTORY"
+  ],
+  "punch": [
+   "BOOM",
+   "5VS1"
+  ]
+ },
+ "fix": {},
+ "v2": {
+  "src_wh": [
+   1920,
+   1080
+  ],
+  "flash_color": "blue",
+  "cap_word": true,
+  "logo": [
+   "tyr/logo_white_h.png",
+   420
+  ],
+  "endcta": "Check out Tyr on Steam",
+  "endcta_dur": 2.4,
+  "music": "insomnia",
+  "focus": [
+   [
+    0,
+    960,
+    560,
+    1.0
+   ]
+  ],
+  "freeze": [
+   15.75,
+   "GG 🏆"
+  ],
+  "drop": 0,
+  "chip": [
+   0.4,
+   "FINAL SECONDS"
+  ],
+  "react": [],
+  "pops": [
+   [
+    7.6,
+    "teamwork 🤝"
+   ]
+  ],
+  "cta": [
+   5.2,
+   "*what's your go-to tank? 👇*"
+  ]
+ }
+}
