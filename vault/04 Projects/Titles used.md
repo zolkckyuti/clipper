@@ -292,3 +292,7 @@
 - 5 vs 1… this match was OVER 😳 (Tyr VTOL on Fields: spectating allies in Last Stand, base 93% captured, VICTORY at 4:07)
 - 4 vs 1… the LAST tank didn't make it 😳 (Tyr Tricera on Scorch: last enemy HP 1361 → 0 at 4:10, VICTORY)
 - This tank duel was WAY too close 😳 (Tyr Kestrel on Fields: point-blank duel 3:21, 187 dmg hit 3:02, kill at 3:41.5 → 1 enemy left)
+
+## 2026-12-04 (BYB, new AE full-frame style)
+- The ONLY one in the world… pulled live ($27,000) 😳 (Cade Cunningham 75th logoman rookie auto 1/1, tracker $27,000, "when you believe it, you can truly achieve it")
+- $350,000 card pulled live… the whole room lost it 😱 (Warriors triple logoman Curry/Klay/Draymond, tracker 350k, card cam + host cam reframed to 9:16)
