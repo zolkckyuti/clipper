@@ -53,3 +53,5 @@ renders/sb_*
 __pycache__/
 *.pyc
 public/tyr/
+public/byb3/
+renders/ae_*

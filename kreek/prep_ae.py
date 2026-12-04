@@ -1,0 +1,64 @@
+"""Prep for the AE-style full 9:16 template (src/byb/AEClip.tsx, user 2026-12-04: "new editing style… full 9:16… Adobe After
+Effects… highest quality, non slop").
+
+All time remapping is baked into one linear source so the template only animates the camera and graphics:
+  pieces: ["clip", src_a, src_b]                 normal speed, hosts' real audio
+          ["slow", src_a, src_b, rate]           speed ramp (rate < 1), audio muted (sfx carry it)
+          ["freeze", src_t, hold_s]              freeze frame held hold_s seconds, silent
+Words (source time, [[a, b, text], ...]) are mapped to output time; words outside clip pieces are dropped.
+Writes public/byb3/<name>_src.mp4 (60 fps CFR, warm grade) and src/byb/ae/<name>.json (props), and prints the
+output-time table so camera / spotlight / price keyframes can be authored in output time in the cfg "ae" block.
+Usage: python3 kreek/prep_ae.py kreek/clips/<name>.ae.json"""
+import json, os, subprocess, sys
+
+CFG = json.load(open(sys.argv[1])); NAME = CFG['name']; SRC = CFG['src']
+W = []
+for f in CFG.get('words', []): W += json.load(open(f))
+FIX = CFG.get('fix', {})
+WARM = 'colorbalance=rs=0.06:gs=0.01:bs=-0.06:rm=0.04:bm=-0.04:rh=0.03:bh=-0.03,eq=saturation=1.05:contrast=1.03'
+crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one camera of a multi-cam layout)
+vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
+os.makedirs('public/byb3', exist_ok=True); os.makedirs('src/byb/ae', exist_ok=True); os.makedirs('.work/byb3/parts', exist_ok=True)
+parts, words, table, cuts, o = [], [], [], [], 0.0
+prev_end = None
+for i, p in enumerate(CFG['pieces']):
+    kind = p[0]; f = f'.work/byb3/parts/{NAME}_{i}.mkv'
+    if kind == 'freeze':
+        t, hold = p[1], p[2]
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', SRC, '-frames:v', '1', '-vf', f'{vf_crop}scale=trunc(iw/2)*2:trunc(ih/2)*2', '.work/byb3/parts/fz.png'], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', '.work/byb3/parts/fz.png', '-f', 'lavfi', '-t', f'{hold:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
+                        '-vf', f'fps=60,{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
+        table.append({'kind': 'freeze', 'a': round(o, 3), 'b': round(o + hold, 3), 'src': t}); o += hold; prev_end = t
+        parts.append(f"file '{os.path.abspath(f)}'"); continue
+    a, b = p[1], p[2]; rate = p[3] if kind == 'slow' else 1.0
+    if prev_end is not None and abs(a - prev_end) > 0.05: cuts.append(round(o, 3))
+    d = (b - a) / rate
+    vf = f'{vf_crop}setpts=PTS/{rate},fps=60,scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
+    if kind == 'slow':
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf, '-map', '0:v', '-map', '1:a',
+                        '-t', f'{d:.3f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
+    else:
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-vf', vf, '-af', 'aresample=48000', '-ac', '2',
+                        '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
+        for wa, wb, t in W:
+            if a - 0.05 <= wa < b - 0.05:
+                words.append({'t': FIX.get(t.lower().strip(',.!?'), t), 'a': round(o + max(0, wa - a), 3), 'b': round(o + min(b, wb) - a, 3)})
+    table.append({'kind': kind, 'a': round(o, 3), 'b': round(o + d, 3), 'src': [a, b]}); o += d; prev_end = b
+    parts.append(f"file '{os.path.abspath(f)}'")
+# phrase merges (e.g. Whisper's "man is the station" -> "manifestation"): [[phrase, replacement], ...]
+for phrase, rep in CFG.get('merge', []):
+    n = len(phrase.split()); key = [x.lower() for x in phrase.split()]
+    i = 0
+    while i + n <= len(words):
+        if [w['t'].lower().strip(',.!?') for w in words[i:i + n]] == key:
+            words[i:i + n] = [{'t': rep, 'a': words[i]['a'], 'b': words[i + n - 1]['b']}]
+        i += 1
+open('.work/byb3/parts/list.txt', 'w').write('\n'.join(parts) + '\n')
+out = f'public/byb3/{NAME}_src.mp4'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '.work/byb3/parts/list.txt', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
+                '-r', '60', '-g', '30', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
+wh = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().split(',')
+props = {'name': NAME, 'dur': round(o, 3), 'src_wh': [int(wh[0]), int(wh[1])], 'cuts': cuts, 'pieces': table, 'words': words, 'hl': CFG.get('hl', []), **CFG.get('ae', {})}
+json.dump(props, open(f'src/byb/ae/{NAME}.json', 'w'), indent=1, ensure_ascii=False)
+for r in table: print(f"{r['kind']:6} out {r['a']:6.2f}-{r['b']:6.2f}  src {r['src']}")
+print('cuts', cuts, '| dur', round(o, 2), '| words:', ' '.join(f"{w['t']}@{w['a']:.2f}" for w in words))
