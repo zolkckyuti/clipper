@@ -12,6 +12,7 @@ Usage: python3 kreek/prep_ae.py kreek/clips/<name>.ae.json"""
 import json, os, subprocess, sys
 
 CFG = json.load(open(sys.argv[1])); NAME = CFG['name']; SRC = CFG['src']
+OFF = CFG.get('offset', 0.0)   # source file starts at this absolute time (e.g. an HLS window of a long episode): pieces/words stay in episode time
 W = []
 for f in CFG.get('words', []): W += json.load(open(f))
 FIX = CFG.get('fix', {})
@@ -25,13 +26,13 @@ prev_end = None
 for i, p in enumerate(CFG['pieces']):
     kind = p[0]; f = f'.work/byb3/parts/{NAME}_{i}.mkv'
     if kind == 'freeze':
-        t, hold = p[1], p[2]
+        t, hold = p[1] - OFF, p[2]
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', SRC, '-frames:v', '1', '-vf', f'{vf_crop}scale=trunc(iw/2)*2:trunc(ih/2)*2', '.work/byb3/parts/fz.png'], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', '.work/byb3/parts/fz.png', '-f', 'lavfi', '-t', f'{hold:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
                         '-vf', f'fps=60,{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
         table.append({'kind': 'freeze', 'a': round(o, 3), 'b': round(o + hold, 3), 'src': t}); o += hold; prev_end = t
         parts.append(f"file '{os.path.abspath(f)}'"); continue
-    a, b = p[1], p[2]; rate = p[3] if kind == 'slow' else 1.0
+    a, b = p[1] - OFF, p[2] - OFF; rate = p[3] if kind == 'slow' else 1.0
     if prev_end is not None and abs(a - prev_end) > 0.05: cuts.append(round(o, 3))
     d = (b - a) / rate
     vf = f'{vf_crop}setpts=PTS/{rate},fps=60,scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
@@ -41,7 +42,7 @@ for i, p in enumerate(CFG['pieces']):
     else:
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-vf', vf, '-af', 'aresample=48000', '-ac', '2',
                         '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
-        for wa, wb, t in W:
+        for wa, wb, t in [(x - OFF, y - OFF, z) for x, y, z in W]:
             if a - 0.05 <= wa < b - 0.05:
                 words.append({'t': FIX.get(t.lower().strip(',.!?'), t), 'a': round(o + max(0, wa - a), 3), 'b': round(o + min(b, wb) - a, 3)})
     table.append({'kind': kind, 'a': round(o, 3), 'b': round(o + d, 3), 'src': [a, b]}); o += d; prev_end = b

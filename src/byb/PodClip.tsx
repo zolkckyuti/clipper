@@ -72,7 +72,8 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
   const flA = fl ? 0.75 * (1 - c01((s - fl[0]) / 0.3)) : 0;
   // caption groups: build word by word, new group at punctuation / 5 words / pauses / forced breaks
   const groups: W[][] = []; let cur: W[] = [];
-  P.words.forEach((w, i) => { cur.push(w); const nx = P.words[i + 1];
+  const WS = P.words.filter((w) => w.t.trim());
+  WS.forEach((w, i) => { cur.push(w); const nx = WS[i + 1];
     if (/[.!?]$/.test(w.t) || cur.length >= 5 || !nx || nx.a - w.b > 0.45 || (P.breaks ?? []).some((b) => w.b <= b && nx.a >= b - 0.01)) { groups.push(cur); cur = []; } });
   const gi = groups.findIndex((g, i) => s >= g[0].a - 0.03 && (i === groups.length - 1 || s < groups[i + 1][0].a - 0.03));
   const group = gi >= 0 && s <= groups[gi][groups[gi].length - 1].b + 0.4 ? groups[gi] : null;
