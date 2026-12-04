@@ -1,0 +1,145 @@
+{
+ "name": "tl_pb",
+ "src": ".work/tl3/playbook.mp4",
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "words": [
+  ".work/tl3/pb.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   14.2,
+   17.95
+  ],
+  [
+   "clip",
+   0.0,
+   2.55
+  ],
+  [
+   "clip",
+   18.3,
+   23.75
+  ],
+  [
+   "clip",
+   37.0,
+   42.7
+  ],
+  [
+   "clip",
+   48.65,
+   54.6
+  ]
+ ],
+ "pod": {
+  "frames": {
+   "G": [
+    630,
+    690,
+    1.0
+   ],
+   "T": [
+    1485,
+    645,
+    1.0
+   ],
+   "B": [
+    2280,
+    705,
+    1.0
+   ]
+  },
+  "shots": [
+   [
+    0,
+    "G"
+   ],
+   [
+    3.0,
+    "T"
+   ]
+  ],
+  "punch": [
+   [
+    16.9,
+    1.16
+   ],
+   [
+    23.0,
+    1.12
+   ],
+   [
+    38.9,
+    1.12
+   ],
+   [
+    52.4,
+    1.15
+   ]
+  ],
+  "notes": [
+   [
+    49.5,
+    3.5,
+    "*EVERY WEEK*"
+   ]
+  ],
+  "flash": [
+   [
+    16.9,
+    "y"
+   ],
+   [
+    52.4,
+    "g"
+   ]
+  ]
+ },
+ "ae": {
+  "title": [
+   [
+    [
+     "HOW MANY PLAYS",
+     "w"
+    ]
+   ],
+   [
+    [
+     "AN NFL QB",
+     "w"
+    ],
+    [
+     "LEARNS",
+     "y"
+    ]
+   ]
+  ],
+  "colors": {
+   "HUNDREDS": "y",
+   "PLAYS": "g",
+   "PLAYBOOK": "c",
+   "RUNS": "c",
+   "SCREENS": "c",
+   "EVERYTHING": "r",
+   "INVENTORY": "y",
+   "WEEK": "g",
+   "EIGHT": "y",
+   "TEN": "y",
+   "SYSTEM": "c"
+  },
+  "breaks": [],
+  "brand": [
+   "@BACKYARD",
+   "BREAKS"
+  ],
+  "music": "luminary",
+  "sfx": []
+ }
+}

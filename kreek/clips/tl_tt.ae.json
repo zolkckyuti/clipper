@@ -1,0 +1,149 @@
+{
+ "name": "tl_tt",
+ "src": ".work/tl3/trevors.mp4",
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "words": [
+  ".work/tl3/tv.words.json"
+ ],
+ "fix": {
+  "trevors": "Trevors",
+  "jags": "Jags",
+  "instagram": "Instagram"
+ },
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   77.3,
+   83.25
+  ],
+  [
+   "clip",
+   58.75,
+   62.8
+  ],
+  [
+   "clip",
+   64.0,
+   71.75
+  ],
+  [
+   "clip",
+   91.6,
+   98.2
+  ],
+  [
+   "clip",
+   98.65,
+   102.0
+  ]
+ ],
+ "pod": {
+  "frames": {
+   "G": [
+    630,
+    690,
+    1.0
+   ],
+   "T": [
+    1485,
+    645,
+    1.0
+   ],
+   "B": [
+    2280,
+    705,
+    1.0
+   ]
+  },
+  "shots": [
+   [
+    0,
+    "T"
+   ],
+   [
+    58.0,
+    "G"
+   ],
+   [
+    63.5,
+    "T"
+   ]
+  ],
+  "punch": [
+   [
+    83.0,
+    1.16
+   ],
+   [
+    70.7,
+    1.12
+   ],
+   [
+    98.0,
+    1.12
+   ],
+   [
+    100.4,
+    1.14
+   ]
+  ],
+  "notes": [
+   [
+    65.4,
+    3.0,
+    "*HE FOLLOWS THEM*"
+   ]
+  ],
+  "flash": [
+   [
+    83.0,
+    "r"
+   ],
+   [
+    98.0,
+    "g"
+   ]
+  ]
+ },
+ "ae": {
+  "title": [
+   [
+    [
+     "TREVOR LAWRENCE ON",
+     "w"
+    ]
+   ],
+   [
+    [
+     "THE TRAVELING TREVORS",
+     "c"
+    ]
+   ]
+  ],
+  "colors": {
+   "WHACKED": "r",
+   "FUNNY": "g",
+   "ALGORITHM": "c",
+   "INSTAGRAM": "p",
+   "JAGS": "c",
+   "FANS": "y",
+   "VIDEOS": "y",
+   "TRAVELING": "c",
+   "TREVORS": "c",
+   "FOLLOW": "g",
+   "THINK": "y"
+  },
+  "breaks": [],
+  "brand": [
+   "@BACKYARD",
+   "BREAKS"
+  ],
+  "music": "luminary",
+  "sfx": []
+ }
+}
