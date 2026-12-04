@@ -22,11 +22,17 @@ export type Pod = {
   notes?: [number, number, string][];       // [t0, t1, "*16 YEARS OLD*"]
   flash?: [number, Col][];                  // one-beat colour wash
   breaks?: number[];                        // force a new caption group at these times
-  logo: string; music: string; music_gain?: number; sfx?: [number, string, number][];
+  logo?: string;                            // brand logo png (public path), top right
+  brand?: [string, string];                 // text wordmark when there is no logo file: [main, accent], e.g. ['@BACKYARD', 'BREAKS']
+  music: string; music_gain?: number; sfx?: [number, string, number][];
 };
 import pod_a from './ae/pod_a.json';
 import pod_b from './ae/pod_b.json';
-export const PODS: Record<string, Pod> = {pod_a, pod_b} as unknown as Record<string, Pod>;
+import pod_c from './ae/pod_c.json';
+import pod_d from './ae/pod_d.json';
+import tl_tt from './ae/tl_tt.json';
+import tl_pb from './ae/tl_pb.json';
+export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb} as unknown as Record<string, Pod>;
 
 const FPS = 60, WD = 1080, HT = 1920;
 const COL: Record<Col, string> = {w: '#FFFFFF', y: '#FFE14A', r: '#FF3B3B', g: '#43F06B', c: '#3FE0FF', p: '#FF5BD8'};
@@ -95,7 +101,9 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.35) 100%)'}} />
     <AbsoluteFill style={{opacity: 0.05, mixBlendMode: 'overlay'}}><svg width={WD} height={HT}><rect width={WD} height={HT} filter="url(#pgrain)" /></svg></AbsoluteFill>
     {/* logo (brief: clearly visible, every clip) */}
-    <Img src={staticFile(P.logo)} style={{position: 'absolute', top: 52, right: 44, width: 250, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.35))'}} />
+    {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', top: 52, right: 44, width: 250, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.35))'}} />}
+    {P.brand && <div style={{position: 'absolute', top: 54, right: 44, fontSize: 30, fontWeight: 800, letterSpacing: '0.06em', color: '#fff', textShadow: '0 2px 8px rgba(0,0,0,.55)', opacity: 0.92}}>
+      {P.brand[0]}<span style={{color: COL.y}}>{P.brand[1]}</span></div>}
     {/* title: two caps lines, coloured key words, slides in once */}
     <div style={{position: 'absolute', top: 205, left: 40, right: 40, textAlign: 'center', lineHeight: 1.06}}>
       {P.title.map((line, li) => <div key={li} style={{fontSize: 60, fontWeight: 800, letterSpacing: '0.01em',
