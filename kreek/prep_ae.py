@@ -18,6 +18,7 @@ FIX = CFG.get('fix', {})
 WARM = 'colorbalance=rs=0.06:gs=0.01:bs=-0.06:rm=0.04:bm=-0.04:rh=0.03:bh=-0.03,eq=saturation=1.05:contrast=1.03'
 crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one camera of a multi-cam layout)
 vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
+if CFG.get('scale'): vf_crop += f"scale={CFG['scale'][0]}:{CFG['scale'][1]}:flags=lanczos,"   # e.g. 4K podcast -> 2880x1620 (sharp 9:16 crops, lighter to decode)
 os.makedirs('public/byb3', exist_ok=True); os.makedirs('src/byb/ae', exist_ok=True); os.makedirs('.work/byb3/parts', exist_ok=True)
 parts, words, table, cuts, o = [], [], [], [], 0.0
 prev_end = None
