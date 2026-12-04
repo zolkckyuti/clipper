@@ -296,3 +296,7 @@
 ## 2026-12-04 (BYB, new AE full-frame style)
 - The ONLY one in the world… pulled live ($27,000) 😳 (Cade Cunningham 75th logoman rookie auto 1/1, tracker $27,000, "when you believe it, you can truly achieve it")
 - $350,000 card pulled live… the whole room lost it 😱 (Warriors triple logoman Curry/Klay/Draymond, tracker 350k, card cam + host cam reframed to 9:16)
+
+## 2026-12-04 (Aspire with Emma Grede x IShowSpeed)
+- Why Speed left his mom's house at 15 (mom found out about YouTube, $20 AdSense check, moved to his dad's, "she made my career")
+- What Speed does with his millions (two cars, invests in tours/content, mom a house + dad a car, "money does not turn me on")

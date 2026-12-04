@@ -53,6 +53,7 @@ const xf = (P: Pod, c: {cx: number; cy: number; z: number}) => {
   const cx = Math.min(Math.max(c.cx, hw), SW - hw), cy = Math.min(Math.max(c.cy, hh), SH - hh);
   return {sc, tx: WD / 2 - cx * sc, ty: HT / 2 - cy * sc};
 };
+const tglow = (c: Col) => `0 4px 0 rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.95), 0 6px 14px rgba(0,0,0,.6)${c === 'w' ? '' : `, 0 0 10px ${COL[c]}55`}`;
 const glow = (c: Col) => c === 'w' ? '0 5px 0 rgba(0,0,0,.55), 0 6px 18px rgba(0,0,0,.7)' : `0 5px 0 rgba(0,0,0,.55), 0 0 18px ${COL[c]}AA, 0 0 36px ${COL[c]}55`;
 
 export const PodClip: React.FC<{clip: string}> = ({clip}) => {
@@ -100,7 +101,7 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
       {P.title.map((line, li) => <div key={li} style={{fontSize: 60, fontWeight: 800, letterSpacing: '0.01em',
         opacity: quintOut(c01((s - li * 0.08) / 0.35)), transform: `translateY(${(1 - quintOut(c01((s - li * 0.08) / 0.4))) * 26}px)`,
         filter: s - li * 0.08 < 0.3 ? `blur(${(1 - c01((s - li * 0.08) / 0.3)) * 10}px)` : undefined}}>
-        {line.map(([t, c], i) => <span key={i} style={{color: COL[c], textShadow: glow(c)}}>{t}{i < line.length - 1 ? ' ' : ''}</span>)}</div>)}
+        {line.map(([t, c], i) => <span key={i} style={{color: COL[c], textShadow: tglow(c)}}>{t}{i < line.length - 1 ? ' ' : ''}</span>)}</div>)}
     </div>
     {/* context note */}
     {note && <div style={{position: 'absolute', top: 1318, left: 40, right: 40, textAlign: 'center', fontSize: 46, fontWeight: 800, fontStyle: 'italic', color: COL.y,

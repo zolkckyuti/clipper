@@ -12,18 +12,18 @@ import json, sys
 CFG = json.load(open(sys.argv[1])); NAME = CFG['name']; OFF = CFG.get('offset', 0.0)
 props_f = f'src/byb/ae/{NAME}.json'; P = json.load(open(props_f))
 POD = CFG['pod']; FR = POD['frames']; SH = sorted(POD['shots'])
-def shot_at(t):  # abs time -> shot type
-    cur = SH[0][1]
-    for t0, ty in SH:
-        if t0 <= t + 1e-3: cur = ty
+def shot_at(t):  # abs time -> (shot type, cx override or None); a shot entry may carry its own cx: [abs_t, type, cx]
+    cur = (SH[0][1], SH[0][2] if len(SH[0]) > 2 else None)
+    for sh in SH:
+        if sh[0] <= t + 1e-3: cur = (sh[1], sh[2] if len(sh) > 2 else None)
     return cur
 cam, prev_type, alt = [], None, False
 for pc in P['pieces']:
     if pc['kind'] == 'freeze': continue
     a_src, b_src = pc['src'][0] + OFF, pc['src'][1] + OFF
-    changes = [a_src] + [t0 for t0, _ in SH if a_src < t0 < b_src]
+    changes = [a_src] + [sh[0] for sh in SH if a_src < sh[0] < b_src]
     for i, t in enumerate(changes):
-        ty = shot_at(t); cx, cy, z = FR[ty]
+        ty, cxo = shot_at(t); cx, cy, z = FR[ty]; cx = cxo if cxo is not None else cx
         if i == 0 and ty == prev_type: alt = not alt
         elif i > 0 or ty != prev_type: alt = False
         out_t = pc['a'] + (t - a_src)
