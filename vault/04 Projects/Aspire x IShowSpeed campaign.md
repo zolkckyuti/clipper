@@ -40,3 +40,5 @@ The Frame.io share page is a JS app; Playwright reads its network JSON. The asse
 - **pod_b** "What Speed does with his millions" (25.8 s): only bought two cars → money goes into tours/content → first big purchase,
   mom a house and dad a car → "money does not turn me on".
 - Camera: `kreek/pod_cam.py` from scene-detected shots (per-shot cx, since the episode's own close-ups vary) + punch words.
+- **pod_c** "What school was like for Speed at 16" (28.5 s) and **pod_d** "Why Speed skipped the brand deal" (26.2 s), 2026-12-04.
+  The episode's own close-ups vary in position, so every shot in `pod.shots` carries its own cx (measured on gridded 4K frames).

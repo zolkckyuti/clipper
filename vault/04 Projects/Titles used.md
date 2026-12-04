@@ -300,3 +300,9 @@
 ## 2026-12-04 (Aspire with Emma Grede x IShowSpeed)
 - Why Speed left his mom's house at 15 (mom found out about YouTube, $20 AdSense check, moved to his dad's, "she made my career")
 - What Speed does with his millions (two cars, invests in tours/content, mom a house + dad a car, "money does not turn me on")
+
+## 2026-12-04 (BYB x Trevor + Aspire x Speed, PodClip AE style)
+- Trevor Lawrence on the Traveling Trevors ("dude these guys are whacked… pretty funny… we need more Jags fans")
+- How many plays an NFL QB learns ("hundreds of plays", 8–10 new plays a week)
+- What school was like for Speed at 16 (went back to school while streaming, got kicked out, felt isolated, family keeps him grounded)
+- Why Speed skipped the brand deal (did his own shoe, "I'm a risk taker… didn't want to attach my passion on somebody else's brand", $59.99 everywhere)

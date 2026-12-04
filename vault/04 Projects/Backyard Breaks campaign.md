@@ -56,3 +56,14 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
 - 2026-11-23: user — **no BYB clip has reached 1.5k views (payout threshold)**; best was the 17 s GOAT (1.4k). Going shorter (15–20 s, BYB minimum 15 s) with the strongest first second.
   **tl_mills** (17 s, blue; Davis Mills pull → "longer neck than Mike Glennon"), **tl_tiger** (23 s, green; Grant gives Trevor the Tiger Woods game-worn auto he kept 4 years → "That's for me?").
   Advice given: Shorts are judged per video (viewed-vs-swiped ≥70 %, avg % viewed ≥90 %), keep one niche per channel (a KreekCraft clip on the BYB channel got 7 views), cross-post.
+
+## 2026-12-04 — Trevor in the AE podcast style (PodClip, comps `Pod-tl-tt`, `Pod-tl-pb`)
+- User: "make 2 more byb x trevor lawrence clips… full 9:16 after effects style edits".
+- Most Trevor tracker moments were already clipped. The unused ones:
+  - "traveling Trevors" (Drive 1aWNtQT…, 58–108 s): Trevor sees their videos in his Instagram algorithm, "these guys are whacked… pretty funny… we need more Jags fans";
+  - the playbook explainer (Drive 1Ye7w4m…, speech only 0–62 s).
+- The source is a single wide 1080p shot of three people. pod_cam frames each speaker:
+  - Grant (left) asks, Trevor answers;
+  - prep upscales to 2880×1620 with lanczos and light unsharp;
+  - zoom 1.35 keeps Trevor's face and upper body.
+- There is no BYB logo file in the assets, so PodClip `brand` draws an "@BACKYARDBREAKS" wordmark.
