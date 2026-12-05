@@ -97,10 +97,11 @@
   "colors": {
    "50": "yellow",
    "65": "yellow",
-   "%": "yellow",
    "15": "red",
    "COVERAGE": "cyan",
-   "OPEN.": "green"
+   "OPEN.": "green",
+   "PERCENT": "yellow",
+   "PRE-SNAPS": "cyan"
   },
   "flash": [
    [

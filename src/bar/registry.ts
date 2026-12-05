@@ -3,5 +3,6 @@ import type {Bar} from './BarClip';
 import bar_mar_dm from './data/bar_mar_dm.json';
 import bar_pd_uni from './data/bar_pd_uni.json';
 import bar_pd_wire from './data/bar_pd_wire.json';
+import bar_tl_presnap from './data/bar_tl_presnap.json';
 import bar_tl_tiger from './data/bar_tl_tiger.json';
-export const BARS: Record<string, Bar> = {bar_mar_dm, bar_pd_uni, bar_pd_wire, bar_tl_tiger} as unknown as Record<string, Bar>;
+export const BARS: Record<string, Bar> = {bar_mar_dm, bar_pd_uni, bar_pd_wire, bar_tl_presnap, bar_tl_tiger} as unknown as Record<string, Bar>;
