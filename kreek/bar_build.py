@@ -34,6 +34,9 @@ for i in range(len(caps) - 1):
     gap = caps[i + 1]['f0'] - caps[i]['f1']
     if 0 < gap <= 18: caps[i]['f1'] = caps[i + 1]['f0']
 for c in caps: c['f1'] = min(c['f1'], c['f0'] + 54)   # a word never lingers through a pause (max 0.9 s on screen)
+for t0, t1, y in B.get('cap_y_at', []):   # move words off full-width title cards: [[t0, t1, top px], ...] in output seconds
+    for c in caps:
+        if t0 - 0.02 <= c['f0'] / FPS < t1: c['yk'] = [[c['f0'], y]]
 cam = B.get('cam') or P.get('cam') or [[0, P['src_wh'][0] / 2, P['src_wh'][1] / 2, 1.0, 'cut']]
 cam = [[k[0], k[1], k[2], round(k[3] * B.get('cam_zoom', 1.0), 3), k[4]] for k in cam]   # e.g. pod_cam framings (made for 9:16) tightened for the square
 for t, m in B.get('punch', []):   # eased punch-in on a key moment: the current shot's framing x m, held until the next cut

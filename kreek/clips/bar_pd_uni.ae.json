@@ -1,17 +1,150 @@
 {
  "name": "bar_pd_uni",
  "src": ".work/popdarts/hl_h.mp4",
- "words": [".work/popdarts/hl.words.json"],
- "fix": {"bolton": "Colton", "pop": "Pop", "darts": "darts"},
- "merge": [["pop darts", "Popdarts"]],
- "pieces": [["clip", 21.0, 27.45], ["clip", 27.95, 31.6]],
- "ae_cc": ["QUALITY_CC", 0.55],
+ "words": [
+  ".work/popdarts/hl.words.json"
+ ],
+ "fix": {
+  "bolton": "Colton",
+  "pop": "Pop",
+  "darts": "darts"
+ },
+ "merge": [
+  [
+   "pop darts",
+   "Popdarts"
+  ]
+ ],
+ "pieces": [
+  [
+   "clip",
+   21.0,
+   27.45
+  ],
+  [
+   "clip",
+   27.95,
+   31.6
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.55
+ ],
  "bar": {
-  "hook": ["A 'unicorn' just showed up in", "the Popdarts semifinal"],
+  "hook": [
+   "A 'unicorn' just showed up in",
+   "the Popdarts semifinal"
+  ],
   "emoji": "1f440",
-  "colors": {"UNICORN": "yellow", "COMEBACK": "red", "COLTON": "cyan", "DAVIS": "cyan"},
-  "flash": [[6.5, "#ffd400"]],
-  "punch": [[0.1, 1.15], [2.3, 1.12], [6.5, 1.2]],
-  "foot": "GET POPDARTS FOR CHRISTMAS"
+  "colors": {
+   "UNICORN": "yellow",
+   "COMEBACK": "red",
+   "COLTON": "cyan",
+   "DAVIS": "cyan"
+  },
+  "flash": [
+   [
+    6.5,
+    "#ffd400"
+   ]
+  ],
+  "punch": [
+   [
+    0.1,
+    1.15
+   ],
+   [
+    2.3,
+    1.12
+   ],
+   [
+    6.5,
+    1.2
+   ]
+  ],
+  "foot": "GET POPDARTS FOR CHRISTMAS",
+  "cam": [
+   [
+    0.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.75,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.25,
+    1020,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.35,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.283,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.617,
+    1090,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.117,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.617,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.417,
+    960,
+    540,
+    1.797,
+    "cut"
+   ],
+   [
+    8.0,
+    958,
+    540,
+    1.791,
+    "cut"
+   ],
+   [
+    9.6,
+    998,
+    540,
+    1.187,
+    "cut"
+   ]
+  ],
+  "cuts": [
+   6.417
+  ]
  }
 }

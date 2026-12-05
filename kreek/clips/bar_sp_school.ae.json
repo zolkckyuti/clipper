@@ -160,6 +160,7 @@
     "#ff2a2a"
    ]
   ],
-  "logo": "emma/aspire_logo.png"
+  "logo": "emma/aspire_logo.png",
+  "cap_y": 1130
  }
 }

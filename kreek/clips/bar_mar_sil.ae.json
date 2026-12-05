@@ -1,0 +1,99 @@
+{
+ "name": "bar_mar_sil",
+ "src": ".work/bungie/silhouette.mp4",
+ "words": [
+  ".work/bungie/silhouette.words.json"
+ ],
+ "fix": {
+  "sekiguchi": "Sekiguchi"
+ },
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   5.28,
+   7.6
+  ],
+  [
+   "clip",
+   8.1,
+   9.25
+  ],
+  [
+   "clip",
+   9.9,
+   15.62
+  ],
+  [
+   "clip",
+   17.1,
+   18.75
+  ],
+  [
+   "clip",
+   19.4,
+   21.7
+  ],
+  [
+   "clip",
+   26.4,
+   32.1
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "bar": {
+  "hook": [
+   "Bungie just added a new Assassin",
+   "but there's one catch"
+  ],
+  "emoji": "1f440",
+  "cam": [
+   [
+    0,
+    540,
+    1087,
+    1.53,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.4,
+    1.1
+   ],
+   [
+    9.7,
+    1.1
+   ],
+   [
+    11.4,
+    1.12
+   ],
+   [
+    14.5,
+    1.1
+   ]
+  ],
+  "colors": {
+   "FEMALE": "yellow",
+   "ASSASSIN.": "yellow",
+   "SYMBIOSIS,": "green",
+   "VOID": "cyan",
+   "SILHOUETTE": "red",
+   "EXACT": "yellow",
+   "SAME": "yellow",
+   "ABILITIES.": "yellow",
+   "DIFFERENT": "cyan",
+   "PERSONALITY.": "green"
+  },
+  "flash": [
+   [
+    11.45,
+    "#ffd400"
+   ]
+  ]
+ }
+}

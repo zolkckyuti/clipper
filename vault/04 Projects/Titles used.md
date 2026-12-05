@@ -316,3 +316,13 @@
 ## 2026-12-05 (Popdarts Christmas, ClipHouse)
 - This kid just won the national title 🏆 (ESPN reel: Colton Davis, national champion, 1.3M YouTube subs)
 - Father vs son in the semifinals 😳 (ESPN reel: "most satisfying sport in the world", the satisfying pop)
+
+## 2026-12-05 (Bar style, reference layout: question hooks, black bars, one-word subtitles)
+- They had to measure this throw to crown the national champ 😳 (Popdarts ESPN reel 39.0–50.6: Stevenson throws, crowd erupts, "calling for the wire", Colton Davis wins)
+- A 'unicorn' just showed up in the Popdarts semifinal 👀 (ESPN reel 21.0–31.6: Colton's comeback, "we got a unicorn down there")
+- Marathon is getting a mode it has never had before 👀 (Deathmatch beta PvP + Maverick, throwing knife, hack grenade, V17 flamethrower, Dec 8; narrated)
+- Bungie just added a new Assassin, but there's one catch 👀 (Silhouette shell series: same smoke dive and cloak as Void, different look/voice/personality; developer's own voice)
+- He kept this card for 4 years, then did THIS with it 😳 (Grant gives Trevor the Exquisite Tiger Woods game-worn patch auto 9.5 from his PC)
+- Trevor Lawrence admits how often he actually knows who's open 👀 (pre-snap read right "50 to 65% of the time", coverage changes ~15%)
+- Speed tried going back to school at 16, it didn't go how he planned 😮 (kicked out, treated like a famous person, isolated; "I'm IShowSpeed, Darren Watkins Jr., the kid")
+- Speed could've signed with any brand, here's why he didn't 👀 ("I'm a risk taker", didn't attach his passion to someone else's brand, $59.99 in every country)
