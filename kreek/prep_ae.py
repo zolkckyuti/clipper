@@ -33,15 +33,16 @@ for i, p in enumerate(CFG['pieces']):
                         '-vf', f'fps=60,{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
         table.append({'kind': 'freeze', 'a': round(o, 3), 'b': round(o + hold, 3), 'src': t}); o += hold; prev_end = t
         parts.append(f"file '{os.path.abspath(f)}'"); continue
+    psrc = p[-1].get('src', SRC) if isinstance(p[-1], dict) else SRC   # a piece may name its own source: ["clip", a, b, {"src": path}]
     a, b = p[1] - OFF, p[2] - OFF; rate = p[3] if kind == 'slow' else 1.0
-    if prev_end is not None and abs(a - prev_end) > 0.05: cuts.append(round(o, 3))
+    if prev_end is not None and (abs(a - prev_end) > 0.05 or psrc != SRC): cuts.append(round(o, 3))
     d = (b - a) / rate
     vf = f'{vf_crop}setpts=PTS/{rate},fps=60,scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
     if kind == 'slow':
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf, '-map', '0:v', '-map', '1:a',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', psrc, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf, '-map', '0:v', '-map', '1:a',
                         '-t', f'{d:.3f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
     else:
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', SRC, '-vf', vf, '-af', 'aresample=48000', '-ac', '2',
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', psrc, '-vf', vf + ',scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2' if psrc != SRC else vf, '-af', 'aresample=48000', '-ac', '2',
                         '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
         for wa, wb, t in [(x - OFF, y - OFF, z) for x, y, z in W]:
             if a - 0.05 <= wa < b - 0.05:

@@ -25,6 +25,7 @@ export type Pod = {
   logo?: string;                            // brand logo png (public path), top right
   brand?: [string, string];                 // text wordmark when there is no logo file: [main, accent], e.g. ['@BACKYARD', 'BREAKS']
   music?: string; music_gain?: number; sfx?: [number, string, number][];   // music optional: trailers carry their own score
+  wide_h?: number;                          // wide panel height (default the source's own aspect at full width); taller crops the sides
   wide?: boolean;                           // 16:9 trailer footage: full-width panel over a blurred copy of itself (keeps title cards whole)
 };
 import pod_a from './ae/pod_a.json';
@@ -36,7 +37,10 @@ import tl_pb from './ae/tl_pb.json';
 import mar_bishop from './ae/mar_bishop.json';
 import mar_exped from './ae/mar_exped.json';
 import mar_symb from './ae/mar_symb.json';
-export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb, mar_bishop, mar_exped, mar_symb} as unknown as Record<string, Pod>;
+import mar2_bishop from './ae/mar2_bishop.json';
+import mar2_exped from './ae/mar2_exped.json';
+import mar2_symb from './ae/mar2_symb.json';
+export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb, mar_bishop, mar_exped, mar_symb, mar2_bishop, mar2_exped, mar2_symb} as unknown as Record<string, Pod>;
 
 const FPS = 60, WD = 1080, HT = 1920;
 const COL: Record<Col, string> = {w: '#FFFFFF', y: '#FFE14A', r: '#FF3B3B', g: '#43F06B', c: '#3FE0FF', p: '#FF5BD8'};
@@ -66,7 +70,7 @@ const xf = (P: Pod, c: {cx: number; cy: number; z: number}) => {
 /** wide layout: the panel is 1080 x (1080·SH/SW) at WIDE_TOP; zoom 1 = the whole frame across the panel's width */
 const WIDE_TOP = 640;
 const xfw = (P: Pod, c: {cx: number; cy: number; z: number}) => {
-  const [SW, SH] = P.src_wh; const PH = WD * SH / SW; const sc = (WD / SW) * Math.max(1, c.z);
+  const [SW, SH] = P.src_wh; const PH = P.wide_h ?? WD * SH / SW; const sc = Math.max(WD / SW, PH / SH) * Math.max(1, c.z);
   const hw = WD / 2 / sc, hh = PH / 2 / sc;
   const cx = Math.min(Math.max(c.cx, hw), SW - hw), cy = Math.min(Math.max(c.cy, hh), SH - hh);
   return {sc, tx: WD / 2 - cx * sc, ty: PH / 2 - cy * sc};
@@ -106,7 +110,7 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
       <OffthreadVideo src={src} muted style={{position: 'absolute', left: (WD - HT * P.src_wh[0] / P.src_wh[1]) / 2, top: 0, width: HT * P.src_wh[0] / P.src_wh[1], height: HT,
         filter: 'blur(42px) brightness(0.38) saturate(1.3)'}} />
     </AbsoluteFill>}
-    <div style={P.wide ? {position: 'absolute', left: 0, top: WIDE_TOP, width: WD, height: WD * P.src_wh[1] / P.src_wh[0], overflow: 'hidden',
+    <div style={P.wide ? {position: 'absolute', left: 0, top: P.wide_h ? 1370 - P.wide_h : WIDE_TOP, width: WD, height: P.wide_h ?? WD * P.src_wh[1] / P.src_wh[0], overflow: 'hidden',
       boxShadow: '0 0 70px rgba(0,0,0,.75)', transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}
       : {position: 'absolute', inset: 0, transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
       {samples.map((T, i) => <AbsoluteFill key={i} style={{opacity: 1 / (i + 1)}}>
