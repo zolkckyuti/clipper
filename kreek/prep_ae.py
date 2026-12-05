@@ -17,6 +17,11 @@ W = []
 for f in CFG.get('words', []): W += json.load(open(f))
 FIX = CFG.get('fix', {})
 WARM = 'colorbalance=rs=0.06:gs=0.01:bs=-0.06:rm=0.04:bm=-0.04:rh=0.03:bh=-0.03,eq=saturation=1.05:contrast=1.03'
+# cfg "grade": a pack CC from tools/xs/grades.py (poori_cc1 / poori_cc2 / vipfx_cc1 / vipfx_cc2 / se_cc1-3 / deagzzz, copied unchanged
+# from the me-editing repo) or a raw ffmpeg chain; the warm trim stays on top so re-posts never match the source exactly
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs'))
+from grades import GRADES
+if CFG.get('grade'): WARM = GRADES.get(CFG['grade'], CFG['grade']) + ',' + WARM
 crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one camera of a multi-cam layout)
 vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
 if CFG.get('scale'): vf_crop += f"scale={CFG['scale'][0]}:{CFG['scale'][1]}:flags=lanczos,"

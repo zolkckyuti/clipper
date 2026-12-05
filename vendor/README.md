@@ -41,3 +41,6 @@ inside Claude Code the host must pass a JSON plan (`--plan -`, see the skill's L
 https://github.com/revwhoprick1-ship-it/me-editing branch `claude/charming-gates-tzhexl` @ 853e836385a646ed5ffcf0ec9263f8cc70b0a32a
 (the repo has no LICENSE file; the user asked for the copy on 2026-12-05). `me-editing/tools/xs/` keeps the full original
 build_xsf.py and projects/a7.py for reference. Poppins and Baloo 2 are from Google Fonts (OFL). See vault "02 Style Guide/Speed Edit text system.md".
+Also copied unchanged from the same commit: `../tools/xs/{grades.py,ae_cc.py,fit_cc.py,whdr_cc.py,parse_poori_xml.py}` and
+`../src/xs/XSOverlays.tsx` (Overlay / PooriCC / VipfxCC / SeCC / BlackFlash). The user's pack files (.ffx CCs, SE cc.xml + text_anim.xml,
+poori xml, vipfx xml + snow overlay) live in gitignored `footage/packs/` and `public/xs/vipfx/`.

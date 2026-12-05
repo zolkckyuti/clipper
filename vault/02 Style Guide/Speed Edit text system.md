@@ -52,3 +52,22 @@ User (2026-12-05): an exact copy of the caption/text system from github.com/revw
   Action popups go in `<Sequence from={e.f0}><Action e={e} d={d} /></Sequence>`.
 - Not copied yet: the rest of XSF (camera FX, CCs, flashes, transitions). The missing packs (SE sfx, vipfx snow, the a7
   song, the YuNet model) are not in the repo.
+
+## Packs (user zip, 2026-12-05)
+- Placed where the copied tools expect them. These folders are **gitignored**: they're paid packs, and the container is temporary,
+  so re-upload `presets_used.zip` in a new session.
+  - `footage/packs/aepack/{GOLD_CC,PERFECT_CC,QUALITY_CC}.ffx`
+  - `footage/packs/speededits/{cc.xml,text_anim.xml}`
+  - `footage/packs/poori/preset_poori.xml`, plus a copy at `footage/deagzzz/preset_poori.xml` for parse_poori_xml.py
+  - `footage/packs/vipfx/texts.xml`
+  - `public/xs/vipfx/snow.mp4`: the vipfx snow overlay, 854×480, 10 s, light on black, so screen-blend it
+- The pack LEMONMILK-Bold.otf is byte-identical to `public/fonts/lemonmilk/LEMONMILK-Bold.otf`.
+- **Grades:** `tools/xs/grades.py` holds the ffmpeg chains from build_xsf.py, copied unchanged:
+  deagzzz, poori_cc1 (a7's main CC), poori_cc2, vipfx_cc1/2, se_cc1/2/3 (se_cc3 is a7's desaturated ending).
+  - Use one in a clip cfg as `"grade": "poori_cc1"` (kreek/prep_ae.py). The warm trim stays on top.
+  - All 8 were tested on Speed and Popdarts frames on 2026-12-05.
+- **.ffx CCs (GOLD / PERFECT / QUALITY):** `tools/xs/ae_cc.py` (+ fit_cc.py, whdr_cc.py), copied unchanged.
+  They need OpenCV (`cv2`), which isn't installed in this container; the install was blocked by the permission check.
+- **Overlay layers:** `src/xs/XSOverlays.tsx`, copied unchanged from XSF.tsx: `Overlay` (snow / meme overlays), `PooriCC`,
+  `VipfxCC`, `SeCC` (cc1 black flashing, cc2 cyan, cc3 moody) and `BlackFlash`.
+  Mount each in `<Sequence from={e.f0}>` with `e = {kind, f0, f1, src|mode, ...}`, as XSF does.
