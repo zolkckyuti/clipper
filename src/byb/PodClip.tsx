@@ -25,6 +25,7 @@ export type Pod = {
   logo?: string;                            // brand logo png (public path), top right
   brand?: [string, string];                 // text wordmark when there is no logo file: [main, accent], e.g. ['@BACKYARD', 'BREAKS']
   music?: string; music_gain?: number; sfx?: [number, string, number][];   // music optional: trailers carry their own score
+  cta?: [string, string];                   // persistent on-screen CTA pill under the footage: [text, accent colour css]
   wide_h?: number;                          // wide panel height (default the source's own aspect at full width); taller crops the sides
   wide?: boolean;                           // 16:9 trailer footage: full-width panel over a blurred copy of itself (keeps title cards whole)
 };
@@ -40,7 +41,9 @@ import mar_symb from './ae/mar_symb.json';
 import mar2_bishop from './ae/mar2_bishop.json';
 import mar2_exped from './ae/mar2_exped.json';
 import mar2_symb from './ae/mar2_symb.json';
-export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb, mar_bishop, mar_exped, mar_symb, mar2_bishop, mar2_exped, mar2_symb} as unknown as Record<string, Pod>;
+import pd_champ from './ae/pd_champ.json';
+import pd_father from './ae/pd_father.json';
+export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb, mar_bishop, mar_exped, mar_symb, mar2_bishop, mar2_exped, mar2_symb, pd_champ, pd_father} as unknown as Record<string, Pod>;
 
 const FPS = 60, WD = 1080, HT = 1920;
 const COL: Record<Col, string> = {w: '#FFFFFF', y: '#FFE14A', r: '#FF3B3B', g: '#43F06B', c: '#3FE0FF', p: '#FF5BD8'};
@@ -144,6 +147,11 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
         return <span key={i} style={{display: 'inline-block', marginRight: '0.24em', color: COL[c], textShadow: glow(c), transform: `scale(${0.6 + 0.4 * backOut(k)})`,
           filter: k < 1 ? `blur(${((1 - k) * 6).toFixed(1)}px)` : undefined}}>{w.t}</span>; })}
     </div>}
+    {/* persistent CTA (e.g. the brief's required "GET POPDARTS FOR CHRISTMAS"): readable, below the action, gentle pulse */}
+    {P.cta && <div style={{position: 'absolute', left: 0, width: WD, top: 1600, display: 'flex', justifyContent: 'center',
+      opacity: quintOut(c01((s - 0.15) / 0.35)), transform: `scale(${1 + 0.025 * Math.sin(s * 3.2)})`}}>
+      <div style={{background: P.cta[1], color: '#fff', fontSize: 50, fontWeight: 800, padding: '18px 40px', borderRadius: 60, letterSpacing: '0.02em',
+        border: '5px solid #fff', boxShadow: `0 10px 34px rgba(0,0,0,.55), 0 0 30px ${P.cta[1]}88`, textShadow: '0 3px 0 rgba(0,0,0,.35)'}}>{P.cta[0]}</div></div>}
     {/* audio: the real conversation, music well under it */}
     <OffthreadVideo src={src} style={{display: 'none'}} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}

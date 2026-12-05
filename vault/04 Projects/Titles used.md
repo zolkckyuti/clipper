@@ -312,3 +312,7 @@
 - Marathon just got a roguelite mode (Expedition: co-op PvE roguelite, flash boosts, escalating challenges)
 - Everything coming in Marathon Symbiosis (Perimeter, Expedition, Limbo, Bishop, new gear, Deathmatch beta, Dec 8)
 - (v2, under 20 s) Bungie just revealed a new Marathon shell (Bishop) · Marathon is getting a roguelite mode (Expedition) · Marathon Symbiosis in 15 seconds
+
+## 2026-12-05 (Popdarts Christmas, ClipHouse)
+- This kid just won the national title 🏆 (ESPN reel: Colton Davis, national champion, 1.3M YouTube subs)
+- Father vs son in the semifinals 😳 (ESPN reel: "most satisfying sport in the world", the satisfying pop)

@@ -1,0 +1,172 @@
+{
+ "name": "pd_champ",
+ "src": ".work/popdarts/hl_h.mp4",
+ "words": [
+  ".work/popdarts/hl.words.json"
+ ],
+ "fix": {
+  "bolton": "Colton",
+  "basket": "pop!",
+  "pop": "Pop",
+  "darts": "darts"
+ },
+ "merge": [
+  [
+   "pop darts",
+   "Popdarts"
+  ],
+  [
+   "semi -finals",
+   "semifinals"
+  ],
+  [
+   "1 3",
+   "1.3"
+  ]
+ ],
+ "pieces": [
+  [
+   "clip",
+   49.55,
+   53.45
+  ],
+  [
+   "clip",
+   23.0,
+   25.85
+  ],
+  [
+   "clip",
+   30.9,
+   37.65
+  ],
+  [
+   "clip",
+   44.6,
+   49.55
+  ]
+ ],
+ "ae": {
+  "title": [
+   [
+    [
+     "THIS KID JUST WON",
+     "w"
+    ]
+   ],
+   [
+    [
+     "THE",
+     "w"
+    ],
+    [
+     "NATIONAL TITLE",
+     "y"
+    ],
+    [
+     "🏆",
+     "w"
+    ]
+   ]
+  ],
+  "colors": {
+   "CHAMPION": "y",
+   "NATIONAL": "y",
+   "CELEBRATION": "g",
+   "COMEBACK": "r",
+   "COLTON": "c",
+   "DAVIS": "c",
+   "YOUTUBE": "r",
+   "MILLION": "g",
+   "SUBSCRIBERS": "g",
+   "13": "g",
+   "POPDARTS": "g",
+   "WIRE": "r",
+   "PRODIGY": "p"
+  },
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.95,
+    960,
+    540,
+    1.12,
+    "punch"
+   ],
+   [
+    3.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.85,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.9,
+    960,
+    540,
+    1.1,
+    "punch"
+   ],
+   [
+    13.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.1,
+    960,
+    540,
+    1.12,
+    "punch"
+   ]
+  ],
+  "flash": [
+   [
+    1.0,
+    "y"
+   ],
+   [
+    13.1,
+    "g"
+   ],
+   [
+    17.6,
+    "y"
+   ]
+  ],
+  "notes": [
+   [
+    9.5,
+    12.0,
+    "*1.3M SUBSCRIBERS*"
+   ]
+  ],
+  "breaks": [],
+  "wide": true,
+  "wide_h": 1000,
+  "brand": [
+   "POP",
+   "DARTS"
+  ],
+  "cta": [
+   "🎄 GET POPDARTS FOR CHRISTMAS",
+   "#C8102E"
+  ],
+  "sfx": []
+ }
+}
