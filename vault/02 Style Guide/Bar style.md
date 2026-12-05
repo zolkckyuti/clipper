@@ -36,3 +36,17 @@ The user's rules, 2026-12-05, for every clip in every campaign ("always remember
   - They render with the copied `Captions` component in the a7 caption font (montserrat, size 76).
   - Words cycle white, yellow, green and cyan, the reference's colours, using XS_DEFAULT's own colour tokens.
 - **Render:** `kreek/render_bar.sh <name>` writes `renders/bar_<name>_1080p60.mp4`.
+
+## First batch (2026-12-05), `renders/bar_*_1080p60.mp4`
+- Popdarts: `bar_pd_wire` (11.7 s), `bar_pd_uni` (10.1 s), from the ESPN horizontal reel. The raw cams and the vertical
+  reel were quota-blocked on Drive again; copying into the user's Drive was denied by the permission check.
+- Marathon: `bar_mar_dm` (18.5 s, ElevenLabs Alex narration), `bar_mar_sil` (18.9 s, developer's own voice over the
+  gameplay band of Bungie's stacked vertical, cropped below its burned-in subtitles).
+- Trevor: `bar_tl_tiger` (18.7 s), `bar_tl_presnap` (16.8 s); 2880x1620 lanczos upscale, faces high, captions at chest (cap_y 1130).
+- Aspire: `bar_sp_school` (18.6 s), `bar_sp_brand` (19.8 s), from the 4K windows on disk (pod_c/pod_d moments, new cut and hooks).
+  New moments picked but not fetched (Frame.io 403 on a fresh token): first million in one week at 16 (~33:18–33:46),
+  classical music rapid-fire (~57:52–58:12).
+- Lessons: trailer footage here is letterboxed 2.33:1 (zoom 1.31 to fill the square); 16:9 title cards use zoom 0.5625
+  (whole card on black) with `cap_y_at` moving the words under the card; the trailer's own lower-left weapon labels need
+  cy 490 / zoom 1.5; transcripts: "%" is stripped by the copied caption cleaner (write "percent"), "Ice Show Speed" → IShowSpeed.
+- Prep with the 2880-wide upscale + QUALITY_CC takes ~15 min per clip; renders fail occasionally while a prep runs (rerun).
