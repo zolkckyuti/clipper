@@ -72,7 +72,9 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
     {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: 1920 - 396, textAlign: 'center', color: '#fff',
-      fontFamily: 'Montserrat', fontWeight: 800, fontSize: 52, lineHeight: 1.12}}>
+      fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
+      // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
+      fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook.length - 1 && P.emoji ? 2 : 0))))))}}>
       {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji
         ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
     </div>}

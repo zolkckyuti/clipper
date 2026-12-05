@@ -10,7 +10,12 @@
   ".work/emma/school.words.json"
  ],
  "fix": {},
- "merge": [],
+ "merge": [
+  [
+   "Ice Show Speed,",
+   "IShowSpeed,"
+  ]
+ ],
  "pieces": [
   [
    "clip",
@@ -141,7 +146,7 @@
  ],
  "bar": {
   "hook": [
-   "Speed tried going back to school at 16",
+   "Speed went back to school at 16",
    "it didn't go how he planned"
   ],
   "emoji": "1f62e",
@@ -152,7 +157,8 @@
    "OUT.": "red",
    "ISOLATED.": "cyan",
    "FRIENDS": "green",
-   "KID.": "yellow"
+   "KID.": "yellow",
+   "ISHOWSPEED,": "yellow"
   },
   "flash": [
    [
