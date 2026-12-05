@@ -67,7 +67,17 @@ User (2026-12-05): an exact copy of the caption/text system from github.com/revw
   - Use one in a clip cfg as `"grade": "poori_cc1"` (kreek/prep_ae.py). The warm trim stays on top.
   - All 8 were tested on Speed and Popdarts frames on 2026-12-05.
 - **.ffx CCs (GOLD / PERFECT / QUALITY):** `tools/xs/ae_cc.py` (+ fit_cc.py, whdr_cc.py), copied unchanged.
-  They need OpenCV (`cv2`), which isn't installed in this container; the install was blocked by the permission check.
+  OpenCV is installed now (`pip install opencv-python-headless`, 5.1.0; reinstall it in a fresh container). All three run.
+  - Still: `python3 tools/xs/ae_cc.py in.png out_dir` writes GOLD_CC.png, PERFECT_CC.png, QUALITY_CC.png and stacks.json.
+  - Clip: `python3 tools/xs/ae_cc.py clip [--mix 0.6] src.mp4 start dur out.mp4 GOLD_CC`. It compiles the stack to one ffmpeg
+    graph and takes about 7-10x real time at 1080x1920.
+  - The clip path builds its masks at the input file's size, so a `pre` arg that crops or scales fails with a size mismatch.
+    Crop/scale to an intermediate file first, then grade that with no `pre`.
+  - Look on Speed (podcast) and Popdarts frames, 2026-12-05:
+    - GOLD: lifted, washed-out film look with a soft glow. Skin goes grey/pale. Risky on dark skin and on low-res sources.
+    - PERFECT: the strongest one. Deep blacks, rich warm skin, crisp detail. Best pick for faces.
+    - QUALITY: a milder PERFECT with less contrast and a softer look. A safe default.
+  - These are numpy/ffmpeg models of Magic Bullet Looks + BCC effects, not After Effects itself, so treat them as close, not exact.
 - **Overlay layers:** `src/xs/XSOverlays.tsx`, copied unchanged from XSF.tsx: `Overlay` (snow / meme overlays), `PooriCC`,
   `VipfxCC`, `SeCC` (cc1 black flashing, cc2 cyan, cc3 moody) and `BlackFlash`.
   Mount each in `<Sequence from={e.f0}>` with `e = {kind, f0, f1, src|mode, ...}`, as XSF does.
