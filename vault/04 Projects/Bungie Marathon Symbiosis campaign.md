@@ -1,0 +1,35 @@
+---
+tags: [project, campaign, bungie, marathon, gaming]
+date: 2026-12-05
+---
+# Bungie — Marathon: Symbiosis [Phase 1 · Pre-launch] (Content Rewards)
+
+Back to [[START HERE]] · template `src/byb/PodClip.tsx` with `wide: true`
+
+- Campaign: contentrewards.com/c/campaigns/e2b071b6-96a0-4fa8-8f9a-23df436d9016. $2 per 1K views, TikTok / IG / YouTube.
+  The full brief sits behind "join". The user gave these rules:
+  - the caption must include **#BungiePartner**;
+  - **never** say "free now", "free this week" or "permanently free";
+  - at least 40 % of the audience is Tier 1 (US, UK, CA, AU, NZ, IE);
+  - where nobody talks (and if allowed), add voice narration.
+- Reference sample: Drive 15BGkUzc… ("Bishop Sample Video"). It is the `bishop2` short in a black 9:16 frame, with a small white top caption ("Bishop really pulled up with MAXIMUM aura"), centred 16:9 footage, no voice, loud.
+- Assets: Drive folder 1l8xHJwf…
+  - 1. Content: the Symbiosis gameplay trailer plus per-feature cuts (Deathmatch, Expedition, weapons and gear, Limbo, zone update);
+  - 2. Bishop: 3 shorts plus the shell cinematic;
+  - 3. Silhouette: a developer video, with speech;
+  - 4. the official soundtrack (LP V1/V2 WAVs).
+- Facts usable in narration (from the trailer cards and the Silhouette developer video):
+  - Perimeter **zone update**: an expanded playable zone, with Burrows and Reservoir.
+  - **Expedition**: a new co-op PvE roguelite, with flash boosts and escalating challenges.
+  - **Limbo**: a social space with a firing range.
+  - **Bishop**: a new shell.
+  - **New weapons and gear**: Maverick, throwing knife, hack grenade, V17 flamethrower.
+  - **Deathmatch**: a beta PvP mode.
+  - The trailer's closing cards: "Tau Ceti is evolving… Symbiosis… **Evolution begins 8 Dec 2026**".
+  - **Silhouette**: a female assassin shell series with the same abilities as the Void assassin (smoke dive, cloak); a different look, voice and personality.
+  - Marathon itself has already launched; Symbiosis is the update.
+- Clips (2026-12-05), each narrated by ElevenLabs "Alex" (`tZEvztCqUteWskYtEb5e`, eleven_v4, one take each; `kreek/tyr_vo.py` places and ducks it), with captions from the narration:
+  - **mar_bishop**: shell cinematic highlights, avoiding the `bishop2` edit the sample already uses;
+  - **mar_exped**: the Expedition mode;
+  - **mar_symb**: every Symbiosis feature card in order.
+- Layout: PodClip `wide` keeps the trailer's text cards whole. The 16:9 footage runs full width at y=640, over a blurred copy of itself, with a two-line title on top and captions below.

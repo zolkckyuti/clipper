@@ -24,7 +24,8 @@ export type Pod = {
   breaks?: number[];                        // force a new caption group at these times
   logo?: string;                            // brand logo png (public path), top right
   brand?: [string, string];                 // text wordmark when there is no logo file: [main, accent], e.g. ['@BACKYARD', 'BREAKS']
-  music: string; music_gain?: number; sfx?: [number, string, number][];
+  music?: string; music_gain?: number; sfx?: [number, string, number][];   // music optional: trailers carry their own score
+  wide?: boolean;                           // 16:9 trailer footage: full-width panel over a blurred copy of itself (keeps title cards whole)
 };
 import pod_a from './ae/pod_a.json';
 import pod_b from './ae/pod_b.json';
@@ -32,7 +33,10 @@ import pod_c from './ae/pod_c.json';
 import pod_d from './ae/pod_d.json';
 import tl_tt from './ae/tl_tt.json';
 import tl_pb from './ae/tl_pb.json';
-export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb} as unknown as Record<string, Pod>;
+import mar_bishop from './ae/mar_bishop.json';
+import mar_exped from './ae/mar_exped.json';
+import mar_symb from './ae/mar_symb.json';
+export const PODS: Record<string, Pod> = {pod_a, pod_b, pod_c, pod_d, tl_tt, tl_pb, mar_bishop, mar_exped, mar_symb} as unknown as Record<string, Pod>;
 
 const FPS = 60, WD = 1080, HT = 1920;
 const COL: Record<Col, string> = {w: '#FFFFFF', y: '#FFE14A', r: '#FF3B3B', g: '#43F06B', c: '#3FE0FF', p: '#FF5BD8'};
@@ -59,6 +63,14 @@ const xf = (P: Pod, c: {cx: number; cy: number; z: number}) => {
   const cx = Math.min(Math.max(c.cx, hw), SW - hw), cy = Math.min(Math.max(c.cy, hh), SH - hh);
   return {sc, tx: WD / 2 - cx * sc, ty: HT / 2 - cy * sc};
 };
+/** wide layout: the panel is 1080 x (1080·SH/SW) at WIDE_TOP; zoom 1 = the whole frame across the panel's width */
+const WIDE_TOP = 640;
+const xfw = (P: Pod, c: {cx: number; cy: number; z: number}) => {
+  const [SW, SH] = P.src_wh; const PH = WD * SH / SW; const sc = (WD / SW) * Math.max(1, c.z);
+  const hw = WD / 2 / sc, hh = PH / 2 / sc;
+  const cx = Math.min(Math.max(c.cx, hw), SW - hw), cy = Math.min(Math.max(c.cy, hh), SH - hh);
+  return {sc, tx: WD / 2 - cx * sc, ty: PH / 2 - cy * sc};
+};
 const tglow = (c: Col) => `0 4px 0 rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.95), 0 6px 14px rgba(0,0,0,.6)${c === 'w' ? '' : `, 0 0 10px ${COL[c]}55`}`;
 const glow = (c: Col) => c === 'w' ? '0 5px 0 rgba(0,0,0,.55), 0 6px 18px rgba(0,0,0,.7)' : `0 5px 0 rgba(0,0,0,.55), 0 0 18px ${COL[c]}AA, 0 0 36px ${COL[c]}55`;
 
@@ -67,10 +79,10 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
   const f = useCurrentFrame(), s = f / FPS;
   const src = staticFile(`byb3/${P.name}_src.mp4`);
   // camera + motion blur
-  const T0 = xf(P, camAt(P, s)), Tp = xf(P, camAt(P, s - 0.5 / FPS));
+  const T0 = (P.wide ? xfw : xf)(P, camAt(P, s)), Tp = (P.wide ? xfw : xf)(P, camAt(P, s - 0.5 / FPS));
   const disp = Math.abs(Tp.tx - T0.tx) + Math.abs(Tp.ty - T0.ty) + Math.abs(Tp.sc - T0.sc) * 900;
   const nS = P.cam.some((k) => k[4] === 'cut' && Math.abs(s - k[0]) < 1.5 / FPS) ? 0 : Math.min(8, Math.floor(disp / 3));
-  const samples = [T0]; for (let i = 1; i <= nS; i++) samples.push(xf(P, camAt(P, s - (0.5 / FPS) * (i / nS))));
+  const samples = [T0]; for (let i = 1; i <= nS; i++) samples.push((P.wide ? xfw : xf)(P, camAt(P, s - (0.5 / FPS) * (i / nS))));
   // zoom-blur on source cuts
   let trS = 1, trB = 0;
   P.cuts.forEach((tc) => { const k = 1 - Math.abs(s - tc) / 0.12; if (k > 0) { trS = 1 + 0.16 * k * k; trB = 16 * k * k; } });
@@ -90,13 +102,20 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
     <svg width="0" height="0" style={{position: 'absolute'}}><defs>
       <filter id="pgrain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(f / 2) % 9} /><feColorMatrix type="saturate" values="0" /></filter>
     </defs></svg>
-    <AbsoluteFill style={{transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
+    {P.wide && <AbsoluteFill style={{opacity: 0.9}}>
+      <OffthreadVideo src={src} muted style={{position: 'absolute', left: (WD - HT * P.src_wh[0] / P.src_wh[1]) / 2, top: 0, width: HT * P.src_wh[0] / P.src_wh[1], height: HT,
+        filter: 'blur(42px) brightness(0.38) saturate(1.3)'}} />
+    </AbsoluteFill>}
+    <div style={P.wide ? {position: 'absolute', left: 0, top: WIDE_TOP, width: WD, height: WD * P.src_wh[1] / P.src_wh[0], overflow: 'hidden',
+      boxShadow: '0 0 70px rgba(0,0,0,.75)', transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}
+      : {position: 'absolute', inset: 0, transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
       {samples.map((T, i) => <AbsoluteFill key={i} style={{opacity: 1 / (i + 1)}}>
         <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: P.src_wh[0], height: P.src_wh[1], transformOrigin: '0 0',
           transform: `translate(${T.tx}px, ${T.ty}px) scale(${T.sc})`, filter: 'contrast(1.06) saturate(1.08)'}} />
       </AbsoluteFill>)}
-    </AbsoluteFill>
-    {flA > 0 && fl && <AbsoluteFill style={{background: COL[fl[1]], mixBlendMode: 'color', opacity: flA}} />}
+      {flA > 0 && fl && P.wide && <AbsoluteFill style={{background: COL[fl[1]], mixBlendMode: 'color', opacity: flA}} />}
+    </div>
+    {flA > 0 && fl && !P.wide && <AbsoluteFill style={{background: COL[fl[1]], mixBlendMode: 'color', opacity: flA}} />}
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 58%, rgba(0,0,0,0.38) 100%)'}} />
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.35) 100%)'}} />
     <AbsoluteFill style={{opacity: 0.05, mixBlendMode: 'overlay'}}><svg width={WD} height={HT}><rect width={WD} height={HT} filter="url(#pgrain)" /></svg></AbsoluteFill>
@@ -123,7 +142,7 @@ export const PodClip: React.FC<{clip: string}> = ({clip}) => {
     </div>}
     {/* audio: the real conversation, music well under it */}
     <OffthreadVideo src={src} style={{display: 'none'}} />
-    <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />
+    {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
     {[...P.cuts.map((t): [number, string, number] => [t - 0.1, 'res/swoosh.mp3', 0.22]), ...(P.sfx ?? [])].filter(([t]) => t >= 0)
       .map(([t, n, v], i) => <Sequence key={i} from={Math.round(t * FPS)}><Audio src={staticFile(n)} volume={v} /></Sequence>)}
   </AbsoluteFill>;

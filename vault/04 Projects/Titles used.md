@@ -306,3 +306,8 @@
 - How many plays an NFL QB learns ("hundreds of plays", 8–10 new plays a week)
 - What school was like for Speed at 16 (went back to school while streaming, got kicked out, felt isolated, family keeps him grounded)
 - Why Speed skipped the brand deal (did his own shoe, "I'm a risk taker… didn't want to attach my passion on somebody else's brand", $59.99 everywhere)
+
+## 2026-12-05 (Bungie Marathon: Symbiosis, narrated)
+- Marathon's new shell is pure aura (Bishop cinematic, "Bishop arrives with Symbiosis. Evolution begins December 8th.")
+- Marathon just got a roguelite mode (Expedition: co-op PvE roguelite, flash boosts, escalating challenges)
+- Everything coming in Marathon Symbiosis (Perimeter, Expedition, Limbo, Bishop, new gear, Deathmatch beta, Dec 8)

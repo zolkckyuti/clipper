@@ -23,7 +23,7 @@ for t, a, b in W:
     cur.append((t, a, b))
 if cur: lines.append(cur)
 assert len(lines) == len(T), f'{len(lines)} lines but {len(T)} target times'
-props_f, src = f'src/kreek/v2/{name}.json', f'public/kreek/v2/{name}_src.mp4'
+props_f, src = (f'src/byb/ae/{name}.json', f'public/byb3/{name}_src.mp4') if os.path.exists(f'public/byb3/{name}_src.mp4') else (f'src/kreek/v2/{name}.json', f'public/kreek/v2/{name}_src.mp4')
 P = json.load(open(props_f)); dur = P['dur']
 game = f'.work/tyr/vo/{name}_game.wav'
 if not os.path.exists(game):
