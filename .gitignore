@@ -58,4 +58,4 @@ renders/ae_*
 public/emma/
 renders/pod-*
 renders/tl-*
-renders/mar-*
+renders/mar*-*
