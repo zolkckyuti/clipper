@@ -33,3 +33,10 @@ Back to [[START HERE]] · template `src/byb/PodClip.tsx` with `wide: true`
   - **mar_exped**: the Expedition mode;
   - **mar_symb**: every Symbiosis feature card in order.
 - Layout: PodClip `wide` keeps the trailer's text cards whole. The 16:9 footage runs full width at y=640, over a blurred copy of itself, with a two-line title on top and captions below.
+- **v2 (2026-12-05), after the user's note** "too much deadspace in voiceovers… make it under 20s… high quality, good hooks, high retention, high engagement":
+  - **Narration first:** one continuous take per clip with no pauses. Each phrase gets a shot of its length, placed at the voice's own timing (`tyr_vo.py` targets = 0.1 + each line's first word). The VO stays loud over the trailer audio.
+  - **Hook:** the strongest visual plus a punchy first line ("Bungie just revealed a new shell… this entrance is insane").
+  - **Panel:** `wide_h` makes the 16:9 panel taller (820 for cinematics; 680–760 where title cards must stay readable). Punch-ins and one-colour flashes sit on the key words.
+  - **Close:** each clip ends on a question for comments.
+  - **Results:** mar2_bishop 13.7 s, mar2_exped 13.6 s, mar2_symb 19.2 s. Silence under 0.1 s windows is ≤ 6 % in each.
+  - **Pieces from two sources:** a piece may name its own source in prep (`{"src": …}`), as the Expedition clip does for the trailer's Dec 8 card.

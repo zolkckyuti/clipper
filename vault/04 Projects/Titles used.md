@@ -311,3 +311,4 @@
 - Marathon's new shell is pure aura (Bishop cinematic, "Bishop arrives with Symbiosis. Evolution begins December 8th.")
 - Marathon just got a roguelite mode (Expedition: co-op PvE roguelite, flash boosts, escalating challenges)
 - Everything coming in Marathon Symbiosis (Perimeter, Expedition, Limbo, Bishop, new gear, Deathmatch beta, Dec 8)
+- (v2, under 20 s) Bungie just revealed a new Marathon shell (Bishop) · Marathon is getting a roguelite mode (Expedition) · Marathon Symbiosis in 15 seconds
