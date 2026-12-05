@@ -35,3 +35,9 @@ inside Claude Code the host must pass a JSON plan (`--plan -`, see the skill's L
 
 `caveman` (https://github.com/JuliusBrussee/caveman @ 41d4d9afb04a62a4ced3285326998b44895493b1, `skills/caveman` only, MIT) is installed at
 `.claude/skills/caveman/`; `CLAUDE.md` makes it the default reply style for every session.
+
+`me-editing/` + `../src/xs/{textStyle.tsx,pooriMath.ts,XSCaptions.tsx}` + `../tools/xs/{xs_caps.py,a7_caption_settings.py}` +
+`../public/fonts/{lemonmilk,luckiestguy,rubik,montserrat-var-*}`: the Speed Edit caption/text system copied unchanged from
+https://github.com/revwhoprick1-ship-it/me-editing branch `claude/charming-gates-tzhexl` @ 853e836385a646ed5ffcf0ec9263f8cc70b0a32a
+(the repo has no LICENSE file; the user asked for the copy on 2026-12-05). `me-editing/tools/xs/` keeps the full original
+build_xsf.py and projects/a7.py for reference. Poppins and Baloo 2 are from Google Fonts (OFL). See vault "02 Style Guide/Speed Edit text system.md".

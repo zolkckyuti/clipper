@@ -1,0 +1,142 @@
+{
+ "name": "captest",
+ "fps": 60,
+ "frames": 540,
+ "src": "",
+ "audio": "",
+ "clips": [],
+ "caps": [
+  {
+   "f0": 60,
+   "f1": 156,
+   "lines": [
+    [
+     {
+      "t": "I'VE",
+      "f": 60,
+      "c": "white"
+     },
+     {
+      "t": "BEEN",
+      "f": 76,
+      "c": "white"
+     },
+     {
+      "t": "BARKING",
+      "f": 91,
+      "c": "red_outline:lemon"
+     }
+    ]
+   ],
+   "preset": "vipfx_text_popup"
+  },
+  {
+   "f0": 156,
+   "f1": 252,
+   "lines": [
+    [
+     {
+      "t": "SINCE",
+      "f": 156,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "I",
+      "f": 172,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "WAS",
+      "f": 187,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "A",
+      "f": 203,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "KID.",
+      "f": 218,
+      "c": "green:italic:poppins"
+     }
+    ]
+   ],
+   "preset": "se_text1"
+  },
+  {
+   "f0": 252,
+   "f1": 348,
+   "lines": [
+    [
+     {
+      "t": "I",
+      "f": 252,
+      "c": "white"
+     },
+     {
+      "t": "HAVE",
+      "f": 268,
+      "c": "white"
+     },
+     {
+      "t": "VIDEOS",
+      "f": 283,
+      "c": "yellow:montblack"
+     }
+    ]
+   ],
+   "preset": "poori_text_shine"
+  },
+  {
+   "f0": 348,
+   "f1": 444,
+   "lines": [
+    [
+     {
+      "t": "ALWAYS",
+      "f": 348,
+      "c": "white"
+     },
+     {
+      "t": "LAUGHING",
+      "f": 364,
+      "c": "yellow:lemon"
+     }
+    ]
+   ],
+   "preset": "vipfx_text_money"
+  },
+  {
+   "f0": 444,
+   "f1": 540,
+   "lines": [
+    [
+     {
+      "t": "IT'S",
+      "f": 444,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "JUST",
+      "f": 460,
+      "c": "green:italic:poppins"
+     },
+     {
+      "t": "ME.",
+      "f": 475,
+      "c": "green:italic:poppins"
+     }
+    ]
+   ],
+   "preset": "se_text3"
+  }
+ ],
+ "ev": [],
+ "capY": 850,
+ "capStyle": {
+  "preset": "vipfx_text",
+  "size": 76,
+  "font": "montserrat"
+ }
+}
