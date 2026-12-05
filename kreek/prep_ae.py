@@ -66,6 +66,15 @@ open('.work/byb3/parts/list.txt', 'w').write('\n'.join(parts) + '\n')
 out = f'public/byb3/{NAME}_src.mp4'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '.work/byb3/parts/list.txt', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
                 '-r', '60', '-g', '30', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
+if CFG.get('ae_cc'):   # cfg "ae_cc": [GOLD_CC|PERFECT_CC|QUALITY_CC, mix]: the .ffx pack CC model (tools/xs/ae_cc.py) over the whole baked source
+    import shutil
+    tmp = out.replace('.mp4', '_ungraded.mp4'); shutil.move(out, tmp); gv = tmp.replace('.mp4', '_v.mp4')
+    dd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', tmp], capture_output=True, text=True).stdout)
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs', 'ae_cc.py'), 'clip', '--mix', str(CFG['ae_cc'][1]),
+                    tmp, '0', f'{dd:.3f}', gv, CFG['ae_cc'][0]], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', gv, '-i', tmp, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
+                    '-r', '60', '-g', '30', '-c:a', 'copy', '-movflags', '+faststart', out], check=True)
+    os.remove(tmp); os.remove(gv)
 wh = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().split(',')
 props = {'name': NAME, 'dur': round(o, 3), 'src_wh': [int(wh[0]), int(wh[1])], 'cuts': cuts, 'pieces': table, 'words': words, 'hl': CFG.get('hl', []), **CFG.get('ae', {})}
 json.dump(props, open(f'src/byb/ae/{NAME}.json', 'w'), indent=1, ensure_ascii=False)

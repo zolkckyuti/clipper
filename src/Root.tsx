@@ -11,6 +11,8 @@ import {TrevClip, TREV} from './byb/TrevClip';
 import {AEClip, AECLIPS} from './byb/AEClip';
 import {PodClip, PODS} from './byb/PodClip';
 import {CapTest} from './xs/CapTest';
+import {BarClip} from './bar/BarClip';
+import {BARS} from './bar/registry';
 import {BoFit, BOFIT} from './kreek/BoFit';
 import {WowClip, WOW, wowDur} from './wow/WowClip';
 import {CARD_OUT_MS, CardPull} from './CardPull';
@@ -45,6 +47,7 @@ export const RemotionRoot = () => (
     durationInFrames={Math.round(BYB[k].dur * 60)} fps={60} width={1080} height={1920} />))}
   {Object.keys(WOW).map((k) => <Composition key={'wow' + k} id={`Wow-${k}`} component={WowClip} defaultProps={{clip: k}} durationInFrames={Math.round(wowDur(k) * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(BOFIT).map((k) => <Composition key={'bf' + k} id={`BoFit-${k.replace(/_/g, '-')}`} component={BoFit} defaultProps={{clip: k}} durationInFrames={Math.round(BOFIT[k].dur * 60)} fps={60} width={1080} height={1920} />)}
+  {Object.keys(BARS).map((k) => <Composition key={'bar' + k} id={`Bar-${k.replace(/_/g, '-')}`} component={BarClip} defaultProps={{clip: k}} durationInFrames={Math.round(BARS[k].dur * 60)} fps={60} width={1080} height={1920} />)}
   <Composition id="XS-CapTest" component={CapTest} durationInFrames={540} fps={60} width={1080} height={1920} />
   {Object.keys(PODS).map((k) => <Composition key={'pod' + k} id={`Pod-${k.replace(/_/g, '-')}`} component={PodClip} defaultProps={{clip: k}} durationInFrames={Math.round(PODS[k].dur * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(AECLIPS).map((k) => <Composition key={'ae' + k} id={`AE-${k.replace(/_/g, '-')}`} component={AEClip} defaultProps={{clip: k}} durationInFrames={Math.round(AECLIPS[k].dur * 60)} fps={60} width={1080} height={1920} />)}

@@ -1,0 +1,17 @@
+{
+ "name": "bar_pd_uni",
+ "src": ".work/popdarts/hl_h.mp4",
+ "words": [".work/popdarts/hl.words.json"],
+ "fix": {"bolton": "Colton", "pop": "Pop", "darts": "darts"},
+ "merge": [["pop darts", "Popdarts"]],
+ "pieces": [["clip", 21.0, 27.45], ["clip", 27.95, 31.6]],
+ "ae_cc": ["QUALITY_CC", 0.55],
+ "bar": {
+  "hook": ["A 'unicorn' just showed up in", "the Popdarts semifinal"],
+  "emoji": "1f440",
+  "colors": {"UNICORN": "yellow", "COMEBACK": "red", "COLTON": "cyan", "DAVIS": "cyan"},
+  "flash": [[6.5, "#ffd400"]],
+  "punch": [[0.1, 1.15], [2.3, 1.12], [6.5, 1.2]],
+  "foot": "GET POPDARTS FOR CHRISTMAS"
+ }
+}

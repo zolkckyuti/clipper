@@ -1,0 +1,38 @@
+---
+tags: [style, standing-rules, reference]
+date: 2026-12-05
+---
+# Bar style (the user's reference, standing rules for all clips)
+
+Back to [[START HERE]] · template `src/bar/BarClip.tsx` (comps `Bar-<name>`)
+
+The user's rules, 2026-12-05, for every clip in every campaign ("always remember this, instill this in your mind"):
+
+1. **Don't create elements.** Take everything from the user's assets and the repo: fonts in `public/fonts`, the copied
+   Speed Edit text system (`src/xs/*`), Apple emoji in `public/emoji-ios`, sfx in `public/sfx*` and `public/res`, music
+   in `public/tl/music`, cutouts, pack overlays and colour grades, and official brand logos.
+   - Banned because they read as AI indicators and lower views: animated slanted or rounded rectangles, pills
+     (the old red "GET POPDARTS FOR CHRISTMAS" pill), white tag cards ("Chief Gifting Officer 🎁"), and home-made
+     wordmarks ("POPDARTS" with an arrow, "@BACKYARDBREAKS").
+   - A logo only goes in when that campaign's brief asks for it (Aspire). Text that a brief requires goes in as plain text.
+2. **Hooks open a question.** The viewer should form a question that only the full clip answers.
+   - Reference: "20,000$ Card Loses Value / because of this brutal mistake💀" makes the viewer ask "what was the mistake?"
+   - Don't give away the payoff in the hook.
+3. **Layout, measured on the reference** (Drive 1smgKrxVFJmK8E6v1nrOLqXT4MfjxKUVY, a BYB Trevor Lawrence short, 15 s, 1080x1920 60 fps):
+   - **Bars:** black bars top and bottom.
+   - **Video:** a 1080x1080 panel at y 420–1500, cropped to the subject.
+   - **Hook:** two centred white lines (Montserrat ExtraBold, about 50 px) at y 286–384, just above the video. It ends with an Apple emoji (💀) and is static for the whole clip.
+   - **Subtitles:** one word at a time, centred at about y 955 (the middle of the video). They alternate white, yellow, green and cyan.
+   - **Effects:**
+     - punch-in zooms, and zoom/motion-blur transitions on cuts;
+     - one-beat full-frame colour tints (yellow);
+     - a cutout image cutaway (NBA legends on "players") that comes from the editor's assets.
+4. Keep the earlier campaign rules: under 20 s, no dead space, a strong first second, and each campaign brief.
+
+## How the template does it
+- **Media:** `kreek/prep_ae.py` bakes the pieces and words into `public/byb3/<name>_src.mp4`.
+- **Data:** `kreek/bar_build.py` turns the cfg's `bar` block plus the prep JSON into `src/bar/<name>.json`.
+  - Captions come from the copied `build_caps` (`tools/xs/xs_caps.py`) with `MAX_WORDS = 1`.
+  - They render with the copied `Captions` component in the a7 caption font (montserrat, size 76).
+  - Words cycle white, yellow, green and cyan, the reference's colours, using XS_DEFAULT's own colour tokens.
+- **Render:** `kreek/render_bar.sh <name>` writes `renders/bar_<name>_1080p60.mp4`.

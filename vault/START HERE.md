@@ -105,4 +105,5 @@ Edit podcast/streamer clips into viral vertical Shorts in a **meme / brainrot cl
 - **Keep usage low (2026-11-01):** batch similar clips in one file, check ONE stills grid per batch, render in one queue, no re-checks unless something is clearly broken.
 - Campaign rule: Shorts must be 15 s+ (aim 16+). Never ship under 15 s.
 - **AE full-frame style (2026-12-04):** full 9:16 with After-Effects-grade finishing (eased camera + real motion blur, one crash zoom into a freeze with spotlight and price counter, blur-slide type, no thick strokes). See [[AE full-frame style]]; template `src/byb/AEClip.tsx`, prep `kreek/prep_ae.py`, render `kreek/render_ae.sh`.
+- **STANDING RULES, Bar style (2026-12-05):** no self-made elements (assets/repo only, no pills/tags/wordmarks), hooks that open a question, black bars + 1080x1080 video, one-word subtitles. See [[Bar style]].
 - **Speed Edit text system (2026-12-05):** exact copy of the a7 caption presets (vipfx / se / poori, LEMON MILK + Montserrat + Poppins), pixel-identical to the source repo. Never re-tune or swap fonts. See [[Speed Edit text system]].

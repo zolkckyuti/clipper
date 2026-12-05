@@ -1,0 +1,114 @@
+{
+ "name": "bar_tl_presnap",
+ "src": ".work/tl/src/presnap.mp4",
+ "words": [
+  ".work/tl/src/presnap.bar.words.json"
+ ],
+ "fix": {},
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   5.6
+  ],
+  [
+   "clip",
+   9.45,
+   10.95
+  ],
+  [
+   "clip",
+   16.5,
+   17.75
+  ],
+  [
+   "clip",
+   17.75,
+   22.95
+  ],
+  [
+   "clip",
+   29.05,
+   32.25
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence admits how often",
+   "he actually knows who's open"
+  ],
+  "emoji": "1f440",
+  "cam": [
+   [
+    0,
+    650,
+    740,
+    1.45,
+    "cut"
+   ],
+   [
+    5.6,
+    1500,
+    740,
+    1.45,
+    "cut"
+   ],
+   [
+    7.1,
+    1500,
+    740,
+    1.7,
+    "cut"
+   ],
+   [
+    8.35,
+    1500,
+    740,
+    1.45,
+    "cut"
+   ],
+   [
+    13.55,
+    1500,
+    740,
+    1.6,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    7.2,
+    1.12
+   ],
+   [
+    14.0,
+    1.1
+   ]
+  ],
+  "colors": {
+   "50": "yellow",
+   "65": "yellow",
+   "%": "yellow",
+   "15": "red",
+   "COVERAGE": "cyan",
+   "OPEN.": "green"
+  },
+  "flash": [
+   [
+    7.1,
+    "#ffd400"
+   ]
+  ],
+  "music": "memoryreboot",
+  "music_gain": 0.05
+ }
+}

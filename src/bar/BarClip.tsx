@@ -1,0 +1,88 @@
+// Bar style (user's reference, 2026-12-05; standing rules in vault/02 Style Guide/Bar style.md):
+// black bars top and bottom, the footage as a 1080x1080 panel at y 420-1500, a static two-line white hook in the top bar ending
+// in an Apple emoji (public/emoji-ios), and subtitles ONE word at a time over the middle of the video, rendered by the copied
+// Speed Edit caption component (src/xs/XSCaptions.tsx, unchanged). Effects are camera-only: eased reframes and punch-ins with
+// sub-frame motion blur, zoom-blur on cuts, one-beat full-frame colour tints. No self-made graphic elements (no pills, tag
+// cards, wordmarks): only repo/user assets. Props: src/bar/<name>.json from kreek/bar_build.py.
+import React from 'react';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {Captions, useFonts} from '../xs/XSCaptions';
+import type {FData} from '../xs/XSCaptions';
+import {BARS} from './registry';
+
+type Cam = [number, number, number, number, 'cut' | 'ease' | 'punch'];   // [t, source cx, cy, zoom (1 = cover the square), move]
+export type Bar = {
+  name: string; dur: number; src_wh: [number, number]; cuts: number[]; cam: Cam[];
+  hook: string[]; emoji?: string;                 // two hook lines; emoji codepoint file in public/emoji-ios (e.g. '1f480')
+  flash?: [number, string][];                     // one-beat full-frame tint [t, css colour]
+  sfx?: [number, string, number][]; music?: string; music_gain?: number; cut_sfx?: number;
+  logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
+  foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
+  cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
+};
+
+const FPS = 60, WD = 1080, PT = 420, PH = 1080;
+const c01 = (x: number) => Math.max(0, Math.min(1, x));
+const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
+const quintInOut = (x: number) => (x < 0.5 ? 16 * x ** 5 : 1 - Math.pow(-2 * x + 2, 5) / 2);
+
+const camAt = (P: Bar, s: number) => {
+  const K = P.cam; let cx = K[0][1], cy = K[0][2], z = K[0][3], last = K[0][0];
+  for (let i = 1; i < K.length; i++) {
+    const [t, x, y, zz, mode] = K[i]; if (s < t) break;
+    if (mode === 'cut') { cx = x; cy = y; z = zz; last = t; continue; }
+    const d = mode === 'punch' ? 0.22 : 0.55;
+    const k = mode === 'punch' ? quintOut(c01((s - t) / d)) : quintInOut(c01((s - t) / d));
+    cx = cx + (x - cx) * k; cy = cy + (y - cy) * k; z = z + (zz - z) * k; last = t + d;
+  }
+  return {cx, cy, z: z * (1 + Math.min(0.03, Math.max(0, s - last) * 0.01))};
+};
+const xf = (P: Bar, c: {cx: number; cy: number; z: number}) => {
+  // zoom 1 = cover the square; below 1 the frame shrinks toward 'contain' (whole 16:9 title cards on black)
+  const [SW, SH] = P.src_wh; const sc = Math.max(WD / SW, PH / SH) * Math.max(Math.min(WD / SW, PH / SH) / Math.max(WD / SW, PH / SH), c.z);
+  const hw = WD / 2 / sc, hh = PH / 2 / sc;
+  const cx = hw * 2 >= SW ? SW / 2 : Math.min(Math.max(c.cx, hw), SW - hw), cy = hh * 2 >= SH ? SH / 2 : Math.min(Math.max(c.cy, hh), SH - hh);
+  return {sc, tx: WD / 2 - cx * sc, ty: PH / 2 - cy * sc};
+};
+
+export const BarClip: React.FC<{clip: string}> = ({clip}) => {
+  const P = BARS[clip];
+  const ok = useFonts();
+  const f = useCurrentFrame(), s = f / FPS;
+  const src = staticFile(`byb3/${P.name}_src.mp4`);
+  const T0 = xf(P, camAt(P, s)), Tp = xf(P, camAt(P, s - 0.5 / FPS));
+  const disp = Math.abs(Tp.tx - T0.tx) + Math.abs(Tp.ty - T0.ty) + Math.abs(Tp.sc - T0.sc) * 900;
+  const nS = P.cam.some((k) => k[4] === 'cut' && Math.abs(s - k[0]) < 1.5 / FPS) ? 0 : Math.min(8, Math.floor(disp / 3));
+  const samples = [T0]; for (let i = 1; i <= nS; i++) samples.push(xf(P, camAt(P, s - (0.5 / FPS) * (i / nS))));
+  let trS = 1, trB = 0;
+  P.cuts.forEach((tc) => { const k = 1 - Math.abs(s - tc) / 0.12; if (k > 0) { trS = 1 + 0.16 * k * k; trB = 16 * k * k; } });
+  const fl = (P.flash ?? []).find(([t]) => s >= t && s < t + 0.3);
+  const flA = fl ? 0.7 * (1 - c01((s - fl[0]) / 0.3)) : 0;
+  const mg = P.music_gain ?? 0.07;
+  const d: FData = {name: P.name, fps: FPS, frames: Math.round(P.dur * FPS), src: '', audio: '', clips: [], ev: [], ...P.cap};
+  return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
+        {samples.map((T, i) => <AbsoluteFill key={i} style={{opacity: 1 / (i + 1)}}>
+          <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: P.src_wh[0], height: P.src_wh[1], transformOrigin: '0 0',
+            transform: `translate(${T.tx}px, ${T.ty}px) scale(${T.sc})`}} />
+        </AbsoluteFill>)}
+      </AbsoluteFill>
+      {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
+    </div>
+    {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
+    {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: 1920 - 396, textAlign: 'center', color: '#fff',
+      fontFamily: 'Montserrat', fontWeight: 800, fontSize: 52, lineHeight: 1.12}}>
+      {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji
+        ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
+    </div>}
+    {ok && <Captions d={d} />}
+    {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
+    {ok && P.foot && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
+      fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}
+    <OffthreadVideo src={src} style={{display: 'none'}} />
+    {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
+    {[...P.cuts.map((t): [number, string, number] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.2]), ...(P.sfx ?? [])].filter(([t]) => t >= 0)
+      .map(([t, n, v], i) => <Sequence key={i} from={Math.round(t * FPS)}><Audio src={staticFile(n)} volume={v} /></Sequence>)}
+  </AbsoluteFill>;
+};

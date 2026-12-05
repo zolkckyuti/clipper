@@ -1,0 +1,118 @@
+{
+ "name": "bar_tl_tiger",
+ "src": ".work/tl/src/tiger.mp4",
+ "words": [
+  ".work/tl/src/tiger.bar.words.json"
+ ],
+ "fix": {
+  "offer.": "golfer.",
+  "pc": "PC"
+ },
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   2.25,
+   4.25
+  ],
+  [
+   "clip",
+   4.25,
+   10.35
+  ],
+  [
+   "clip",
+   17.85,
+   22.85
+  ],
+  [
+   "clip",
+   23.65,
+   29.15
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "He kept this card for 4 years",
+   "then did THIS with it"
+  ],
+  "emoji": "1f633",
+  "cam": [
+   [
+    0,
+    700,
+    720,
+    1.45,
+    "cut"
+   ],
+   [
+    2.0,
+    1050,
+    720,
+    1.3,
+    "cut"
+   ],
+   [
+    8.1,
+    1000,
+    720,
+    1.3,
+    "cut"
+   ],
+   [
+    13.1,
+    1100,
+    720,
+    1.25,
+    "cut"
+   ],
+   [
+    15.3,
+    1500,
+    720,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    3.3,
+    1.15
+   ],
+   [
+    9.8,
+    1.12
+   ],
+   [
+    15.5,
+    1.1
+   ]
+  ],
+  "colors": {
+   "FOUR": "yellow",
+   "YEARS.": "yellow",
+   "TIGER": "yellow",
+   "TIGER'S": "yellow",
+   "WORN": "green",
+   "ME?": "cyan",
+   "GOLFER.": "green",
+   "AWESOME.": "yellow"
+  },
+  "flash": [
+   [
+    15.45,
+    "#ffd400"
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.05
+ }
+}
