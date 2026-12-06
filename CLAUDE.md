@@ -27,3 +27,7 @@
   with these labels: `Instagram caption:`, `Tiktok caption:`, `YT Title:`, `YT Description:`. Keep them in the clip cfg
   `"post"` block (`ig`, `tt`, `yt_title`, `yt_desc`) and run `kreek/post_text.py` (writes `renders/<name>.post.md`).
   Follow each campaign's tag rules; YT titles are new (log them in vault "Titles used.md").
+- **Retention playbook (user, 2026-12-06): read `vault/02 Style Guide/Retention playbook.md` before picking moments.**
+  Stakes in the first second (cold open on the most charged line, never a question/intro/name), hook = concrete stake +
+  withheld cause, payoff at 55-75 % then end fast, a new picture every 1-2 s, no dead air, emotional moments (money, loss,
+  mistake, reveal, reaction) over information. `kreek/bar_build.py` runs a retention lint and stops on failures.

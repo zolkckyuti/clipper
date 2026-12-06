@@ -50,6 +50,21 @@ for t, m in B.get('punch', []):   # eased punch-in on a key moment: the current 
     cam.append([t, base[1], base[2], round(base[3] * m, 3), 'punch'])
 cam.sort(key=lambda k: k[0])
 P['cuts'] = B.get('cuts', P['cuts'])   # zoom-blur + swoosh transitions: the piece joins, or a hand-picked list of source cuts
+# retention lint (vault "Retention playbook", 2026-12-06): stakes in the first second, a new picture every <= 2.5 s,
+# no dead air, payoff not given away early. Errors stop the build; "retention_ok": true in the bar block overrides.
+_R = []
+_ws = [w for w in P['words'] if w['t'].strip()]
+if _ws and _ws[0]['a'] > 0.4: _R.append(f"first word at {_ws[0]['a']:.2f}s (open on speech/stakes at once)")
+_vis = sorted({k[0] for k in cam} | set(P['cuts']) | {0.0, P['dur']})
+_hold = max(b - a for a, b in zip(_vis, _vis[1:]))
+if _hold > 2.5: _R.append(f'one picture held {_hold:.1f}s (max 2.5 s: add a reaction shot, punch-in or cutaway)')
+for a, b in zip(_ws, _ws[1:]):
+    if b['a'] - a['b'] > 0.6: _R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
+if P['dur'] > 20.0: _R.append(f"{P['dur']:.1f}s long (max 20 s)")
+if not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
+    _R.append('hook has no number; name the concrete stake in "hook_stake" if it is not a number')
+for r in _R: print('RETENTION', r)
+if _R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam, hook=B['hook'], emoji=B.get('emoji'),
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
            cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), foot=B.get('foot'),
