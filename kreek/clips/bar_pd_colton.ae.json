@@ -1,0 +1,111 @@
+{
+ "src": ".work/popdarts/hl_v.mp4",
+ "words": [
+  ".work/popdarts/hl_v.words.json"
+ ],
+ "scale": [
+  1080,
+  1920
+ ],
+ "fix": {
+  "bolton": "Colton",
+  "pop": "Pop",
+  "darts": "darts"
+ },
+ "merge": [
+  [
+   "Pop Darts",
+   "Popdarts"
+  ],
+  [
+   "1 .3",
+   "1.3"
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "shot_cam": true,
+ "name": "bar_pd_colton",
+ "pieces": [
+  [
+   "clip",
+   30.3,
+   38.1
+  ],
+  [
+   "clip",
+   44.4,
+   50.7
+  ],
+  [
+   "clip",
+   50.7,
+   53.2
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "This kid has 1.3 million YouTube subscribers",
+   "then he did THIS at nationals"
+  ],
+  "emoji": "1f633",
+  "cap_y": 912,
+  "punch": [
+   [
+    1.2,
+    1.12
+   ],
+   [
+    4.0,
+    1.15
+   ],
+   [
+    9.4,
+    1.12
+   ],
+   [
+    12.3,
+    1.15
+   ]
+  ],
+  "pop_words": {
+   "YOUTUBE": "pops/youtube.png"
+  },
+  "emoji_words": {
+   "WIRE": "1f440",
+   "CHAMPION.": "1f3c6"
+  },
+  "flash": [
+   [
+    6.0,
+    "#ffd400"
+   ],
+   [
+    14.4,
+    "#2bff5a"
+   ]
+  ],
+  "foot": "GET POPDARTS FOR CHRISTMAS",
+  "endcard": {
+   "t": 15.3,
+   "words": [
+    [
+     "NATIONAL",
+     "yellow"
+    ],
+    [
+     "CHAMPION",
+     "yellow"
+    ]
+   ]
+  }
+ },
+ "post": {
+  "ig": "This kid has 1.3 million YouTube subscribers… then he did THIS at nationals 😳 #PopDartsChristmas #ClipHouse @popdartsgame",
+  "tt": "This kid has 1.3 million YouTube subscribers… then he did THIS at nationals 😳 #PopDartsChristmas #ClipHouse @popdartsgame",
+  "yt_title": "This Kid Has 1.3 Million YouTube Subscribers… Then He Did THIS at Nationals 😳 #shorts",
+  "yt_desc": "Colton Davis made his name with Popdarts trick shots on YouTube, then threw his way to the national title.\n\n#PopDartsChristmas #ClipHouse @popdartsgame #Popdarts #shorts"
+ }
+}

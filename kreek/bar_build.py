@@ -43,6 +43,11 @@ for c in caps: c['f1'] = min(c['f1'], c['f0'] + 54)   # a word never lingers thr
 for t0, t1, y in B.get('cap_y_at', []):   # move words off full-width title cards: [[t0, t1, top px], ...] in output seconds
     for c in caps:
         if t0 - 0.02 <= c['f0'] / FPS < t1: c['yk'] = [[c['f0'], y]]
+if CFG.get('shot_cam') and not B.get('cam'):   # portrait reels: every scene cut becomes a cam cut (centred square, zoom 1)
+    import subprocess as _sp
+    _r = _sp.run(['ffmpeg', '-v', 'info', '-i', f'public/byb3/{NAME}_src.mp4', '-vf', "select='gt(scene,0.3)',showinfo", '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    _c = [0.0] + [float(l.split('pts_time:')[1].split()[0]) for l in _r.splitlines() if 'pts_time:' in l]
+    P['cam'] = [[round(t, 3), P['src_wh'][0] / 2, P['src_wh'][1] / 2, 1.0, 'cut'] for i, t in enumerate(_c) if i == 0 or t - _c[i - 1] > 0.25]
 cam = B.get('cam') or P.get('cam') or [[0, P['src_wh'][0] / 2, P['src_wh'][1] / 2, 1.0, 'cut']]
 cam = [[k[0], k[1], k[2], round(k[3] * B.get('cam_zoom', 1.0), 3), k[4]] for k in cam]   # e.g. pod_cam framings (made for 9:16) tightened for the square
 for t, m in B.get('punch', []):   # eased punch-in on a key moment: the current shot's framing x m, held until the next cut
