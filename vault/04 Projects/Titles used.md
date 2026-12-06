@@ -326,3 +326,9 @@
 - Trevor Lawrence admits how often he actually knows who's open 👀 (pre-snap read right "50 to 65% of the time", coverage changes ~15%)
 - Speed tried going back to school at 16, it didn't go how he planned 😮 (kicked out, treated like a famous person, isolated; "I'm IShowSpeed, Darren Watkins Jr., the kid")
 - Speed could've signed with any brand, here's why he didn't 👀 ("I'm a risk taker", didn't attach his passion to someone else's brand, $59.99 in every country)
+
+## 2026-12-06 (first Bar batch, hooks rewritten with the retention playbook formula)
+- He Kept a Tiger Woods Card for 4 Years Just to Do THIS 😳 · Even Trevor Lawrence Admits He's Wrong THIS Often 😳
+- Speed Got Kicked Out of School at 16 Because of THIS 😭 · Speed Refused to Sign With a Brand Because of THIS 👀
+- The National Title Came Down to ONE Throw… Nobody Knew Who Won 😳 · The Announcer Spotted a 'Unicorn' in the Semifinal 👀
+- Bungie Is Adding THIS to an Extraction Shooter 😳 · Bungie Cloned Marathon's Assassin… But Changed THIS 👀

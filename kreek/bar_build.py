@@ -22,7 +22,7 @@ P = json.load(open(f'src/byb/ae/{NAME}.json'))
 # style moves (eased punch-ins with motion blur, zoom-blur cuts, colour flashes) on top of the bar layout
 if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', 'GOLD_CC'):
     sys.exit(f'{NAME}: cfg "ae_cc" must be ["PERFECT_CC" | "QUALITY_CC" | "GOLD_CC", mix] (user rule: CC every clip)')
-if not B.get('punch') or not (B.get('flash') or B.get('cuts') or P['cuts']):
+if not (B.get('punch') or any(k[4] == 'punch' for k in P.get('cam', []))) or not (B.get('flash') or B.get('cuts') or P['cuts']):
     sys.exit(f'{NAME}: AE style needs punch-ins plus flashes or zoom-blur cuts (bar "punch", "flash", "cuts")')
 FPS = 60
 CYCLE = ['white', 'yellow', 'green', 'cyan']
