@@ -1,0 +1,103 @@
+{
+ "name": "bar_sp_million",
+ "src": ".work/emma/million.mp4",
+ "offset": 1995.306,
+ "scale": [
+  2880,
+  1620
+ ],
+ "face_cam": true,
+ "words": [
+  ".work/emma/million.words.json"
+ ],
+ "fix": {
+  "slugging": "slogging"
+ },
+ "merge": [
+  [
+   "300 ,000",
+   "300,000"
+  ]
+ ],
+ "pieces": [
+  [
+   "clip",
+   2000.85,
+   2002.45
+  ],
+  [
+   "clip",
+   2003.15,
+   2009.0
+  ],
+  [
+   "clip",
+   2011.95,
+   2019.6
+  ],
+  [
+   "clip",
+   2019.75,
+   2024.4
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "bar": {
+  "hook": [
+   "Speed hit 1 million subscribers at 16",
+   "Emma couldn't believe how fast"
+  ],
+  "emoji": "1f633",
+  "cap_y": 1130,
+  "logo": "emma/aspire_logo.png",
+  "pop_words": {
+   "SUBSCRIBERS,": "pops/youtube.png"
+  },
+  "emoji_words": {
+   "WEEK.": "1f633",
+   "BACKFLIP?": "1f62d",
+   "REALLY?": "1f92f"
+  },
+  "flash": [
+   [
+    4.6,
+    "#2bff5a"
+   ],
+   [
+    15.0,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    4.6,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.35
+   ]
+  ],
+  "endcard": {
+   "t": 17.9,
+   "words": [
+    [
+     "ONE",
+     "green"
+    ],
+    [
+     "WEEK",
+     "green"
+    ]
+   ]
+  },
+  "music": "closeeyes",
+  "music_gain": 0.04
+ },
+ "post": {
+  "ig": "Speed hit 1 million subscribers at 16… Emma couldn't believe how fast 😳 Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen. @aspirewithemmagrede @emmagrede",
+  "tt": "Speed hit 1 million subscribers at 16… Emma couldn't believe how fast 😳 @aspirewithemmagrede @emmagrede #aspirewithemmagrede",
+  "yt_title": "Speed Hit 1 Million Subscribers at 16… Emma Couldn't Believe How Fast 😳 #shorts",
+  "yt_desc": "IShowSpeed tells Emma Grede how fast he hit his first million subscribers, from Aspire with Emma Grede. Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.\n\n@emmagrede #IShowSpeed #shorts"
+ }
+}

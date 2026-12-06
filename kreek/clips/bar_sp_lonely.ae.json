@@ -1,0 +1,108 @@
+{
+ "name": "bar_sp_lonely",
+ "src": ".work/emma/lonely.mp4",
+ "offset": 1138.637,
+ "scale": [
+  2880,
+  1620
+ ],
+ "face_cam": true,
+ "words": [
+  ".work/emma/lonely.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   1157.05,
+   1159.4
+  ],
+  [
+   "clip",
+   1159.95,
+   1163.1
+  ],
+  [
+   "clip",
+   1163.35,
+   1163.95
+  ],
+  [
+   "clip",
+   1165.5,
+   1167.25
+  ],
+  [
+   "clip",
+   1167.85,
+   1169.7
+  ],
+  [
+   "clip",
+   1172.0,
+   1174.9
+  ],
+  [
+   "clip",
+   1175.35,
+   1176.95
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "bar": {
+  "hook": [
+   "Millions watch Speed's streams",
+   "then THIS happens in his hotel room"
+  ],
+  "emoji": "1f979",
+  "cap_y": 1130,
+  "logo": "emma/aspire_logo.png",
+  "pop_words": {
+   "INDONESIA": "pops/flag_indonesia.png"
+  },
+  "emoji_words": {
+   "ME.": "1f979",
+   "LONELY": "1f62d"
+  },
+  "flash": [
+   [
+    6.3,
+    "#3a6bff"
+   ]
+  ],
+  "endcard": {
+   "t": 12.6,
+   "words": [
+    [
+     "JUST",
+     "white"
+    ],
+    [
+     "LIKE",
+     "white"
+    ],
+    [
+     "EVERYBODY",
+     "cyan"
+    ],
+    [
+     "ELSE",
+     "cyan"
+    ]
+   ]
+  },
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "hook_stake": "millions of viewers vs alone in a hotel room"
+ },
+ "post": {
+  "ig": "Millions watch Speed's streams… then THIS happens in his hotel room 🥹 Watch the full conversation on YouTube. @aspirewithemmagrede @emmagrede",
+  "tt": "Millions watch Speed's streams… then THIS happens in his hotel room 🥹 @aspirewithemmagrede @emmagrede #aspirewithemmagrede",
+  "yt_title": "Millions Watch Speed's Streams… Then THIS Happens in His Hotel Room 🥹 #shorts",
+  "yt_desc": "IShowSpeed opens up to Emma Grede about feeling lonely after the stream ends, from Aspire with Emma Grede. Watch the full conversation on YouTube.\n\n@emmagrede #IShowSpeed #shorts"
+ }
+}

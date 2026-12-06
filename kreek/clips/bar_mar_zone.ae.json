@@ -1,0 +1,158 @@
+{
+ "name": "bar_mar_zone",
+ "src": ".work/bungie/zone.mp4",
+ "words": [],
+ "pieces": [
+  [
+   "clip",
+   2.0,
+   4.65
+  ],
+  [
+   "clip",
+   5.0,
+   8.1
+  ],
+  [
+   "clip",
+   8.1,
+   10.3
+  ],
+  [
+   "clip",
+   10.4,
+   11.7
+  ],
+  [
+   "clip",
+   12.0,
+   14.0
+  ],
+  [
+   "clip",
+   32.0,
+   34.4,
+   {
+    "src": ".work/bungie/deathmatch.mp4"
+   }
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Marathon's map is getting 2 new areas",
+   "wait till you see the second one"
+  ],
+  "emoji": "1f633",
+  "cam": [
+   [
+    0,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    2.65,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    5.75,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    7.95,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    9.25,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    11.25,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.3,
+    1.12
+   ],
+   [
+    4.2,
+    1.12
+   ],
+   [
+    6.9,
+    1.12
+   ],
+   [
+    8.4,
+    1.15
+   ],
+   [
+    10.2,
+    1.12
+   ]
+  ],
+  "cap_y_at": [
+   [
+    11.25,
+    14.0,
+    1240
+   ]
+  ],
+  "emoji_words": {
+   "BIGGER.": "1f633",
+   "RESERVOIR.": "1f525"
+  },
+  "flash": [
+   [
+    8.35,
+    "#3a6bff"
+   ],
+   [
+    11.25,
+    "#ff2a2a"
+   ]
+  ],
+  "endcard": {
+   "t": 12.3,
+   "words": [
+    [
+     "DECEMBER",
+     "yellow"
+    ],
+    [
+     "8",
+     "yellow"
+    ]
+   ],
+   "snow": 12.3
+  }
+ },
+ "post": {
+  "ig": "Marathon's map is getting 2 new areas… wait till you see the second one 😳 #BungiePartner #Marathon",
+  "tt": "Marathon's map is getting 2 new areas… wait till you see the second one 😳 #BungiePartner #Marathon #gaming",
+  "yt_title": "Marathon's Map Is Getting 2 New Areas… Wait Till You See the Second One 😳 #shorts",
+  "yt_desc": "Marathon: Symbiosis expands the Perimeter's playable zone with two new areas, the Burrows and the Reservoir. Evolution begins December 8.\n\n#BungiePartner #Marathon #Bungie #shorts"
+ }
+}

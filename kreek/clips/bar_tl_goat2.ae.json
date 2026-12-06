@@ -1,0 +1,216 @@
+{
+ "name": "bar_tl_goat2",
+ "src": ".work/tl/src/goat.mp4",
+ "words": [
+  ".work/tl/src/goat.b2.words.json"
+ ],
+ "fix": {
+  "delvedova": "Dellavedova.",
+  "nba": "NBA",
+  "goat": "GOAT",
+  "matthew": "Matthew"
+ },
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   7.0
+  ],
+  [
+   "clip",
+   10.75,
+   12.95
+  ],
+  [
+   "clip",
+   12.95,
+   18.8
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence went silent for 6 seconds",
+   "then named THIS as his NBA GOAT"
+  ],
+  "emoji": "1f480",
+  "cam": [
+   [
+    0,
+    1470,
+    800,
+    1.0,
+    "cut"
+   ],
+   [
+    1.6,
+    1470,
+    800,
+    1.45,
+    "cut"
+   ],
+   [
+    4.2,
+    1100,
+    800,
+    1.2,
+    "cut"
+   ],
+   [
+    5.6,
+    1470,
+    800,
+    1.5,
+    "cut"
+   ],
+   [
+    7.0,
+    1470,
+    800,
+    1.7,
+    "cut"
+   ],
+   [
+    9.25,
+    1470,
+    800,
+    1.45,
+    "cut"
+   ],
+   [
+    11.0,
+    1470,
+    800,
+    1.0,
+    "cut"
+   ],
+   [
+    12.2,
+    650,
+    800,
+    1.4,
+    "cut"
+   ],
+   [
+    13.6,
+    1470,
+    800,
+    1.05,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    3.0,
+    1.12
+   ],
+   [
+    8.3,
+    1.12
+   ],
+   [
+    10.1,
+    1.12
+   ]
+  ],
+  "cap_y": 1130,
+  "silence_ok": [
+   [
+    6.9,
+    9.4
+   ]
+  ],
+  "pops": [
+   [
+    7.05,
+    8.25,
+    "cutouts/jordan.png",
+    300,
+    470,
+    380
+   ],
+   [
+    7.55,
+    8.75,
+    "cutouts/lebron.png",
+    780,
+    470,
+    380
+   ],
+   [
+    8.05,
+    9.2,
+    "cutouts/kobe.png",
+    540,
+    520,
+    380
+   ],
+   [
+    9.7,
+    11.2,
+    "cutouts/delly1.png",
+    540,
+    470,
+    460
+   ]
+  ],
+  "emoji_words": {
+   "DELLAVEDOVA": "1f480",
+   "TENSION": "1f62d"
+  },
+  "flash": [
+   [
+    9.65,
+    "#ffd400"
+   ],
+   [
+    12.2,
+    "#ff2a2a"
+   ]
+  ],
+  "sfx": [
+   [
+    7.0,
+    "sfx/jeopardy-think.mp3",
+    0.45,
+    2.3
+   ],
+   [
+    9.6,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.45
+   ]
+  ],
+  "endcard": {
+   "t": 13.9,
+   "words": [
+    [
+     "MATTHEW",
+     "yellow"
+    ],
+    [
+     "DELLAVEDOVA",
+     "yellow"
+    ]
+   ]
+  },
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "hook_stake": "6 seconds of silence"
+ },
+ "post": {
+  "ig": "Trevor Lawrence went silent for 6 seconds, then named THIS as his NBA GOAT 💀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
+  "tt": "Trevor Lawrence went silent for 6 seconds, then named THIS as his NBA GOAT 💀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
+  "yt_title": "Trevor Lawrence Went Silent for 6 Seconds… Then Named His NBA GOAT 💀 #shorts",
+  "yt_desc": "Asked for his NBA GOAT on the Backyard Breaks stream, Trevor Lawrence thought for six full seconds before answering. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #BBPulls #Whatnot #TrevorLawrence #NBA #shorts"
+ }
+}

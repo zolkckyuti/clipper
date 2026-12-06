@@ -1,0 +1,192 @@
+{
+ "name": "bar_mar_limbo",
+ "src": ".work/bungie/limbo.mp4",
+ "words": [],
+ "pieces": [
+  [
+   "clip",
+   7.0,
+   9.4
+  ],
+  [
+   "clip",
+   0.3,
+   1.5
+  ],
+  [
+   "clip",
+   3.0,
+   4.8
+  ],
+  [
+   "clip",
+   9.4,
+   11.0
+  ],
+  [
+   "clip",
+   14.0,
+   14.4
+  ],
+  [
+   "clip",
+   11.0,
+   12.6
+  ],
+  [
+   "clip",
+   21.0,
+   21.6
+  ],
+  [
+   "clip",
+   15.0,
+   17.2
+  ],
+  [
+   "clip",
+   32.0,
+   34.0,
+   {
+    "src": ".work/bungie/deathmatch.mp4"
+   }
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Marathon is adding a firing range",
+   "and that's not even the best part"
+  ],
+  "emoji": "1f440",
+  "cam": [
+   [
+    0,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    2.4,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    3.6,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    5.4,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    7.0,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    7.4,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    9.0,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    9.6,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    11.8,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.2,
+    1.12
+   ],
+   [
+    4.5,
+    1.12
+   ],
+   [
+    6.2,
+    1.12
+   ],
+   [
+    10.7,
+    1.15
+   ]
+  ],
+  "cap_y_at": [
+   [
+    2.4,
+    3.6,
+    1240
+   ],
+   [
+    7.0,
+    9.0,
+    1240
+   ],
+   [
+    11.8,
+    14.0,
+    1240
+   ]
+  ],
+  "emoji_words": {
+   "BISHOP.": "1f525"
+  },
+  "flash": [
+   [
+    7.45,
+    "#ff2a2a"
+   ]
+  ],
+  "endcard": {
+   "t": 12.4,
+   "words": [
+    [
+     "BISHOP",
+     "red"
+    ]
+   ],
+   "snow": 12.4
+  },
+  "hook_stake": "a new shell reveal"
+ },
+ "post": {
+  "ig": "Marathon is adding a firing range… and that's not even the best part 👀 #BungiePartner #Marathon",
+  "tt": "Marathon is adding a firing range… and that's not even the best part 👀 #BungiePartner #Marathon #gaming",
+  "yt_title": "Marathon Is Adding a Firing Range… And That's Not Even the Best Part 👀 #shorts",
+  "yt_desc": "Marathon: Symbiosis brings Limbo, a new social space with a firing range, and a new shell, Bishop. Evolution begins December 8.\n\n#BungiePartner #Marathon #Bungie #shorts"
+ }
+}

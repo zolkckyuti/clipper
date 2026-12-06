@@ -15,7 +15,8 @@ export type Bar = {
   name: string; dur: number; src_wh: [number, number]; cuts: number[]; cam: Cam[];
   hook: string[]; emoji?: string;                 // two hook lines; emoji codepoint file in public/emoji-ios (e.g. '1f480')
   flash?: [number, string][];                     // one-beat full-frame tint [t, css colour]
-  sfx?: [number, string, number][]; music?: string; music_gain?: number; cut_sfx?: number;
+  sfx?: ([number, string, number] | [number, string, number, number])[];   // [t, path, volume, optional length s]
+  music?: string; music_gain?: number; cut_sfx?: number;
   logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
@@ -103,7 +104,8 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}
     <OffthreadVideo src={src} style={{display: 'none'}} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
-    {[...P.cuts.map((t): [number, string, number] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.2]), ...(P.sfx ?? [])].filter(([t]) => t >= 0)
-      .map(([t, n, v], i) => <Sequence key={i} from={Math.round(t * FPS)}><Audio src={staticFile(n)} volume={v} /></Sequence>)}
+    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.2]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
+      .map(([t, n, v, len], i) => <Sequence key={i} from={Math.round(t * FPS)} durationInFrames={len ? Math.round(len * FPS) : undefined}>
+        <Audio src={staticFile(n)} volume={(fr) => len ? v * Math.min(1, (len * FPS - fr) / 12) : v} /></Sequence>)}
   </AbsoluteFill>;
 };

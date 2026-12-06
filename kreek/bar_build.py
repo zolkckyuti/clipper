@@ -59,7 +59,7 @@ _vis = sorted({k[0] for k in cam} | set(P['cuts']) | {0.0, P['dur']})
 _hold = max(b - a for a, b in zip(_vis, _vis[1:]))
 if _hold > 2.5: _R.append(f'one picture held {_hold:.1f}s (max 2.5 s: add a reaction shot, punch-in or cutaway)')
 for a, b in zip(_ws, _ws[1:]):
-    if b['a'] - a['b'] > 0.6: _R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
+    if b['a'] - a['b'] > 0.6 and not any(t0 - 0.1 <= a['b'] and b['a'] <= t1 + 0.1 for t0, t1 in B.get('silence_ok', [])): _R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
 if P['dur'] > 20.0: _R.append(f"{P['dur']:.1f}s long (max 20 s)")
 if not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
     _R.append('hook has no number; name the concrete stake in "hook_stake" if it is not a number')

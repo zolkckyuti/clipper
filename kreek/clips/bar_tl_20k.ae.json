@@ -1,0 +1,227 @@
+{
+ "name": "bar_tl_20k",
+ "src": ".work/tl/src/redemption.mp4",
+ "words": [
+  ".work/tl/src/redemption.b2.words.json"
+ ],
+ "fix": {
+  "twenty": "$20,000",
+  "thousand": "",
+  "dollars": "",
+  "500": "500",
+  "200": "200"
+ },
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   5.75
+  ],
+  [
+   "clip",
+   6.85,
+   9.5
+  ],
+  [
+   "clip",
+   9.55,
+   13.05
+  ],
+  [
+   "clip",
+   16.85,
+   21.85
+  ],
+  [
+   "clip",
+   24.05,
+   26.65
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "This card was worth $20,000",
+   "now it's $500 because of THIS"
+  ],
+  "emoji": "1f480",
+  "cam": [
+   [
+    0,
+    1300,
+    900,
+    1.35,
+    "cut"
+   ],
+   [
+    1.85,
+    600,
+    780,
+    1.4,
+    "cut"
+   ],
+   [
+    3.9,
+    1470,
+    820,
+    1.5,
+    "cut"
+   ],
+   [
+    5.75,
+    1470,
+    820,
+    1.4,
+    "cut"
+   ],
+   [
+    8.4,
+    650,
+    800,
+    1.35,
+    "cut"
+   ],
+   [
+    10.2,
+    650,
+    800,
+    1.35,
+    "cut"
+   ],
+   [
+    11.9,
+    1450,
+    820,
+    1.05,
+    "cut"
+   ],
+   [
+    13.5,
+    1470,
+    820,
+    1.45,
+    "cut"
+   ],
+   [
+    15.2,
+    650,
+    800,
+    1.4,
+    "cut"
+   ],
+   [
+    16.9,
+    1470,
+    820,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.0,
+    1.12
+   ],
+   [
+    4.0,
+    1.15
+   ],
+   [
+    7.2,
+    1.12
+   ],
+   [
+    10.9,
+    1.1
+   ],
+   [
+    14.4,
+    1.1
+   ],
+   [
+    18.3,
+    1.1
+   ]
+  ],
+  "cap_y": 1130,
+  "pops": [
+   [
+    0.95,
+    2.2,
+    "pops/money100.png",
+    760,
+    450,
+    420
+   ]
+  ],
+  "pointers": [
+   [
+    0.15,
+    1.9,
+    "arrow",
+    620,
+    760,
+    220,
+    0
+   ]
+  ],
+  "emoji_words": {
+   "BUCKS": "1f480",
+   "DISLIKE": "1f62c"
+  },
+  "flash": [
+   [
+    4.0,
+    "#ff2a2a"
+   ],
+   [
+    10.0,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    4.0,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.4
+   ]
+  ],
+  "endcard": {
+   "t": 18.4,
+   "words": [
+    [
+     "500",
+     "red"
+    ],
+    [
+     "BUCKS",
+     "red"
+    ]
+   ]
+  },
+  "music": "closeeyes",
+  "music_gain": 0.04
+ },
+ "post": {
+  "ig": "This card was worth $20,000… now it's $500 because of THIS 💀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
+  "tt": "This card was worth $20,000… now it's $500 because of THIS 💀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
+  "yt_title": "This Card Was Worth $20,000… Now It's $500 Because of THIS 💀 #shorts",
+  "yt_desc": "Trevor Lawrence learns why a late redemption can drop a card from $20,000 to around $500, live on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #BBPulls #Whatnot #TrevorLawrence #sportscards #shorts"
+ },
+ "cut_ok": [
+  5.77,
+  9.53,
+  13.15,
+  21.89,
+  26.77
+ ]
+}
