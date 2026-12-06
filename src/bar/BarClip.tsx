@@ -19,7 +19,8 @@ export type Bar = {
   logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
-  pops?: [number, number, string, number, number, number][];   // image pop-ups [t0, t1, public path, centre x, centre y, width]
+  pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
+  snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
 };
 
 const FPS = 60, WD = 1080, PT = 420, PH = 1080;
@@ -88,10 +89,14 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji
         ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
     </div>}
-    {(P.pops ?? []).map(([t0, t1, img, x, y, w], i) => { const st = popStyle(s, t0, t1); return st &&
+    {P.snow !== undefined && s >= P.snow && <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden', mixBlendMode: 'screen',
+      opacity: Math.min(1, (s - P.snow) / 0.4)}}>
+      <OffthreadVideo src={staticFile('xs/vipfx/snow.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></div>}
+    {(P.pops ?? []).map(([t0, t1, img, x, y, w, rot], i) => { const st = popStyle(s, t0, t1); return st &&
       <Img key={'pop' + i} src={staticFile(img)} style={{position: 'absolute', left: x - w / 2, top: y, width: w, transformOrigin: '50% 50%',
         filter: 'drop-shadow(0 10px 22px rgba(0,0,0,.55))',
-        WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st}} />; })}
+        WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st,
+        transform: `${st.transform} rotate(${rot ?? 0}deg)`}} />; })}
     {ok && <Captions d={d} />}
     {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
     {ok && P.foot && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',

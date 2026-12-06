@@ -37,3 +37,6 @@
   `--pick N`), or the repo's `public/cutouts`. Animation: float in and float out, both ease-out; while on screen, only a
   slow smooth float (never shake). Bar cfg `"pop_words": {"WORD": "pops/x.png"}` or `"pops": [[t0, t1, path, x, y, w]]`.
   Also study how the user's reference videos use pop-ups (the 1.3M clip drops an NBA-legends cutout on "players").
+- **Reference 2 (user, 2026-12-06): `vault/02 Style Guide/Reference 2 - Aspire 20 dollar paycheck.md`.** Copy its reaction
+  layer on every clip: big Apple emoji pops on reaction words (`emoji_words`), red arrow/circle pointers on faces
+  (`pointers`), colour tints, tight face punch-ins every 1-2 s, and an end card holding the punchline over snow (`endcard`).

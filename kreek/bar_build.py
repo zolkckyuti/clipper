@@ -73,9 +73,22 @@ out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam,
 # first time each word is said (1.3 s on screen, centred in the upper half of the video panel, 520 px wide)
 pops = list(B.get('pops', []))
 for wkey, img in B.get('pop_words', {}).items():
-    hit = next((w for w in P['words'] if w['t'].upper().strip(',.?!') == wkey.upper()), None)
+    hit = next((w for w in P['words'] if w['t'].upper().strip(',.?!') == wkey.upper().strip(',.?!')), None)
     if hit: pops.append([round(max(0, hit['a'] - 0.1), 3), round(min(P['dur'], hit['a'] + 1.3), 3), img, 540, 520, 520])
     else: print('POP word not spoken:', wkey)
+# reference 2 (Aspire "$20 AdSense paycheck", user 2026-12-06): big Apple emoji pops on reaction words, red arrow/circle
+# pointers on the face, and an end card that holds the punchline words (copied caption system) over the snow overlay
+for wkey, code in B.get('emoji_words', {}).items():   # {"WHOA": "1f602"}: emoji 300 px above the caption, 1.1 s
+    hit = next((w for w in P['words'] if w['t'].upper().strip(',.?!') == wkey.upper().strip(',.?!')), None)
+    if hit: pops.append([round(max(0, hit['a'] - 0.05), 3), round(min(P['dur'], hit['a'] + 1.1), 3), f'emoji-ios/{code}.png', 700, 700, 300])
+for t0, t1, kind, x, y, w, *rot in B.get('pointers', []):   # [[t0, t1, "arrow"|"circle", x, y, w, rot]] on the subject
+    pops.append([t0, t1, f'res/{kind}_t.png', x, y, w] + (rot or [0]))
+if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "green"]]}: held to the end
+    ec = B['endcard']; f0 = int(round(ec['t'] * FPS))
+    for c in caps: c['f1'] = min(c['f1'], f0)
+    caps = [c for c in caps if c['f1'] > c['f0']]
+    caps.append(dict(f0=f0, f1=int(round(P['dur'] * FPS)), lines=[[dict(t=t, f=f0, c=c) for t, c in ec['words']]]))
+    out['cap']['caps'] = caps; out['snow'] = ec.get('snow', ec['t'])
 if pops: out['pops'] = sorted(pops)
 out = {k: v for k, v in out.items() if v is not None}
 os.makedirs('src/bar/data', exist_ok=True)
