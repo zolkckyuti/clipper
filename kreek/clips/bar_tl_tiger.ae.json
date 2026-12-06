@@ -121,7 +121,10 @@
     1320
    ]
   ],
-  "retention_ok": true
+  "retention_ok": true,
+  "pop_words": {
+   "TIGER": "cutouts/tiger.png"
+  }
  },
  "merge": [
   [

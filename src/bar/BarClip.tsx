@@ -19,11 +19,21 @@ export type Bar = {
   logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
+  pops?: [number, number, string, number, number, number][];   // image pop-ups [t0, t1, public path, centre x, centre y, width]
 };
 
 const FPS = 60, WD = 1080, PT = 420, PH = 1080;
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
+const cubicOut = (x: number) => 1 - Math.pow(1 - c01(x), 3);
+/** Pop-up (user rule 2026-12-06): floats in and floats out, both ease-out; while held it drifts on a slow smooth float
+ *  (no shake). In 0.42 s from 70 px below + fade + 0.88 scale; out 0.36 s rising 55 px + fade + 0.94 scale. */
+const popStyle = (s: number, t0: number, t1: number): React.CSSProperties | null => {
+  if (s < t0 || s > t1) return null;
+  const kin = cubicOut((s - t0) / 0.42), kout = s > t1 - 0.36 ? cubicOut((s - (t1 - 0.36)) / 0.36) : 0;
+  const fy = 7 * Math.sin(((s - t0) / 2.6) * 2 * Math.PI), fx = 3 * Math.sin(((s - t0) / 3.7) * 2 * Math.PI);
+  return {opacity: kin * (1 - kout), transform: `translate(${fx.toFixed(2)}px, ${((1 - kin) * 70 - kout * 55 + fy).toFixed(2)}px) scale(${(0.88 + 0.12 * kin - 0.06 * kout).toFixed(4)})`};
+};
 const quintInOut = (x: number) => (x < 0.5 ? 16 * x ** 5 : 1 - Math.pow(-2 * x + 2, 5) / 2);
 
 const camAt = (P: Bar, s: number) => {
@@ -78,6 +88,10 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji
         ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
     </div>}
+    {(P.pops ?? []).map(([t0, t1, img, x, y, w], i) => { const st = popStyle(s, t0, t1); return st &&
+      <Img key={'pop' + i} src={staticFile(img)} style={{position: 'absolute', left: x - w / 2, top: y, width: w, transformOrigin: '50% 50%',
+        filter: 'drop-shadow(0 10px 22px rgba(0,0,0,.55))',
+        WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st}} />; })}
     {ok && <Captions d={d} />}
     {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
     {ok && P.foot && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',

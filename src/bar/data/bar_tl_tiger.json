@@ -987,5 +987,15 @@
    "size": 76,
    "font": "montserrat"
   }
- }
+ },
+ "pops": [
+  [
+   3.29,
+   4.69,
+   "cutouts/tiger.png",
+   540,
+   520,
+   520
+  ]
+ ]
 }

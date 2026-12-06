@@ -31,3 +31,9 @@
   Stakes in the first second (cold open on the most charged line, never a question/intro/name), hook = concrete stake +
   withheld cause, payoff at 55-75 % then end fast, a new picture every 1-2 s, no dead air, emotional moments (money, loss,
   mistake, reveal, reaction) over information. `kreek/bar_build.py` runs a retention lint and stops on failures.
+- **Image pop-ups (user, 2026-12-06).** Add more pop-ups: on words that have a logo (Google, YouTube, a team, a brand) or
+  that need emphasis (money, a famous person, an object). Use high-quality images with the background removed
+  (`tools/popup_img.py "<search>" <slug>`: Wikimedia Commons + rembg into `public/pops/`; check the pick, re-pick with
+  `--pick N`), or the repo's `public/cutouts`. Animation: float in and float out, both ease-out; while on screen, only a
+  slow smooth float (never shake). Bar cfg `"pop_words": {"WORD": "pops/x.png"}` or `"pops": [[t0, t1, path, x, y, w]]`.
+  Also study how the user's reference videos use pop-ups (the 1.3M clip drops an NBA-legends cutout on "players").

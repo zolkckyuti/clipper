@@ -69,6 +69,14 @@ out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam,
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
            cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), foot=B.get('foot'),
            cap=dict(caps=caps, capY=B.get('cap_y', 912), capStyle=dict(A7.CAP_STYLE)))
+# image pop-ups: explicit [[t0, t1, path, x, y, w]] and/or "pop_words": {"YOUTUBE": "pops/youtube.png"} placed on the
+# first time each word is said (1.3 s on screen, centred in the upper half of the video panel, 520 px wide)
+pops = list(B.get('pops', []))
+for wkey, img in B.get('pop_words', {}).items():
+    hit = next((w for w in P['words'] if w['t'].upper().strip(',.?!') == wkey.upper()), None)
+    if hit: pops.append([round(max(0, hit['a'] - 0.1), 3), round(min(P['dur'], hit['a'] + 1.3), 3), img, 540, 520, 520])
+    else: print('POP word not spoken:', wkey)
+if pops: out['pops'] = sorted(pops)
 out = {k: v for k, v in out.items() if v is not None}
 os.makedirs('src/bar/data', exist_ok=True)
 json.dump(out, open(f'src/bar/data/{NAME}.json', 'w'), indent=1, ensure_ascii=False)

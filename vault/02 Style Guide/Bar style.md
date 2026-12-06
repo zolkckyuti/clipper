@@ -59,3 +59,14 @@ The user's rules, 2026-12-05, for every clip in every campaign ("always remember
   (whole card on black) with `cap_y_at` moving the words under the card; the trailer's own lower-left weapon labels need
   cy 490 / zoom 1.5; transcripts: "%" is stripped by the copied caption cleaner (write "percent"), "Ice Show Speed" → IShowSpeed.
 - Prep with the 2880-wide upscale + QUALITY_CC takes ~15 min per clip; renders fail occasionally while a prep runs (rerun).
+
+## Image pop-ups (user rule 2026-12-06)
+- Use them often: words with a logo (Google, YouTube, teams, brands) and words that need emphasis (money, famous people,
+  objects). The user's 1.3M reference drops a cutout of NBA legends on the word "players".
+- Source: `tools/popup_img.py "<search>" <slug> [--pick N]` (Wikimedia Commons, free licences, up to 1600 px; rembg
+  isnet-general-use removes the background unless the file already has alpha; credits in `public/pops/CREDITS.txt`) or
+  `public/cutouts/`. Always look at the result: the first "$100 bill" hit was a Confederate note.
+- Motion (BarClip `popStyle`): in 0.42 s ease-out (from 70 px below, fade, 0.88 scale), out 0.36 s ease-out (rise 55 px,
+  fade), held with a slow smooth float (7 px vertical over 2.6 s, 3 px horizontal over 3.7 s), never a shake. Bottom 18 %
+  fades out so waist-cut cutouts have no hard edge. Default placement from `pop_words`: centred, top of the panel, 520 px wide,
+  1.3 s from the word.
