@@ -20,8 +20,17 @@ WARM = 'colorbalance=rs=0.06:gs=0.01:bs=-0.06:rm=0.04:bm=-0.04:rh=0.03:bh=-0.03,
 # cfg "grade": a pack CC from tools/xs/grades.py (poori_cc1 / poori_cc2 / vipfx_cc1 / vipfx_cc2 / se_cc1-3 / deagzzz, copied unchanged
 # from the me-editing repo) or a raw ffmpeg chain; the warm trim stays on top so re-posts never match the source exactly
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from grades import GRADES
 if CFG.get('grade'): WARM = GRADES.get(CFG['grade'], CFG['grade']) + ',' + WARM
+# user rule 2026-12-06 "let speaker finish speaking before cutting": snap piece ends/starts off words, stop on mid-sentence cuts
+import cut_lint
+_W = [[a - OFF, b - OFF, t] for a, b, t in cut_lint.load_words(CFG)]
+_P = [[p[0], p[1] - OFF, p[2] - OFF] + list(p[3:]) if p[0] != 'freeze' else p for p in CFG['pieces']]
+_S = cut_lint.snap(_P, _W); _errs, _warns = cut_lint.lint(_S, _W, [x - OFF for x in CFG.get('cut_ok', [])])
+for w in _warns: print('cut WARN ', w)
+if _errs: sys.exit('cut rule (let the speaker finish): ' + '; '.join(_errs) + ' | end on the sentence end or list the boundary in cfg "cut_ok"')
+CFG['pieces'] = [[p[0], p[1] + OFF, p[2] + OFF] + list(p[3:]) if p[0] != 'freeze' else p for p in _S]
 crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one camera of a multi-cam layout)
 vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
 if CFG.get('scale'): vf_crop += f"scale={CFG['scale'][0]}:{CFG['scale'][1]}:flags=lanczos,"

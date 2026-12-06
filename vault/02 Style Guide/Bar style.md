@@ -27,7 +27,15 @@ The user's rules, 2026-12-05, for every clip in every campaign ("always remember
      - punch-in zooms, and zoom/motion-blur transitions on cuts;
      - one-beat full-frame colour tints (yellow);
      - a cutout image cutaway (NBA legends on "players") that comes from the editor's assets.
-4. Keep the earlier campaign rules: under 20 s, no dead space, a strong first second, and each campaign brief.
+4. **CC every clip (2026-12-06):** grade with a pack CC: PERFECT, QUALITY or GOLD (cfg `"ae_cc": [NAME, mix]`, the
+   `.ffx` model in `tools/xs/ae_cc.py`). PERFECT reads best on faces, QUALITY is a milder PERFECT, GOLD washes out skin.
+5. **Let the speaker finish before cutting (2026-12-06).** No cut inside a word, no cut while the line is still going.
+   `kreek/prep_ae.py` snaps every piece boundary off words (end = word end + 0.12 s, start = word start - 0.06 s, never into
+   the neighbouring word) and stops on a mid-sentence end (`kreek/cut_lint.py`; a deliberate interrupt goes in cfg `"cut_ok"`).
+   The first batch had cuts 0.05-0.2 s before word ends and several mid-sentence ends: that is what this rule fixes.
+6. **Still After Effects style (2026-12-06):** the bar layout keeps the AE moves: eased punch-ins with motion blur,
+   zoom-blur + swoosh on cuts, one-beat colour flashes. `kreek/bar_build.py` refuses a clip without punch-ins plus flashes or cuts.
+7. Keep the earlier campaign rules: under 20 s, no dead space, a strong first second, and each campaign brief.
 
 ## How the template does it
 - **Media:** `kreek/prep_ae.py` bakes the pieces and words into `public/byb3/<name>_src.mp4`.

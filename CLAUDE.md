@@ -14,3 +14,11 @@
     subtitles ONE word at a time over the middle of the video.
   - Brand logos only where that campaign's brief asks for them (Aspire). Campaign-required text (Popdarts "GET POPDARTS FOR
     CHRISTMAS") goes in as plain text in the repo font, never in a pill.
+- **More clip rules (user, 2026-12-06).**
+  - **Colour grade every clip** with one of the pack CCs: PERFECT, QUALITY or GOLD (`.ffx` model via cfg `"ae_cc"`;
+    `kreek/bar_build.py` refuses a clip without one). PERFECT is the strongest on faces; GOLD lifts and washes out, so
+    check skin before using it.
+  - **Let the speaker finish before cutting.** Never cut inside a word or mid-sentence. `kreek/prep_ae.py` snaps piece
+    boundaries off words (`kreek/cut_lint.py`) and stops on a mid-sentence cut; end on the sentence end instead.
+  - **Keep the After Effects style edits** inside the bar layout: eased punch-ins with motion blur, zoom-blur cuts,
+    colour flashes (bar_build refuses a clip with no punch-ins or no flashes/cuts).
