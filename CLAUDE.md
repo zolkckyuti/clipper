@@ -23,3 +23,7 @@
   - **After Effects style = quality add-ons, not the full 9:16 frame.** Keep the 1080x1080 panel in the bars; add AE-style
     finishing on top (eased punch-ins with motion blur, zoom-blur cuts, colour flashes, grade, sharpening, other pack effects)
     to raise quality. Pick whichever CC (PERFECT, GOLD or QUALITY) looks best per clip.
+- **Posting text for every clip (user, 2026-12-06).** Each delivered clip gets four copyable blocks, in this order and
+  with these labels: `Instagram caption:`, `Tiktok caption:`, `YT Title:`, `YT Description:`. Keep them in the clip cfg
+  `"post"` block (`ig`, `tt`, `yt_title`, `yt_desc`) and run `kreek/post_text.py` (writes `renders/<name>.post.md`).
+  Follow each campaign's tag rules; YT titles are new (log them in vault "Titles used.md").
