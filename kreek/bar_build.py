@@ -85,7 +85,7 @@ for wkey, img in B.get('pop_words', {}).items():
 # pointers on the face, and an end card that holds the punchline words (copied caption system) over the snow overlay
 for wkey, code in B.get('emoji_words', {}).items():   # {"WHOA": "1f602"}: emoji 300 px above the caption, 1.1 s
     hit = next((w for w in P['words'] if w['t'].upper().strip(',.?!') == wkey.upper().strip(',.?!')), None)
-    if hit: pops.append([round(max(0, hit['a'] - 0.05), 3), round(min(P['dur'], hit['a'] + 1.1), 3), f'emoji-ios/{code}.png', 700, 700, 300])
+    if hit: pops.append([round(max(0, hit['a'] - 0.05), 3), round(min(P['dur'], hit['a'] + 1.1), 3), f'emoji-ios/{code}.png', 860, 470, 250])   # upper-right of the panel, clear of faces
 for t0, t1, kind, x, y, w, *rot in B.get('pointers', []):   # [[t0, t1, "arrow"|"circle", x, y, w, rot]] on the subject
     pops.append([t0, t1, f'res/{kind}_t.png', x, y, w] + (rot or [0]))
 if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "green"]]}: held to the end
@@ -93,6 +93,8 @@ if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "g
     for c in caps: c['f1'] = min(c['f1'], f0)
     caps = [c for c in caps if c['f1'] > c['f0']]
     caps.append(dict(f0=f0, f1=int(round(P['dur'] * FPS)), lines=[[dict(t=t, f=f0, c=c) for t, c in ec['words']]]))
+    for t0, t1, y in B.get('cap_y_at', []):   # the end card follows the same off-card placement as the captions
+        if t0 - 0.02 <= ec['t'] < t1: caps[-1]['yk'] = [[f0, y]]
     out['cap']['caps'] = caps; out['snow'] = ec.get('snow', ec['t'])
 if pops: out['pops'] = sorted(pops)
 out = {k: v for k, v in out.items() if v is not None}
