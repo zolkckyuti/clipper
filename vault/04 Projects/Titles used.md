@@ -332,3 +332,9 @@
 - Speed Got Kicked Out of School at 16 Because of THIS 😭 · Speed Refused to Sign With a Brand Because of THIS 👀
 - The National Title Came Down to ONE Throw… Nobody Knew Who Won 😳 · The Announcer Spotted a 'Unicorn' in the Semifinal 👀
 - Bungie Is Adding THIS to an Extraction Shooter 😳 · Bungie Cloned Marathon's Assassin… But Changed THIS 👀
+
+## 2026-12-06 (batch 2, Bar style + retention playbook + pop-ups + reference 2 reaction layer)
+- Trevor Lawrence Went Silent for 6 Seconds… Then Named His NBA GOAT 💀 · This Card Was Worth $20,000… Now It's $500 Because of THIS 💀
+- Millions Watch Speed's Streams… Then THIS Happens in His Hotel Room 🥹 · Speed Hit 1 Million Subscribers at 16… Emma Couldn't Believe How Fast 😳
+- Marathon's Map Is Getting 2 New Areas… Wait Till You See the Second One 😳 · Marathon Is Adding a Firing Range… And That's Not Even the Best Part 👀
+- They Call This the Most Satisfying Sport in the World… Watch the Last Throw 😳 · This Kid Has 1.3 Million YouTube Subscribers… Then He Did THIS at Nationals 😳
