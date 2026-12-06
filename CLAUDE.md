@@ -20,5 +20,6 @@
     check skin before using it.
   - **Let the speaker finish before cutting.** Never cut inside a word or mid-sentence. `kreek/prep_ae.py` snaps piece
     boundaries off words (`kreek/cut_lint.py`) and stops on a mid-sentence cut; end on the sentence end instead.
-  - **Keep the After Effects style edits** inside the bar layout: eased punch-ins with motion blur, zoom-blur cuts,
-    colour flashes (bar_build refuses a clip with no punch-ins or no flashes/cuts).
+  - **After Effects style = quality add-ons, not the full 9:16 frame.** Keep the 1080x1080 panel in the bars; add AE-style
+    finishing on top (eased punch-ins with motion blur, zoom-blur cuts, colour flashes, grade, sharpening, other pack effects)
+    to raise quality. Pick whichever CC (PERFECT, GOLD or QUALITY) looks best per clip.
