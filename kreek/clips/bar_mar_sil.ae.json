@@ -46,8 +46,8 @@
  ],
  "bar": {
   "hook": [
-   "Bungie just added a new Assassin",
-   "but there's one catch"
+   "Bungie cloned Marathon's Assassin",
+   "but changed THIS"
   ],
   "emoji": "1f440",
   "cam": [
@@ -94,12 +94,14 @@
     11.45,
     "#ffd400"
    ]
-  ]
+  ],
+  "hook_stake": "a cloned shell with one change",
+  "retention_ok": true
  },
  "post": {
   "ig": "Silhouette: Marathon's new Assassin shell series. Same smoke dive and cloak as Void, different look, voice and personality. Void or Silhouette? #BungiePartner #Marathon",
   "tt": "Bungie just added a new Assassin… but there's one catch 👀 Void or Silhouette? #BungiePartner #Marathon #gaming",
-  "yt_title": "Bungie Added a New Assassin… But There's One Catch 👀 #shorts",
+  "yt_title": "Bungie Cloned Marathon's Assassin… But Changed THIS 👀 #shorts",
   "yt_desc": "Marathon: Symbiosis lets you pick the Void or the new Silhouette assassin shell series: the same abilities, a different appearance, voice and personality.\n\n#BungiePartner #Marathon #Bungie #shorts"
  }
 }

@@ -40,3 +40,21 @@ Sources are mostly creator/vendor blogs with weak numbers; they agree on the mec
 - Curiosity gaps / open loops and shock or stakes hooks hold better than direct address or instructions.
 - Rewatches (loops) push retention over 100 %, a plausible distribution signal; end so the last beat flows into the first.
 Links: fliki.ai/blog/youtube-shorts-algorithm-explained · unityfilms.net/youtube-shorts-analytics · virvid.ai/blog/first-3-seconds-hook-faceless-shorts-2026 · greenfroglabs.com/blog/anatomy-of-viral-hook · vidiq.com/es/blog/post/double-youtube-watch-time-looping-shorts · clippingcollective.com/guides/clipping-campaign-data-2026
+
+## Hook text formula (user 2026-12-06: "everything except the hooks is good, the hooks are just not engaging enough")
+Placement is already right (measured on the reference): hook in the top bar directly above the video (y 286-384), white
+Montserrat ExtraBold, natural case, ending in one emoji; subtitles one word at a time mid-video. Only the wording changes.
+- **Shape:** line 1 = a concrete, specific stake (number, name, loss, superlative); line 2 = the withheld cause or outcome
+  with a pointer word: "because of THIS", "just so he could do THIS", "but changed THIS", "and nobody knew who won".
+  Reference: "20,000$ Card Loses Value / because of this brutal mistake💀".
+- **Specific beats vague:** "$20,000 card", "a Tiger Woods card for 4 years", "at 16" beat "this card", "a gift", "young".
+- **Loss / conflict / disbelief verbs:** loses, refused, got kicked out, admits, nobody knew, cloned, ruined, turned down.
+- **Never state the answer.** The clip may open on the stake (even "got kicked out"), but the cause stays hidden until
+  the payoff.
+- **Truthful:** every word must be backed by the footage (no invented prices, rarity or reactions).
+- Emoji: 💀 (brutal/fail), 😳 (shock), 😭 (sad/funny), 👀 (reveal). One, at the end.
+- First batch rewrite (2026-12-06): "He kept a Tiger Woods card for 4 years / just so he could do THIS😳", "Even Trevor
+  Lawrence admits / he's wrong THIS often😳", "Speed got kicked out of school at 16 / because of THIS😭", "Speed refused to
+  sign with a brand / because of THIS👀", "The national title came down to ONE throw / and nobody knew who won😳",
+  "Bungie is adding THIS / to an extraction shooter😳", "Bungie cloned Marathon's Assassin / but changed THIS👀",
+  "The announcer spotted a 'unicorn' / in the semifinal… watch the table👀".

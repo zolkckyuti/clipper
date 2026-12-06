@@ -150,8 +150,8 @@
  ],
  "bar": {
   "hook": [
-   "Speed could've signed with any brand",
-   "here's why he didn't"
+   "Speed refused to sign with a brand",
+   "because of THIS"
   ],
   "emoji": "1f440",
   "cam_zoom": 1.1,
@@ -171,12 +171,14 @@
    ]
   ],
   "logo": "emma/aspire_logo.png",
-  "cap_y": 1130
+  "cap_y": 1130,
+  "hook_stake": "turning down brand money",
+  "retention_ok": true
  },
  "post": {
   "ig": "Speed could've signed with any brand. Here's why he didn't 👀 Watch the full conversation on YouTube. @aspirewithemmagrede @emmagrede",
   "tt": "Speed could've signed with any brand. Here's why he didn't 👀 @aspirewithemmagrede @emmagrede #aspirewithemmagrede",
-  "yt_title": "Speed Could've Signed With Any Brand. Here's Why He Didn't 👀 #shorts",
+  "yt_title": "Speed Refused to Sign With a Brand Because of THIS 👀 #shorts",
   "yt_desc": "IShowSpeed on doing his own shoe instead of a brand partnership, from Aspire with Emma Grede. Watch the full conversation on YouTube.\n\n@emmagrede #IShowSpeed #shorts"
  }
 }

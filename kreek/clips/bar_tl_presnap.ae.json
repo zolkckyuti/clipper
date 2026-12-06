@@ -43,10 +43,10 @@
  ],
  "bar": {
   "hook": [
-   "Trevor Lawrence admits how often",
-   "he actually knows who's open"
+   "Even Trevor Lawrence admits",
+   "he's wrong THIS often"
   ],
-  "emoji": "1f440",
+  "emoji": "1f633",
   "cam": [
    [
     0,
@@ -111,12 +111,14 @@
   ],
   "music": "memoryreboot",
   "music_gain": 0.05,
-  "cap_y": 1130
+  "cap_y": 1130,
+  "hook_stake": "how often an NFL QB is wrong",
+  "retention_ok": true
  },
  "post": {
   "ig": "Trevor Lawrence on how often his pre-snap read is actually right 🧠 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
   "tt": "Trevor Lawrence admits how often he actually knows who's open 👀 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot",
-  "yt_title": "Trevor Lawrence Admits How Often He Knows Who's Open 👀 #shorts",
+  "yt_title": "Even Trevor Lawrence Admits He's Wrong THIS Often 😳 #shorts",
   "yt_desc": "Trevor Lawrence breaks down how often his pre-snap read is right, live on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #BBPulls #Whatnot #TrevorLawrence #NFL #shorts"
  }
 }

@@ -28,8 +28,8 @@
  ],
  "bar": {
   "hook": [
-   "They had to measure this throw",
-   "to crown the national champ"
+   "The national title came down to ONE throw",
+   "and nobody knew who won"
   ],
   "emoji": "1f633",
   "colors": {
@@ -182,12 +182,14 @@
    2.417,
    4.517,
    8.417
-  ]
+  ],
+  "hook_stake": "one throw decides the title",
+  "retention_ok": true
  },
  "post": {
   "ig": "They had to measure the final throw to decide the national title 😳 #PopDartsChristmas #ClipHouse @popdartsgame",
   "tt": "They had to measure this throw to crown the national champ 😳 #PopDartsChristmas #ClipHouse @popdartsgame",
-  "yt_title": "They Had to MEASURE This Throw to Crown the Champ 😳 #shorts",
+  "yt_title": "The National Title Came Down to ONE Throw… Nobody Knew Who Won 😳 #shorts",
   "yt_desc": "The Popdarts national championship came down to the wire, literally. Who took the title?\n\n#PopDartsChristmas #ClipHouse @popdartsgame #Popdarts #shorts"
  }
 }
