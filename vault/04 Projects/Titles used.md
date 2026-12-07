@@ -338,3 +338,8 @@
 - Millions Watch Speed's Streams… Then THIS Happens in His Hotel Room 🥹 · Speed Hit 1 Million Subscribers at 16… Emma Couldn't Believe How Fast 😳
 - Marathon's Map Is Getting 2 New Areas… Wait Till You See the Second One 😳 · Marathon Is Adding a Firing Range… And That's Not Even the Best Part 👀
 - They Call This the Most Satisfying Sport in the World… Watch the Last Throw 😳 · This Kid Has 1.3 Million YouTube Subscribers… Then He Did THIS at Nationals 😳
+
+## 2026-12-07 (batch 3; Popdarts pair pending, the ESPN broadcast download did not finish)
+- Trevor Lawrence Has Signed Tons of These… But Never Owned One Himself 😳 · This Box Can Hit a $15,000 Card… Watch Whose Name Comes Out 😳
+- YouTube's CEO Only Calls You When You Hit THIS Many Subscribers 😳 · Speed Has ONE Rule So He Never Goes Broke… Learned From THIS Person 😳
+- Bungie Just Dropped a New Shell… The End of This Fight Is Insane 🔥 · Marathon Is Adding a Mode Where No Players Can Hunt You 👀

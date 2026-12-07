@@ -70,3 +70,9 @@ The user's rules, 2026-12-05, for every clip in every campaign ("always remember
   fade), held with a slow smooth float (7 px vertical over 2.6 s, 3 px horizontal over 3.7 s), never a shake. Bottom 18 %
   fades out so waist-cut cutouts have no hard edge. Default placement from `pop_words`: centred, top of the panel, 520 px wide,
   1.3 s from the word.
+
+### Batch 3 lessons (2026-12-07)
+- kreek/face_cam.py falls back to the previous shot's framing when Haar finds no face (speaker in profile). Check the
+  contact sheet; on the Aspire money clip Speed sat at the right edge for 6 s until the cam keys were recentred by hand.
+- A cfg "punch" multiplies the shot's *cut* framing, so a punch landing on the same zoom as a face_cam punch moves
+  nothing. Alternate push and pull (e.g. x1.2 then x1.0) so each beat is a visible change.
