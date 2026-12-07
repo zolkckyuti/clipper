@@ -1,0 +1,169 @@
+{
+ "name": "bar_mar_pve",
+ "src": ".work/bungie/expedition.mp4",
+ "words": [],
+ "pieces": [
+  [
+   "clip",
+   3.0,
+   6.8
+  ],
+  [
+   "clip",
+   0.0,
+   1.7
+  ],
+  [
+   "clip",
+   9.0,
+   11.0
+  ],
+  [
+   "clip",
+   17.0,
+   18.2
+  ],
+  [
+   "clip",
+   27.0,
+   28.6
+  ],
+  [
+   "clip",
+   12.0,
+   13.4
+  ],
+  [
+   "clip",
+   32.0,
+   34.6,
+   {
+    "src": ".work/bungie/deathmatch.mp4"
+   }
+  ]
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Marathon is adding a mode",
+   "where no players can hunt you"
+  ],
+  "emoji": "1f440",
+  "hook_stake": "a PvE mode in a PvP shooter",
+  "cam": [
+   [
+    0,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    3.8,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    5.5,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    7.5,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    8.7,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    10.3,
+    960,
+    490,
+    1.5,
+    "cut"
+   ],
+   [
+    11.7,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.6,
+    1.12
+   ],
+   [
+    6.5,
+    1.12
+   ],
+   [
+    9.4,
+    1.12
+   ]
+  ],
+  "cap_y_at": [
+   [
+    3.8,
+    5.5,
+    1240
+   ],
+   [
+    7.5,
+    8.7,
+    1240
+   ],
+   [
+    11.7,
+    15.0,
+    1240
+   ]
+  ],
+  "emoji_words": {
+   "YOU.": "1f440",
+   "CHALLENGES.": "1f525"
+  },
+  "flash": [
+   [
+    3.8,
+    "#2bff5a"
+   ],
+   [
+    11.7,
+    "#ff2a2a"
+   ]
+  ],
+  "endcard": {
+   "t": 12.8,
+   "words": [
+    [
+     "EXPEDITION",
+     "green"
+    ]
+   ],
+   "snow": 12.8
+  }
+ },
+ "post": {
+  "ig": "Expedition is Marathon's new co-op PvE roguelite. No enemy players, just you and your squad 👀 #BungiePartner #Marathon #coop",
+  "tt": "Marathon is adding a mode where no players can hunt you 👀 Who's in your squad? #BungiePartner #Marathon #gaming",
+  "yt_title": "Marathon Is Adding a Mode Where No Players Can Hunt You 👀 #shorts",
+  "yt_desc": "Expedition: a co-op PvE roguelite with flash boosts and escalating challenges, coming with Marathon: Symbiosis on December 8.\n\n#BungiePartner #Marathon #Bungie #shorts"
+ }
+}

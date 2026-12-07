@@ -1,0 +1,93 @@
+{
+ "name": "bar_sp_money",
+ "src": ".work/emma/money.mp4",
+ "offset": 2436.48,
+ "scale": [
+  2880,
+  1620
+ ],
+ "face_cam": true,
+ "words": [
+  ".work/emma/money.words.json"
+ ],
+ "fix": {
+  "pdf": "PDF",
+  "zoom": "Zoom"
+ },
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   2445.15,
+   2449.45
+  ],
+  [
+   "clip",
+   2451.95,
+   2453.95
+  ],
+  [
+   "clip",
+   2453.95,
+   2460.35
+  ],
+  [
+   "clip",
+   2473.65,
+   2480.34
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "bar": {
+  "hook": [
+   "Speed has ONE rule so he never goes broke",
+   "and he learned it from THIS person"
+  ],
+  "emoji": "1f633",
+  "cap_y": 1130,
+  "logo": "emma/aspire_logo.png",
+  "pop_words": {
+   "MONEY": "pops/money100.png"
+  },
+  "emoji_words": {
+   "BANKRUPT": "1f62c",
+   "MOM": "1f979"
+  },
+  "flash": [
+   [
+    6.5,
+    "#ff5bd8"
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 17.6,
+   "words": [
+    [
+     "MY",
+     "white"
+    ],
+    [
+     "MOM",
+     "pink"
+    ]
+   ]
+  }
+ },
+ "post": {
+  "ig": "\"You got to watch your money.\" Speed on the rule that keeps him from going broke, and who taught it to him 🥹 Watch the full conversation on YouTube. @aspirewithemmagrede @emmagrede",
+  "tt": "Speed has ONE rule so he never goes broke… and he learned it from THIS person 😳 @aspirewithemmagrede @emmagrede #aspirewithemmagrede #money",
+  "yt_title": "Speed Has ONE Rule So He Never Goes Broke… Learned From THIS Person 😳 #shorts",
+  "yt_desc": "IShowSpeed on watching his money every month and where he learned it, from Aspire with Emma Grede. Watch the full conversation on YouTube.\n\n@emmagrede #IShowSpeed #shorts"
+ },
+ "cut_ok": [
+  2449.53,
+  2454.01,
+  2460.41,
+  2480.34
+ ]
+}

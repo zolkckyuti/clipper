@@ -1,0 +1,173 @@
+{
+ "name": "bar_mar_bishop3",
+ "src": ".work/bungie/bishop3.mp4",
+ "words": [],
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   2.6
+  ],
+  [
+   "clip",
+   15.9,
+   17.6
+  ],
+  [
+   "clip",
+   13.0,
+   15.3,
+   {
+    "src": ".work/bungie/bishop1.mp4"
+   }
+  ],
+  [
+   "clip",
+   19.8,
+   21.0,
+   {
+    "src": ".work/bungie/bishop1.mp4"
+   }
+  ],
+  [
+   "clip",
+   11.0,
+   12.3
+  ],
+  [
+   "clip",
+   22.0,
+   23.0
+  ],
+  [
+   "clip",
+   24.0,
+   25.6,
+   {
+    "src": ".work/bungie/bishop1.mp4"
+   }
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "bar": {
+  "hook": [
+   "Bungie just dropped a new shell",
+   "and the end of this fight is insane"
+  ],
+  "emoji": "1f525",
+  "hook_stake": "a brand-new shell in action",
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.6,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    4.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.1,
+    960,
+    540,
+    0.5625,
+    "cut"
+   ],
+   [
+    10.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.2,
+    1.12
+   ],
+   [
+    5.5,
+    1.15
+   ],
+   [
+    8.3,
+    1.12
+   ],
+   [
+    10.7,
+    1.12
+   ]
+  ],
+  "cap_y_at": [
+   [
+    2.6,
+    4.3,
+    1240
+   ],
+   [
+    9.1,
+    10.1,
+    1240
+   ]
+  ],
+  "emoji_words": {
+   "FIGHT.": "1f525"
+  },
+  "flash": [
+   [
+    4.3,
+    "#ff2a2a"
+   ],
+   [
+    10.1,
+    "#ffd400"
+   ]
+  ],
+  "endcard": {
+   "t": 10.6,
+   "words": [
+    [
+     "BISHOP",
+     "red"
+    ]
+   ],
+   "snow": 10.6
+  }
+ },
+ "post": {
+  "ig": "Bishop is Marathon's newest shell, and that last fight 🔥 Main or pass? #BungiePartner #Marathon #MarathonGame",
+  "tt": "Bungie just dropped a new shell… the end of this fight is insane 🔥 #BungiePartner #Marathon #fps",
+  "yt_title": "Bungie Just Dropped a New Shell… The End of This Fight Is Insane 🔥 #shorts",
+  "yt_desc": "Meet Bishop, the new shell coming to Marathon with Symbiosis on December 8. Would you main it?\n\n#BungiePartner #Marathon #Bungie #shorts"
+ }
+}

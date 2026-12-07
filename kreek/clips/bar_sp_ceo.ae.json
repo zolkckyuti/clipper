@@ -1,0 +1,81 @@
+{
+ "name": "bar_sp_ceo",
+ "src": ".work/emma/ceo.mp4",
+ "offset": 2049.45,
+ "scale": [
+  2880,
+  1620
+ ],
+ "face_cam": true,
+ "words": [
+  ".work/emma/ceo.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "pieces": [
+  [
+   "clip",
+   2061.75,
+   2067.5
+  ],
+  [
+   "clip",
+   2069.75,
+   2081.8
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "bar": {
+  "hook": [
+   "YouTube's CEO only calls you",
+   "when you hit THIS many subscribers"
+  ],
+  "emoji": "1f633",
+  "cap_y": 1130,
+  "logo": "emma/aspire_logo.png",
+  "pop_words": {
+   "SUBSCRIBERS.": "pops/youtube.png"
+  },
+  "emoji_words": {
+   "MEDAL,": "1f3c6",
+   "NAH,": "1f602"
+  },
+  "flash": [
+   [
+    13.0,
+    "#2bff5a"
+   ]
+  ],
+  "sfx": [
+   [
+    13.0,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.35
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 16.0,
+   "words": [
+    [
+     "40",
+     "green"
+    ],
+    [
+     "MILLION",
+     "green"
+    ]
+   ]
+  }
+ },
+ "post": {
+  "ig": "Emma asked when YouTube's CEO actually calls you… Speed's answer 😳 Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen. @aspirewithemmagrede @emmagrede",
+  "tt": "YouTube's CEO only calls you when you hit THIS many subscribers 😳 @aspirewithemmagrede @emmagrede #aspirewithemmagrede #youtube",
+  "yt_title": "YouTube's CEO Only Calls You When You Hit THIS Many Subscribers 😳 #shorts",
+  "yt_desc": "IShowSpeed tells Emma Grede what really happens at 10 million subscribers and when the call from YouTube comes, from Aspire with Emma Grede.\n\n@emmagrede #IShowSpeed #shorts"
+ }
+}

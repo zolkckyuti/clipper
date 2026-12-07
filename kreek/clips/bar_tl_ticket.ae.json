@@ -1,0 +1,188 @@
+{
+ "name": "bar_tl_ticket",
+ "src": ".work/tl/src/ticket.mp4",
+ "words": [
+  ".work/tl/src/ticket.b3.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   9.95,
+   11.45
+  ],
+  [
+   "clip",
+   21.2,
+   29.0
+  ],
+  [
+   "clip",
+   31.5,
+   33.18
+  ],
+  [
+   "clip",
+   43.75,
+   49.95
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence has signed tons of these",
+   "but never owned one himself"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "his own national championship ticket",
+  "cam": [
+   [
+    0,
+    660,
+    760,
+    1.45,
+    "cut"
+   ],
+   [
+    1.5,
+    1100,
+    820,
+    1.2,
+    "cut"
+   ],
+   [
+    3.4,
+    1500,
+    880,
+    1.45,
+    "cut"
+   ],
+   [
+    5.3,
+    660,
+    760,
+    1.4,
+    "cut"
+   ],
+   [
+    7.3,
+    1570,
+    760,
+    1.5,
+    "cut"
+   ],
+   [
+    9.3,
+    1570,
+    760,
+    1.5,
+    "cut"
+   ],
+   [
+    11.05,
+    1570,
+    760,
+    1.45,
+    "cut"
+   ],
+   [
+    13.0,
+    1570,
+    760,
+    1.6,
+    "cut"
+   ],
+   [
+    15.0,
+    660,
+    760,
+    1.4,
+    "cut"
+   ],
+   [
+    16.1,
+    1570,
+    760,
+    1.55,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.4,
+    1.12
+   ],
+   [
+    4.4,
+    1.1
+   ],
+   [
+    6.3,
+    1.1
+   ],
+   [
+    12.0,
+    1.1
+   ]
+  ],
+  "cap_y": 1130,
+  "pointers": [
+   [
+    1.6,
+    3.3,
+    "arrow",
+    760,
+    700,
+    220,
+    0
+   ]
+  ],
+  "emoji_words": {
+   "CHAMPIONSHIP": "1f3c6",
+   "ME?": "1f633"
+  },
+  "flash": [
+   [
+    9.35,
+    "#ffd400"
+   ],
+   [
+    16.1,
+    "#2bff5a"
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 16.4,
+   "words": [
+    [
+     "NEVER",
+     "yellow"
+    ],
+    [
+     "HAD?",
+     "yellow"
+    ]
+   ]
+  }
+ },
+ "post": {
+  "ig": "Grant gave Trevor Lawrence a signed ticket from his own national championship… and Trevor never had one 😳 @backyardbreaks #BackyardBreaks #CardCollector #CFB",
+  "tt": "Trevor Lawrence has signed tons of these but never owned one himself 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #Whatnot",
+  "yt_title": "Trevor Lawrence Has Signed Tons of These… But Never Owned One Himself 😳 #shorts",
+  "yt_desc": "Grant surprises Trevor Lawrence with a signed ticket from his national championship game, on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #Clemson #shorts"
+ },
+ "cut_ok": [
+  50.09
+ ]
+}

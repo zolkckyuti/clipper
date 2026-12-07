@@ -1,0 +1,217 @@
+{
+ "name": "bar_tl_ntrip",
+ "src": ".work/tl/src/ntrip.mp4",
+ "words": [
+  ".work/tl/src/ntrip.b3.words.json"
+ ],
+ "fix": {
+  "10": "$10",
+  "15": "$15",
+  "nike": "Nike",
+  "rpa": "RPA",
+  "trevor": "Trevor",
+  "justin": "Justin",
+  "fields": "Fields"
+ },
+ "merge": [
+  [
+   "10 ,000",
+   "$10,000"
+  ],
+  [
+   "15 ,000",
+   "$15,000"
+  ]
+ ],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   7.15
+  ],
+  [
+   "clip",
+   29.4,
+   32.2
+  ],
+  [
+   "clip",
+   102.85,
+   105.75
+  ],
+  [
+   "clip",
+   119.55,
+   123.45
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "This box can hit a $15,000 card",
+   "watch whose name comes out"
+  ],
+  "emoji": "1f633",
+  "cam": [
+   [
+    0,
+    1440,
+    810,
+    1.0,
+    "cut"
+   ],
+   [
+    1.8,
+    1440,
+    810,
+    1.2,
+    "cut"
+   ],
+   [
+    3.6,
+    1300,
+    1050,
+    1.6,
+    "cut"
+   ],
+   [
+    5.4,
+    1300,
+    1050,
+    1.75,
+    "cut"
+   ],
+   [
+    7.15,
+    1300,
+    860,
+    1.15,
+    "cut"
+   ],
+   [
+    8.6,
+    1570,
+    560,
+    1.45,
+    "cut"
+   ],
+   [
+    9.95,
+    1150,
+    1100,
+    1.6,
+    "cut"
+   ],
+   [
+    11.5,
+    1150,
+    1100,
+    1.75,
+    "cut"
+   ],
+   [
+    13.0,
+    1100,
+    1120,
+    1.7,
+    "cut"
+   ],
+   [
+    15.2,
+    1570,
+    540,
+    1.45,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.1
+   ],
+   [
+    4.5,
+    1.1
+   ],
+   [
+    10.7,
+    1.1
+   ],
+   [
+    14.2,
+    1.12
+   ]
+  ],
+  "cap_y": 1130,
+  "pops": [
+   [
+    1.9,
+    3.5,
+    "pops/money100.png",
+    820,
+    450,
+    360
+   ],
+   [
+    14.7,
+    16.5,
+    "pops/justin_fields.png",
+    230,
+    470,
+    300
+   ]
+  ],
+  "emoji_words": {
+   "GOD.": "1f633",
+   "CHASE": "1f440"
+  },
+  "flash": [
+   [
+    14.75,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    14.75,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.4
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 16.4,
+   "words": [
+    [
+     "JUSTIN",
+     "yellow"
+    ],
+    [
+     "FIELDS",
+     "yellow"
+    ]
+   ]
+  }
+ },
+ "post": {
+  "ig": "A National Treasures box, a $15,000 chase card… and then the name came out 😳 @backyardbreaks #BackyardBreaks #NationalTreasures #TheHobby",
+  "tt": "This box can hit a $15,000 card… watch whose name comes out 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #Whatnot",
+  "yt_title": "This Box Can Hit a $15,000 Card… Watch Whose Name Comes Out 😳 #shorts",
+  "yt_desc": "Trevor Lawrence learns how National Treasures works, from patch quality to the true RPA chase, live on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #SportsCards #shorts"
+ },
+ "cut_ok": [
+  7.25,
+  32.2,
+  105.93,
+  123.77
+ ]
+}
