@@ -40,3 +40,6 @@
 - **Reference 2 (user, 2026-12-06): `vault/02 Style Guide/Reference 2 - Aspire 20 dollar paycheck.md`.** Copy its reaction
   layer on every clip: big Apple emoji pops on reaction words (`emoji_words`), red arrow/circle pointers on faces
   (`pointers`), colour tints, tight face punch-ins every 1-2 s, and an end card holding the punchline over snow (`endcard`).
+- **deagzzz text styles (user training, 2026-12-07): `vault/02 Style Guide/deagzzz text styles.md`.** The 11 measured
+  @deagzzzshorts styles (Lemon Milk) live in `src/dz/styles.json` + `src/dz/DzText.tsx`; use them for captions (bar cfg
+  `"text": "dz"`), *ASTERISK* callouts and ending punchlines. Never re-tune the spec numbers.

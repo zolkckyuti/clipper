@@ -1,0 +1,45 @@
+{
+ "name": "bar_op_hammer",
+ "fix": {
+  "cable,": ""
+ },
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne/hc.mp4",
+ "words": [
+  "footage/ohne/hc.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   34.18,
+   38.6
+  ],
+  [
+   "clip",
+   46.9,
+   50.1
+  ],
+  [
+   "clip",
+   92.6,
+   101.7
+  ],
+  [
+   "clip",
+   104.1,
+   105.63
+  ]
+ ],
+ "cut_ok": [
+  105.63
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "bar_op_miku",
+ "fix": {
+  "little": "LIL"
+ },
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne/hc.mp4",
+ "words": [
+  "footage/ohne/hc.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   261.5,
+   264.9
+  ],
+  [
+   "clip",
+   265.55,
+   270.7
+  ],
+  [
+   "clip",
+   271.3,
+   273.15
+  ],
+  [
+   "clip",
+   276.5,
+   279.9
+  ],
+  [
+   "clip",
+   280.85,
+   285.4
+  ]
+ ],
+ "cut_ok": [
+  285.4
+ ]
+}

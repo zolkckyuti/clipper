@@ -1,0 +1,40 @@
+{
+ "name": "bar_op_vault",
+ "fix": {},
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne/hc.mp4",
+ "words": [
+  "footage/ohne/hc.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   108.55,
+   111.2
+  ],
+  [
+   "clip",
+   112.5,
+   116.1
+  ],
+  [
+   "clip",
+   117.2,
+   118.3
+  ],
+  [
+   "clip",
+   118.9,
+   124.25
+  ]
+ ]
+}

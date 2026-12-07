@@ -12,6 +12,7 @@ import {AEClip, AECLIPS} from './byb/AEClip';
 import {PodClip, PODS} from './byb/PodClip';
 import {CapTest} from './xs/CapTest';
 import {BarClip} from './bar/BarClip';
+import {DzTest} from './dz/DzTest';
 import {BARS} from './bar/registry';
 import {BoFit, BOFIT} from './kreek/BoFit';
 import {WowClip, WOW, wowDur} from './wow/WowClip';
@@ -48,6 +49,7 @@ export const RemotionRoot = () => (
   {Object.keys(WOW).map((k) => <Composition key={'wow' + k} id={`Wow-${k}`} component={WowClip} defaultProps={{clip: k}} durationInFrames={Math.round(wowDur(k) * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(BOFIT).map((k) => <Composition key={'bf' + k} id={`BoFit-${k.replace(/_/g, '-')}`} component={BoFit} defaultProps={{clip: k}} durationInFrames={Math.round(BOFIT[k].dur * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(BARS).map((k) => <Composition key={'bar' + k} id={`Bar-${k.replace(/_/g, '-')}`} component={BarClip} defaultProps={{clip: k}} durationInFrames={Math.round(BARS[k].dur * 60)} fps={60} width={1080} height={1920} />)}
+  <Composition id="DZ-Test" component={DzTest} durationInFrames={300} fps={60} width={2160} height={1840} />
   <Composition id="XS-CapTest" component={CapTest} durationInFrames={540} fps={60} width={1080} height={1920} />
   {Object.keys(PODS).map((k) => <Composition key={'pod' + k} id={`Pod-${k.replace(/_/g, '-')}`} component={PodClip} defaultProps={{clip: k}} durationInFrames={Math.round(PODS[k].dur * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(AECLIPS).map((k) => <Composition key={'ae' + k} id={`AE-${k.replace(/_/g, '-')}`} component={AEClip} defaultProps={{clip: k}} durationInFrames={Math.round(AECLIPS[k].dur * 60)} fps={60} width={1080} height={1920} />)}

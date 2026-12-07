@@ -9,6 +9,8 @@ import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurre
 import {Captions, useFonts} from '../xs/XSCaptions';
 import type {FData} from '../xs/XSCaptions';
 import {BARS} from './registry';
+import {DzText} from '../dz/DzText';
+import type {DzStyleId} from '../dz/DzText';
 
 type Cam = [number, number, number, number, 'cut' | 'ease' | 'punch'];   // [t, source cx, cy, zoom (1 = cover the square), move]
 export type Bar = {
@@ -21,6 +23,7 @@ export type Bar = {
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
+  dz?: [number, number, string, DzStyleId, number[] | null, number][];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y] (src/dz)
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
 };
 
@@ -98,7 +101,9 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
         filter: 'drop-shadow(0 10px 22px rgba(0,0,0,.55))',
         WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st,
         transform: `${st.transform} rotate(${rot ?? 0}deg)`}} />; })}
-    {ok && <Captions d={d} />}
+    {ok && !P.dz && <Captions d={d} />}
+    {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
+      <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
     {ok && P.foot && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}

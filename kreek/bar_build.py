@@ -96,6 +96,28 @@ if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "g
     for t0, t1, y in B.get('cap_y_at', []):   # the end card follows the same off-card placement as the captions
         if t0 - 0.02 <= ec['t'] < t1: caps[-1]['yk'] = [[f0, y]]
     out['cap']['caps'] = caps; out['snow'] = ec.get('snow', ec['t'])
+# deagzzz text styles (user training 2026-12-07, src/dz/DzText.tsx): "text": "dz" swaps the copied XS captions for the
+# 11 measured deagzzz styles. Words stay one at a time (standing rule); the colour changes between captions by cycling the
+# four caption styles, "dz_words" pins a style to a key word (e.g. a name in split_green_red), "callouts" adds the
+# *ASTERISK* action lines (money_lime pop / checking_orange_type typed in, with keyboard SFX) a bit above centre, and the
+# end card becomes an ending style (ending_gold_sweep or aura_crimson_bevel) slammed in over the snow.
+if B.get('text') == 'dz':
+    DZ_CYCLE = ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']
+    pin = {k.upper().strip(',.?!'): v for k, v in B.get('dz_words', {}).items()}
+    cy = B.get('dz_y', 1130)
+    dz = []
+    for i, c in enumerate(out['cap']['caps']):
+        txt = ' '.join(w['t'] for ln in c['lines'] for w in ln)
+        key = txt.upper().strip(',.?!')
+        if c is caps[-1] and B.get('endcard'):
+            dz.append([round(c['f0'] / FPS, 3), round(c['f1'] / FPS, 3), B['endcard'].get('text', txt), B['endcard'].get('style', 'ending_gold_sweep'), None, B['endcard'].get('y', 845)])
+            continue
+        st = pin.get(key, DZ_CYCLE[i % len(DZ_CYCLE)])
+        dz.append([round(c['f0'] / FPS, 3), round(c['f1'] / FPS, 3), txt.rstrip(','), st, [] if st == 'white_yellow_accent' else None, cy])
+    for t0, t1, txt, st, *y in B.get('callouts', []):
+        dz.append([t0, t1, txt, st, None, y[0] if y else 845])
+        if st == 'checking_orange_type': out['sfx'] = out.get('sfx', []) + [[t0, 'sfx/keyboard-typing.mp3', 0.35, 0.06 * len(txt) + 0.1]]
+    out['dz'] = sorted(dz)
 if pops: out['pops'] = sorted(pops)
 out = {k: v for k, v in out.items() if v is not None}
 os.makedirs('src/bar/data', exist_ok=True)
