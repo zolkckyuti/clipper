@@ -3,8 +3,8 @@
  "fix": {},
  "merge": [],
  "scale": [
-  2880,
-  1620
+  1920,
+  1080
  ],
  "sharpen": true,
  "ae_cc": [
@@ -36,5 +36,138 @@
    118.9,
    124.25
   ]
- ]
+ ],
+ "bar": {
+  "hook": [
+   "Ohnepixel walked into the new Infinity tower",
+   "and look what was inside"
+  ],
+  "emoji": "1f440",
+  "hook_stake": "the Infinity tower loot",
+  "text": "dz",
+  "dz_y": 1130,
+  "cam": [
+   [
+    0,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.5,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    2.65,
+    1150,
+    640,
+    1.2,
+    "cut"
+   ],
+   [
+    6.25,
+    1100,
+    600,
+    1.15,
+    "cut"
+   ],
+   [
+    7.35,
+    1000,
+    650,
+    1.25,
+    "cut"
+   ],
+   [
+    8.7,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    10.2,
+    1000,
+    650,
+    1.1,
+    "cut"
+   ],
+   [
+    11.2,
+    225,
+    460,
+    2.9,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.8,
+    1.12
+   ],
+   [
+    4.5,
+    1.2
+   ],
+   [
+    5.6,
+    1.05
+   ]
+  ],
+  "dz_words": {
+   "PURPLE.": "pink_italic",
+   "INFINITY": "money_lime",
+   "GOLD": "yellow_shine",
+   "GOLD.": "yellow_shine"
+  },
+  "callouts": [
+   [
+    2.7,
+    4.3,
+    "*LOOTING*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji_words": {
+   "GOD.": "1f631",
+   "IT?": "1f633"
+  },
+  "flash": [
+   [
+    2.65,
+    "#ffd400"
+   ],
+   [
+    7.35,
+    "#b04bff"
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03,
+  "endcard": {
+   "t": 11.9,
+   "words": [
+    [
+     "POWERFUL",
+     "yellow"
+    ],
+    [
+     "REVOLVER",
+     "yellow"
+    ]
+   ],
+   "text": "*POWERFUL REVOLVER*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Gold, purple, and something he'd never seen before 👀 Ohnepixel loots the Infinity tower in the new Fortnite chapter #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel walked into the new Infinity tower and found THIS 👀 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Walked Into the New Infinity Tower… Look What Was Inside 👀 #shorts",
+  "yt_desc": "Ohnepixel finds gold and purple loot inside the Infinity tower, then a powerful revolver, on day one of the new Fortnite chapter with Caedrel.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
 }

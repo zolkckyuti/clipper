@@ -5,8 +5,8 @@
  },
  "merge": [],
  "scale": [
-  2880,
-  1620
+  1920,
+  1080
  ],
  "sharpen": true,
  "ae_cc": [
@@ -46,5 +46,139 @@
  ],
  "cut_ok": [
   285.4
- ]
+ ],
+ "bar": {
+  "hook": [
+   "This golden Fortnite skin is so rare",
+   "people are crying on Twitter over it"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "a golden skin you can never get again",
+  "text": "dz",
+  "dz_y": 1130,
+  "cam": [
+   [
+    0,
+    1100,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.5,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    3.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.4,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    6.5,
+    960,
+    560,
+    1.15,
+    "cut"
+   ],
+   [
+    8.55,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    10.4,
+    1150,
+    560,
+    1.2,
+    "cut"
+   ],
+   [
+    13.8,
+    900,
+    540,
+    1.35,
+    "cut"
+   ],
+   [
+    15.8,
+    225,
+    460,
+    2.7,
+    "cut"
+   ],
+   [
+    17.6,
+    900,
+    540,
+    1.2,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    12.0,
+    1.15
+   ],
+   [
+    16.8,
+    1.1
+   ]
+  ],
+  "dz_words": {
+   "FIVE.": "split_green_red",
+   "NEVER": "aura_crimson_bevel",
+   "MIKU": "yellow_shine"
+  },
+  "callouts": [
+   [
+    10.45,
+    11.4,
+    "*1 IN 5*",
+    "money_lime"
+   ]
+  ],
+  "emoji_words": {
+   "TWITTER": "1f62d",
+   "RAREST": "1f48e"
+  },
+  "flash": [
+   [
+    10.4,
+    "#ffd400"
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03,
+  "endcard": {
+   "t": 17.6,
+   "words": [
+    [
+     "CRYING",
+     "yellow"
+    ]
+   ],
+   "text": "*CRYING ON TWITTER*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "1 in 5 got golden Miku. Miss it and it's gone forever 😭 #Fortnite #OhnePixel #Caedrel",
+  "tt": "This golden Fortnite skin is so rare people are crying on Twitter 😭 #Fortnite #OhnePixel #Caedrel #fortniteskins",
+  "yt_title": "This Golden Fortnite Skin Is So Rare People Are Crying Over It 😭 #shorts",
+  "yt_desc": "Golden Miku: a 1 in 5 drop, and if you missed it you can never get it again. Ohnepixel and Caedrel in the new Fortnite chapter.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
 }

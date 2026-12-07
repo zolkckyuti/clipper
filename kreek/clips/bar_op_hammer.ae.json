@@ -1,12 +1,12 @@
 {
  "name": "bar_op_hammer",
  "fix": {
-  "cable,": ""
+  "cable": ""
  },
  "merge": [],
  "scale": [
-  2880,
-  1620
+  1920,
+  1080
  ],
  "sharpen": true,
  "ae_cc": [
@@ -20,7 +20,7 @@
  "pieces": [
   [
    "clip",
-   34.18,
+   35.9,
    38.6
   ],
   [
@@ -41,5 +41,175 @@
  ],
  "cut_ok": [
   105.63
- ]
+ ],
+ "bar": {
+  "hook": [
+   "Ohnepixel finally picked up the new hammer",
+   "and then it did THIS"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "the new hammer",
+  "text": "dz",
+  "dz_y": 1130,
+  "cam": [
+   [
+    0,
+    1000,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    0.52,
+    967,
+    567,
+    1.2,
+    "cut"
+   ],
+   [
+    1.52,
+    227,
+    467,
+    2.4,
+    "cut"
+   ],
+   [
+    2.34,
+    967,
+    567,
+    1.15,
+    "cut"
+   ],
+   [
+    5.54,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.52,
+    227,
+    467,
+    2.4,
+    "cut"
+   ],
+   [
+    12.72,
+    1000,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    14.64,
+    227,
+    467,
+    2.6,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    4.12,
+    1.2
+   ],
+   [
+    7.32,
+    1.25
+   ],
+   [
+    8.92,
+    1.12
+   ],
+   [
+    11.62,
+    1.12
+   ],
+   [
+    13.72,
+    1.15
+   ],
+   [
+    15.32,
+    1.1
+   ]
+  ],
+  "dz_words": {
+   "HAMMER.": "split_green_red",
+   "BANG.": "aura_crimson_bevel",
+   "SLAM": "money_lime"
+  },
+  "callouts": [
+   [
+    2.52,
+    4.02,
+    "*THROWS IT*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji_words": {
+   "HOW.": "1f633",
+   "GOD.": "1f631"
+  },
+  "pointers": [],
+  "flash": [
+   [
+    5.54,
+    "#00e5ff"
+   ],
+   [
+    10.36,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    10.36,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    0.72,
+    1.62
+   ],
+   [
+    2.92,
+    4.22
+   ],
+   [
+    7.12,
+    8.12
+   ],
+   [
+    10.62,
+    11.62
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03,
+  "endcard": {
+   "t": 15.42,
+   "words": [
+    [
+     "CLIP",
+     "yellow"
+    ],
+    [
+     "THAT",
+     "yellow"
+    ]
+   ],
+   "text": "*CLIP THAT*",
+   "style": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "He picked up the hammer, threw it, it came back… then he slammed the ground 😳 #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel finally got the new Fortnite hammer and it did THIS 😳 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Finally Picked Up the New Hammer… Then It Did THIS 😳 #shorts",
+  "yt_desc": "First time with the new hammer in the new Fortnite chapter: the throw comes back and the ground slam lands. Twitch, clip that.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
 }
