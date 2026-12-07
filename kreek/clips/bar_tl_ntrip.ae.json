@@ -148,6 +148,10 @@
    [
     14.2,
     1.12
+   ],
+   [
+    16.9,
+    1.1
    ]
   ],
   "cap_y": 1130,
@@ -200,7 +204,13 @@
      "yellow"
     ]
    ]
-  }
+  },
+  "silence_ok": [
+   [
+    8.3,
+    9.05
+   ]
+  ]
  },
  "post": {
   "ig": "A National Treasures box, a $15,000 chase card… and then the name came out 😳 @backyardbreaks #BackyardBreaks #NationalTreasures #TheHobby",
