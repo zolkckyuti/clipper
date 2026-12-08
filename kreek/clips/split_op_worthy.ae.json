@@ -202,6 +202,12 @@
    ]
   ],
   "music": "closeeyes",
-  "music_gain": 0.03
+  "music_gain": 0.03,
+  "hook": [
+   "Ohnepixel found the new Fortnite hammer",
+   "but it won't let him pick it up"
+  ],
+  "hook_stake": "the new hammer",
+  "hook_emoji": "1f62d"
  }
 }

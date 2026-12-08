@@ -55,3 +55,12 @@ re-upload in a new session). Key frames are in `vault/assets/ref3/gm2_please_fra
 - **Not reproduced:** the white anime speed lines on the B&W freeze. They are an overlay we don't have in the repo (no self-made
   elements). Add one if the user provides it.
 - **Test:** `split_op_worthy`, the "not worthy" hammer clip re-cut in this style (2026-12-08).
+
+## User decision (2026-12-08)
+- Streamer clips use the **KreekCraft layout**, `"layout": "stack"` (the default).
+  - 1080x1920: a 200 px black hook bar (two-line question hook, Montserrat 800 + Apple emoji), facecam 1080x700,
+    a 6 px divider, gameplay 1080x1014.
+  - The friend's 1080x1440 frame is kept as `"layout": "split34"`.
+- Editing follows this reference on top of our pipeline. Captions are **phrases of 1-3 words** (this overrides one word at a time for
+  streamer clips).
+- cfg keys: `hook`, `hook_emoji`, `hook_stake`, plus everything above. The test clip `split_op_worthy` was re-rendered in the stack layout.

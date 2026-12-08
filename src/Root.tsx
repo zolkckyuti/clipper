@@ -51,7 +51,7 @@ export const RemotionRoot = () => (
   {Object.keys(WOW).map((k) => <Composition key={'wow' + k} id={`Wow-${k}`} component={WowClip} defaultProps={{clip: k}} durationInFrames={Math.round(wowDur(k) * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(BOFIT).map((k) => <Composition key={'bf' + k} id={`BoFit-${k.replace(/_/g, '-')}`} component={BoFit} defaultProps={{clip: k}} durationInFrames={Math.round(BOFIT[k].dur * 60)} fps={60} width={1080} height={1920} />)}
   {Object.keys(BARS).map((k) => <Composition key={'bar' + k} id={`Bar-${k.replace(/_/g, '-')}`} component={BarClip} defaultProps={{clip: k}} durationInFrames={Math.round(BARS[k].dur * 60)} fps={60} width={1080} height={1920} />)}
-  {Object.keys(SPLITS).map((k) => <Composition key={'split' + k} id={`Split-${k.replace(/_/g, '-')}`} component={SplitClip} defaultProps={{clip: k}} durationInFrames={Math.round(SPLITS[k].dur * 60)} fps={60} width={1080} height={1440} />)}
+  {Object.keys(SPLITS).map((k) => <Composition key={'split' + k} id={`Split-${k.replace(/_/g, '-')}`} component={SplitClip} defaultProps={{clip: k}} durationInFrames={Math.round(SPLITS[k].dur * 60)} fps={60} width={1080} height={SPLITS[k].layout === 'split34' ? 1440 : 1920} />)}
   <Composition id="DZ-Test" component={DzTest} durationInFrames={300} fps={60} width={2160} height={1840} />
   <Composition id="XS-CapTest" component={CapTest} durationInFrames={540} fps={60} width={1080} height={1920} />
   {Object.keys(PODS).map((k) => <Composition key={'pod' + k} id={`Pod-${k.replace(/_/g, '-')}`} component={PodClip} defaultProps={{clip: k}} durationInFrames={Math.round(PODS[k].dur * 60)} fps={60} width={1080} height={1920} />)}

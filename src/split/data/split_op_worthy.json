@@ -121,7 +121,7 @@
    "YOU'RE NOT YET WORTHY!",
    "aura_crimson_bevel",
    null,
-   720
+   903
   ],
   [
    1.38,
@@ -129,7 +129,7 @@
    "IT JUST CALLED",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    1.7,
@@ -137,7 +137,7 @@
    "ME A RANDOM!",
    "cyan_italic",
    null,
-   720
+   903
   ],
   [
    2.48,
@@ -145,7 +145,7 @@
    "HEY!",
    "white_yellow_accent",
    [],
-   720
+   903
   ],
   [
    2.74,
@@ -153,7 +153,7 @@
    "WATCH THIS",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    3.24,
@@ -161,7 +161,7 @@
    "WATCH THIS",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    3.72,
@@ -169,7 +169,7 @@
    "HUTS!",
    "cyan_italic",
    null,
-   720
+   903
   ],
   [
    4.53,
@@ -177,7 +177,7 @@
    "HUTS!",
    "white_yellow_accent",
    [],
-   720
+   903
   ],
   [
    5.55,
@@ -185,7 +185,7 @@
    "COME ON",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    6.09,
@@ -193,7 +193,7 @@
    "COME ON",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    6.33,
@@ -201,7 +201,7 @@
    "COME ON",
    "cyan_italic",
    null,
-   720
+   903
   ],
   [
    6.55,
@@ -209,7 +209,7 @@
    "COME ON",
    "white_yellow_accent",
    [],
-   720
+   903
   ],
   [
    6.75,
@@ -217,7 +217,7 @@
    "COME ON!",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    7.17,
@@ -225,7 +225,7 @@
    "I CAN'T DO IT",
    "pink_italic",
    null,
-   1050
+   1473
   ],
   [
    8.01,
@@ -233,7 +233,7 @@
    "I CAN'T DO IT",
    "cyan_italic",
    null,
-   1050
+   1473
   ],
   [
    8.45,
@@ -241,7 +241,7 @@
    "I THINK",
    "white_yellow_accent",
    [],
-   1050
+   1473
   ],
   [
    8.96,
@@ -249,7 +249,7 @@
    "PUSH!",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    9.54,
@@ -257,7 +257,7 @@
    "EEE!",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    9.98,
@@ -265,7 +265,7 @@
    "PUSH!",
    "cyan_italic",
    null,
-   720
+   903
   ],
   [
    10.41,
@@ -273,7 +273,7 @@
    "*NOT WORTHY*",
    "checking_orange_type",
    null,
-   720
+   903
   ],
   [
    11.66,
@@ -281,7 +281,7 @@
    "YOU NEED INFINITY",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    12.36,
@@ -289,7 +289,7 @@
    "LEVEL TO PICK",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    12.9,
@@ -297,7 +297,7 @@
    "IT UP",
    "cyan_italic",
    null,
-   720
+   903
   ],
   [
    13.2,
@@ -305,7 +305,7 @@
    "SAYS MY CHAT",
    "white_yellow_accent",
    [],
-   720
+   903
   ],
   [
    13.78,
@@ -313,7 +313,7 @@
    "HOW DO WE",
    "yellow_shine",
    null,
-   720
+   903
   ],
   [
    13.94,
@@ -321,7 +321,7 @@
    "GET THE INFINITY LEVEL?",
    "pink_italic",
    null,
-   720
+   903
   ],
   [
    15.6,
@@ -329,7 +329,7 @@
    "*NEEDS INFINITY LEVEL*",
    "aura_crimson_bevel",
    null,
-   720
+   903
   ]
  ],
  "emo": [
@@ -338,7 +338,7 @@
    2.6,
    "1f602",
    540,
-   510,
+   693,
    140
   ],
   [
@@ -346,7 +346,7 @@
    16.54,
    "1f923",
    540,
-   510,
+   693,
    140
   ]
  ],
@@ -371,5 +371,11 @@
  ],
  "music": "closeeyes",
  "music_gain": 0.03,
- "fade": 0.5
+ "fade": 0.5,
+ "layout": "stack",
+ "hook": [
+  "Ohnepixel found the new Fortnite hammer",
+  "but it won't let him pick it up"
+ ],
+ "emoji": "1f62d"
 }

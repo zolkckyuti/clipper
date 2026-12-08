@@ -1,5 +1,6 @@
 // Split style (friend's Ohnepixel reference "gm2_please_v5", user training 2026-12-08; vault "Reference 3 - Ohnepixel split").
-// 1080x1440 (3:4). Streamer facecam fills the top panel, gameplay the bottom panel, with a thin light divider at the seam
+// User 2026-12-08: streamer clips use the KreekCraft layout ("stack": 1080x1920, black hook bar, facecam above gameplay) with the
+// friend's editing; the reference's own 1080x1440 layout is "split34". Streamer facecam fills the top panel, gameplay the bottom panel, with a thin light divider at the seam
 // (rows 715-725, white at ~40 %). Every caption sits on the seam: deagzzz-style phrases (src/dz), *ASTERISK* narrator lines,
 // an Apple emoji just above the text. Beats from the reference:
 //   bw     gameplay freezes in black and white (a still of that frame) with a slow push, while the facecam keeps playing
@@ -26,9 +27,16 @@ export type Split = {
   emo?: [number, number, string, number, number, number][];             // [t0, t1, emoji code, centre x, top y, width]
   flash?: [number, string][]; sfx?: ([number, string, number] | [number, string, number, number])[];
   music?: string; music_gain?: number; cut_sfx?: number; fade?: number;
+  layout?: keyof typeof LAYOUTS; hook?: string[]; emoji?: string;   // two-line question hook in the black bar (stack layout)
 };
 
-const FPS = 60, W = 1080, H = 1440, SEAM = 720, TOPH = 715, BOTY = 725, BOTH = H - BOTY;
+const FPS = 60, W = 1080;
+// layouts: "stack" (user 2026-12-08: the KreekCraft layout, 1080x1920: black hook bar, facecam above gameplay) and
+// "split34" (the friend's reference as delivered, 1080x1440, no hook bar)
+export const LAYOUTS = {
+  stack: {H: 1920, BAR: 200, TOPH: 700, DIV: 6},
+  split34: {H: 1440, BAR: 0, TOPH: 715, DIV: 10},
+};
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
 const quintInOut = (x: number) => (x < 0.5 ? 16 * x ** 5 : 1 - Math.pow(-2 * x + 2, 5) / 2);
@@ -64,6 +72,8 @@ const Panel: React.FC<{src: string; sw: number; sh: number; pw: number; ph: numb
 
 export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
   const P = SPLITS[clip];
+  const L = LAYOUTS[P.layout ?? 'stack'];
+  const H = L.H, BAR = L.BAR, TOPH = L.TOPH, BOTY = BAR + TOPH + L.DIV, BOTH = H - BOTY, FULLH = H - BAR;
   const ok = useFonts();
   const s = useCurrentFrame() / FPS;
   const src = staticFile(`byb3/${P.name}_src.mp4`);
@@ -74,10 +84,10 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
   let zs = 1, zb = 0;   // zoom-blur on cuts (same as BarClip)
   P.cuts.forEach((tc) => { const k = 1 - Math.abs(s - tc) / 0.12; if (k > 0) { zs = 1 + 0.16 * k * k; zb = 16 * k * k; } });
   // facecam: fills the top panel with a slow drift; in a "full" beat it fills the frame, tight, pushing in
-  const fsc = full ? Math.max(W / (fw * 0.62), H / (fh * 0.9)) * (1 + 0.1 * cubicOut((s - full[0]) / (full[1] - full[0]))) : 1;
+  const fsc = full ? Math.max(W / (fw * 0.62), FULLH / (fh * 0.9)) * (1 + 0.1 * cubicOut((s - full[0]) / (full[1] - full[0]))) : 1;
   const inBox = (v: number, a: number, len: number, half: number) => Math.min(Math.max(v, a + half), a + len - half);   // keep the full-frame face crop inside the facecam box
   const faceT = full
-    ? fit(SW, SH, W, H, inBox(full[2] ?? fx + fw * 0.5, fx, fw, W / 2 / fsc), inBox(full[3] ?? fy + fh * 0.47, fy, fh, H / 2 / fsc), fsc)
+    ? fit(SW, SH, W, FULLH, inBox(full[2] ?? fx + fw * 0.5, fx, fw, W / 2 / fsc), inBox(full[3] ?? fy + fh * 0.47, fy, fh, FULLH / 2 / fsc), fsc)
     : fit(SW, SH, W, TOPH, fx + fw / 2, fy + fh / 2, Math.max(W / fw, TOPH / fh) * (1.02 + 0.004 * s));
   const c = camAt(P.cam, bw ? bw[0] : s);
   // the gameplay window never shows the streamer's own facecam overlay (box on the left edge): zoom in enough and stay right of it
@@ -91,15 +101,22 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
   const mg = P.music_gain ?? 0.05;
   return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
     {full
-      ? <Panel src={src} sw={SW} sh={SH} pw={W} ph={H} top={0} T={faceT} blur={zb} zs={zs} />
+      ? <Panel src={src} sw={SW} sh={SH} pw={W} ph={FULLH} top={BAR} T={faceT} blur={zb} zs={zs} />
       : <>
-        <Panel src={src} sw={SW} sh={SH} pw={W} ph={TOPH} top={0} T={faceT} blur={zb} zs={zs} />
+        <Panel src={src} sw={SW} sh={SH} pw={W} ph={TOPH} top={BAR} T={faceT} blur={zb} zs={zs} />
         <Panel src={src} sw={SW} sh={SH} pw={W} ph={BOTH} top={BOTY} T={gameT} blur={zb} zs={zs}
           still={bw ? bw[2] : undefined} filter={bw ? 'grayscale(1) contrast(1.18) brightness(1.04)' : undefined} />
-        <div style={{position: 'absolute', left: 0, top: TOPH, width: W, height: BOTY - TOPH, background: 'rgba(255,255,255,0.4)'}} />
+        <div style={{position: 'absolute', left: 0, top: BAR + TOPH, width: W, height: L.DIV, background: 'rgba(255,255,255,0.4)'}} />
       </>}
-    {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
-    {hb && <div style={{position: 'absolute', top: 34, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 6}}>
+    {flA > 0 && fl && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
+    {/* hook: static two centred white lines in the black bar, Apple emoji at the end (same as BarClip) */}
+    {ok && BAR > 0 && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: H - BAR + 26, textAlign: 'center', color: '#fff',
+      fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
+      fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook!.length - 1 && P.emoji ? 2 : 0))))))}}>
+      {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook!.length - 1 && P.emoji
+        ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
+    </div>}
+    {hb && <div style={{position: 'absolute', top: BAR + 34, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 6}}>
       {[...Array(hb[2])].map((_, i) => { const red = hb[2] - Math.floor(((s - hb[0]) / (hb[1] - hb[0])) * (hb[2] + 0.999));
         return <Img key={i} src={staticFile(`emoji-ios/${i < red ? '2764' : '1f5a4'}.png`)} style={{width: 52, height: 52}} />; })}
     </div>}
@@ -108,7 +125,7 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
         opacity: c01((s - t0) / 0.12) * c01((t1 - s) / 0.15), transform: `scale(${0.7 + 0.3 * cubicOut((s - t0) / 0.18)}) translateY(${(4 * Math.sin((s - t0) * 2.4)).toFixed(2)}px)`}} />)}
     {ok && P.dz.map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`s${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
-    {fadeA > 0 && <AbsoluteFill style={{background: '#000', opacity: fadeA}} />}
+    {fadeA > 0 && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: '#000', opacity: fadeA}} />}
     <OffthreadVideo src={src} style={{display: 'none'}} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
     {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.15]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
@@ -116,4 +133,4 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
         <Audio src={staticFile(n)} volume={(fr) => len ? v * Math.min(1, (len * FPS - fr) / 12) : v} /></Sequence>)}
   </AbsoluteFill>;
 };
-export {SEAM};
+export const seamOf = (layout: keyof typeof LAYOUTS = 'stack') => { const L = LAYOUTS[layout]; return L.BAR + L.TOPH + L.DIV / 2; };

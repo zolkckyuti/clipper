@@ -44,6 +44,12 @@
   @deagzzzshorts styles (Lemon Milk) live in `src/dz/styles.json` + `src/dz/DzText.tsx`; use them for captions (bar cfg
   `"text": "dz"`), *ASTERISK* callouts and ending punchlines. Never re-tune the spec numbers.
 - **Reference 3 (user training, 2026-12-08): `vault/02 Style Guide/Reference 3 - Ohnepixel split.md`.** A friend's Ohnepixel
-  clip: 3:4 split (facecam top, gameplay bottom, light divider), all text on the seam as deagzzz phrases, *ASTERISK* narrator
-  lines, B&W gameplay freeze with draining hearts, full-frame face beat, fade to black. Template `src/split/SplitClip.tsx` +
-  `kreek/split_build.py`. Still to confirm with the user: does this layout replace the bar layout for streamer clips?
+  clip, rebuilt as `src/split/SplitClip.tsx` + `kreek/split_build.py` (cfg `"split"` block, `kreek/render_split.sh`).
+  **Streamer clips (Ohnepixel, Caedrel, KreekCraft-type facecam streams), user decision 2026-12-08:**
+  - **Layout:** the KreekCraft layout (`"layout": "stack"`, 1080x1920): black hook bar with the two-line question hook, facecam
+    above the gameplay, thin light divider.
+  - **Editing:** the friend's clip on top of our pipeline: deagzzz text on the seam, *ASTERISK* narrator lines (no speech
+    captions under them), B&W gameplay freeze with draining hearts, a full-frame face beat, emoji above the seam, fade to black.
+    Keep the CC, cut lint, retention lint and posting text.
+  - **Captions:** phrases of 1-3 words, not one word at a time.
+  - The bar layout stays for the other campaigns.

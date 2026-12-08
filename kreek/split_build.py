@@ -19,7 +19,13 @@ CFG = json.load(open(sys.argv[1])); NAME = CFG['name']; B = CFG['split']
 P = json.load(open(f'src/byb/ae/{NAME}.json'))
 if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', 'GOLD_CC'):
     sys.exit(f'{NAME}: cfg "ae_cc" must be PERFECT_CC / QUALITY_CC / GOLD_CC (user rule: CC every clip)')
-SEAM, DUR = 720, P['dur']
+DUR = P['dur']
+# layouts (src/split/SplitClip.tsx LAYOUTS): "stack" = KreekCraft layout (user 2026-12-08, default), "split34" = the reference as is
+LAY = B.get('layout', 'stack')
+BAR, TOPH, DIV, FH = {'stack': (200, 700, 6, 1920), 'split34': (0, 715, 10, 1440)}[LAY]
+SEAM = BAR + TOPH + DIV // 2
+FULL_Y = BAR + round((FH - BAR) * 0.74)   # narrator / caption line under the face in a full-frame facecam beat
+if BAR and not B.get('hook'): sys.exit(f'{NAME}: the stack layout needs a two-line question "hook" (user rule: hooks open a question)')
 CYCLE = ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']
 CEN = {k.upper(): v for k, v in B.get('censor', {}).items()}
 words = [w for w in P['words'] if w['t'].strip()]
@@ -43,7 +49,7 @@ CO = [(c[0], c[1]) for c in B.get('callouts', [])]
 dz = [d for d in dz if not any(d[0] < b and a < d[1] and (d[0] >= a - 0.05) for a, b in CO)]
 dz = [[a, min(b, min([c0 for c0, _ in CO if c0 > a] or [b])), *r] for a, b, *r in dz]
 for d in dz:
-    if any(a <= d[0] < b for a, b in B.get('full', [])): d[5] = 1050
+    if any(a <= d[0] < b for a, b in B.get('full', [])): d[5] = FULL_Y
 emo = []
 for t0, t1, txt, st, *y in B.get('callouts', []):
     dz.append([t0, t1, txt, st, None, y[0] if y else SEAM])
@@ -92,11 +98,13 @@ for a, b in zip(words, words[1:]):
     if b['a'] - a['b'] > 0.6 and not any(t0 - 0.1 <= a['b'] and b['a'] <= t1 + 0.1 for t0, t1 in B.get('silence_ok', [])):
         R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
 if DUR > 20.0: R.append(f'{DUR:.1f}s long (max 20 s)')
+if BAR and not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
+    R.append('hook has no number; name the concrete stake in "hook_stake" if it is not a number')
 for r in R: print('RETENTION', r)
 if R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=DUR, src_wh=P['src_wh'], cuts=B.get('cuts', P['cuts']), face=B['face'], cam=cam, full=full, bw=bw,
            hearts=B.get('hearts', []), dz=sorted(dz), emo=emo, flash=B.get('flash', []), sfx=sfx, music=B.get('music'),
-           music_gain=B.get('music_gain'), cut_sfx=B.get('cut_sfx'), fade=B.get('fade', 0.5))
+           music_gain=B.get('music_gain'), cut_sfx=B.get('cut_sfx'), fade=B.get('fade', 0.5), layout=LAY, hook=B.get('hook'), emoji=B.get('hook_emoji'))
 out = {k: v for k, v in out.items() if v is not None}
 os.makedirs('src/split/data', exist_ok=True)
 json.dump(out, open(f'src/split/data/{NAME}.json', 'w'), indent=1, ensure_ascii=False)
