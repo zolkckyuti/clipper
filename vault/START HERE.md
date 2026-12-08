@@ -109,3 +109,4 @@ Edit podcast/streamer clips into viral vertical Shorts in a **meme / brainrot cl
 - **STANDING RULES, Bar style (2026-12-05):** no self-made elements (assets/repo only, no pills/tags/wordmarks), hooks that open a question, black bars + 1080x1080 video, one-word subtitles. See [[Bar style]].
 - **Speed Edit text system (2026-12-05):** exact copy of the a7 caption presets (vipfx / se / poori, LEMON MILK + Montserrat + Poppins), pixel-identical to the source repo. Never re-tune or swap fonts. See [[Speed Edit text system]].
 - [[deagzzz text styles]]: the 11 measured @deagzzzshorts caption styles (src/dz), user training 2026-12-07.
+- [[Reference 3 - Ohnepixel split]]: friend's Ohnepixel clip, split facecam/gameplay layout (src/split), 2026-12-08.

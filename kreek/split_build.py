@@ -1,0 +1,108 @@
+"""Props for the Split template (src/split/SplitClip.tsx; friend's Ohnepixel reference, vault "Reference 3 - Ohnepixel split").
+
+Run after kreek/prep_ae.py. Reads src/byb/ae/<name>.json (dur, src_wh, cuts, words) and the cfg "split" block, writes
+src/split/data/<name>.json, freeze stills for the black-and-white beats into public/split/, and regenerates src/split/registry.ts.
+cfg "split":
+  face: [x, y, w, h]                 facecam box in the prepped source
+  cam: [[t, cx, cy, zoom, mode]]     gameplay camera (zoom 1 = source height fills the panel); punch: [[t, mult]]
+  full: [[t0, t1]]                   facecam fills the frame;  bw: [[t0, t1]] black-and-white freeze of the gameplay at t0
+  hearts: [[t0, t1, n]]              heart row draining red -> black
+  styles: {"PHRASE": "cyan_italic"}  style per caption phrase (else the four deagzzz caption styles cycle)
+  censor: {"FUCK": "F*CK"}           callouts: [[t0, t1, "*TEXT*", style, y?]]   emoji: [[t0, t1, code]] (above the seam)
+  end: {"t": .., "text": "*..*", "style": "aura_crimson_bevel", "emoji": "1f923"}   held to the end, then a 0.5 s fade to black
+  flash, sfx, music, music_gain, silence_ok, retention_ok
+Captions are deagzzz phrases on the seam: a phrase ends at . ? ! , or a pause over 0.3 s, 1-4 words (3 unless the 4th closes the sentence), as in the reference.
+Usage: python3 kreek/split_build.py kreek/clips/<name>.ae.json"""
+import glob, json, os, subprocess, sys
+
+CFG = json.load(open(sys.argv[1])); NAME = CFG['name']; B = CFG['split']
+P = json.load(open(f'src/byb/ae/{NAME}.json'))
+if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', 'GOLD_CC'):
+    sys.exit(f'{NAME}: cfg "ae_cc" must be PERFECT_CC / QUALITY_CC / GOLD_CC (user rule: CC every clip)')
+SEAM, DUR = 720, P['dur']
+CYCLE = ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']
+CEN = {k.upper(): v for k, v in B.get('censor', {}).items()}
+words = [w for w in P['words'] if w['t'].strip()]
+# phrases
+ph, cur = [], []
+for i, w in enumerate(words):
+    cur.append(w)
+    nxt = words[i + 1] if i + 1 < len(words) else None
+    punct = lambda x: x['t'].rstrip('"\'').endswith(('.', '?', '!', ','))
+    # 1-4 words: end on punctuation or a pause; at 3 words keep going only when the 4th word closes the sentence
+    end = punct(w) or not nxt or nxt['a'] - w['b'] > 0.3 or len(cur) == 4 or (len(cur) == 3 and not punct(nxt))
+    if end: ph.append(cur); cur = []
+dz = []
+for k, grp in enumerate(ph):
+    t0 = grp[0]['a']; t1 = min(ph[k + 1][0]['a'] if k + 1 < len(ph) else DUR, grp[-1]['b'] + 0.6)
+    txt = ' '.join(CEN.get(w['t'].upper().strip(',.?!'), w['t'].upper().strip(',.?!')) + (w['t'][-1] if w['t'][-1] in '?!' else '') for w in grp)
+    st = B.get('styles', {}).get(txt.strip('?!'), CYCLE[k % len(CYCLE)])
+    dz.append([round(t0, 3), round(t1, 3), txt, st, [] if st == 'white_yellow_accent' else None, SEAM])
+# as in the reference: no speech captions under a narrator callout; inside a "full" facecam beat the text drops under the face
+CO = [(c[0], c[1]) for c in B.get('callouts', [])]
+dz = [d for d in dz if not any(d[0] < b and a < d[1] and (d[0] >= a - 0.05) for a, b in CO)]
+dz = [[a, min(b, min([c0 for c0, _ in CO if c0 > a] or [b])), *r] for a, b, *r in dz]
+for d in dz:
+    if any(a <= d[0] < b for a, b in B.get('full', [])): d[5] = 1050
+emo = []
+for t0, t1, txt, st, *y in B.get('callouts', []):
+    dz.append([t0, t1, txt, st, None, y[0] if y else SEAM])
+for t0, t1, code in B.get('emoji', []):
+    emo.append([t0, t1, code, 540, SEAM - 210, 140])
+sfx = list(B.get('sfx', []))
+for d in dz:
+    if d[3] == 'checking_orange_type' and d[2].startswith('*'): sfx.append([d[0], 'sfx/keyboard-typing.mp3', 0.3, 0.06 * len(d[2]) + 0.1])
+if B.get('end'):
+    E = B['end']; dz = [[a, min(b, E['t']), *r] for a, b, *r in dz if a < E['t']]
+    dz.append([E['t'], DUR, E['text'], E.get('style', 'aura_crimson_bevel'), None, E.get('y', SEAM)])
+    if E.get('emoji'): emo.append([E['t'], DUR, E['emoji'], 540, SEAM - 210, 140])
+cam = [list(k) for k in B['cam']]
+for t, m in B.get('punch', []):
+    base = [k for k in cam if k[0] <= t + 1e-6 and k[4] == 'cut'][-1]; cam.append([t, base[1], base[2], round(base[3] * m, 3), 'punch'])
+cam.sort(key=lambda k: k[0])
+# full facecam beats are centred on the face (OpenCV Haar inside the facecam box, median of 3 frames)
+full = []
+if B.get('full'):
+    import cv2, numpy as np
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    cap = cv2.VideoCapture(f'public/byb3/{NAME}_src.mp4'); fps = cap.get(cv2.CAP_PROP_FPS); bx, by, bw_, bh = B['face']
+    for a, b in B['full']:
+        hits = []
+        for k in (0.2, 0.5, 0.8):
+            cap.set(cv2.CAP_PROP_POS_FRAMES, int((a + (b - a) * k) * fps)); ok, fr = cap.read()
+            if not ok: continue
+            g = cv2.cvtColor(fr[by:by + bh, bx:bx + bw_], cv2.COLOR_BGR2GRAY)
+            f = det.detectMultiScale(g, 1.1, 5, minSize=(40, 40))
+            if len(f): x, y, w, h = max(f, key=lambda q: q[2] * q[3]); hits.append((bx + x + w / 2, by + y + h * 0.62))
+        full.append([a, b] + ([round(float(v)) for v in np.median(np.array(hits), axis=0)] if hits else []))
+        print('FULL beat', a, b, 'face', full[-1][2:] or 'not found (box centre)')
+# black-and-white freeze stills (the gameplay frame at the beat's start)
+os.makedirs('public/split', exist_ok=True); bw = []
+for i, (t0, t1) in enumerate(B.get('bw', [])):
+    out = f'split/{NAME}_bw{i}.png'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t0:.3f}', '-i', f'public/byb3/{NAME}_src.mp4', '-frames:v', '1', f'public/{out}'], check=True)
+    bw.append([t0, t1, out])
+# retention lint (vault "Retention playbook"): open on speech, a new picture every <= 2.5 s, no dead air, <= 20 s
+R = []
+if words and words[0]['a'] > 0.4: R.append(f"first word at {words[0]['a']:.2f}s")
+vis = sorted({k[0] for k in cam} | set(P['cuts']) | {0.0, DUR} | {x for a, b in B.get('full', []) for x in (a, b)} | {x for a, b in B.get('bw', []) for x in (a, b)})
+hold = max(b - a for a, b in zip(vis, vis[1:]))
+if hold > 2.5: R.append(f'one picture held {hold:.1f}s (max 2.5 s)')
+for a, b in zip(words, words[1:]):
+    if b['a'] - a['b'] > 0.6 and not any(t0 - 0.1 <= a['b'] and b['a'] <= t1 + 0.1 for t0, t1 in B.get('silence_ok', [])):
+        R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
+if DUR > 20.0: R.append(f'{DUR:.1f}s long (max 20 s)')
+for r in R: print('RETENTION', r)
+if R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
+out = dict(name=NAME, dur=DUR, src_wh=P['src_wh'], cuts=B.get('cuts', P['cuts']), face=B['face'], cam=cam, full=full, bw=bw,
+           hearts=B.get('hearts', []), dz=sorted(dz), emo=emo, flash=B.get('flash', []), sfx=sfx, music=B.get('music'),
+           music_gain=B.get('music_gain'), cut_sfx=B.get('cut_sfx'), fade=B.get('fade', 0.5))
+out = {k: v for k, v in out.items() if v is not None}
+os.makedirs('src/split/data', exist_ok=True)
+json.dump(out, open(f'src/split/data/{NAME}.json', 'w'), indent=1, ensure_ascii=False)
+names = sorted(os.path.basename(p)[:-5] for p in glob.glob('src/split/data/*.json'))
+reg = ['// generated by kreek/split_build.py', "import type {Split} from './SplitClip';"]
+reg += [f"import {n} from './data/{n}.json';" for n in names]
+reg += [f"export const SPLITS: Record<string, Split> = {{{', '.join(names)}}} as unknown as Record<string, Split>;", '']
+open('src/split/registry.ts', 'w').write('\n'.join(reg))
+print(f'{NAME}: {len(dz)} captions, dur {DUR:.2f}s ->', ' | '.join(d[2] for d in sorted(dz)))

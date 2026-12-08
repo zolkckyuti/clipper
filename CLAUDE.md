@@ -43,3 +43,7 @@
 - **deagzzz text styles (user training, 2026-12-07): `vault/02 Style Guide/deagzzz text styles.md`.** The 11 measured
   @deagzzzshorts styles (Lemon Milk) live in `src/dz/styles.json` + `src/dz/DzText.tsx`; use them for captions (bar cfg
   `"text": "dz"`), *ASTERISK* callouts and ending punchlines. Never re-tune the spec numbers.
+- **Reference 3 (user training, 2026-12-08): `vault/02 Style Guide/Reference 3 - Ohnepixel split.md`.** A friend's Ohnepixel
+  clip: 3:4 split (facecam top, gameplay bottom, light divider), all text on the seam as deagzzz phrases, *ASTERISK* narrator
+  lines, B&W gameplay freeze with draining hearts, full-frame face beat, fade to black. Template `src/split/SplitClip.tsx` +
+  `kreek/split_build.py`. Still to confirm with the user: does this layout replace the bar layout for streamer clips?

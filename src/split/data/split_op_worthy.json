@@ -1,0 +1,375 @@
+{
+ "name": "split_op_worthy",
+ "dur": 16.54,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  3.55,
+  4.35,
+  7.05,
+  8.81,
+  10.41,
+  11.56,
+  13.64
+ ],
+ "face": [
+  0,
+  310,
+  452,
+  302
+ ],
+ "cam": [
+  [
+   0,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   1.8,
+   1200,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   3.55,
+   1200,
+   590,
+   1.15,
+   "cut"
+  ],
+  [
+   5.4,
+   1200,
+   590,
+   1.38,
+   "punch"
+  ],
+  [
+   8.81,
+   1200,
+   590,
+   1.2,
+   "cut"
+  ],
+  [
+   9.9,
+   1200,
+   590,
+   1.38,
+   "punch"
+  ],
+  [
+   11.56,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   12.6,
+   1200,
+   540,
+   1.265,
+   "punch"
+  ],
+  [
+   13.64,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   14.6,
+   1200,
+   540,
+   1.322,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   7.05,
+   8.81,
+   148,
+   503
+  ]
+ ],
+ "bw": [
+  [
+   10.41,
+   11.56,
+   "split/split_op_worthy_bw0.png"
+  ]
+ ],
+ "hearts": [
+  [
+   3.55,
+   10.41,
+   4
+  ]
+ ],
+ "dz": [
+  [
+   0.14,
+   1.38,
+   "YOU'RE NOT YET WORTHY!",
+   "aura_crimson_bevel",
+   null,
+   720
+  ],
+  [
+   1.38,
+   1.7,
+   "IT JUST CALLED",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   1.7,
+   2.48,
+   "ME A RANDOM!",
+   "cyan_italic",
+   null,
+   720
+  ],
+  [
+   2.48,
+   2.74,
+   "HEY!",
+   "white_yellow_accent",
+   [],
+   720
+  ],
+  [
+   2.74,
+   3.24,
+   "WATCH THIS",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   3.24,
+   3.72,
+   "WATCH THIS",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   3.72,
+   4.5,
+   "HUTS!",
+   "cyan_italic",
+   null,
+   720
+  ],
+  [
+   4.53,
+   5.45,
+   "HUTS!",
+   "white_yellow_accent",
+   [],
+   720
+  ],
+  [
+   5.55,
+   6.09,
+   "COME ON",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   6.09,
+   6.33,
+   "COME ON",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   6.33,
+   6.55,
+   "COME ON",
+   "cyan_italic",
+   null,
+   720
+  ],
+  [
+   6.55,
+   6.75,
+   "COME ON",
+   "white_yellow_accent",
+   [],
+   720
+  ],
+  [
+   6.75,
+   7.17,
+   "COME ON!",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   7.17,
+   8.01,
+   "I CAN'T DO IT",
+   "pink_italic",
+   null,
+   1050
+  ],
+  [
+   8.01,
+   8.45,
+   "I CAN'T DO IT",
+   "cyan_italic",
+   null,
+   1050
+  ],
+  [
+   8.45,
+   8.96,
+   "I THINK",
+   "white_yellow_accent",
+   [],
+   1050
+  ],
+  [
+   8.96,
+   9.54,
+   "PUSH!",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   9.54,
+   9.98,
+   "EEE!",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   9.98,
+   10.41,
+   "PUSH!",
+   "cyan_italic",
+   null,
+   720
+  ],
+  [
+   10.41,
+   11.56,
+   "*NOT WORTHY*",
+   "checking_orange_type",
+   null,
+   720
+  ],
+  [
+   11.66,
+   12.36,
+   "YOU NEED INFINITY",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   12.36,
+   12.9,
+   "LEVEL TO PICK",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   12.9,
+   13.2,
+   "IT UP",
+   "cyan_italic",
+   null,
+   720
+  ],
+  [
+   13.2,
+   13.78,
+   "SAYS MY CHAT",
+   "white_yellow_accent",
+   [],
+   720
+  ],
+  [
+   13.78,
+   13.94,
+   "HOW DO WE",
+   "yellow_shine",
+   null,
+   720
+  ],
+  [
+   13.94,
+   15.4,
+   "GET THE INFINITY LEVEL?",
+   "pink_italic",
+   null,
+   720
+  ],
+  [
+   15.6,
+   16.54,
+   "*NEEDS INFINITY LEVEL*",
+   "aura_crimson_bevel",
+   null,
+   720
+  ]
+ ],
+ "emo": [
+  [
+   1.38,
+   2.6,
+   "1f602",
+   540,
+   510,
+   140
+  ],
+  [
+   15.6,
+   16.54,
+   "1f923",
+   540,
+   510,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   3.55,
+   "#ffd400"
+  ]
+ ],
+ "sfx": [
+  [
+   0.7,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.35
+  ],
+  [
+   10.41,
+   "sfx/keyboard-typing.mp3",
+   0.3,
+   0.82
+  ]
+ ],
+ "music": "closeeyes",
+ "music_gain": 0.03,
+ "fade": 0.5
+}

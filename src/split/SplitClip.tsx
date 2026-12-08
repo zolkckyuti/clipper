@@ -1,0 +1,119 @@
+// Split style (friend's Ohnepixel reference "gm2_please_v5", user training 2026-12-08; vault "Reference 3 - Ohnepixel split").
+// 1080x1440 (3:4). Streamer facecam fills the top panel, gameplay the bottom panel, with a thin light divider at the seam
+// (rows 715-725, white at ~40 %). Every caption sits on the seam: deagzzz-style phrases (src/dz), *ASTERISK* narrator lines,
+// an Apple emoji just above the text. Beats from the reference:
+//   bw     gameplay freezes in black and white (a still of that frame) with a slow push, while the facecam keeps playing
+//   hearts a row of Apple hearts at the top of the facecam drains red -> black over a beat
+//   full   the facecam takes the whole frame, tight and slowly pushing in, with a small narrator line under the face
+//   fade   the last 0.5 s fades to black
+// Gameplay camera keys work like BarClip ([t, cx, cy, zoom, cut|punch|ease], zoom 1 = panel height), with zoom-blur on cuts.
+import React from 'react';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {useFonts} from '../xs/XSCaptions';
+import {DzText} from '../dz/DzText';
+import type {DzStyleId} from '../dz/DzText';
+import {SPLITS} from './registry';
+
+type Cam = [number, number, number, number, 'cut' | 'ease' | 'punch'];
+export type Split = {
+  name: string; dur: number; src_wh: [number, number]; cuts: number[];
+  face: [number, number, number, number];            // facecam box in the source [x, y, w, h]
+  cam: Cam[];                                        // gameplay camera
+  full?: ([number, number] | [number, number, number, number])[];   // facecam takes the whole frame [t0, t1, face cx, cy]
+  bw?: [number, number, string][];                   // [t0, t1, still png]: black-and-white freeze of the gameplay panel
+  hearts?: [number, number, number][];               // [t0, t1, count]: hearts drain from red to black across the beat
+  dz: [number, number, string, DzStyleId, number[] | null, number][];   // [t0, t1, text, style, accent, centre y]
+  emo?: [number, number, string, number, number, number][];             // [t0, t1, emoji code, centre x, top y, width]
+  flash?: [number, string][]; sfx?: ([number, string, number] | [number, string, number, number])[];
+  music?: string; music_gain?: number; cut_sfx?: number; fade?: number;
+};
+
+const FPS = 60, W = 1080, H = 1440, SEAM = 720, TOPH = 715, BOTY = 725, BOTH = H - BOTY;
+const c01 = (x: number) => Math.max(0, Math.min(1, x));
+const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
+const quintInOut = (x: number) => (x < 0.5 ? 16 * x ** 5 : 1 - Math.pow(-2 * x + 2, 5) / 2);
+const cubicOut = (x: number) => 1 - Math.pow(1 - c01(x), 3);
+
+const camAt = (K: Cam[], s: number) => {
+  let cx = K[0][1], cy = K[0][2], z = K[0][3], last = K[0][0];
+  for (let i = 1; i < K.length; i++) {
+    const [t, x, y, zz, mode] = K[i]; if (s < t) break;
+    if (mode === 'cut') { cx = x; cy = y; z = zz; last = t; continue; }
+    const d = mode === 'punch' ? 0.22 : 0.55;
+    const k = mode === 'punch' ? quintOut(c01((s - t) / d)) : quintInOut(c01((s - t) / d));
+    cx = cx + (x - cx) * k; cy = cy + (y - cy) * k; z = z + (zz - z) * k; last = t + d;
+  }
+  return {cx, cy, z: z * (1 + Math.min(0.03, Math.max(0, s - last) * 0.01))};
+};
+/** source rect centred on (cx, cy) that covers a pw x ph panel at zoom z (z 1 = the source height fills the panel) */
+const fit = (sw: number, sh: number, pw: number, ph: number, cx: number, cy: number, sc: number) => {
+  const hw = pw / 2 / sc, hh = ph / 2 / sc;
+  const x = Math.min(Math.max(cx, hw), sw - hw), y = Math.min(Math.max(cy, hh), sh - hh);
+  return {sc, tx: pw / 2 - x * sc, ty: ph / 2 - y * sc};
+};
+
+const Panel: React.FC<{src: string; sw: number; sh: number; pw: number; ph: number; top: number; T: {sc: number; tx: number; ty: number};
+  blur?: number; zs?: number; filter?: string; still?: string}> = ({src, sw, sh, pw, ph, top, T, blur = 0, zs = 1, filter, still}) =>
+  <div style={{position: 'absolute', left: 0, top, width: pw, height: ph, overflow: 'hidden'}}>
+    <AbsoluteFill style={{transform: `scale(${zs})`, filter: [blur > 0.5 ? `blur(${blur.toFixed(1)}px)` : '', filter ?? ''].join(' ').trim() || undefined}}>
+      {still
+        ? <Img src={staticFile(still)} style={{position: 'absolute', left: 0, top: 0, width: sw, height: sh, transformOrigin: '0 0', transform: `translate(${T.tx}px, ${T.ty}px) scale(${T.sc})`}} />
+        : <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: sw, height: sh, transformOrigin: '0 0', transform: `translate(${T.tx}px, ${T.ty}px) scale(${T.sc})`}} />}
+    </AbsoluteFill>
+  </div>;
+
+export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
+  const P = SPLITS[clip];
+  const ok = useFonts();
+  const s = useCurrentFrame() / FPS;
+  const src = staticFile(`byb3/${P.name}_src.mp4`);
+  const [SW, SH] = P.src_wh;
+  const [fx, fy, fw, fh] = P.face;
+  const full = (P.full ?? []).find(([a, b]) => s >= a && s < b);
+  const bw = (P.bw ?? []).find(([a, b]) => s >= a && s < b);
+  let zs = 1, zb = 0;   // zoom-blur on cuts (same as BarClip)
+  P.cuts.forEach((tc) => { const k = 1 - Math.abs(s - tc) / 0.12; if (k > 0) { zs = 1 + 0.16 * k * k; zb = 16 * k * k; } });
+  // facecam: fills the top panel with a slow drift; in a "full" beat it fills the frame, tight, pushing in
+  const fsc = full ? Math.max(W / (fw * 0.62), H / (fh * 0.9)) * (1 + 0.1 * cubicOut((s - full[0]) / (full[1] - full[0]))) : 1;
+  const inBox = (v: number, a: number, len: number, half: number) => Math.min(Math.max(v, a + half), a + len - half);   // keep the full-frame face crop inside the facecam box
+  const faceT = full
+    ? fit(SW, SH, W, H, inBox(full[2] ?? fx + fw * 0.5, fx, fw, W / 2 / fsc), inBox(full[3] ?? fy + fh * 0.47, fy, fh, H / 2 / fsc), fsc)
+    : fit(SW, SH, W, TOPH, fx + fw / 2, fy + fh / 2, Math.max(W / fw, TOPH / fh) * (1.02 + 0.004 * s));
+  const c = camAt(P.cam, bw ? bw[0] : s);
+  // the gameplay window never shows the streamer's own facecam overlay (box on the left edge): zoom in enough and stay right of it
+  const gx0 = fx === 0 ? fx + fw : 0;
+  const gsc = Math.max((BOTH / SH) * c.z * (bw ? 1 + 0.08 * cubicOut((s - bw[0]) / (bw[1] - bw[0])) : 1), W / (SW - gx0));
+  const gameT = fit(SW, SH, W, BOTH, Math.max(c.cx, gx0 + W / 2 / gsc), c.cy, gsc);
+  const fl = (P.flash ?? []).find(([t]) => s >= t && s < t + 0.3);
+  const flA = fl ? 0.7 * (1 - c01((s - fl[0]) / 0.3)) : 0;
+  const hb = (P.hearts ?? []).find(([a, b]) => s >= a && s < b);
+  const fadeA = c01((s - (P.dur - (P.fade ?? 0.5))) / (P.fade ?? 0.5));
+  const mg = P.music_gain ?? 0.05;
+  return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+    {full
+      ? <Panel src={src} sw={SW} sh={SH} pw={W} ph={H} top={0} T={faceT} blur={zb} zs={zs} />
+      : <>
+        <Panel src={src} sw={SW} sh={SH} pw={W} ph={TOPH} top={0} T={faceT} blur={zb} zs={zs} />
+        <Panel src={src} sw={SW} sh={SH} pw={W} ph={BOTH} top={BOTY} T={gameT} blur={zb} zs={zs}
+          still={bw ? bw[2] : undefined} filter={bw ? 'grayscale(1) contrast(1.18) brightness(1.04)' : undefined} />
+        <div style={{position: 'absolute', left: 0, top: TOPH, width: W, height: BOTY - TOPH, background: 'rgba(255,255,255,0.4)'}} />
+      </>}
+    {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
+    {hb && <div style={{position: 'absolute', top: 34, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 6}}>
+      {[...Array(hb[2])].map((_, i) => { const red = hb[2] - Math.floor(((s - hb[0]) / (hb[1] - hb[0])) * (hb[2] + 0.999));
+        return <Img key={i} src={staticFile(`emoji-ios/${i < red ? '2764' : '1f5a4'}.png`)} style={{width: 52, height: 52}} />; })}
+    </div>}
+    {(P.emo ?? []).map(([t0, t1, code, x, y, w], i) => s >= t0 && s < t1 &&
+      <Img key={'e' + i} src={staticFile(`emoji-ios/${code}.png`)} style={{position: 'absolute', left: x - w / 2, top: y, width: w,
+        opacity: c01((s - t0) / 0.12) * c01((t1 - s) / 0.15), transform: `scale(${0.7 + 0.3 * cubicOut((s - t0) / 0.18)}) translateY(${(4 * Math.sin((s - t0) * 2.4)).toFixed(2)}px)`}} />)}
+    {ok && P.dz.map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
+      <DzText key={'dz' + i} id={`s${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
+    {fadeA > 0 && <AbsoluteFill style={{background: '#000', opacity: fadeA}} />}
+    <OffthreadVideo src={src} style={{display: 'none'}} />
+    {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
+    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.15]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
+      .map(([t, n, v, len], i) => <Sequence key={i} from={Math.round(t * FPS)} durationInFrames={len ? Math.round(len * FPS) : undefined}>
+        <Audio src={staticFile(n)} volume={(fr) => len ? v * Math.min(1, (len * FPS - fr) / 12) : v} /></Sequence>)}
+  </AbsoluteFill>;
+};
+export {SEAM};

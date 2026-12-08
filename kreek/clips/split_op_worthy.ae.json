@@ -1,0 +1,207 @@
+{
+ "name": "split_op_worthy",
+ "fix": {
+  "random!": "RANDOM!"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne/thor.mp4",
+ "words": [
+  "footage/ohne/thor.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   32.5,
+   36.05
+  ],
+  [
+   "clip",
+   39.95,
+   40.75
+  ],
+  [
+   "clip",
+   42.0,
+   44.7
+  ],
+  [
+   "clip",
+   49.3,
+   50.9
+  ],
+  [
+   "clip",
+   57.35,
+   58.95
+  ],
+  [
+   "clip",
+   63.8,
+   64.95
+  ],
+  [
+   "clip",
+   82.0,
+   83.95
+  ],
+  [
+   "clip",
+   85.0,
+   87.9
+  ]
+ ],
+ "post": {
+  "ig": "Ohnepixel and Caedrel dropped straight on the new hammer… and it called him unworthy 😭 #Fortnite #OhnePixel #Caedrel",
+  "tt": "The new Fortnite hammer won't let Ohnepixel pick it up 😭 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Found the New Fortnite Hammer… But It Won't Let Him Pick It Up 😭 #shorts",
+  "yt_desc": "Ohnepixel and Caedrel try to lift the new hammer on day one of the new Fortnite chapter. Turns out you need Infinity level first.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ },
+ "split": {
+  "face": [
+   0,
+   310,
+   452,
+   302
+  ],
+  "cam": [
+   [
+    0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    3.55,
+    1200,
+    590,
+    1.15,
+    "cut"
+   ],
+   [
+    8.81,
+    1200,
+    590,
+    1.2,
+    "cut"
+   ],
+   [
+    11.56,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    13.64,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.8,
+    1.15
+   ],
+   [
+    5.4,
+    1.2
+   ],
+   [
+    9.9,
+    1.15
+   ],
+   [
+    12.6,
+    1.1
+   ],
+   [
+    14.6,
+    1.15
+   ]
+  ],
+  "full": [
+   [
+    7.05,
+    8.81
+   ]
+  ],
+  "bw": [
+   [
+    10.41,
+    11.56
+   ]
+  ],
+  "hearts": [
+   [
+    3.55,
+    10.41,
+    4
+   ]
+  ],
+  "styles": {
+   "YOU'RE NOT YET WORTHY": "aura_crimson_bevel"
+  },
+  "callouts": [
+   [
+    10.41,
+    11.56,
+    "*NOT WORTHY*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji": [
+   [
+    1.38,
+    2.6,
+    "1f602"
+   ]
+  ],
+  "end": {
+   "t": 15.6,
+   "text": "*NEEDS INFINITY LEVEL*",
+   "style": "aura_crimson_bevel",
+   "emoji": "1f923"
+  },
+  "flash": [
+   [
+    3.55,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    0.7,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.35
+   ]
+  ],
+  "silence_ok": [
+   [
+    3.8,
+    4.6
+   ],
+   [
+    4.5,
+    5.6
+   ],
+   [
+    14.7,
+    15.7
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03
+ }
+}
