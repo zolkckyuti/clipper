@@ -1,0 +1,194 @@
+{
+ "name": "op2_bubble",
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne2/lol.mp4",
+ "words": [
+  "footage/ohne2/lol.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   4.95
+  ],
+  [
+   "clip",
+   16.45,
+   25.9
+  ],
+  [
+   "clip",
+   26.9,
+   31.3
+  ]
+ ],
+ "cut_ok": [
+  4.95,
+  25.9,
+  31.3
+ ],
+ "split": {
+  "layout": "stack",
+  "face": [
+   0,
+   310,
+   452,
+   302
+  ],
+  "hook": [
+   "Ohnepixel was knocked and crawling for his life",
+   "until THIS saved him"
+  ],
+  "hook_emoji": "1f633",
+  "hook_stake": "his life in the match",
+  "cam": [
+   [
+    0,
+    1200,
+    560,
+    1.15,
+    "cut"
+   ],
+   [
+    7.0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    9.9,
+    1200,
+    560,
+    1.3,
+    "cut"
+   ],
+   [
+    12.5,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    14.4,
+    1200,
+    500,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.2,
+    1.15
+   ],
+   [
+    2.6,
+    1.25
+   ],
+   [
+    3.9,
+    1.15
+   ],
+   [
+    8.4,
+    1.2
+   ],
+   [
+    11.2,
+    1.12
+   ],
+   [
+    13.5,
+    1.2
+   ],
+   [
+    15.9,
+    1.15
+   ],
+   [
+    17.4,
+    1.2
+   ]
+  ],
+  "full": [
+   [
+    4.95,
+    7.0
+   ]
+  ],
+  "hearts": [
+   [
+    0,
+    4.9,
+    4
+   ]
+  ],
+  "censor": {
+   "FUCKED": "F*CKED"
+  },
+  "callouts": [
+   [
+    12.55,
+    14.4,
+    "*INSTA BUBBLE SHIELD*",
+    "money_lime"
+   ]
+  ],
+  "emoji": [
+   [
+    3.2,
+    4.9,
+    "1f480"
+   ]
+  ],
+  "end": {
+   "t": 18.0,
+   "text": "*BUBBLE CLUTCH*",
+   "style": "ending_gold_sweep",
+   "emoji": "1f60e"
+  },
+  "flash": [
+   [
+    12.55,
+    "#00e5ff"
+   ]
+  ],
+  "sfx": [
+   [
+    12.55,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    6.2,
+    7.2
+   ],
+   [
+    17.4,
+    18.4
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03
+ },
+ "post": {
+  "ig": "Knocked, crawling, \"don't move don't move\"… then the insta bubble shield 😳 #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel was crawling for his life until THIS saved him 😳 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Was Crawling For His Life… Until THIS Saved Him 😳 #shorts",
+  "yt_desc": "Knocked in the new Fortnite chapter, Ohnepixel keeps crawling while the team throws an insta bubble shield, then they take the zip line out.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
+}

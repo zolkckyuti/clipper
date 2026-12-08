@@ -1,0 +1,209 @@
+{
+ "name": "op2_storm",
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne2/fps.mp4",
+ "words": [
+  "footage/ohne2/fps.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   9.3,
+   14.75
+  ],
+  [
+   "clip",
+   14.75,
+   17.5
+  ],
+  [
+   "clip",
+   23.1,
+   25.68
+  ],
+  [
+   "clip",
+   29.0,
+   31.6
+  ],
+  [
+   "clip",
+   32.0,
+   34.85
+  ],
+  [
+   "clip",
+   55.5,
+   57.27
+  ]
+ ],
+ "cut_ok": [
+  14.75,
+  17.5,
+  25.68,
+  31.6,
+  34.85,
+  57.27
+ ],
+ "split": {
+  "layout": "stack",
+  "face": [
+   0,
+   310,
+   452,
+   302
+  ],
+  "hook": [
+   "Ohnepixel was 1 fight away from the win",
+   "then he made THIS mistake"
+  ],
+  "hook_emoji": "1f62d",
+  "cam": [
+   [
+    0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    7.2,
+    1200,
+    500,
+    1.2,
+    "cut"
+   ],
+   [
+    10.7,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    13.44,
+    1200,
+    540,
+    1.25,
+    "cut"
+   ],
+   [
+    16.29,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.2,
+    1.15
+   ],
+   [
+    2.6,
+    1.3
+   ],
+   [
+    4.0,
+    1.15
+   ],
+   [
+    12.1,
+    1.2
+   ],
+   [
+    14.9,
+    1.15
+   ],
+   [
+    17.2,
+    1.2
+   ]
+  ],
+  "full": [
+   [
+    8.26,
+    10.7
+   ]
+  ],
+  "bw": [
+   [
+    5.51,
+    7.2
+   ]
+  ],
+  "hearts": [
+   [
+    2.6,
+    5.6,
+    4
+   ]
+  ],
+  "censor": {
+   "CAJAL": "CAEDREL"
+  },
+  "callouts": [
+   [
+    5.55,
+    7.2,
+    "*ELIMINATED BY THE STORM*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji": [
+   [
+    13.5,
+    16.2,
+    "1f62d"
+   ]
+  ],
+  "end": {
+   "t": 17.0,
+   "text": "*PLACED #2*",
+   "style": "aura_crimson_bevel",
+   "emoji": "1f480"
+  },
+  "flash": [
+   [
+    5.51,
+    "#ff2a2a"
+   ]
+  ],
+  "sfx": [
+   [
+    5.06,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    5.0,
+    8.4
+   ],
+   [
+    8.9,
+    9.9
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03
+ },
+ "post": {
+  "ig": "1 HP, last two teams, \"look at my HP and don't smile\"… then the zone 😭 #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel was 1 fight away from the win… then he made THIS mistake 😭 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Was 1 Fight Away From the Win… Then He Made THIS Mistake 😭 #shorts",
+  "yt_desc": "Down to the last two teams in the new Fortnite chapter, Ohnepixel locks in on 1 HP, but the storm was right behind him. Placed #2 with Caedrel.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
+}

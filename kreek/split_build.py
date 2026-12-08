@@ -37,6 +37,10 @@ for i, w in enumerate(words):
     punct = lambda x: x['t'].rstrip('"\'').endswith(('.', '?', '!', ','))
     # 1-4 words: end on punctuation or a pause; at 3 words keep going only when the 4th word closes the sentence
     end = punct(w) or not nxt or nxt['a'] - w['b'] > 0.3 or len(cur) == 4 or (len(cur) == 3 and not punct(nxt))
+    end = end or (nxt is not None and any(w['a'] < c <= nxt['a'] + 0.02 for c in P['cuts']))   # never across a cut
+    norm = lambda x: x['t'].lower().strip(',.?!')
+    nn = words[i + 2] if i + 2 < len(words) else None
+    end = end or (len(cur) >= 2 and nn is not None and norm(nxt) == norm(cur[0]) and norm(nn) == norm(cur[1]))   # a repeated line ("don't move don't move") splits per repeat
     if end: ph.append(cur); cur = []
 dz = []
 for k, grp in enumerate(ph):

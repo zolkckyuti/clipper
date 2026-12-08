@@ -1,0 +1,317 @@
+{
+ "name": "op2_math",
+ "dur": 14.25,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  6.3,
+  8.5,
+  11.5
+ ],
+ "face": [
+  0,
+  310,
+  452,
+  302
+ ],
+ "cam": [
+  [
+   0,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   1.4,
+   1200,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   2.9,
+   1200,
+   540,
+   1.438,
+   "punch"
+  ],
+  [
+   4.2,
+   1200,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   8.5,
+   1200,
+   540,
+   1.2,
+   "cut"
+  ],
+  [
+   9.9,
+   1200,
+   540,
+   1.38,
+   "punch"
+  ],
+  [
+   11.5,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   12.6,
+   1200,
+   540,
+   1.38,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   6.3,
+   8.5,
+   224,
+   487
+  ]
+ ],
+ "bw": [
+  [
+   4.9,
+   6.3,
+   "split/op2_math_bw0.png"
+  ]
+ ],
+ "hearts": [],
+ "dz": [
+  [
+   0.06,
+   0.56,
+   "WHAT DO WE",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   0.56,
+   0.9,
+   "GET THEN DO",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   0.9,
+   1.36,
+   "WE GET INFINITY",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   1.36,
+   2.4,
+   "INFINITY THERE'S MOST",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   2.4,
+   2.8,
+   "YOU KNOW THERE'S",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   2.8,
+   3.32,
+   "DIFFERENT TYPES OF",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   3.32,
+   3.9,
+   "INFINITIES YOU KNOW",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   3.9,
+   4.95,
+   "THAT IN REAL",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   4.95,
+   6.3,
+   "*MATH CLASS*",
+   "checking_orange_type",
+   null,
+   903
+  ],
+  [
+   6.35,
+   6.83,
+   "YEAH",
+   "pink_italic",
+   null,
+   1473
+  ],
+  [
+   6.83,
+   7.19,
+   "YEAH",
+   "cyan_italic",
+   null,
+   1473
+  ],
+  [
+   7.19,
+   7.85,
+   "I DIDN'T KNOW",
+   "white_yellow_accent",
+   [],
+   1473
+  ],
+  [
+   7.85,
+   8.56,
+   "I DIDN'T KNOW",
+   "yellow_shine",
+   null,
+   1473
+  ],
+  [
+   8.56,
+   8.92,
+   "WELL",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   8.92,
+   9.34,
+   "WE'RE GONNA BE",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   9.34,
+   9.92,
+   "A DIFFERENT VERSION",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   9.92,
+   10.42,
+   "OF INFINITY AFTER",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   10.42,
+   11.58,
+   "THIS LOCK-IN SCHEDULE",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   11.58,
+   12.38,
+   "CHAT DO WE",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   12.38,
+   13.0,
+   "NOW GET THOR'S",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   13.0,
+   13.3,
+   "HAMMER OR WHAT?",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   13.3,
+   14.25,
+   "*FORTNITE MATH CLASS*",
+   "aura_crimson_bevel",
+   null,
+   903
+  ]
+ ],
+ "emo": [
+  [
+   1.0,
+   2.4,
+   "1f914",
+   540,
+   693,
+   140
+  ],
+  [
+   13.3,
+   14.25,
+   "1f9e0",
+   540,
+   693,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   4.9,
+   "#b04bff"
+  ]
+ ],
+ "sfx": [
+  [
+   4.9,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.25
+  ],
+  [
+   4.95,
+   "sfx/keyboard-typing.mp3",
+   0.3,
+   0.82
+  ]
+ ],
+ "music": "closeeyes",
+ "music_gain": 0.03,
+ "fade": 0.5,
+ "layout": "stack",
+ "hook": [
+  "Ohnepixel won his first Infinite Royale",
+  "and then it turned into a MATH lesson"
+ ],
+ "emoji": "1f62d"
+}

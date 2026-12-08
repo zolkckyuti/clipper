@@ -1,0 +1,169 @@
+{
+ "name": "op2_math",
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne2/win2.mp4",
+ "words": [
+  "footage/ohne2/win2.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   54.9,
+   61.2
+  ],
+  [
+   "clip",
+   61.45,
+   63.65
+  ],
+  [
+   "clip",
+   64.3,
+   67.3
+  ],
+  [
+   "clip",
+   76.3,
+   79.05
+  ]
+ ],
+ "cut_ok": [
+  61.2,
+  63.65,
+  67.3,
+  79.05
+ ],
+ "split": {
+  "layout": "stack",
+  "face": [
+   0,
+   310,
+   452,
+   302
+  ],
+  "hook": [
+   "Ohnepixel won his first Infinite Royale",
+   "and then it turned into a MATH lesson"
+  ],
+  "hook_emoji": "1f62d",
+  "hook_stake": "his first win",
+  "cam": [
+   [
+    0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    8.5,
+    1200,
+    540,
+    1.2,
+    "cut"
+   ],
+   [
+    11.5,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.4,
+    1.15
+   ],
+   [
+    2.9,
+    1.25
+   ],
+   [
+    4.2,
+    1.12
+   ],
+   [
+    9.9,
+    1.15
+   ],
+   [
+    12.6,
+    1.2
+   ]
+  ],
+  "bw": [
+   [
+    4.9,
+    6.3
+   ]
+  ],
+  "full": [
+   [
+    6.3,
+    8.5
+   ]
+  ],
+  "censor": {
+   "CHAD": "CHAT"
+  },
+  "callouts": [
+   [
+    4.95,
+    6.3,
+    "*MATH CLASS*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji": [
+   [
+    1.0,
+    2.4,
+    "1f914"
+   ]
+  ],
+  "end": {
+   "t": 13.3,
+   "text": "*FORTNITE MATH CLASS*",
+   "style": "aura_crimson_bevel",
+   "emoji": "1f9e0"
+  },
+  "flash": [
+   [
+    4.9,
+    "#b04bff"
+   ]
+  ],
+  "sfx": [
+   [
+    4.9,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "silence_ok": [
+   [
+    4.2,
+    5.1
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03
+ },
+ "post": {
+  "ig": "They win their first Infinite Royale… and the next conversation is about types of infinity in math 😭 #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel won in Fortnite and then it turned into a math lesson 😭 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Won in Fortnite… Then It Turned Into a Math Lesson 😭 #shorts",
+  "yt_desc": "After their first win in the new Fortnite chapter, Ohnepixel and Caedrel wonder what Infinity actually gives them, and whether Thor's hammer comes next.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
+}

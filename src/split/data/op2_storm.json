@@ -1,0 +1,361 @@
+{
+ "name": "op2_storm",
+ "dur": 18.06,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  8.26,
+  10.84,
+  13.44,
+  16.29
+ ],
+ "face": [
+  0,
+  310,
+  452,
+  302
+ ],
+ "cam": [
+  [
+   0,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   1.2,
+   1200,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   2.6,
+   1200,
+   540,
+   1.495,
+   "punch"
+  ],
+  [
+   4.0,
+   1200,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   7.2,
+   1200,
+   500,
+   1.2,
+   "cut"
+  ],
+  [
+   10.7,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   12.1,
+   1200,
+   540,
+   1.38,
+   "punch"
+  ],
+  [
+   13.44,
+   1200,
+   540,
+   1.25,
+   "cut"
+  ],
+  [
+   14.9,
+   1200,
+   540,
+   1.438,
+   "punch"
+  ],
+  [
+   16.29,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   17.2,
+   1200,
+   540,
+   1.38,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   8.26,
+   10.7,
+   199,
+   501
+  ]
+ ],
+ "bw": [
+  [
+   5.51,
+   7.2,
+   "split/op2_storm_bw0.png"
+  ]
+ ],
+ "hearts": [
+  [
+   2.6,
+   5.6,
+   4
+  ]
+ ],
+ "dz": [
+  [
+   0.12,
+   0.46,
+   "FOCUS UP",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   0.46,
+   0.94,
+   "FOCUS UP",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   0.94,
+   1.22,
+   "FPS",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   1.22,
+   1.62,
+   "GAMER",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   1.62,
+   1.96,
+   "LOCK IN",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   1.96,
+   2.58,
+   "HERE WE GO",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   2.58,
+   3.0,
+   "I'M ONE",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   3.0,
+   3.36,
+   "LOOK AT MY",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   3.36,
+   5.06,
+   "HP AND DON'T",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   5.06,
+   5.55,
+   "SMILE OH!",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   5.55,
+   7.2,
+   "*ELIMINATED BY THE STORM*",
+   "checking_orange_type",
+   null,
+   903
+  ],
+  [
+   8.34,
+   9.64,
+   "DON'T SAY ANYTHING",
+   "cyan_italic",
+   null,
+   1473
+  ],
+  [
+   9.8,
+   10.88,
+   "DON'T SAY ANYTHING",
+   "white_yellow_accent",
+   [],
+   1473
+  ],
+  [
+   10.88,
+   11.32,
+   "CAEDREL",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   11.32,
+   11.88,
+   "I DIDN'T SEE",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   11.88,
+   12.32,
+   "I DIDN'T SEE",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   12.32,
+   12.76,
+   "THE ZONE WAS",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   12.76,
+   13.52,
+   "RIGHT BEHIND ME",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   13.52,
+   14.26,
+   "I THOUGHT I",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   14.26,
+   15.16,
+   "WAS IN ZONE",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   15.16,
+   15.6,
+   "I THOUGHT I",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   15.6,
+   16.35,
+   "WAS IN ZONE",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   16.35,
+   17.0,
+   "WE SOLD THAT",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   17.0,
+   18.06,
+   "*PLACED #2*",
+   "aura_crimson_bevel",
+   null,
+   903
+  ]
+ ],
+ "emo": [
+  [
+   13.5,
+   16.2,
+   "1f62d",
+   540,
+   693,
+   140
+  ],
+  [
+   17.0,
+   18.06,
+   "1f480",
+   540,
+   693,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   5.51,
+   "#ff2a2a"
+  ]
+ ],
+ "sfx": [
+  [
+   5.06,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.3
+  ],
+  [
+   5.55,
+   "sfx/keyboard-typing.mp3",
+   0.3,
+   1.6
+  ]
+ ],
+ "music": "closeeyes",
+ "music_gain": 0.03,
+ "fade": 0.5,
+ "layout": "stack",
+ "hook": [
+  "Ohnepixel was 1 fight away from the win",
+  "then he made THIS mistake"
+ ],
+ "emoji": "1f62d"
+}

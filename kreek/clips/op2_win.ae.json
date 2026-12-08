@@ -1,0 +1,194 @@
+{
+ "name": "op2_win",
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "src": "footage/ohne2/win.mp4",
+ "words": [
+  "footage/ohne2/win.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   11.0,
+   21.0
+  ],
+  [
+   "clip",
+   41.8,
+   45.18
+  ],
+  [
+   "clip",
+   85.2,
+   89.9
+  ]
+ ],
+ "cut_ok": [
+  11.0,
+  21.0,
+  45.18,
+  85.2
+ ],
+ "split": {
+  "layout": "stack",
+  "face": [
+   0,
+   310,
+   452,
+   302
+  ],
+  "hook": [
+   "Ohnepixel got his first win in the new Fortnite",
+   "and then the game did THIS"
+  ],
+  "hook_emoji": "1f633",
+  "hook_stake": "his first win of the new season",
+  "cam": [
+   [
+    0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    3.0,
+    1200,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    8.1,
+    1200,
+    540,
+    1.2,
+    "cut"
+   ],
+   [
+    10.0,
+    1200,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    13.38,
+    1150,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.7,
+    1.25
+   ],
+   [
+    4.1,
+    1.2
+   ],
+   [
+    9.0,
+    1.12
+   ],
+   [
+    11.6,
+    1.2
+   ],
+   [
+    14.5,
+    1.15
+   ],
+   [
+    15.9,
+    1.25
+   ]
+  ],
+  "full": [
+   [
+    6.0,
+    8.1
+   ]
+  ],
+  "censor": {
+   "PUSSIES": "P*SSIES"
+  },
+  "callouts": [
+   [
+    3.05,
+    5.95,
+    "*#1 INFINITE ROYALE*",
+    "money_lime"
+   ],
+   [
+    6.1,
+    8.05,
+    "*FIRST WIN OF THE NEW SEASON*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji": [
+   [
+    3.05,
+    5.95,
+    "1f3c6"
+   ]
+  ],
+  "end": {
+   "t": 15.9,
+   "text": "*RUN CONTINUED*",
+   "style": "ending_gold_sweep",
+   "emoji": "1f633"
+  },
+  "flash": [
+   [
+    3.05,
+    "#ffd400"
+   ],
+   [
+    13.38,
+    "#b04bff"
+   ]
+  ],
+  "sfx": [
+   [
+    3.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    0.9,
+    3.3
+   ],
+   [
+    4.3,
+    10.1
+   ],
+   [
+    13.9,
+    16.0
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.03
+ },
+ "post": {
+  "ig": "First Infinite Royale win of the new chapter… and then the run continued 😳 #Fortnite #OhnePixel #Caedrel",
+  "tt": "Ohnepixel got his first win in the new Fortnite and then THIS happened 😳 #Fortnite #OhnePixel #Caedrel #fortniteclips",
+  "yt_title": "Ohnepixel Got His First Win in the New Fortnite… Then THIS Happened 😳 #shorts",
+  "yt_desc": "Ohnepixel and Caedrel take their first Infinite Royale win of the new Fortnite chapter, then keep the run going.\n\n#Fortnite #OhnePixel #Caedrel #shorts"
+ }
+}
