@@ -41,9 +41,6 @@
   "hook_stake": "billions of dollars",
   "text": "dz",
   "dz_y": 1180,
-  "pop_words": {
-   "DOLLARS": "pops/money100.png"
-  },
   "dz_words": {
    "ROCKETS,": "cyan_italic",
    "IDEA.": "split_green_red"
@@ -105,6 +102,16 @@
    [
     14.0,
     1.12
+   ]
+  ],
+  "pops": [
+   [
+    3.68,
+    5.08,
+    "pops/money100.png",
+    210,
+    760,
+    340
    ]
   ]
  },
