@@ -43,3 +43,15 @@ Back to [[START HERE]] · style: [[Bar style]] + [[deagzzz text styles]]
 ## Lessons
 - A 2880x1620 source failed in Remotion (the compositor dropped frames) with only ~4 GB of disk free. Use 1080p sources for 1080p streams.
 - Shifting edit times after trimming a piece: use the snapped piece length from the prep output, not the cfg numbers.
+
+## Batch 2 (2026-12-08, new streamer format: `kreek/split_build.py`, layout "stack")
+- Chat clips with views for the whole Dec 7 VOD (Fortnite 7804-16860 s):
+  thor hammer 787, flying 591, worst fps player 460, Caedrel FACEPLANT 378, win 369, lol 366, W CLUTCH 203.
+  Clips past 16860 s are later streams: not allowed.
+- **op2_win** (VOD 15251-15330): the first Infinite Royale win, then "continue run… let's go", then the Infinite intro.
+- **op2_storm** (13329-13377): "look at my HP and don't smile", eliminated by the storm, placed #2, "I thought I was in zone".
+- **op2_bubble** (14040-14071): knocked and crawling, "don't move", insta bubble shield, zip line.
+- **op2_math** (15385-15409): "different types of infinities… in math", then "do we now get Thor's hammer?".
+- Skipped the "please what" / faceplant moment (12170-12190): the user's friend already clipped it (gm2_please).
+- **Phrase captions:** they break at piece cuts and on repeated lines ("don't move don't move"). Callouts inside a full-frame
+  face beat sit under the face. An ending over a white game flash uses aura_crimson_bevel (gold sweep vanished on white).

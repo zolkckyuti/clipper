@@ -56,7 +56,7 @@ for d in dz:
     if any(a <= d[0] < b for a, b in B.get('full', [])): d[5] = FULL_Y
 emo = []
 for t0, t1, txt, st, *y in B.get('callouts', []):
-    dz.append([t0, t1, txt, st, None, y[0] if y else SEAM])
+    dz.append([t0, t1, txt, st, None, y[0] if y else (FULL_Y if any(a - 0.05 <= t0 < b for a, b in B.get('full', [])) else SEAM)])
 for t0, t1, code in B.get('emoji', []):
     emo.append([t0, t1, code, 540, SEAM - 210, 140])
 sfx = list(B.get('sfx', []))

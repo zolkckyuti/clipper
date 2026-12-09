@@ -347,3 +347,7 @@
 ## 2026-12-07 (Ohnepixel x Caedrel Fortnite co-stream, Reach / Content Rewards; deagzzz text styles)
 - Ohnepixel Found the New Fortnite Hammer… But It Won't Let Him Pick It Up 😭 · Ohnepixel Finally Picked Up the New Hammer… Then It Did THIS 😳
 - Ohnepixel Walked Into the New Infinity Tower… Look What Was Inside 👀 · This Golden Fortnite Skin Is So Rare People Are Crying Over It 😭
+
+## 2026-12-08 (Ohnepixel batch 2, streamer format: KreekCraft stack layout + friend's editing, src/split)
+- Ohnepixel Got His First Win in the New Fortnite… Then THIS Happened 😳 · Ohnepixel Was 1 Fight Away From the Win… Then He Made THIS Mistake 😭
+- Ohnepixel Was Crawling For His Life… Until THIS Saved Him 😳 · Ohnepixel Won in Fortnite… Then It Turned Into a Math Lesson 😭

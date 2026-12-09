@@ -1,0 +1,247 @@
+{
+ "name": "op2_win",
+ "dur": 18.08,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  10.0,
+  13.38
+ ],
+ "face": [
+  0,
+  310,
+  452,
+  302
+ ],
+ "cam": [
+  [
+   0,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   1.7,
+   1200,
+   540,
+   1.438,
+   "punch"
+  ],
+  [
+   3.0,
+   1200,
+   470,
+   1.15,
+   "cut"
+  ],
+  [
+   4.1,
+   1200,
+   470,
+   1.38,
+   "punch"
+  ],
+  [
+   8.1,
+   1200,
+   540,
+   1.2,
+   "cut"
+  ],
+  [
+   9.0,
+   1200,
+   540,
+   1.344,
+   "punch"
+  ],
+  [
+   10.0,
+   1200,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   11.6,
+   1200,
+   540,
+   1.38,
+   "punch"
+  ],
+  [
+   13.38,
+   1150,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   14.5,
+   1150,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   15.9,
+   1150,
+   540,
+   1.438,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   6.0,
+   8.1,
+   107,
+   519
+  ]
+ ],
+ "bw": [],
+ "hearts": [],
+ "dz": [
+  [
+   0.14,
+   1.02,
+   "THIS NO I",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   1.02,
+   3.05,
+   "SHOULDN'T OH YEAH",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   3.05,
+   5.95,
+   "*#1 INFINITE ROYALE*",
+   "money_lime",
+   null,
+   903
+  ],
+  [
+   6.1,
+   8.05,
+   "*FIRST WIN OF THE NEW SEASON*",
+   "checking_orange_type",
+   null,
+   1473
+  ],
+  [
+   10.04,
+   10.76,
+   "CONTINUE RUN",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   10.76,
+   11.8,
+   "CONTINUE RUN WE'RE",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   11.8,
+   13.24,
+   "NO P*SSIES LET'S",
+   "yellow_shine",
+   null,
+   903
+  ],
+  [
+   13.24,
+   13.48,
+   "GO",
+   "pink_italic",
+   null,
+   903
+  ],
+  [
+   13.48,
+   15.88,
+   "OH MY GOD",
+   "cyan_italic",
+   null,
+   903
+  ],
+  [
+   15.88,
+   15.9,
+   "OH MY GOD",
+   "white_yellow_accent",
+   [],
+   903
+  ],
+  [
+   15.9,
+   18.08,
+   "*RUN CONTINUED*",
+   "aura_crimson_bevel",
+   null,
+   903
+  ]
+ ],
+ "emo": [
+  [
+   3.05,
+   5.95,
+   "1f3c6",
+   540,
+   693,
+   140
+  ],
+  [
+   15.9,
+   18.08,
+   "1f633",
+   540,
+   693,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   3.05,
+   "#ffd400"
+  ],
+  [
+   13.38,
+   "#b04bff"
+  ]
+ ],
+ "sfx": [
+  [
+   3.05,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.3
+  ],
+  [
+   6.1,
+   "sfx/keyboard-typing.mp3",
+   0.3,
+   1.84
+  ]
+ ],
+ "music": "closeeyes",
+ "music_gain": 0.03,
+ "fade": 0.5,
+ "layout": "stack",
+ "hook": [
+  "Ohnepixel got his first win in the new Fortnite",
+  "and then the game did THIS"
+ ],
+ "emoji": "1f633"
+}

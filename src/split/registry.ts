@@ -3,5 +3,6 @@ import type {Split} from './SplitClip';
 import op2_bubble from './data/op2_bubble.json';
 import op2_math from './data/op2_math.json';
 import op2_storm from './data/op2_storm.json';
+import op2_win from './data/op2_win.json';
 import split_op_worthy from './data/split_op_worthy.json';
-export const SPLITS: Record<string, Split> = {op2_bubble, op2_math, op2_storm, split_op_worthy} as unknown as Record<string, Split>;
+export const SPLITS: Record<string, Split> = {op2_bubble, op2_math, op2_storm, op2_win, split_op_worthy} as unknown as Record<string, Split>;
