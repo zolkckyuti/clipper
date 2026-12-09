@@ -351,3 +351,8 @@
 ## 2026-12-08 (Ohnepixel batch 2, streamer format: KreekCraft stack layout + friend's editing, src/split)
 - Ohnepixel Got His First Win in the New Fortnite… Then THIS Happened 😳 · Ohnepixel Was 1 Fight Away From the Win… Then He Made THIS Mistake 😭
 - Ohnepixel Was Crawling For His Life… Until THIS Saved Him 😳 · Ohnepixel Won in Fortnite… Then It Turned Into a Math Lesson 😭
+
+## 2026-12-09 (Marathon Phase 2 Open Play Week, Jack Gordon, BYB Trevor batch 4)
+- This Marathon Squad Went Up Against a Boss… Watch How They Took It Down 😳 · Marathon's New Throwing Knife Has a Trick Nobody Expects 😳
+- Bezos and Musk Aren't Really Fighting Over Rockets… They're Fighting Over THIS 👀 · The Bezos vs Musk Space Feud… Explained in ONE Sentence 😭
+- Trevor Lawrence Might Do THIS After His Next Touchdown 😳 · Trevor Lawrence Called THIS NFL Legend When His Rookie Year Went Wrong 😳

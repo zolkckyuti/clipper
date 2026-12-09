@@ -40,3 +40,28 @@ Back to [[START HERE]] · template `src/byb/PodClip.tsx` with `wide: true`
   - **Close:** each clip ends on a question for comments.
   - **Results:** mar2_bishop 13.7 s, mar2_exped 13.6 s, mar2_symb 19.2 s. Silence under 0.1 s windows is ≤ 6 % in each.
   - **Pieces from two sources:** a piece may name its own source in prep (`{"src": …}`), as the Expedition clip does for the trailer's Dec 8 card.
+
+## Phase 2: Open Play Week (2026-12-09, creator kit by virality.gg / Acrune)
+- **Kit:** Drive 1_HZ4sImHe9Qe5VtD1X_Kh7gFzfPkaRo1 ("0. START HERE" doc).
+  - 1. Official trailer;
+  - 2. Runner showcases;
+  - 3. 34 feature clips: Bungie dev interviews over gameplay, with speech;
+  - 4. 15 gameplay B-roll clips, no speech;
+  - 5. Approved music: the Marathon OST WAVs, the ONLY music allowed;
+  - 6. Example (the Bishop clip).
+- **Rules:**
+  - real gameplay plus on-screen text in the first 3 s, with no loading screens or dead air;
+  - correct dates, features and modes;
+  - **end every clip with the on-screen line "Download and play Marathon for free until December 15"**;
+  - #BungiePartner in every caption, never #ad;
+  - original audio or approved Marathon music only, no trending audio (so no swoosh or boom SFX);
+  - kit and official footage only;
+  - never say "coming soon", "launching December 8", "free next week", "free forever" or "permanently free";
+  - show squad moments, clutch plays, Expedition PvE or 3v3 Deathmatch; Crew Up can be mentioned;
+  - at least 40 % Tier 1 audience and at least 0.5 % engagement;
+  - over 1K views needs demo verification (Acrune Discord ticket).
+- **Payout:** $2 per 1K views, up to $350 per post.
+- **Template:** BarClip `foot` + `foot_t` (the closing line from that time) and `cut_sfx: 0`.
+- **Clips:**
+  - **m3_squad** (Gameplay 02: squad takes down a boss, game audio, *SQUAD UP* / *BOSS DOWN*);
+  - **m3_knife** (Feature 20: dev on the throwing knife, "won't one-shot purple shields… if you miss, you can go pick it up").

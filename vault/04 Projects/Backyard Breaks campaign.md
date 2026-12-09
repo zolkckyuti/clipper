@@ -67,3 +67,11 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
   - prep upscales to 2880×1620 with lanczos and light unsharp;
   - zoom 1.35 keeps Trevor's face and upper body.
 - There is no BYB logo file in the assets, so PodClip `brand` draws an "@BACKYARDBREAKS" wordmark.
+
+## 2026-12-09: Trevor batch 4 (Bar style, deagzzz text)
+- **bar_tl_celly** (cold open "10-10" → the PSA 10 celly pitch → "I like that").
+- **bar_tl_peyton** (cold open "I talked to him when it was not going well" → *PEYTON MANNING* reveal).
+- **Lessons:**
+  - 2880-wide prepped sources fail in Remotion here: use `scale` [1920,1080] for 1080p sources.
+  - Whisper writes "selly" for celly: add cfg `fix`.
+  - Put cut boundaries in word gaps. The snap otherwise pulls in neighbours ("season", a doubled "well").
