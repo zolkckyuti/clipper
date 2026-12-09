@@ -1,0 +1,125 @@
+{
+ "name": "m3_squad",
+ "src": "footage/mar3/g02_squadboss.mp4",
+ "words": [],
+ "pieces": [
+  [
+   "clip",
+   0.5,
+   20.4
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "This Marathon squad went up against a boss",
+   "watch how they took it down"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a boss fight",
+  "text": "dz",
+  "dz_y": 1130,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.57,
+    980,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    15.6,
+    960,
+    520,
+    1.05,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.6,
+    1.12
+   ],
+   [
+    3.4,
+    1.0
+   ],
+   [
+    5.0,
+    1.15
+   ],
+   [
+    6.8,
+    1.05
+   ],
+   [
+    10.4,
+    1.2
+   ],
+   [
+    12.2,
+    1.1
+   ],
+   [
+    13.9,
+    1.2
+   ],
+   [
+    17.2,
+    1.15
+   ],
+   [
+    18.6,
+    1.25
+   ]
+  ],
+  "callouts": [
+   [
+    0.2,
+    2.6,
+    "*SQUAD UP*",
+    "money_lime",
+    880
+   ],
+   [
+    14.4,
+    16.8,
+    "*BOSS DOWN*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "flash": [
+   [
+    14.5,
+    "#2bff5a"
+   ]
+  ],
+  "cut_sfx": 0,
+  "foot": "Download and play Marathon for free until December 15",
+  "foot_t": 16.9
+ },
+ "post": {
+  "ig": "Squad up and take down the boss 😳 Download and play Marathon for free until December 15 #BungiePartner #Marathon #MarathonGame",
+  "tt": "This Marathon squad went up against a boss… watch how they took it down 😳 Play free until December 15 #BungiePartner #Marathon #MarathonGame #fps",
+  "yt_title": "This Marathon Squad Went Up Against a Boss… Watch How They Took It Down 😳 #shorts",
+  "yt_desc": "A full squad takes down a boss in Marathon: Symbiosis. Download and play Marathon for free until December 15 on Steam, PlayStation and Xbox.\n\n#BungiePartner #Marathon #MarathonGame #shorts"
+ }
+}

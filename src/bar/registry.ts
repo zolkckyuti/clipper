@@ -26,4 +26,5 @@ import bar_tl_ntrip from './data/bar_tl_ntrip.json';
 import bar_tl_presnap from './data/bar_tl_presnap.json';
 import bar_tl_ticket from './data/bar_tl_ticket.json';
 import bar_tl_tiger from './data/bar_tl_tiger.json';
-export const BARS: Record<string, Bar> = {bar_mar_bishop3, bar_mar_dm, bar_mar_limbo, bar_mar_pve, bar_mar_sil, bar_mar_zone, bar_op_hammer, bar_op_miku, bar_op_vault, bar_op_worthy, bar_pd_colton, bar_pd_throws, bar_pd_uni, bar_pd_wire, bar_sp_brand, bar_sp_ceo, bar_sp_lonely, bar_sp_million, bar_sp_money, bar_sp_school, bar_tl_20k, bar_tl_goat2, bar_tl_ntrip, bar_tl_presnap, bar_tl_ticket, bar_tl_tiger} as unknown as Record<string, Bar>;
+import m3_squad from './data/m3_squad.json';
+export const BARS: Record<string, Bar> = {bar_mar_bishop3, bar_mar_dm, bar_mar_limbo, bar_mar_pve, bar_mar_sil, bar_mar_zone, bar_op_hammer, bar_op_miku, bar_op_vault, bar_op_worthy, bar_pd_colton, bar_pd_throws, bar_pd_uni, bar_pd_wire, bar_sp_brand, bar_sp_ceo, bar_sp_lonely, bar_sp_million, bar_sp_money, bar_sp_school, bar_tl_20k, bar_tl_goat2, bar_tl_ntrip, bar_tl_presnap, bar_tl_ticket, bar_tl_tiger, m3_squad} as unknown as Record<string, Bar>;

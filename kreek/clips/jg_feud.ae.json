@@ -1,0 +1,90 @@
+{
+ "name": "jg_feud",
+ "src": "footage/jack/bezos_musk.mp4",
+ "words": [
+  "footage/jack/bezos_musk.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   456.7,
+   461.3
+  ],
+  [
+   "clip",
+   462.45,
+   467.45
+  ],
+  [
+   "clip",
+   478.85,
+   485.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "The Bezos vs Musk space feud",
+   "explained in ONE sentence"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "the Bezos vs Musk feud",
+  "text": "dz",
+  "dz_y": 1180,
+  "dz_words": {
+   "FANFICTION.": "pink_italic",
+   "MUSK": "split_green_red",
+   "BEZOS": "split_green_red"
+  },
+  "emoji_words": {
+   "FANBOY": "1f602",
+   "FEUD.": "1f525"
+  },
+  "flash": [
+   [
+    9.6,
+    "#ff2a2a"
+   ]
+  ],
+  "sfx": [
+   [
+    9.6,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.035,
+  "endcard": {
+   "t": 14.9,
+   "words": [
+    [
+     "NEXT",
+     "yellow"
+    ],
+    [
+     "DOOR",
+     "yellow"
+    ]
+   ],
+   "text": "*NEXT DOOR*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "@truejackofalltrades broke down the Bezos vs Musk space feud perfectly 😭 Full video on Jack's YouTube, subscribe via the link in bio #JackGordon #elonmusk #jeffbezos",
+  "tt": "@professorjoat explained the Bezos vs Musk feud in one sentence 😭 Full video on Jack's YouTube, subscribe via the link in bio #JackGordon #elonmusk #jeffbezos",
+  "yt_title": "The Bezos vs Musk Space Feud… Explained in ONE Sentence 😭 #shorts",
+  "yt_desc": "Jack Gordon on the two space rivals: Bezos wants brand new worlds in orbit, Musk wants to move into the one next door. Watch the full video on @truejackofalltrades's YouTube channel and subscribe for more.\n\n#JackGordon #elonmusk #jeffbezos #shorts"
+ }
+}

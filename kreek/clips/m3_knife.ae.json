@@ -1,0 +1,157 @@
+{
+ "name": "m3_knife",
+ "src": "footage/mar3/f20_knife.mp4",
+ "words": [
+  "footage/mar3/f20_knife.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   24.55,
+   33.6
+  ],
+  [
+   "clip",
+   39.45,
+   41.15
+  ],
+  [
+   "clip",
+   41.85,
+   45.55
+  ]
+ ],
+ "fix": {
+  "think": "kill"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "cut_ok": [
+  33.6,
+  41.15,
+  45.55
+ ],
+ "bar": {
+  "hook": [
+   "Marathon's new throwing knife",
+   "has a trick nobody expects"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "the new throwing knife",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    1330,
+    470,
+    1.1,
+    "cut"
+   ],
+   [
+    3.63,
+    650,
+    400,
+    1.5,
+    "cut"
+   ],
+   [
+    5.23,
+    1330,
+    470,
+    1.1,
+    "cut"
+   ],
+   [
+    9.05,
+    650,
+    400,
+    1.5,
+    "cut"
+   ],
+   [
+    10.75,
+    1330,
+    470,
+    1.1,
+    "cut"
+   ],
+   [
+    12.07,
+    650,
+    400,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.8,
+    1.2
+   ],
+   [
+    4.5,
+    1.12
+   ],
+   [
+    6.9,
+    1.2
+   ],
+   [
+    8.2,
+    1.1
+   ],
+   [
+    10.0,
+    1.12
+   ],
+   [
+    11.5,
+    1.2
+   ],
+   [
+    13.2,
+    1.12
+   ]
+  ],
+  "dz_words": {
+   "KNIFE.": "red_stroke_lime",
+   "SHIELDS,": "cyan_italic"
+  },
+  "callouts": [
+   [
+    12.2,
+    13.5,
+    "*PICK IT BACK UP*",
+    "checking_orange_type",
+    880
+   ]
+  ],
+  "emoji_words": {
+   "SPICY": "1f525"
+  },
+  "flash": [
+   [
+    12.2,
+    "#ffd400"
+   ]
+  ],
+  "cut_sfx": 0,
+  "foot": "Download and play Marathon for free until December 15",
+  "foot_t": 11.7
+ },
+ "post": {
+  "ig": "Marathon's throwing knife won't one-shot purple shields… but miss and you can just pick it back up 😳 Play free until December 15 #BungiePartner #Marathon #MarathonGame",
+  "tt": "Marathon's new throwing knife has a trick nobody expects 😳 Download and play free until December 15 #BungiePartner #Marathon #MarathonGame #fps",
+  "yt_title": "Marathon's New Throwing Knife Has a Trick Nobody Expects 😳 #shorts",
+  "yt_desc": "Bungie on the throwing knife in Marathon: Symbiosis, a spicy one-shot that won't kill purple shields, and you can pick it back up if you miss. Download and play Marathon for free until December 15.\n\n#BungiePartner #Marathon #MarathonGame #shorts"
+ }
+}

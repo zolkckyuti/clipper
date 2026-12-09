@@ -21,6 +21,7 @@ export type Bar = {
   music?: string; music_gain?: number; cut_sfx?: number;
   logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
+  foot_t?: number;                                // show the foot text only from this time (Marathon Phase 2: the closing line ends every clip)
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
   dz?: [number, number, string, DzStyleId, number[] | null, number][];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y] (src/dz)
@@ -105,7 +106,8 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
-    {ok && P.foot && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
+    {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
+      opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}
     <OffthreadVideo src={src} style={{display: 'none'}} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}

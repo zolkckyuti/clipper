@@ -1,0 +1,189 @@
+{
+ "name": "bar_tl_peyton",
+ "src": ".work/tl/src/peyton.mp4",
+ "words": [
+  ".work/tl/src/peyton.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   39.75,
+   41.3
+  ],
+  [
+   "clip",
+   20.3,
+   26.2
+  ],
+  [
+   "clip",
+   41.5,
+   46.48
+  ],
+  [
+   "clip",
+   47.0,
+   51.4
+  ]
+ ],
+ "cut_ok": [
+  39.75,
+  41.3,
+  20.3,
+  26.2,
+  41.5,
+  46.48,
+  47.0,
+  51.59
+ ],
+ "fix": {
+  "indie": "INDY",
+  "um": ""
+ },
+ "merge": [],
+ "scale": [
+  2880,
+  1620
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence called THIS NFL legend",
+   "when his rookie year went wrong"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "an NFL legend",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    1440,
+    600,
+    1.7,
+    "cut"
+   ],
+   [
+    1.55,
+    520,
+    650,
+    1.5,
+    "cut"
+   ],
+   [
+    6.35,
+    1440,
+    600,
+    1.6,
+    "cut"
+   ],
+   [
+    8.9,
+    1440,
+    760,
+    1.0,
+    "cut"
+   ],
+   [
+    10.3,
+    1440,
+    600,
+    1.7,
+    "cut"
+   ],
+   [
+    11.95,
+    1440,
+    600,
+    1.55,
+    "cut"
+   ],
+   [
+    14.3,
+    1440,
+    600,
+    1.75,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.8,
+    1.12
+   ],
+   [
+    3.2,
+    1.15
+   ],
+   [
+    4.8,
+    1.1
+   ],
+   [
+    7.5,
+    1.15
+   ],
+   [
+    13.1,
+    1.12
+   ],
+   [
+    15.5,
+    1.12
+   ]
+  ],
+  "callouts": [
+   [
+    9.6,
+    11.9,
+    "*PEYTON MANNING*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "emoji_words": {
+   "WELL": "1f62c",
+   "INTERCEPTIONS": "1f480"
+  },
+  "flash": [
+   [
+    9.6,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    9.6,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 15.4,
+   "words": [
+    [
+     "ROUGH",
+     "white"
+    ],
+    [
+     "YEARS",
+     "white"
+    ]
+   ],
+   "text": "*EVEN LEGENDS STRUGGLE*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence on who he called when his rookie year wasn't going well… and why 😳 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars",
+  "tt": "Trevor Lawrence called THIS NFL legend when his rookie year went wrong 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Whatnot",
+  "yt_title": "Trevor Lawrence Called THIS NFL Legend When His Rookie Year Went Wrong 😳 #shorts",
+  "yt_desc": "Trevor Lawrence tells Grant who he reached out to during a rough rookie season, live on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}
