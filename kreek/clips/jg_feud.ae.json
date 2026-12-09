@@ -13,6 +13,11 @@
   [
    "clip",
    462.45,
+   464.3
+  ],
+  [
+   "clip",
+   465.3,
    467.45
   ],
   [
@@ -79,7 +84,29 @@
    ],
    "text": "*NEXT DOOR*",
    "style": "ending_gold_sweep"
-  }
+  },
+  "punch": [
+   [
+    2.4,
+    1.15
+   ],
+   [
+    8.0,
+    1.12
+   ],
+   [
+    11.0,
+    1.15
+   ],
+   [
+    13.2,
+    1.05
+   ],
+   [
+    15.4,
+    1.15
+   ]
+  ]
  },
  "post": {
   "ig": "@truejackofalltrades broke down the Bezos vs Musk space feud perfectly 😭 Full video on Jack's YouTube, subscribe via the link in bio #JackGordon #elonmusk #jeffbezos",
