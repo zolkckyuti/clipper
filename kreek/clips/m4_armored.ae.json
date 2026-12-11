@@ -1,0 +1,123 @@
+{
+ "name": "m4_armored",
+ "src": "footage/mar3/g05_armored.mp4",
+ "pieces": [
+  [
+   "clip",
+   12.0,
+   31.8
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.5
+ ],
+ "words": [],
+ "bar": {
+  "hook": [
+   "Marathon has an ARMORED ALIEN",
+   "and this is how you take it down"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "the armored alien",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.4,
+    1.15
+   ],
+   [
+    3.1,
+    1.0
+   ],
+   [
+    4.8,
+    1.22
+   ],
+   [
+    6.5,
+    1.08
+   ],
+   [
+    8.2,
+    1.15
+   ],
+   [
+    9.9,
+    1.0
+   ],
+   [
+    11.6,
+    1.22
+   ],
+   [
+    13.3,
+    1.08
+   ],
+   [
+    15.0,
+    1.15
+   ],
+   [
+    16.7,
+    1.0
+   ],
+   [
+    18.4,
+    1.22
+   ]
+  ],
+  "callouts": [
+   [
+    0.2,
+    2.6,
+    "*ARMORED ALIEN*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    12.4,
+    14.8,
+    "*DON'T STOP SHOOTING*",
+    "checking_orange_type",
+    880
+   ]
+  ],
+  "flash": [
+   [
+    6.0,
+    "#ff2bd6"
+   ],
+   [
+    12.4,
+    "#2b7bff"
+   ]
+  ],
+  "cut_sfx": 0,
+  "foot": "Download and play Marathon for free until December 15",
+  "foot_t": 16.8
+ },
+ "post": {
+  "ig": "Marathon's armored alien does NOT go down easy 😳 Download and play Marathon for free until December 15 #BungiePartner #Marathon #MarathonGame",
+  "tt": "Marathon has an ARMORED ALIEN and this is how you take it down 😳 Play free until December 15 #BungiePartner #Marathon #MarathonGame #fps",
+  "yt_title": "Marathon Has an ARMORED ALIEN… This Is How You Take It Down 😳 #shorts",
+  "yt_desc": "A brutal industrial showdown with the armored alien in Marathon: Symbiosis. Download and play Marathon for free until December 15 on Steam, PlayStation and Xbox.\n\n#BungiePartner #Marathon #MarathonGame #shorts"
+ }
+}
