@@ -356,3 +356,6 @@
 - This Marathon Squad Went Up Against a Boss… Watch How They Took It Down 😳 · Marathon's New Throwing Knife Has a Trick Nobody Expects 😳
 - Bezos and Musk Aren't Really Fighting Over Rockets… They're Fighting Over THIS 👀 · The Bezos vs Musk Space Feud… Explained in ONE Sentence 😭
 - Trevor Lawrence Might Do THIS After His Next Touchdown 😳 · Trevor Lawrence Called THIS NFL Legend When His Rookie Year Went Wrong 😳
+
+## 2026-12-11 (VALORANT OPERATION NIGHTFALL, Fade)
+- Wait… THAT'S Fade?? Her New Look in OPERATION NIGHTFALL 😳 · Here's What Everyone Missed in Fade's OPERATION NIGHTFALL Trailer 👀

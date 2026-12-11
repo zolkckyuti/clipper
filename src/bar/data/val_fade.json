@@ -1,0 +1,155 @@
+{
+ "name": "val_fade",
+ "dur": 17.5,
+ "src_wh": [
+  1080,
+  1920
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   540,
+   900,
+   1.0,
+   "cut"
+  ],
+  [
+   1.2,
+   540,
+   900,
+   1.1,
+   "punch"
+  ],
+  [
+   2.4,
+   540,
+   900,
+   1.16,
+   "punch"
+  ],
+  [
+   3.6,
+   540,
+   900,
+   1.05,
+   "punch"
+  ],
+  [
+   5.2,
+   540,
+   900,
+   1.14,
+   "punch"
+  ],
+  [
+   7.2,
+   540,
+   900,
+   1.08,
+   "punch"
+  ],
+  [
+   8.6,
+   540,
+   900,
+   1.16,
+   "punch"
+  ],
+  [
+   10.4,
+   540,
+   900,
+   1.06,
+   "punch"
+  ],
+  [
+   12.2,
+   540,
+   900,
+   1.14,
+   "punch"
+  ],
+  [
+   14.0,
+   540,
+   900,
+   1.07,
+   "punch"
+  ],
+  [
+   15.6,
+   540,
+   900,
+   1.15,
+   "punch"
+  ]
+ ],
+ "hook": [
+  "wait… THAT'S Fade??",
+  "her new look in OPERATION NIGHTFALL"
+ ],
+ "emoji": "1f633",
+ "flash": [
+  [
+   2.0,
+   "#ff2a2a"
+  ],
+  [
+   7.1,
+   "#b04bff"
+  ]
+ ],
+ "sfx": [],
+ "cut_sfx": 0.12,
+ "cap": {
+  "caps": [
+   {
+    "f0": 960,
+    "f1": 1050,
+    "lines": [
+     [
+      {
+       "t": "NIGHTFALL",
+       "f": 960,
+       "c": "red"
+      }
+     ]
+    ]
+   }
+  ],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "snow": 16.0,
+ "dz": [
+  [
+   2.0,
+   5.2,
+   "*BUT I'VE LOST THOUSANDS*",
+   "aura_crimson_bevel",
+   null,
+   1180
+  ],
+  [
+   7.1,
+   9.0,
+   "*FADE*",
+   "money_lime",
+   null,
+   880
+  ],
+  [
+   16.0,
+   17.5,
+   "*OPERATION NIGHTFALL*",
+   "ending_gold_sweep",
+   null,
+   845
+  ]
+ ]
+}

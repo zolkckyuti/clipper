@@ -1,0 +1,39 @@
+---
+tags: [project, campaign, valorant, fade, clipinfluence]
+date: 2026-12-11
+---
+# VALORANT OPERATION NIGHTFALL, Phase 1 (Clip Influence, Content Rewards)
+
+Back to [[START HERE]] · style: [[Bar style]] + [[deagzzz text styles]]
+
+- **Campaign:** contentrewards.com/c/campaigns/1926b9eb-…, $1.80 per 1K verified views. TikTok / IG Reels / YT Shorts.
+- **Docs:** guidelines 1uExgwtSBop5aetJ9EonphFlT6dT2NxX9EuO1lzijALg and clip examples 1ABDb0K-rHwcm1pF97fz86uLoOcpsTlUb0fHiZ1gPdsw.
+  **The asset folders are confidential: never share their links.**
+- **Rules:**
+  - **Format:** 9:16, at least 15 s, with an on-screen hook ("super").
+  - **Focus:** Fade, OPERATION NIGHTFALL or the trailer. Fade may be named; other agents must not be.
+  - **Accuracy:** no speculation presented as canon, no leaks.
+  - **Footage:** approved only (the Content Library, the trailer assets, relevant Fade assets).
+  - **Music:** the approved soundtrack or trending audio.
+  - **Hashtags:** #valorant plus #valorantoperationnightfall #fadevalorant; no #ad.
+  - **Captions:** written like a fan.
+  - **Posting:** Phase 1 window Dec 10–16, 2026, views counted until Dec 17. Posts stay public for 30 days.
+  - **Audience:** at least 30 % US and at least 0.20 % engagement.
+  - **Pages:** **no dedicated pages.** Use grown theme pages (VALORANT, FPS, gaming, edits, lore, esports, gaming clips)
+    with 2,500+ followers, or get an admin's OK in the Whop support chat. The page may never carry gore, porn or violent content.
+- **Downloads:** the Drive files are restricted, so the anonymous download was BLOCKED. The user uploaded the files as zips.
+  - Trailer: 1920x1080, 67.5 s.
+  - Vertical short: 1080x1920, 57.8 s, with burned-in subtitles.
+  - Three splices and one highlight: 1920x804.
+  - Fade teaser: 1080x1920, 16 s.
+  - All of it is mostly music. Lines: "You may have lost a brother, but I've lost thousands of brothers" (short 29–34),
+    "It's time" (20.2), "She's here" (52.1).
+  - Dates on the cards: Jan 22 in person in select cities, Jan 23 online watch parties and creator co-streams,
+    Jan 24 on YouTube; the short says JANUARY 2027.
+- **Streamer reactions:** the user allows them, but the rules are unclear: ask a Clip Influence admin first.
+  The only Twitch clip found (sinatraa "NIGHTFALL TRAILER") is just the TGA broadcast, with no visible reaction.
+- **Clips (2026-12-11):**
+  - **val_fade** (short 28.9–46.4, the "thousands of brothers" line → Fade's new look, *OPERATION NIGHTFALL* end);
+  - **val_missed** (eyes → nightmares → "She's here" → the JANUARY 2027 card).
+  - Both use the bar layout, QUALITY 0.4 and no added music.
+  - Punch-ins stay at 1.15× or less because the 1080-wide source goes soft.
