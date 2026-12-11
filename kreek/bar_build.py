@@ -72,7 +72,7 @@ for r in _R: print('RETENTION', r)
 if _R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam, hook=B['hook'], emoji=B.get('emoji'),
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
-           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), foot=B.get('foot'), foot_t=B.get('foot_t'),
+           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), foot=B.get('foot'), foot_t=B.get('foot_t'), full=B.get('full'),
            cap=dict(caps=caps, capY=B.get('cap_y', 912), capStyle=dict(A7.CAP_STYLE)))
 # image pop-ups: explicit [[t0, t1, path, x, y, w]] and/or "pop_words": {"YOUTUBE": "pops/youtube.png"} placed on the
 # first time each word is said (1.3 s on screen, centred in the upper half of the video panel, 520 px wide)

@@ -25,10 +25,13 @@ export type Bar = {
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
   dz?: [number, number, string, DzStyleId, number[] | null, number][];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y] (src/dz)
+  full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
 };
 
-const FPS = 60, WD = 1080, PT = 420, PH = 1080;
+const FPS = 60, WD = 1080;
+// panel: the 1080x1080 square in the bars, or the whole 1080x1920 frame when the clip sets "full" (user 2026-12-11: full 9:16 version)
+let PT = 420, PH = 1080;
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
 const cubicOut = (x: number) => 1 - Math.pow(1 - c01(x), 3);
@@ -63,6 +66,7 @@ const xf = (P: Bar, c: {cx: number; cy: number; z: number}) => {
 
 export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const P = BARS[clip];
+  PT = P.full ? 0 : 420; PH = P.full ? 1920 : 1080;
   const ok = useFonts();
   const f = useCurrentFrame(), s = f / FPS;
   const src = staticFile(`byb3/${P.name}_src.mp4`);
@@ -87,7 +91,8 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
-    {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: 1920 - 396, textAlign: 'center', color: '#fff',
+    {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - 330 : 1920 - 396, textAlign: 'center', color: '#fff',
+      textShadow: P.full ? '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)' : undefined,
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
       fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook.length - 1 && P.emoji ? 2 : 0))))))}}>

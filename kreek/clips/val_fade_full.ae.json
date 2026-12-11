@@ -1,0 +1,130 @@
+{
+ "name": "val_fade_full",
+ "src": "footage/val/src/short916.mp4",
+ "pieces": [
+  [
+   "clip",
+   28.9,
+   46.4
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1080,
+  1920
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "hook": [
+   "wait… THAT'S Fade??",
+   "her new look in OPERATION NIGHTFALL"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Fade's new look",
+  "text": "dz",
+  "dz_y": 1400,
+  "cam": [
+   [
+    0,
+    540,
+    900,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.2,
+    1.1
+   ],
+   [
+    2.4,
+    1.16
+   ],
+   [
+    3.6,
+    1.05
+   ],
+   [
+    5.2,
+    1.14
+   ],
+   [
+    7.2,
+    1.08
+   ],
+   [
+    8.6,
+    1.16
+   ],
+   [
+    10.4,
+    1.06
+   ],
+   [
+    12.2,
+    1.14
+   ],
+   [
+    14.0,
+    1.07
+   ],
+   [
+    15.6,
+    1.15
+   ]
+  ],
+  "callouts": [
+   [
+    2.0,
+    5.2,
+    "*BUT I'VE LOST THOUSANDS*",
+    "aura_crimson_bevel",
+    1400
+   ],
+   [
+    7.1,
+    9.0,
+    "*FADE*",
+    "money_lime",
+    1150
+   ]
+  ],
+  "flash": [
+   [
+    2.0,
+    "#ff2a2a"
+   ],
+   [
+    7.1,
+    "#b04bff"
+   ]
+  ],
+  "cut_sfx": 0.12,
+  "endcard": {
+   "t": 16.0,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 1500
+  },
+  "full": true
+ },
+ "post": {
+  "ig": "fade mains… we are SO back 😳 her new look in OPERATION NIGHTFALL #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "Fade's new look is actually insane 😳 \"i've lost thousands of brothers\" #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Fade's New Look in OPERATION NIGHTFALL Is Actually Insane 😳 #shorts",
+  "yt_desc": "Fade in VALORANT's OPERATION NIGHTFALL. What actually happened to her? Theories below.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

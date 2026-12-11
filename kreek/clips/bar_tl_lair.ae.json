@@ -1,0 +1,181 @@
+{
+ "name": "bar_tl_lair",
+ "src": ".work/tl/src/lair.mp4",
+ "words": [
+  ".work/tl/src/lair.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   13.95,
+   14.95
+  ],
+  [
+   "clip",
+   3.42,
+   18.75
+  ]
+ ],
+ "cut_ok": [
+  13.95,
+  14.95,
+  3.42,
+  18.75
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence just agreed to come back",
+   "and rip packs with them"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Trevor coming back to rip packs",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    1.0,
+    347,
+    433,
+    1.5,
+    "cut"
+   ],
+   [
+    2.1,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    3.1,
+    347,
+    433,
+    1.5,
+    "cut"
+   ],
+   [
+    6.0,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    9.3,
+    347,
+    433,
+    1.5,
+    "cut"
+   ],
+   [
+    11.0,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    13.4,
+    960,
+    400,
+    1.75,
+    "cut"
+   ],
+   [
+    15.0,
+    960,
+    507,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    4.5,
+    1.12
+   ],
+   [
+    7.6,
+    1.12
+   ],
+   [
+    12.2,
+    1.1
+   ],
+   [
+    15.8,
+    1.1
+   ]
+  ],
+  "dz_words": {
+   "AWESOME.": "money_lime",
+   "LAIR": "split_green_red"
+  },
+  "emoji_words": {
+   "AWESOME.": "1f525",
+   "WELCOME.": "1f91d"
+  },
+  "flash": [
+   [
+    0.05,
+    "#2bff5a"
+   ],
+   [
+    13.4,
+    "#2bff5a"
+   ]
+  ],
+  "sfx": [
+   [
+    0.1,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 15.4,
+   "words": [
+    [
+     "ALWAYS",
+     "green"
+    ],
+    [
+     "WELCOME",
+     "green"
+    ]
+   ],
+   "text": "*ALWAYS WELCOME*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence wants to come back to the Lair in the off-season just to rip product and chill 😳 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars",
+  "tt": "Trevor Lawrence just agreed to come back and rip packs 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Whatnot",
+  "yt_title": "Trevor Lawrence Just Agreed to Come Back and Rip Packs 😳 #shorts",
+  "yt_desc": "Grant asks Trevor Lawrence if he'd come back to the Lair in the off-season, and he's in. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars #shorts"
+ }
+}

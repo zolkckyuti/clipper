@@ -1,0 +1,188 @@
+{
+ "name": "bar_tl_open",
+ "src": ".work/tl/src/coen.mp4",
+ "words": [
+  ".work/tl/src/cohen.words.json"
+ ],
+ "pieces": [
+  [
+   "clip",
+   76.35,
+   77.5
+  ],
+  [
+   "clip",
+   66.55,
+   69.4
+  ],
+  [
+   "clip",
+   77.75,
+   91.0
+  ]
+ ],
+ "cut_ok": [
+  76.35,
+  77.5,
+  66.55,
+  69.4,
+  77.75,
+  91.0
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence revealed why his receivers",
+   "are SO wide open"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "how the Jaguars get receivers open",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    1.15,
+    960,
+    400,
+    1.55,
+    "cut"
+   ],
+   [
+    4.0,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    6.6,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    8.2,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    11.0,
+    960,
+    400,
+    1.75,
+    "cut"
+   ],
+   [
+    13.6,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    15.0,
+    960,
+    400,
+    1.65,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    2.6,
+    1.12
+   ],
+   [
+    5.2,
+    1.1
+   ],
+   [
+    9.6,
+    1.12
+   ],
+   [
+    12.3,
+    1.1
+   ],
+   [
+    14.4,
+    1.08
+   ],
+   [
+    16.2,
+    1.12
+   ]
+  ],
+  "dz_words": {
+   "OPEN.": "money_lime",
+   "COVERAGE": "cyan_italic"
+  },
+  "emoji_words": {
+   "IMMEDIATELY": "1f92f"
+  },
+  "flash": [
+   [
+    0.05,
+    "#2b7bff"
+   ],
+   [
+    13.6,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    0.1,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 16.2,
+   "words": [
+    [
+     "COVERAGE",
+     "blue"
+    ],
+    [
+     "TELLS",
+     "blue"
+    ]
+   ],
+   "text": "*COVERAGE TELLS*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Ever wonder why it looks like his guy is just wide open? Trevor Lawrence explains the coverage tells 😳 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars",
+  "tt": "Trevor Lawrence revealed why his receivers are SO wide open 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "Trevor Lawrence Revealed Why His Receivers Are SO Wide Open 😳 #shorts",
+  "yt_desc": "Trevor Lawrence breaks down how motion and formations make the defense show its coverage, on the Backyard Breaks stream. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}

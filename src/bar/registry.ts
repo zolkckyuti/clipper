@@ -33,5 +33,7 @@ import jg_rockets from './data/jg_rockets.json';
 import m3_knife from './data/m3_knife.json';
 import m3_squad from './data/m3_squad.json';
 import val_fade from './data/val_fade.json';
+import val_fade_full from './data/val_fade_full.json';
 import val_missed from './data/val_missed.json';
-export const BARS: Record<string, Bar> = {bar_mar_bishop3, bar_mar_dm, bar_mar_limbo, bar_mar_pve, bar_mar_sil, bar_mar_zone, bar_op_hammer, bar_op_miku, bar_op_vault, bar_op_worthy, bar_pd_colton, bar_pd_throws, bar_pd_uni, bar_pd_wire, bar_sp_brand, bar_sp_ceo, bar_sp_lonely, bar_sp_million, bar_sp_money, bar_sp_school, bar_tl_20k, bar_tl_celly, bar_tl_goat2, bar_tl_ntrip, bar_tl_peyton, bar_tl_presnap, bar_tl_ticket, bar_tl_tiger, jg_feud, jg_rockets, m3_knife, m3_squad, val_fade, val_missed} as unknown as Record<string, Bar>;
+import val_missed_full from './data/val_missed_full.json';
+export const BARS: Record<string, Bar> = {bar_mar_bishop3, bar_mar_dm, bar_mar_limbo, bar_mar_pve, bar_mar_sil, bar_mar_zone, bar_op_hammer, bar_op_miku, bar_op_vault, bar_op_worthy, bar_pd_colton, bar_pd_throws, bar_pd_uni, bar_pd_wire, bar_sp_brand, bar_sp_ceo, bar_sp_lonely, bar_sp_million, bar_sp_money, bar_sp_school, bar_tl_20k, bar_tl_celly, bar_tl_goat2, bar_tl_ntrip, bar_tl_peyton, bar_tl_presnap, bar_tl_ticket, bar_tl_tiger, jg_feud, jg_rockets, m3_knife, m3_squad, val_fade, val_fade_full, val_missed, val_missed_full} as unknown as Record<string, Bar>;
