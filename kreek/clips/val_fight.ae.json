@@ -1,0 +1,208 @@
+{
+ "name": "val_fight",
+ "src": "footage/val/src/trailer.mp4",
+ "pieces": [
+  [
+   "clip",
+   20.4,
+   29.3
+  ],
+  [
+   "clip",
+   38.75,
+   40.12
+  ],
+  [
+   "clip",
+   15.17,
+   16.3
+  ],
+  [
+   "clip",
+   17.9,
+   20.3
+  ],
+  [
+   "clip",
+   36.67,
+   37.25
+  ],
+  [
+   "clip",
+   45.27,
+   46.2
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/val/src/trailer.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.02,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.65,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.27,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.38,
+    780,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "Riot animated a VALORANT firefight",
+   "and it does NOT slow down for 15 seconds"
+  ],
+  "emoji": "1f525",
+  "callouts": [
+   [
+    5.56,
+    6.9,
+    "*WHAT IS THAT*",
+    "pink_italic",
+    1250
+   ],
+   [
+    8.9,
+    10.27,
+    "*HAND TO HAND*",
+    "red_stroke_lime",
+    1250
+   ]
+  ],
+  "flash": [
+   [
+    5.56,
+    "#ff2a2a"
+   ],
+   [
+    8.9,
+    "#ffffff"
+   ]
+  ],
+  "endcard": {
+   "t": 13.9,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 1330
+  }
+ },
+ "post": {
+  "ig": "the OPERATION NIGHTFALL fight scenes are actually insane 🔥 rewatch it and count the shots #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "15 seconds of non-stop VALORANT action 🔥 Fade's short film is going to be crazy #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "This VALORANT Firefight Does NOT Slow Down for 15 Seconds 🔥 #shorts",
+  "yt_desc": "The action from VALORANT's OPERATION NIGHTFALL trailer, Fade's short film. Coming January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

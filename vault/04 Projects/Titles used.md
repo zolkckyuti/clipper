@@ -362,3 +362,4 @@
 - Full 9:16 versions: Fade's New Look in OPERATION NIGHTFALL Is Actually Insane 😳 · You Definitely Missed This in Fade's OPERATION NIGHTFALL Trailer 👀
 - Marathon Phase 2: Marathon Has an ARMORED ALIEN… This Is How You Take It Down 😳 · This Marathon Firefight Did NOT Stop for a Second 🔥
 - BYB Trevor batch 5: Trevor Lawrence Just Agreed to Come Back and Rip Packs 😳 · Trevor Lawrence Revealed Why His Receivers Are SO Wide Open 😳
+- VALORANT batch 2 (bar): Riot Teamed Up With the ARCANE Studio for Fade's Short Film 😳 · Riot Is Giving Fade a Whole WEEKEND 📅 Don't Miss These 3 Dates · This VALORANT Firefight Does NOT Slow Down for 15 Seconds 🔥 · Riot Just Showed Fade Like NEVER Before 😳

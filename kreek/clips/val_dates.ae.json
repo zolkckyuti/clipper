@@ -1,0 +1,226 @@
+{
+ "name": "val_dates",
+ "src": "footage/val/src/trailer.mp4",
+ "pieces": [
+  [
+   "clip",
+   51.6,
+   53.9
+  ],
+  [
+   "clip",
+   43.6,
+   46.2
+  ],
+  [
+   "clip",
+   21.42,
+   22.04
+  ],
+  [
+   "clip",
+   36.05,
+   36.65
+  ],
+  [
+   "clip",
+   24.0,
+   25.95
+  ],
+  [
+   "clip",
+   56.05,
+   60.65
+  ],
+  [
+   "clip",
+   60.75,
+   63.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/val/src/trailer.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0.0,
+    620,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.275,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.95,
+    780,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.9,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.52,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.12,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.07,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.67,
+    1150,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "Riot is giving Fade a whole WEEKEND",
+   "3 dates every Fade main needs to know"
+  ],
+  "emoji": "1f4c5",
+  "silence_ok": [
+   [
+    1.2,
+    15.5
+   ]
+  ],
+  "callouts": [
+   [
+    8.07,
+    9.7,
+    "*SAVE THESE*",
+    "yellow_shine",
+    1300
+   ],
+   [
+    12.7,
+    13.9,
+    "*ALL 3 DAYS*",
+    "money_lime",
+    640
+   ]
+  ],
+  "flash": [
+   [
+    2.3,
+    "#ff2a2a"
+   ],
+   [
+    8.07,
+    "#ffffff"
+   ]
+  ],
+  "endcard": {
+   "t": 14.0,
+   "words": [
+    [
+     "FADE",
+     "red"
+    ]
+   ],
+   "text": "*SEE YOU THERE FADE MAINS*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Fade mains, clear your calendar 📅 Jan 22 in person in select cities, Jan 23 online watch parties and creator co-streams, Jan 24 on YouTube #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "Fade is getting a whole weekend 📅 which day are you watching? #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Riot Is Giving Fade a Whole WEEKEND 📅 Don't Miss These 3 Dates #shorts",
+  "yt_desc": "OPERATION NIGHTFALL, the VALORANT short film: Jan 22 in person in select cities, Jan 23 online watch parties and creator co-streams, Jan 24 available on YouTube.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

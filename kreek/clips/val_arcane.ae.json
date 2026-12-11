@@ -1,0 +1,250 @@
+{
+ "name": "val_arcane",
+ "src": "footage/val/src/trailer.mp4",
+ "pieces": [
+  [
+   "clip",
+   20.4,
+   21.58
+  ],
+  [
+   "clip",
+   43.6,
+   44.6
+  ],
+  [
+   "clip",
+   4.9,
+   8.7
+  ],
+  [
+   "clip",
+   24.0,
+   25.95
+  ],
+  [
+   "clip",
+   27.35,
+   28.65
+  ],
+  [
+   "clip",
+   15.17,
+   16.3
+  ],
+  [
+   "clip",
+   9.0,
+   11.3
+  ],
+  [
+   "clip",
+   38.75,
+   40.12
+  ],
+  [
+   "clip",
+   36.05,
+   36.65
+  ],
+  [
+   "clip",
+   45.27,
+   46.2
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "words": [
+  "footage/val/src/trailer.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.02,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.18,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.18,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.98,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.93,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.23,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.36,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.66,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.03,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.63,
+    780,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "Riot just teamed up with a LEGENDARY studio",
+   "for Fade's new short film"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a legendary studio",
+  "callouts": [
+   [
+    3.2,
+    5.9,
+    "*LOOK CLOSER*",
+    "checking_orange_type",
+    880
+   ],
+   [
+    11.3,
+    12.66,
+    "*THE ARCANE STUDIO*",
+    "aura_crimson_bevel",
+    1250
+   ]
+  ],
+  "flash": [
+   [
+    1.18,
+    "#ff2a2a"
+   ],
+   [
+    11.3,
+    "#b04bff"
+   ]
+  ],
+  "endcard": {
+   "t": 13.9,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 1330
+  }
+ },
+ "post": {
+  "ig": "Riot brought in Fortiche, the studio behind Arcane, for OPERATION NIGHTFALL 😳 Fade has never looked this good #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "wait… the ARCANE studio made Fade's short film?? 😳 #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Riot Teamed Up With the ARCANE Studio for Fade's Short Film 😳 #shorts",
+  "yt_desc": "The OPERATION NIGHTFALL trailer opens with Riot Games and Fortiche, the studio behind Arcane. Fade's VALORANT short film lands in January.\n\n#valorant #valorantoperationnightfall #fadevalorant #arcane #shorts"
+ }
+}

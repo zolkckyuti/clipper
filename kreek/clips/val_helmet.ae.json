@@ -1,0 +1,193 @@
+{
+ "name": "val_helmet",
+ "src": "footage/val/src/helmet_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   15.4
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "words": [
+  "footage/val/src/helmet_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.25,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.292,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.958,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.208,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.833,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.458,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.458,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "Riot just showed Fade like NEVER before",
+   "wait for the helmet to come off"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Fade without the helmet",
+  "cuts": [
+   1.25,
+   4.292,
+   7.958,
+   12.208,
+   12.833,
+   13.458,
+   14.458
+  ],
+  "callouts": [
+   [
+    4.4,
+    6.6,
+    "*WAIT FOR IT*",
+    "checking_orange_type",
+    1420
+   ],
+   [
+    8.2,
+    9.8,
+    "*THERE SHE IS*",
+    "money_lime",
+    1420
+   ]
+  ],
+  "flash": [
+   [
+    1.25,
+    "#b04bff"
+   ],
+   [
+    7.958,
+    "#ffffff"
+   ]
+  ],
+  "endcard": {
+   "t": 13.5,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 1330
+  }
+ },
+ "post": {
+  "ig": "Fade like we've never seen her 😳 the OPERATION NIGHTFALL teaser is unreal #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "wait for the helmet to come off 😳 Fade's short film looks insane #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Riot Just Showed Fade Like NEVER Before 😳 #shorts",
+  "yt_desc": "Fade up close in the teaser for OPERATION NIGHTFALL, a VALORANT short film. Coming January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

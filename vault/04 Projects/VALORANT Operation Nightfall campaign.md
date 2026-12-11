@@ -37,3 +37,18 @@ Back to [[START HERE]] · style: [[Bar style]] + [[deagzzz text styles]]
   - **val_missed** (eyes → nightmares → "She's here" → the JANUARY 2027 card).
   - Both use the bar layout, QUALITY 0.4 and no added music.
   - Punch-ins stay at 1.15× or less because the 1080-wide source goes soft.
+- **Full 9:16 versions (2026-12-11):** val_fade_full and val_missed_full use `"full": true` in the bar block. The user then
+  went back to the bar layout, because other clippers already post full 9:16.
+- **Batch 2 (2026-12-11, bar layout, from the 1080p trailer instead of the burned-in-subtitle short):**
+  - **val_arcane:** opens on "It's time." with the rifle firing. The Riot Games and Fortiche logos land at about 67 %, with the
+    callout *THE ARCANE STUDIO* (Fortiche made Arcane; their logo opens the trailer).
+  - **val_dates:** opens on "She's here.", then the Jan 22 / 23 / 24 cards and the key art. Hook: "3 dates every Fade main
+    needs to know".
+  - **val_fight:** the 20.4–29.3 action run plus fight, revolver, rifle and stomp shots. Hook: "does NOT slow down for 15 seconds".
+  - **val_helmet:** a composite source, `footage/val/src/helmet_mix.mkv`. It joins the vertical Fade teaser (square crops,
+    y 420 for the face and y 200 for the portrait) with trailer shots cropped per shot, and the bar block lists its cuts by hand.
+  - **Trailer words** (`footage/val/src/trailer.words.json`): "It's time." 20.44–21.54, the "brothers" line 29.95–34.04,
+    "She's here." 51.68–52.78. Cut only outside those spans.
+  - **Square framing per trailer shot:** Fade in the alley (21.4) and in the sun (36.0) at cx 750, Fade's glare (45.3) at 780,
+    the purple eyes (51.6) at 620, the key art (60.7+) at 1150. The NIGHTFALL title shots (46–52) and the "ONE WEEKEND" card are
+    wider than the square, so leave them out.
