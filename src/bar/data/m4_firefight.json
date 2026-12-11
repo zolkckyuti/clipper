@@ -1,0 +1,141 @@
+{
+ "name": "m4_firefight",
+ "dur": 20.0,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   960,
+   540,
+   1.0,
+   "cut"
+  ],
+  [
+   1.4,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   3.1,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   4.8,
+   960,
+   540,
+   1.22,
+   "punch"
+  ],
+  [
+   6.5,
+   960,
+   540,
+   1.08,
+   "punch"
+  ],
+  [
+   8.2,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   9.9,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   11.6,
+   960,
+   540,
+   1.22,
+   "punch"
+  ],
+  [
+   13.3,
+   960,
+   540,
+   1.08,
+   "punch"
+  ],
+  [
+   15.0,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   16.7,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   18.4,
+   960,
+   540,
+   1.22,
+   "punch"
+  ]
+ ],
+ "hook": [
+  "This Marathon firefight",
+  "did NOT stop for a second"
+ ],
+ "emoji": "1f525",
+ "flash": [
+  [
+   8.0,
+   "#ff2bd6"
+  ],
+  [
+   16.4,
+   "#2bff5a"
+  ]
+ ],
+ "sfx": [],
+ "cut_sfx": 0,
+ "foot": "Download and play Marathon for free until December 15",
+ "foot_t": 17.0,
+ "cap": {
+  "caps": [],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "dz": [
+  [
+   0.2,
+   2.6,
+   "*NONSTOP*",
+   "money_lime",
+   null,
+   880
+  ],
+  [
+   16.4,
+   18.0,
+   "*CREW UP*",
+   "cyan_italic",
+   null,
+   880
+  ]
+ ]
+}

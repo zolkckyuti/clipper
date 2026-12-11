@@ -1,0 +1,148 @@
+{
+ "name": "m4_armored",
+ "dur": 19.8,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   960,
+   540,
+   1.0,
+   "cut"
+  ],
+  [
+   1.4,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   3.1,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   4.8,
+   960,
+   540,
+   1.22,
+   "punch"
+  ],
+  [
+   6.5,
+   960,
+   540,
+   1.08,
+   "punch"
+  ],
+  [
+   8.2,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   9.9,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   11.6,
+   960,
+   540,
+   1.22,
+   "punch"
+  ],
+  [
+   13.3,
+   960,
+   540,
+   1.08,
+   "punch"
+  ],
+  [
+   15.0,
+   960,
+   540,
+   1.15,
+   "punch"
+  ],
+  [
+   16.7,
+   960,
+   540,
+   1.0,
+   "punch"
+  ],
+  [
+   18.4,
+   960,
+   540,
+   1.22,
+   "punch"
+  ]
+ ],
+ "hook": [
+  "Marathon has an ARMORED ALIEN",
+  "and this is how you take it down"
+ ],
+ "emoji": "1f633",
+ "flash": [
+  [
+   6.0,
+   "#ff2bd6"
+  ],
+  [
+   12.4,
+   "#2b7bff"
+  ]
+ ],
+ "sfx": [
+  [
+   12.4,
+   "sfx/keyboard-typing.mp3",
+   0.35,
+   1.36
+  ]
+ ],
+ "cut_sfx": 0,
+ "foot": "Download and play Marathon for free until December 15",
+ "foot_t": 16.8,
+ "cap": {
+  "caps": [],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "dz": [
+  [
+   0.2,
+   2.6,
+   "*ARMORED ALIEN*",
+   "aura_crimson_bevel",
+   null,
+   880
+  ],
+  [
+   12.4,
+   14.8,
+   "*DON'T STOP SHOOTING*",
+   "checking_orange_type",
+   null,
+   880
+  ]
+ ]
+}
