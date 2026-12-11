@@ -359,3 +359,6 @@
 
 ## 2026-12-11 (VALORANT OPERATION NIGHTFALL, Fade)
 - Wait… THAT'S Fade?? Her New Look in OPERATION NIGHTFALL 😳 · Here's What Everyone Missed in Fade's OPERATION NIGHTFALL Trailer 👀
+- Full 9:16 versions: Fade's New Look in OPERATION NIGHTFALL Is Actually Insane 😳 · You Definitely Missed This in Fade's OPERATION NIGHTFALL Trailer 👀
+- Marathon Phase 2: Marathon Has an ARMORED ALIEN… This Is How You Take It Down 😳 · This Marathon Firefight Did NOT Stop for a Second 🔥
+- BYB Trevor batch 5: Trevor Lawrence Just Agreed to Come Back and Rip Packs 😳 · Trevor Lawrence Revealed Why His Receivers Are SO Wide Open 😳
