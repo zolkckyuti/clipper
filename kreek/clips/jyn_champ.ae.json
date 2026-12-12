@@ -5,26 +5,15 @@
   "footage/jyn/champ_src.words.json"
  ],
  "fix": {
-  "solace.": "Solis.",
-  "stomping?": "Stompn?",
-  "stomping.": "Stompn.",
+  "solace": "Solis.",
+  "compact": "comp pick.",
+  "td": "KD",
   "stomping": "Stompn",
-  "compact.": "comp pick.",
-  "proud.": "pro.",
-  "nights.": "Fortnite",
-  "seeds": "Siege"
+  "nights": "Fortnite"
  },
  "merge": [
   [
-   "1 .9 TD",
-   "1.9 KD"
-  ],
-  [
-   "1 .9",
-   "1.9"
-  ],
-  [
-   "pro and siege.",
+   "pro and siege",
    "pro in Siege?"
   ]
  ],

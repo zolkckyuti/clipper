@@ -1,0 +1,391 @@
+{
+ "name": "jyn_champ",
+ "dur": 18.15,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  0.9,
+  3.8,
+  4.85,
+  7.3,
+  10.75,
+  15.35
+ ],
+ "face": [
+  0,
+  470,
+  760,
+  605
+ ],
+ "cam": [
+  [
+   0,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   0.9,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   0.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   2.4,
+   1250,
+   540,
+   1.219,
+   "punch"
+  ],
+  [
+   3.8,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   3.9,
+   1250,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   4.85,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   5.4,
+   1250,
+   540,
+   1.242,
+   "punch"
+  ],
+  [
+   6.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   7.3,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   8.4,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   9.9,
+   1250,
+   540,
+   1.219,
+   "punch"
+  ],
+  [
+   10.75,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   11.4,
+   1250,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   12.9,
+   1250,
+   540,
+   1.242,
+   "punch"
+  ],
+  [
+   14.4,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   15.35,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   15.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   17.4,
+   1250,
+   540,
+   1.219,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   15.35,
+   16.7,
+   220,
+   813
+  ]
+ ],
+ "bw": [],
+ "hearts": [],
+ "dz": [
+  [
+   0.04,
+   0.92,
+   "YOU'RE A PRO IN SIEGE?",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   0.92,
+   1.54,
+   "YEAH",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   1.54,
+   2.18,
+   "WHAT'S YOUR",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   2.18,
+   3.86,
+   "WHAT'S YOUR MAIN OPERATOR?",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   3.86,
+   4.87,
+   "I LIKE SOLIS",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   4.87,
+   5.41,
+   "OKAY",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   5.41,
+   6.17,
+   "THAT IS A COMP PICK",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   6.17,
+   6.63,
+   "YOU KNOW WHO'S",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   6.63,
+   7.33,
+   "STOMPN US?",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   7.33,
+   9.45,
+   "YOU RATE STOMPN",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   9.45,
+   10.77,
+   "I RAISED HIM",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   10.77,
+   11.01,
+   "I HAVE A",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   11.01,
+   13.07,
+   "1.9 KD CHAMP",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   13.07,
+   13.25,
+   "LIKE",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   13.25,
+   13.73,
+   "DON'T PLAY WITH ME",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   13.73,
+   14.49,
+   "BRO",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   14.73,
+   15.4,
+   "I'M LIKE THAT",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   15.4,
+   15.68,
+   "THE ONLY PEOPLE",
+   "pink_italic",
+   null,
+   1421
+  ],
+  [
+   15.68,
+   16.12,
+   "THAT HAVE CHAMP",
+   "cyan_italic",
+   null,
+   1421
+  ],
+  [
+   16.12,
+   17.0,
+   "1.9 IS LIKE",
+   "white_yellow_accent",
+   [],
+   1421
+  ],
+  [
+   17.0,
+   17.45,
+   "STOMPN YOU'RE PROBABLY",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   17.45,
+   18.15,
+   "*PROBABLY CHEATING*",
+   "aura_crimson_bevel",
+   null,
+   863
+  ]
+ ],
+ "emo": [
+  [
+   10.8,
+   12.3,
+   "1f480",
+   540,
+   653,
+   140
+  ],
+  [
+   16.0,
+   17.4,
+   "1f602",
+   540,
+   653,
+   140
+  ],
+  [
+   17.45,
+   18.15,
+   "1f923",
+   540,
+   653,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   10.75,
+   "#ffffff"
+  ]
+ ],
+ "sfx": [
+  [
+   10.75,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.3
+  ]
+ ],
+ "fade": 0.5,
+ "layout": "stackfull",
+ "hook": [
+  "A random kid told Jynxzi he’s a 1.9 KD Siege champ",
+  "so Jynxzi tested him"
+ ],
+ "emoji": "1f480"
+}
