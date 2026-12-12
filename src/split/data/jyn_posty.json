@@ -1,0 +1,349 @@
+{
+ "name": "jyn_posty",
+ "dur": 18.95,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  3.85,
+  7.15,
+  9.65,
+  12.15,
+  15.75
+ ],
+ "face": [
+  1,
+  620,
+  579,
+  460
+ ],
+ "cam": [
+  [
+   0,
+   620,
+   330,
+   1.6,
+   "cut"
+  ],
+  [
+   0.9,
+   620,
+   330,
+   1.792,
+   "punch"
+  ],
+  [
+   2.4,
+   620,
+   330,
+   1.696,
+   "punch"
+  ],
+  [
+   3.85,
+   620,
+   330,
+   1.6,
+   "cut"
+  ],
+  [
+   3.9,
+   620,
+   330,
+   1.84,
+   "punch"
+  ],
+  [
+   5.4,
+   620,
+   330,
+   1.728,
+   "punch"
+  ],
+  [
+   6.9,
+   620,
+   330,
+   1.792,
+   "punch"
+  ],
+  [
+   7.15,
+   620,
+   330,
+   1.6,
+   "cut"
+  ],
+  [
+   8.4,
+   620,
+   330,
+   1.792,
+   "punch"
+  ],
+  [
+   9.65,
+   620,
+   330,
+   1.6,
+   "cut"
+  ],
+  [
+   9.9,
+   620,
+   330,
+   1.696,
+   "punch"
+  ],
+  [
+   11.4,
+   620,
+   330,
+   1.84,
+   "punch"
+  ],
+  [
+   12.15,
+   620,
+   330,
+   1.6,
+   "cut"
+  ],
+  [
+   12.9,
+   620,
+   330,
+   1.728,
+   "punch"
+  ],
+  [
+   14.4,
+   620,
+   330,
+   1.792,
+   "punch"
+  ],
+  [
+   15.75,
+   950,
+   480,
+   1.5,
+   "cut"
+  ],
+  [
+   15.9,
+   950,
+   480,
+   1.68,
+   "punch"
+  ],
+  [
+   17.4,
+   950,
+   480,
+   1.59,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   2.25,
+   3.85,
+   348,
+   806
+  ]
+ ],
+ "bw": [],
+ "hearts": [],
+ "dz": [
+  [
+   0.06,
+   1.38,
+   "BRO POST MALONE'S A",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   1.38,
+   2.9,
+   "COWBOYS FAN GG",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   2.9,
+   3.89,
+   "I'M SORRY",
+   "cyan_italic",
+   null,
+   1421
+  ],
+  [
+   3.89,
+   4.85,
+   "YO",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   4.85,
+   6.39,
+   "THIS IS REALLY CUSTOMIZABLE",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   6.39,
+   7.15,
+   "OH MY GOD",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   7.15,
+   9.65,
+   "*SO MANY OPTIONS*",
+   "checking_orange_type",
+   null,
+   863
+  ],
+  [
+   9.71,
+   10.85,
+   "YOU CAN CHANGE",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   10.85,
+   11.43,
+   "THE NUMBER ON",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   11.43,
+   12.18,
+   "THE TEE",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   12.18,
+   13.12,
+   "COWBOY HAT",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   13.12,
+   14.54,
+   "ALL RIGHT CEEDEE LAMB JERSEY",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   14.54,
+   14.9,
+   "OH",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   14.9,
+   15.81,
+   "IT SAYS POSTY",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   15.81,
+   16.93,
+   "COME ON POST MALONE, YOU",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   16.93,
+   17.3,
+   "CUTIE PIE",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   17.3,
+   18.95,
+   "*POSTY DRIP*",
+   "aura_crimson_bevel",
+   null,
+   863
+  ]
+ ],
+ "emo": [
+  [
+   2.3,
+   3.85,
+   "1f62d",
+   540,
+   653,
+   140
+  ],
+  [
+   12.6,
+   14.2,
+   "1f920",
+   540,
+   653,
+   140
+  ],
+  [
+   17.3,
+   18.95,
+   "1f525",
+   540,
+   653,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   2.25,
+   "#ffd400"
+  ]
+ ],
+ "sfx": [
+  [
+   0.05,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.3
+  ],
+  [
+   7.15,
+   "sfx/keyboard-typing.mp3",
+   0.3,
+   1.12
+  ]
+ ],
+ "fade": 0.5,
+ "layout": "stackfull",
+ "hook": [
+  "Jynxzi found a hidden detail",
+  "in Post Malone's new Fortnite skin"
+ ],
+ "emoji": "1f633"
+}

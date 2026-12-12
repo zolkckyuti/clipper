@@ -1,0 +1,209 @@
+{
+ "name": "jyn_tilted",
+ "src": "footage/jyn/fp_src.mp4",
+ "words": [
+  "footage/jyn/fp_src.words.json"
+ ],
+ "fix": {},
+ "merge": [
+  [
+   "and tilt it",
+   "in Tilted"
+  ]
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   4.1,
+   7.7
+  ],
+  [
+   "clip",
+   10.04,
+   14.2
+  ],
+  [
+   "clip",
+   14.62,
+   15.7
+  ],
+  [
+   "clip",
+   17.4,
+   18.85
+  ],
+  [
+   "clip",
+   20.15,
+   21.9
+  ],
+  [
+   "clip",
+   29.3,
+   34.7
+  ]
+ ],
+ "split": {
+  "layout": "stackfull",
+  "face": [
+   0,
+   620,
+   580,
+   460
+  ],
+  "cam": [
+   [
+    0,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    3.6,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    7.76,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    8.84,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    10.29,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    12.04,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.4,
+    1.06
+   ],
+   [
+    3.9,
+    1.15
+   ],
+   [
+    5.4,
+    1.08
+   ],
+   [
+    6.9,
+    1.12
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.9,
+    1.06
+   ],
+   [
+    11.4,
+    1.15
+   ],
+   [
+    12.9,
+    1.08
+   ],
+   [
+    14.4,
+    1.12
+   ],
+   [
+    15.9,
+    1.12
+   ]
+  ],
+  "full": [
+   [
+    12.04,
+    13.639999999999999
+   ]
+  ],
+  "emoji": [
+   [
+    7.76,
+    8.84,
+    "1f480"
+   ],
+   [
+    14.139999999999999,
+    15.44,
+    "1f602"
+   ]
+  ],
+  "end": {
+   "t": 16.49,
+   "text": "*HE GOT HIM*",
+   "style": "aura_crimson_bevel",
+   "emoji": "1f923"
+  },
+  "flash": [
+   [
+    10.29,
+    "#ffffff"
+   ]
+  ],
+  "sfx": [
+   [
+    10.29,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    13.34,
+    14.34
+   ]
+  ],
+  "hook": [
+   "A kid told Jynxzi Tilted's been gone for YEARS",
+   "so Jynxzi told him to look down"
+  ],
+  "hook_stake": "Tilted Towers",
+  "hook_emoji": "1f480"
+ },
+ "post": {
+  "ig": "a random teammate in First Person mode told Jynxzi Tilted's been gone for years… so Jynxzi told him to look down 💀 #PostMalone #Jynxzi #Fortnite",
+  "tt": "\"Tilted has been gone for years buddy\" 💀 Jynxzi in the new First Person mode #PostMalone #Jynxzi #Fortnite",
+  "yt_title": "A Kid Told Jynxzi Tilted Was Gone… So Jynxzi Told Him to Look Down 💀 #shorts",
+  "yt_desc": "Jynxzi squad-fills in Fortnite's new First Person mode and a random teammate says he's better than him.\n\n#PostMalone #Jynxzi #Fortnite #shorts"
+ }
+}

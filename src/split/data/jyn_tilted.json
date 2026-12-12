@@ -1,0 +1,432 @@
+{
+ "name": "jyn_tilted",
+ "dur": 17.44,
+ "src_wh": [
+  1920,
+  1080
+ ],
+ "cuts": [
+  3.6,
+  7.76,
+  8.84,
+  10.29,
+  12.04
+ ],
+ "face": [
+  0,
+  620,
+  580,
+  460
+ ],
+ "cam": [
+  [
+   0,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   0.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   2.4,
+   1250,
+   540,
+   1.219,
+   "punch"
+  ],
+  [
+   3.6,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   3.9,
+   1250,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   5.4,
+   1250,
+   540,
+   1.242,
+   "punch"
+  ],
+  [
+   6.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   7.76,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   8.4,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   8.84,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   9.9,
+   1250,
+   540,
+   1.219,
+   "punch"
+  ],
+  [
+   10.29,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   11.4,
+   1250,
+   540,
+   1.322,
+   "punch"
+  ],
+  [
+   12.04,
+   1250,
+   540,
+   1.15,
+   "cut"
+  ],
+  [
+   12.9,
+   1250,
+   540,
+   1.242,
+   "punch"
+  ],
+  [
+   14.4,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ],
+  [
+   15.9,
+   1250,
+   540,
+   1.288,
+   "punch"
+  ]
+ ],
+ "full": [
+  [
+   12.04,
+   13.639999999999999,
+   234,
+   814
+  ]
+ ],
+ "bw": [],
+ "hearts": [],
+ "dz": [
+  [
+   0.04,
+   0.98,
+   "AM I A",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   0.98,
+   1.94,
+   "FORTNITE NOOB?",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   1.94,
+   2.08,
+   "NO",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   2.08,
+   2.4,
+   "BUDDY",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   2.4,
+   2.86,
+   "I'M PROBABLY BETTER",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   2.86,
+   3.6,
+   "THAN YOU",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   3.6,
+   4.36,
+   "YOU WANT TO",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   4.36,
+   5.36,
+   "LIKE SQUARE UP",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   5.36,
+   6.5,
+   "IN TILTED OR SOMETHING",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   6.5,
+   6.98,
+   "BUDDY?",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   6.98,
+   7.82,
+   "OR WHAT?",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   7.82,
+   8.86,
+   "BRO SAID TILTED",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   8.86,
+   9.26,
+   "TILTED HAS BEEN",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   9.26,
+   10.1,
+   "GONE FOR YEARS",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   10.1,
+   10.36,
+   "BUDDY",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   10.36,
+   10.72,
+   "BUDDY",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   10.72,
+   12.05,
+   "LOOK DOWN RIGHT THERE",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   12.05,
+   12.61,
+   "OH MY GOD",
+   "pink_italic",
+   null,
+   1421
+  ],
+  [
+   12.61,
+   12.75,
+   "I THOUGHT THAT",
+   "cyan_italic",
+   null,
+   1421
+  ],
+  [
+   12.75,
+   13.21,
+   "WAS TILTED FOR",
+   "white_yellow_accent",
+   [],
+   1421
+  ],
+  [
+   13.21,
+   14.11,
+   "A SECOND",
+   "yellow_shine",
+   null,
+   1421
+  ],
+  [
+   14.15,
+   14.43,
+   "OKAY",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   14.43,
+   15.13,
+   "YOU GOT ME",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   15.13,
+   15.39,
+   "LOW KEY",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   15.39,
+   15.59,
+   "I'M GONNA GIVE",
+   "yellow_shine",
+   null,
+   863
+  ],
+  [
+   15.59,
+   15.95,
+   "YOU THAT",
+   "pink_italic",
+   null,
+   863
+  ],
+  [
+   15.95,
+   16.19,
+   "YOU GOT ME",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   16.19,
+   16.49,
+   "ON THAT",
+   "white_yellow_accent",
+   [],
+   863
+  ],
+  [
+   16.49,
+   17.44,
+   "*HE GOT HIM*",
+   "aura_crimson_bevel",
+   null,
+   863
+  ]
+ ],
+ "emo": [
+  [
+   7.76,
+   8.84,
+   "1f480",
+   540,
+   653,
+   140
+  ],
+  [
+   14.139999999999999,
+   15.44,
+   "1f602",
+   540,
+   653,
+   140
+  ],
+  [
+   16.49,
+   17.44,
+   "1f923",
+   540,
+   653,
+   140
+  ]
+ ],
+ "flash": [
+  [
+   10.29,
+   "#ffffff"
+  ]
+ ],
+ "sfx": [
+  [
+   10.29,
+   "sfx/bass-boosted-vine-boom.mp3",
+   0.3
+  ]
+ ],
+ "fade": 0.5,
+ "layout": "stackfull",
+ "hook": [
+  "A kid told Jynxzi Tilted's been gone for YEARS",
+  "so Jynxzi told him to look down"
+ ],
+ "emoji": "1f480"
+}
