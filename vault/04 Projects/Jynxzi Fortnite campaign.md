@@ -34,3 +34,12 @@ Back to [[START HERE]] · style: [[Reference 3 - Ohnepixel split]] + [[deagzzz t
     The Cowboys line is football banter. If the reviewers read it as negative, re-cut the clip to open on "this is really customizable".
   - **jyn_tilted:** First Person Friday squad fill. A random teammate says "I'm probably better than you… Tilted has been gone for
     years, buddy". Jynxzi answers "look down right there", and the kid says "I thought that was Tilted for a second… you got me".
+- **Batch 2 (2026-12-12):**
+  - **jyn_champ:** a First Person squad-fill random claims "1.9 KD champ"; Jynxzi quizzes him (main operator, Stompn) → "probably
+    cheating".
+  - **jyn_fit:** "most customizable skin they've ever added? He has like 30 options" → builds the fit in the locker → "I look swagged
+    out". Composite `footage/jyn/fit_mix.mkv`; locker cam cx 840.
+  - **Lessons:**
+    - The cfg `fix` keys are punctuation-stripped lowercase words.
+    - `merge` phrases must match the stripped tokens ("1 .9" becomes "1", "9"), so patch the prep JSON words when they don't.
+    - A composite source needs the split `cuts` set by hand, in both the cfg and `src/byb/ae/<name>.json`.

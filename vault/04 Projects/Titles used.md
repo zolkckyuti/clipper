@@ -366,3 +366,7 @@
 
 ## 2026-12-12 (Jynxzi Fortnite, Reach Clipping)
 - Jynxzi Found a Hidden Detail in Post Malone's Fortnite Skin 😳 · A Kid Told Jynxzi Tilted Was Gone… So Jynxzi Told Him to Look Down 💀
+- Batch 5: Riot Teamed Up… (see above) · VALORANT: This ONE Line From Fade's OPERATION NIGHTFALL Trailer Gave Everyone Chills 😱 · Fade's Ultimate Is Called NIGHTFALL… Now She Has a Whole Short Film 😮
+- Jynxzi: A Kid Told Jynxzi He's a 1.9 KD Siege Champ… So Jynxzi Tested Him 💀 · Jynxzi Built the Cleanest Post Malone Fit in Fortnite 🔥
+- TJR: TJR: Chase This Instead of Money (Infinite Money Glitch) 👀 · TJR Explains the Two Ways to Get Rich (And Which One He Chose) 💸
+- BYB Trevor batch 6: Trevor Lawrence Keeps His Game-Worn Jerseys… But He Never Had THIS 👀 · Trevor Lawrence Admits His Coach Taught Him More in 1 Year Than His Whole Career 😳

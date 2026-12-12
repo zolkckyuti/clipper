@@ -75,3 +75,11 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
   - 2880-wide prepped sources fail in Remotion here: use `scale` [1920,1080] for 1080p sources.
   - Whisper writes "selly" for celly: add cfg `fix`.
   - Put cut boundaries in word gaps. The snap otherwise pulls in neighbours ("season", a doubled "well").
+
+## 2026-12-12: Trevor batch 6 (Bar style)
+- **bar_tl_closet** (ticket.mp4 50–75: big-game jerseys in his closet → never had his national championship ticket → "1-of-1 Clemson").
+- **bar_tl_coen** (coen.mp4 6–37: "Liam Coen has taught me more…" → "Yeah, definitely" → defensive recognition).
+- **Lessons:**
+  - Whisper sometimes squashes a question into 0.05 s. Spread those word times in `src/byb/ae/<name>.json` before building.
+  - Back-to-back words with no gap make the cut snap jump to the next gap; list the snapped boundary in `cut_ok`.
+- **Disk:** chromium refuses to render under about 1 GB free. Delete delivered renders and prepped sources (`public/byb3/*_src.mp4`, gitignored).
