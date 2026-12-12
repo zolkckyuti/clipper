@@ -159,16 +159,16 @@
  "dz": [
   [
    0.06,
-   1.38,
-   "BRO POST MALONE'S A",
+   0.62,
+   "BRO",
    "yellow_shine",
    null,
    863
   ],
   [
-   1.38,
+   0.62,
    2.9,
-   "COWBOYS FAN GG",
+   "POST MALONE'S A COWBOYS FAN GG",
    "pink_italic",
    null,
    863
@@ -223,33 +223,25 @@
   ],
   [
    10.85,
-   11.43,
-   "THE NUMBER ON",
+   12.18,
+   "THE NUMBER ON THE TEE",
    "cyan_italic",
    null,
-   863
-  ],
-  [
-   11.43,
-   12.18,
-   "THE TEE",
-   "white_yellow_accent",
-   [],
    863
   ],
   [
    12.18,
    13.12,
    "COWBOY HAT",
-   "yellow_shine",
-   null,
+   "white_yellow_accent",
+   [],
    863
   ],
   [
    13.12,
    14.54,
    "ALL RIGHT CEEDEE LAMB JERSEY",
-   "pink_italic",
+   "yellow_shine",
    null,
    863
   ],
@@ -257,7 +249,7 @@
    14.54,
    14.9,
    "OH",
-   "cyan_italic",
+   "pink_italic",
    null,
    863
   ],
@@ -265,23 +257,23 @@
    14.9,
    15.81,
    "IT SAYS POSTY",
+   "cyan_italic",
+   null,
+   863
+  ],
+  [
+   15.81,
+   16.83,
+   "COME ON POST MALONE",
    "white_yellow_accent",
    [],
    863
   ],
   [
-   15.81,
-   16.93,
-   "COME ON POST MALONE, YOU",
-   "yellow_shine",
-   null,
-   863
-  ],
-  [
-   16.93,
+   16.83,
    17.3,
-   "CUTIE PIE",
-   "pink_italic",
+   "YOU CUTIE PIE",
+   "yellow_shine",
    null,
    863
   ],
