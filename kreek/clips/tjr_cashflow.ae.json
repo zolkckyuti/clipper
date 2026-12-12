@@ -1,0 +1,152 @@
+{
+ "name": "tjr_cashflow",
+ "src": "footage/tjr/tt/7716985757746892062.mp4",
+ "words": [
+  "footage/tjr/cashflow.words.json"
+ ],
+ "fix": {
+  "cashflow.": "cash flow."
+ },
+ "merge": [],
+ "scale": [
+  1080,
+  1920
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   53.5,
+   60.8
+  ],
+  [
+   "clip",
+   61.0,
+   63.2
+  ],
+  [
+   "clip",
+   63.45,
+   72.7
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "Everyone says build a business and sell it…",
+   "TJR chose the other way"
+  ],
+  "hook_sub": "Wait for it…",
+  "emoji": "1f4b8",
+  "hook_stake": "the other way",
+  "hook2": [
+   9.5,
+   [
+    "He’s cash flowed more than",
+    "most founders ever sell for"
+   ]
+  ],
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    540,
+    880,
+    1.0,
+    "cut"
+   ],
+   [
+    7.3,
+    540,
+    880,
+    1.0,
+    "cut"
+   ],
+   [
+    9.5,
+    540,
+    880,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.1
+   ],
+   [
+    2.4,
+    1.05
+   ],
+   [
+    3.9,
+    1.13
+   ],
+   [
+    5.4,
+    1.07
+   ],
+   [
+    6.9,
+    1.1
+   ],
+   [
+    8.4,
+    1.1
+   ],
+   [
+    9.9,
+    1.05
+   ],
+   [
+    11.4,
+    1.13
+   ],
+   [
+    12.9,
+    1.07
+   ],
+   [
+    14.4,
+    1.1
+   ],
+   [
+    15.9,
+    1.1
+   ],
+   [
+    17.4,
+    1.05
+   ]
+  ],
+  "callouts": [
+   [
+    7.3,
+    9.5,
+    "*CASH FLOW*",
+    "money_lime",
+    1180
+   ]
+  ],
+  "glitch": [
+   7.3
+  ],
+  "wflash": [
+   9.5
+  ],
+  "cut_sfx": 0.12,
+  "music": "metamorphosis",
+  "music_gain": 0.05
+ },
+ "post": {
+  "ig": "work your ass off for 10 years either way… TJR picked cash flow 💸 #TJR #tjrtrades #trading #motivation",
+  "tt": "two ways to get rich and TJR chose the second one 💸 #TJR #tjrtrades #trading #motivation",
+  "yt_title": "TJR Explains the Two Ways to Get Rich (And Which One He Chose) 💸 #shorts",
+  "yt_desc": "TJR on cash flow vs enterprise value: work 10 years and sell for a big check, or work 10 years and cash flow the same amount.\n\n#TJR #tjrtrades #trading #motivation #shorts"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "name": "jyn_champ",
+ "src": "footage/jyn/champ_src.mp4",
+ "words": [
+  "footage/jyn/champ_src.words.json"
+ ],
+ "fix": {
+  "solace.": "Solis.",
+  "stomping?": "Stompn?",
+  "stomping.": "Stompn.",
+  "stomping": "Stompn",
+  "compact.": "comp pick.",
+  "proud.": "pro.",
+  "nights.": "Fortnite",
+  "seeds": "Siege"
+ },
+ "merge": [
+  [
+   "1 .9 TD",
+   "1.9 KD"
+  ],
+  [
+   "1 .9",
+   "1.9"
+  ],
+  [
+   "pro and siege.",
+   "pro in Siege?"
+  ]
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   14.0,
+   14.9
+  ],
+  [
+   "clip",
+   16.3,
+   19.2
+  ],
+  [
+   "clip",
+   27.3,
+   28.35
+  ],
+  [
+   "clip",
+   30.0,
+   32.45
+  ],
+  [
+   "clip",
+   35.55,
+   39.0
+  ],
+  [
+   "clip",
+   43.0,
+   47.6
+  ],
+  [
+   "clip",
+   60.7,
+   63.5
+  ]
+ ],
+ "split": {
+  "layout": "stackfull",
+  "face": [
+   0,
+   470,
+   760,
+   605
+  ],
+  "cam": [
+   [
+    0,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    0.9,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    3.8,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    4.85,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    7.3,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    10.75,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    15.35,
+    1250,
+    540,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.4,
+    1.06
+   ],
+   [
+    3.9,
+    1.15
+   ],
+   [
+    5.4,
+    1.08
+   ],
+   [
+    6.9,
+    1.12
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.9,
+    1.06
+   ],
+   [
+    11.4,
+    1.15
+   ],
+   [
+    12.9,
+    1.08
+   ],
+   [
+    14.4,
+    1.12
+   ],
+   [
+    15.9,
+    1.12
+   ],
+   [
+    17.4,
+    1.06
+   ]
+  ],
+  "full": [
+   [
+    15.35,
+    16.7
+   ]
+  ],
+  "emoji": [
+   [
+    10.8,
+    12.3,
+    "1f480"
+   ],
+   [
+    16.0,
+    17.4,
+    "1f602"
+   ]
+  ],
+  "end": {
+   "t": 17.45,
+   "text": "*PROBABLY CHEATING*",
+   "style": "aura_crimson_bevel",
+   "emoji": "1f923"
+  },
+  "flash": [
+   [
+    10.75,
+    "#ffffff"
+   ]
+  ],
+  "sfx": [
+   [
+    10.75,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "silence_ok": [
+   [
+    13.9,
+    14.9
+   ],
+   [
+    8.2,
+    9.0
+   ]
+  ],
+  "hook": [
+   "A random kid told Jynxzi he’s a 1.9 KD Siege champ",
+   "so Jynxzi tested him"
+  ],
+  "hook_stake": "1.9 KD",
+  "hook_emoji": "1f480"
+ },
+ "post": {
+  "ig": "a random in First Person mode told Jynxzi he's a 1.9 KD Siege champ… so Jynxzi quizzed him 💀 #PostMalone #Jynxzi #Fortnite",
+  "tt": "\"I have a 1.9 KD champ, don't play with me\" 💀 Jynxzi in the new First Person mode #PostMalone #Jynxzi #Fortnite",
+  "yt_title": "A Kid Told Jynxzi He's a 1.9 KD Siege Champ… So Jynxzi Tested Him 💀 #shorts",
+  "yt_desc": "Jynxzi gets a random teammate in Fortnite's new First Person mode who says he's a Rainbow Six Siege champ.\n\n#PostMalone #Jynxzi #Fortnite #shorts"
+ }
+}

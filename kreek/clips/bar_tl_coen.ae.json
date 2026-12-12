@@ -1,0 +1,216 @@
+{
+ "name": "bar_tl_coen",
+ "src": ".work/tl/src/coen.mp4",
+ "words": [
+  ".work/tl/src/cohen.words.json"
+ ],
+ "cut_ok": [
+  6.05,
+  7.95,
+  11.4,
+  15.4,
+  15.6,
+  16.5,
+  18.1,
+  23.15,
+  30.5,
+  36.8
+ ],
+ "fix": {
+  "cohen": "Coen"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   6.05,
+   7.95
+  ],
+  [
+   "clip",
+   11.4,
+   15.4
+  ],
+  [
+   "clip",
+   15.6,
+   16.5
+  ],
+  [
+   "clip",
+   18.1,
+   23.15
+  ],
+  [
+   "clip",
+   30.5,
+   36.8
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence admits his coach taught him more in 1 year",
+   "than his whole football life"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "1 year",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    1.9,
+    960,
+    400,
+    1.55,
+    "cut"
+   ],
+   [
+    5.9,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    6.8,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    9.0,
+    960,
+    400,
+    1.55,
+    "cut"
+   ],
+   [
+    11.85,
+    960,
+    400,
+    1.7,
+    "cut"
+   ],
+   [
+    14.6,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    15.8,
+    960,
+    400,
+    1.6,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    2.2,
+    1.06
+   ],
+   [
+    3.8,
+    1.12
+   ],
+   [
+    5.4,
+    1.08
+   ],
+   [
+    7.0,
+    1.1
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    10.2,
+    1.12
+   ],
+   [
+    11.8,
+    1.08
+   ],
+   [
+    13.4,
+    1.1
+   ],
+   [
+    15.0,
+    1.06
+   ],
+   [
+    16.6,
+    1.12
+   ]
+  ],
+  "dz_words": {
+   "DEFINITELY.": "money_lime",
+   "RECOGNITION": "cyan_italic"
+  },
+  "emoji_words": {
+   "DEFINITELY.": "1f4af"
+  },
+  "flash": [
+   [
+    0.05,
+    "#2b7bff"
+   ],
+   [
+    6.8,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    0.1,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 16.6,
+   "words": [
+    [
+     "COEN",
+     "blue"
+    ]
+   ],
+   "text": "*THE COEN EFFECT*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence says Liam Coen taught him more in one year than his whole football life before 😳 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars",
+  "tt": "Trevor Lawrence admits Liam Coen changed everything 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "Trevor Lawrence Admits His Coach Taught Him More in 1 Year Than His Whole Career 😳 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, Trevor Lawrence explains how Liam Coen's system taught him defensive recognition and protections. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "name": "bar_tl_closet",
+ "src": ".work/tl/src/ticket.mp4",
+ "words": [
+  ".work/tl/src/ticket.words.json"
+ ],
+ "cut_ok": [
+  53.3,
+  59.28,
+  68.9,
+  72.4,
+  75.15
+ ],
+ "fix": {},
+ "merge": [
+  [
+   "one -on -one",
+   "one-of-one"
+  ],
+  [
+   "one -of -one",
+   "one-of-one"
+  ]
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   50.1,
+   53.3
+  ],
+  [
+   "clip",
+   59.28,
+   68.9
+  ],
+  [
+   "clip",
+   72.4,
+   75.15
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence keeps his game-worn jerseys in his closet",
+   "but he never had THIS"
+  ],
+  "emoji": "1f440",
+  "hook_stake": "what he never had",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    440,
+    507,
+    1.45,
+    "cut"
+   ],
+   [
+    3.2,
+    1047,
+    507,
+    1.5,
+    "cut"
+   ],
+   [
+    5.6,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    7.1,
+    1047,
+    507,
+    1.5,
+    "cut"
+   ],
+   [
+    9.9,
+    1047,
+    507,
+    1.5,
+    "cut"
+   ],
+   [
+    12.82,
+    440,
+    507,
+    1.45,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    2.2,
+    1.06
+   ],
+   [
+    3.8,
+    1.12
+   ],
+   [
+    5.4,
+    1.08
+   ],
+   [
+    7.0,
+    1.1
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    10.2,
+    1.12
+   ],
+   [
+    11.8,
+    1.08
+   ],
+   [
+    13.4,
+    1.1
+   ],
+   [
+    15.0,
+    1.06
+   ]
+  ],
+  "dz_words": {
+   "CLOSET,": "money_lime",
+   "CHAMPIONSHIP.": "yellow_shine"
+  },
+  "emoji_words": {
+   "CHAMPIONSHIP.": "1f3c6"
+  },
+  "flash": [
+   [
+    0.05,
+    "#2b7bff"
+   ],
+   [
+    9.9,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    0.1,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 14.9,
+   "words": [
+    [
+     "1",
+     "blue"
+    ],
+    [
+     "OF",
+     "blue"
+    ],
+    [
+     "1",
+     "blue"
+    ]
+   ],
+   "text": "*1 OF 1*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence keeps his big-game jerseys in his closet… but he never had his own national championship ticket 👀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Clemson",
+  "tt": "what Trevor Lawrence keeps in his closet 👀 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "Trevor Lawrence Keeps His Game-Worn Jerseys… But He Never Had THIS 👀 #shorts",
+  "yt_desc": "Trevor Lawrence on what he keeps from his big games, and the one thing from his Clemson national championship he never had. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}

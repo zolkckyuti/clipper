@@ -1,0 +1,165 @@
+{
+ "name": "tjr_skill",
+ "src": "footage/tjr/skill_mix.mkv",
+ "words": [
+  "footage/tjr/skill_mix.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   6.0
+  ],
+  [
+   "clip",
+   9.6,
+   20.9
+  ],
+  [
+   "clip",
+   20.9,
+   23.5
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "Everyone chases the money first…",
+   "TJR says chase THIS instead"
+  ],
+  "hook_sub": "Wait for it…",
+  "emoji": "1f440",
+  "hook_stake": "what to chase",
+  "hook2": [
+   17.3,
+   [
+    "Now he’s buying his fans cars"
+   ]
+  ],
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.3,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.1
+   ],
+   [
+    2.4,
+    1.05
+   ],
+   [
+    3.9,
+    1.13
+   ],
+   [
+    5.4,
+    1.07
+   ],
+   [
+    6.9,
+    1.1
+   ],
+   [
+    8.4,
+    1.1
+   ],
+   [
+    9.9,
+    1.05
+   ],
+   [
+    11.4,
+    1.13
+   ],
+   [
+    12.9,
+    1.07
+   ],
+   [
+    14.4,
+    1.1
+   ],
+   [
+    15.9,
+    1.1
+   ],
+   [
+    18.6,
+    1.08
+   ]
+  ],
+  "callouts": [
+   [
+    10.7,
+    12.0,
+    "*INFINITE MONEY GLITCH*",
+    "aura_crimson_bevel",
+    1180
+   ]
+  ],
+  "glitch": [
+   6.0
+  ],
+  "wflash": [
+   17.3
+  ],
+  "flash": [
+   [
+    10.7,
+    "#ffd400"
+   ]
+  ],
+  "cut_sfx": 0.12,
+  "music": "metamorphosis",
+  "music_gain": 0.06,
+  "silence_ok": [
+   [
+    17.0,
+    20.0
+   ]
+  ],
+  "cuts": [
+   6.0,
+   17.3
+  ]
+ },
+ "post": {
+  "ig": "TJR: get the skill of trading and you're an infinite money glitch 💯 the money comes eventually #TJR #tjrtrades #trading #motivation",
+  "tt": "chase the skill, not the money 👀 TJR on why beginners have it backwards #TJR #tjrtrades #trading #motivation",
+  "yt_title": "TJR: Chase This Instead of Money (Infinite Money Glitch) 👀 #shorts",
+  "yt_desc": "TJR on why beginner traders should focus on the skill of trading first: be profitable on any account size and the money comes eventually.\n\n#TJR #tjrtrades #trading #motivation #shorts"
+ },
+ "cut_ok": [
+  6.0,
+  9.6
+ ]
+}

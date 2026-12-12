@@ -27,6 +27,11 @@ export type Bar = {
   dz?: [number, number, string, DzStyleId, number[] | null, number][];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y] (src/dz)
   full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
+  // TJR reference (user 2026-12-12): a small third hook line ("Wait for it..."), a hook swap at the payoff, RGB-split glitch cuts, white fades
+  hook_sub?: string;                              // small line under the hook, shown until the swap
+  hook2?: [number, string[]];                     // [t, lines]: the hook text changes to these lines at t
+  glitch?: number[];                              // RGB-split glitch (red / cyan copies pulled apart) for 0.2 s around each time
+  wflash?: number[];                              // white fade: the panel washes to white and back over 0.45 s
 };
 
 const FPS = 60, WD = 1080;
@@ -79,15 +84,32 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const fl = (P.flash ?? []).find(([t]) => s >= t && s < t + 0.3);
   const flA = fl ? 0.7 * (1 - c01((s - fl[0]) / 0.3)) : 0;
   const mg = P.music_gain ?? 0.07;
+  // RGB split: strongest at the glitch time, the copies drift apart then snap back (0.2 s)
+  const gt = (P.glitch ?? []).find((t) => Math.abs(s - t) < 0.1);
+  const gk = gt === undefined ? 0 : 1 - Math.abs(s - gt) / 0.1;
+  const gdx = 26 * gk * (Math.sin(f * 2.3) > 0 ? 1 : 0.6), gdy = 6 * gk;
+  const wt = (P.wflash ?? []).find((t) => s >= t - 0.2 && s < t + 0.25);
+  const wA = wt === undefined ? 0 : 0.92 * (s < wt ? c01((s - (wt - 0.2)) / 0.2) : 1 - c01((s - wt) / 0.25));
+  const sw = P.hook2 && s >= P.hook2[0];
+  const hookL = sw ? P.hook2![1] : P.hook;
+  const hA = P.hook2 ? c01(Math.abs(s - P.hook2[0]) / 0.12) : 1;
   const d: FData = {name: P.name, fps: FPS, frames: Math.round(P.dur * FPS), src: '', audio: '', clips: [], ev: [], ...P.cap};
   return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
     <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden'}}>
       <AbsoluteFill style={{transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
-        {samples.map((T, i) => <AbsoluteFill key={i} style={{opacity: 1 / (i + 1)}}>
+        {gk > 0
+          ? <AbsoluteFill style={{background: '#000'}}>
+            {[['url(#rgbR)', gdx], ['url(#rgbC)', -gdx]].map(([flt, dx], i) => <AbsoluteFill key={'g' + i} style={{mixBlendMode: 'screen', filter: flt as string}}>
+              <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: P.src_wh[0], height: P.src_wh[1], transformOrigin: '0 0',
+                transform: `translate(${T0.tx + (dx as number)}px, ${T0.ty + (i ? -gdy : gdy)}px) scale(${T0.sc})`}} />
+            </AbsoluteFill>)}
+          </AbsoluteFill>
+          : samples.map((T, i) => <AbsoluteFill key={i} style={{opacity: 1 / (i + 1)}}>
           <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: P.src_wh[0], height: P.src_wh[1], transformOrigin: '0 0',
             transform: `translate(${T.tx}px, ${T.ty}px) scale(${T.sc})`}} />
         </AbsoluteFill>)}
       </AbsoluteFill>
+      {wA > 0 && <AbsoluteFill style={{background: '#fff', opacity: wA}} />}
       {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
@@ -95,10 +117,16 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       textShadow: P.full ? '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)' : undefined,
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
-      fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook.length - 1 && P.emoji ? 2 : 0))))))}}>
-      {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji
+      opacity: hA,
+      fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...hookL.map((l, i) => l.length + (i === hookL.length - 1 && P.emoji ? 2 : 0))))))}}>
+      {hookL.map((l, i) => <div key={i}>{l}{i === hookL.length - 1 && P.emoji
         ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
+      {P.hook_sub && !sw && <div style={{fontSize: '0.62em', fontWeight: 700, marginTop: 6}}>{P.hook_sub}</div>}
     </div>}
+    <svg width="0" height="0" style={{position: 'absolute'}}>
+      <filter id="rgbR"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" /></filter>
+      <filter id="rgbC"><feColorMatrix type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" /></filter>
+    </svg>
     {P.snow !== undefined && s >= P.snow && <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden', mixBlendMode: 'screen',
       opacity: Math.min(1, (s - P.snow) / 0.4)}}>
       <OffthreadVideo src={staticFile('xs/vipfx/snow.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></div>}

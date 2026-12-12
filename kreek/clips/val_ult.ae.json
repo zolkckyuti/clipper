@@ -1,0 +1,280 @@
+{
+ "name": "val_ult",
+ "src": "footage/val/src/trailer.mp4",
+ "pieces": [
+  [
+   "clip",
+   51.6,
+   53.9
+  ],
+  [
+   "clip",
+   0.9,
+   1.9
+  ],
+  [
+   "clip",
+   43.6,
+   46.2
+  ],
+  [
+   "clip",
+   26.0,
+   27.35
+  ],
+  [
+   "clip",
+   27.35,
+   28.1
+  ],
+  [
+   "clip",
+   7.9,
+   8.7
+  ],
+  [
+   "clip",
+   34.06,
+   35.2
+  ],
+  [
+   "clip",
+   23.45,
+   23.9
+  ],
+  [
+   "clip",
+   11.0,
+   12.6
+  ],
+  [
+   "clip",
+   36.05,
+   36.65
+  ],
+  [
+   "clip",
+   21.58,
+   22.04
+  ],
+  [
+   "clip",
+   60.75,
+   63.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/val/src/trailer.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0.0,
+    620,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.275,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.95,
+    780,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.25,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.94,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.39,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.99,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.59,
+    750,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.05,
+    1150,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "Fade's ultimate is called NIGHTFALL…",
+   "now she has a whole short film with that name"
+  ],
+  "emoji": "1f62e",
+  "hook_stake": "Fade's ultimate",
+  "silence_ok": [
+   [
+    1.2,
+    17.0
+   ]
+  ],
+  "callouts": [
+   [
+    3.3,
+    5.9,
+    "*NIGHTFALL*",
+    "aura_crimson_bevel",
+    1250
+   ]
+  ],
+  "flash": [
+   [
+    2.3,
+    "#ff2a2a"
+   ],
+   [
+    3.3,
+    "#b04bff"
+   ]
+  ],
+  "endcard": {
+   "t": 13.7,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Fade's ultimate is literally called Nightfall… and now she has her own short film called OPERATION NIGHTFALL 😮 #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "wait… Fade's ult is called Nightfall 😮 coincidence? 👀 #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Fade's Ultimate Is Called NIGHTFALL… Now She Has a Whole Short Film 😮 #shorts",
+  "yt_desc": "Fade's ultimate ability is Nightfall, and her VALORANT short film is OPERATION NIGHTFALL. Coming January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

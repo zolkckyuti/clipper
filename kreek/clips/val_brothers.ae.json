@@ -1,0 +1,213 @@
+{
+ "name": "val_brothers",
+ "src": "footage/val/src/trailer.mp4",
+ "pieces": [
+  [
+   "clip",
+   29.9,
+   34.1
+  ],
+  [
+   "clip",
+   41.9,
+   43.6
+  ],
+  [
+   "clip",
+   43.6,
+   46.2
+  ],
+  [
+   "clip",
+   4.9,
+   7.9
+  ],
+  [
+   "clip",
+   8.0,
+   8.7
+  ],
+  [
+   "clip",
+   34.06,
+   35.2
+  ],
+  [
+   "clip",
+   60.75,
+   63.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/val/src/trailer.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.12,
+  "cam": [
+   [
+    0.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.55,
+    780,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.34,
+    1150,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.4,
+    1.15
+   ],
+   [
+    4.65,
+    1.08
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    7.15,
+    1.05
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.65,
+    1.06
+   ],
+   [
+    10.9,
+    1.15
+   ],
+   [
+    12.15,
+    1.08
+   ],
+   [
+    13.4,
+    1.13
+   ],
+   [
+    14.65,
+    1.05
+   ]
+  ],
+  "hook": [
+   "This ONE line from Fade's trailer",
+   "gave everyone chills"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "one line",
+  "silence_ok": [
+   [
+    4.0,
+    17.0
+   ]
+  ],
+  "callouts": [
+   [
+    5.9,
+    8.5,
+    "*THOUSANDS*",
+    "aura_crimson_bevel",
+    1250
+   ]
+  ],
+  "flash": [
+   [
+    1.6,
+    "#ff2a2a"
+   ],
+   [
+    5.9,
+    "#ff2a2a"
+   ]
+  ],
+  "endcard": {
+   "t": 14.2,
+   "words": [
+    [
+     "NIGHTFALL",
+     "red"
+    ]
+   ],
+   "text": "*OPERATION NIGHTFALL*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "\"you may have lost a brother, but I've lost thousands of brothers\" 😱 this line from the OPERATION NIGHTFALL trailer goes so hard #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "this ONE line gave me chills 😱 Fade's short film is coming January 22 #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "This ONE Line From Fade's OPERATION NIGHTFALL Trailer Gave Everyone Chills 😱 #shorts",
+  "yt_desc": "\"You may have lost a brother, but I've lost thousands of brothers.\" From the trailer for OPERATION NIGHTFALL, a VALORANT short film. Coming January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

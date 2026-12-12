@@ -1,0 +1,209 @@
+{
+ "name": "jyn_fit",
+ "src": "footage/jyn/fit_mix.mkv",
+ "words": [
+  "footage/jyn/fit_mix.words.json"
+ ],
+ "fix": {
+  "chad": "chat,"
+ },
+ "merge": [
+  [
+   "post balloon",
+   "Post Malone"
+  ],
+  [
+   "low -key",
+   "lowkey"
+  ]
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   6.65
+  ],
+  [
+   "clip",
+   6.65,
+   8.85
+  ],
+  [
+   "clip",
+   8.85,
+   11.75
+  ],
+  [
+   "clip",
+   11.75,
+   16.65
+  ],
+  [
+   "clip",
+   16.65,
+   17.9
+  ]
+ ],
+ "split": {
+  "layout": "stackfull",
+  "face": [
+   1,
+   470,
+   759,
+   605
+  ],
+  "cam": [
+   [
+    0,
+    900,
+    430,
+    1.3,
+    "cut"
+   ],
+   [
+    6.65,
+    1150,
+    450,
+    1.3,
+    "cut"
+   ],
+   [
+    8.85,
+    1150,
+    450,
+    1.3,
+    "cut"
+   ],
+   [
+    11.75,
+    1150,
+    450,
+    1.3,
+    "cut"
+   ],
+   [
+    16.65,
+    1150,
+    520,
+    1.2,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.9,
+    1.12
+   ],
+   [
+    2.4,
+    1.06
+   ],
+   [
+    3.9,
+    1.15
+   ],
+   [
+    5.4,
+    1.08
+   ],
+   [
+    6.9,
+    1.12
+   ],
+   [
+    8.4,
+    1.12
+   ],
+   [
+    9.9,
+    1.06
+   ],
+   [
+    11.4,
+    1.15
+   ],
+   [
+    12.9,
+    1.08
+   ],
+   [
+    14.4,
+    1.12
+   ],
+   [
+    15.9,
+    1.12
+   ]
+  ],
+  "full": [
+   [
+    14.2,
+    15.7
+   ]
+  ],
+  "callouts": [
+   [
+    3.5,
+    5.1,
+    "*30 OPTIONS*",
+    "money_lime"
+   ]
+  ],
+  "emoji": [
+   [
+    12.3,
+    13.6,
+    "1f525"
+   ],
+   [
+    16.7,
+    17.9,
+    "1f60e"
+   ]
+  ],
+  "flash": [
+   [
+    6.65,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "silence_ok": [
+   [
+    5.2,
+    6.4
+   ],
+   [
+    9.0,
+    10.7
+   ],
+   [
+    12.8,
+    14.3
+   ]
+  ],
+  "hook": [
+   "Jynxzi says Post Malone is the most customizable skin EVER",
+   "so he built THIS fit"
+  ],
+  "hook_stake": "the fit",
+  "hook_emoji": "1f525"
+ },
+ "post": {
+  "ig": "Jynxzi thinks the Post Malone skin might be the most customizable skin ever… so he built the cleanest fit 🔥 #PostMalone #Jynxzi #Fortnite",
+  "tt": "\"I look swagged out\" 😎 Jynxzi's Post Malone fit #PostMalone #Jynxzi #Fortnite",
+  "yt_title": "Jynxzi Built the Cleanest Post Malone Fit in Fortnite 🔥 #shorts",
+  "yt_desc": "Jynxzi asks if the Post Malone skin is the most customizable skin Fortnite has ever added, then builds his fit in the locker.\n\n#PostMalone #Jynxzi #Fortnite #shorts"
+ }
+}

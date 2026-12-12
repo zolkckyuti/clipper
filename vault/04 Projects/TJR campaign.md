@@ -1,0 +1,42 @@
+---
+tags: [project, campaign, tjr, reachclipping]
+date: 2026-12-12
+---
+# TJR $100,000 clipping campaign (Reach Clipping, Content Rewards)
+
+Back to [[START HERE]] · style: [[Bar style]] + the TJR reference (below) + [[deagzzz text styles]]
+
+- **Campaign:** contentrewards.com/c/campaigns/a2730f07-…, rules at reachclipping.com/TJR.
+  - **Pay:** $0.50 per 1K views. Minimum 5K views; payout $2.50 minimum, $500 maximum per video.
+  - **Platforms:** TikTok, IG Reels, YT Shorts.
+- **Rules:**
+  - **Hashtags:** the caption must include **#TJR**.
+  - **Source:** any video, stream or clip featuring TJR, and the clip must feature TJR.
+  - **Look for:** funny moments, memorable quotes, reactions.
+  - **Don't:** no logos of any kind, nothing that shows TJR in a negative light, no hate farming or false narratives.
+    No botting, reposts or collab posts. No AI-generated content.
+  - **Audience:** 50 %+ from English-speaking countries, and the account niche must not be vastly different.
+  - **Submission:** within 30 minutes of posting. One strike and you're out.
+- **User (2026-12-12):** prioritise **motivational** TJR clips; they get the views.
+- **Sources:**
+  - YouTube @TJRTrades: listing works, but downloads are bot-checked. Not bypassed (vault rule).
+  - TikTok @tylerjrichez: yt-dlp lists and downloads fine (330 videos). The 2023 uploads have burned-in captions and emoji
+    graphics mid-frame. Crop above them when the face sits high (7253208659054841131), or skip the video.
+  - The 2026 uploads (1080x1920) only have a small caption line at the top, which a centred square crop leaves out.
+  - Kick (kick.com/tjr): live trading and gambling VODs.
+  - Instagram returned 429.
+- **Reference video (user upload, `footage/tjr/ref_tjr.mp4`, 12 s, 720x1280):**
+  - **Layout:** the bar layout with a square panel.
+  - **Hook:** two white lines plus a small third line, "Everyone follows the same success while… / Wait for it…".
+  - **Swap:** at the reveal the top text changes to "We wrote our own success", and the footage cuts from generic crowds
+    (graduations) to TJR's lifestyle shots (private jet, Rolls-Royce, Miami skyline, yacht).
+  - **Edit:** music only, with an RGB-split glitch, a fade to white and a picture-in-picture pop-in.
+- **Template additions (`src/bar/BarClip.tsx`, bar block):**
+  - `hook_sub`: the small third line;
+  - `hook2: [t, lines]`: the hook swap;
+  - `glitch: [t]`: RGB split, red and cyan copies pulled apart for 0.2 s;
+  - `wflash: [t]`: a white fade.
+- **Clips (2026-12-12):**
+  - **tjr_skill:** "If you get the skill of trading… the money will come eventually… you're an infinite money glitch". It ends on the
+    AMG he bought a fan, with the hook swapped to "Now he's buying his fans cars". Composite source `footage/tjr/skill_mix.mkv`.
+  - **tjr_cashflow:** "work your ass off for 10 years… I am on the side of cash flow… cash flowed more than most founders sell for".
