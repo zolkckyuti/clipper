@@ -112,7 +112,7 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
       </>}
     {flA > 0 && fl && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     {/* hook: static two centred white lines in the black bar, Apple emoji at the end (same as BarClip) */}
-    {ok && (BAR > 0 || P.layout === 'stackfull') && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: BAR > 0 ? H - BAR + 26 : H - 330, textAlign: 'center', color: '#fff',
+    {ok && (BAR > 0 || P.layout === 'stackfull') && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: BAR > 0 ? H - BAR + 26 : H - 270, textAlign: 'center', color: '#fff',
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       textShadow: BAR > 0 ? undefined : '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)',
       fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook!.length - 1 && P.emoji ? 2 : 0))))))}}>
