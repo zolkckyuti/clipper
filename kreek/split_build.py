@@ -20,12 +20,14 @@ P = json.load(open(f'src/byb/ae/{NAME}.json'))
 if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', 'GOLD_CC'):
     sys.exit(f'{NAME}: cfg "ae_cc" must be PERFECT_CC / QUALITY_CC / GOLD_CC (user rule: CC every clip)')
 DUR = P['dur']
-# layouts (src/split/SplitClip.tsx LAYOUTS): "stack" = KreekCraft layout (user 2026-12-08, default), "split34" = the reference as is
+# layouts (src/split/SplitClip.tsx LAYOUTS): "stack" = KreekCraft layout (user 2026-12-08, default), "split34" = the reference as is,
+# "stackfull" = the stack layout in full 9:16 with the hook on the facecam (user 2026-12-12, Jynxzi)
 LAY = B.get('layout', 'stack')
-BAR, TOPH, DIV, FH = {'stack': (200, 700, 6, 1920), 'split34': (0, 715, 10, 1440)}[LAY]
+BAR, TOPH, DIV, FH = {'stack': (200, 700, 6, 1920), 'split34': (0, 715, 10, 1440), 'stackfull': (0, 860, 6, 1920)}[LAY]
+HOOKED = BAR or LAY == 'stackfull'   # layouts that carry the two-line question hook
 SEAM = BAR + TOPH + DIV // 2
 FULL_Y = BAR + round((FH - BAR) * 0.74)   # narrator / caption line under the face in a full-frame facecam beat
-if BAR and not B.get('hook'): sys.exit(f'{NAME}: the stack layout needs a two-line question "hook" (user rule: hooks open a question)')
+if HOOKED and not B.get('hook'): sys.exit(f'{NAME}: the stack layout needs a two-line question "hook" (user rule: hooks open a question)')
 CYCLE = ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']
 CEN = {k.upper(): v for k, v in B.get('censor', {}).items()}
 words = [w for w in P['words'] if w['t'].strip()]
@@ -102,7 +104,7 @@ for a, b in zip(words, words[1:]):
     if b['a'] - a['b'] > 0.6 and not any(t0 - 0.1 <= a['b'] and b['a'] <= t1 + 0.1 for t0, t1 in B.get('silence_ok', [])):
         R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
 if DUR > 20.0: R.append(f'{DUR:.1f}s long (max 20 s)')
-if BAR and not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
+if HOOKED and not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
     R.append('hook has no number; name the concrete stake in "hook_stake" if it is not a number')
 for r in R: print('RETENTION', r)
 if R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')

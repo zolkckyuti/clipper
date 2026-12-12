@@ -27,7 +27,7 @@ export type Split = {
   emo?: [number, number, string, number, number, number][];             // [t0, t1, emoji code, centre x, top y, width]
   flash?: [number, string][]; sfx?: ([number, string, number] | [number, string, number, number])[];
   music?: string; music_gain?: number; cut_sfx?: number; fade?: number;
-  layout?: keyof typeof LAYOUTS; hook?: string[]; emoji?: string;   // two-line question hook in the black bar (stack layout)
+  layout?: keyof typeof LAYOUTS; hook?: string[]; emoji?: string;   // two-line question hook in the black bar (stack layout) or on the facecam top (stackfull)
 };
 
 const FPS = 60, W = 1080;
@@ -36,6 +36,8 @@ const FPS = 60, W = 1080;
 export const LAYOUTS = {
   stack: {H: 1920, BAR: 200, TOPH: 700, DIV: 6},
   split34: {H: 1440, BAR: 0, TOPH: 715, DIV: 10},
+  // user 2026-12-12 (Jynxzi): the stack layout in full 9:16, no black bar; the hook sits on the top of the facecam
+  stackfull: {H: 1920, BAR: 0, TOPH: 860, DIV: 6},
 };
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
@@ -110,8 +112,9 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
       </>}
     {flA > 0 && fl && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     {/* hook: static two centred white lines in the black bar, Apple emoji at the end (same as BarClip) */}
-    {ok && BAR > 0 && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: H - BAR + 26, textAlign: 'center', color: '#fff',
+    {ok && (BAR > 0 || P.layout === 'stackfull') && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: BAR > 0 ? H - BAR + 26 : H - 330, textAlign: 'center', color: '#fff',
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
+      textShadow: BAR > 0 ? undefined : '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)',
       fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook!.length - 1 && P.emoji ? 2 : 0))))))}}>
       {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook!.length - 1 && P.emoji
         ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
