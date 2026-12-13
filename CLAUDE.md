@@ -53,3 +53,6 @@
     Keep the CC, cut lint, retention lint and posting text.
   - **Captions:** phrases of 1-3 words, not one word at a time.
   - The bar layout stays for the other campaigns.
+- **Reference 4 (user training 2026-12-13): `vault/02 Style Guide/Reference 4 - Jynxzi Jonesy bar.md`.** Jynxzi clips now use a hook bar:
+  split cfg `"layout": "stackbar"`, `"hook_style": "caps"` (italic uppercase hook + emoji pair), `"build_up": true` (captions and
+  callouts build up word by word), big gameplay emojis, full-frame face ending with the punchline callout + 😭💀.

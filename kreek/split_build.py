@@ -23,7 +23,7 @@ DUR = P['dur']
 # layouts (src/split/SplitClip.tsx LAYOUTS): "stack" = KreekCraft layout (user 2026-12-08, default), "split34" = the reference as is,
 # "stackfull" = the stack layout in full 9:16 with the hook on the facecam (user 2026-12-12, Jynxzi)
 LAY = B.get('layout', 'stack')
-BAR, TOPH, DIV, FH = {'stack': (200, 700, 6, 1920), 'split34': (0, 715, 10, 1440), 'stackfull': (0, 860, 6, 1920)}[LAY]
+BAR, TOPH, DIV, FH = {'stack': (200, 700, 6, 1920), 'split34': (0, 715, 10, 1440), 'stackfull': (0, 860, 6, 1920), 'stackbar': (270, 700, 6, 1920)}[LAY]
 HOOKED = BAR or LAY == 'stackfull'   # layouts that carry the two-line question hook
 SEAM = BAR + TOPH + DIV // 2
 FULL_Y = BAR + round((FH - BAR) * 0.74)   # narrator / caption line under the face in a full-frame facecam beat
@@ -52,22 +52,49 @@ for k, grp in enumerate(ph):
     dz.append([round(t0, 3), round(t1, 3), txt, st, [] if st == 'white_yellow_accent' else None, SEAM])
 # as in the reference: no speech captions under a narrator callout; inside a "full" facecam beat the text drops under the face
 CO = [(c[0], c[1]) for c in B.get('callouts', [])]
-dz = [d for d in dz if not any(d[0] < b and a < d[1] and (d[0] >= a - 0.05) for a, b in CO)]
-dz = [[a, min(b, min([c0 for c0, _ in CO if c0 > a] or [b])), *r] for a, b, *r in dz]
+if not B.get('build_up'):   # reference 4 keeps the speech captions on the seam while a callout runs under it
+    dz = [d for d in dz if not any(d[0] < b and a < d[1] and (d[0] >= a - 0.05) for a, b in CO)]
+    dz = [[a, min(b, min([c0 for c0, _ in CO if c0 > a] or [b])), *r] for a, b, *r in dz]
 for d in dz:
     if any(a <= d[0] < b for a, b in B.get('full', [])): d[5] = FULL_Y
 emo = []
+# reference 4 (2026-12-13): captions build up one word at a time inside a phrase, one style per phrase; callouts sit just under
+# the seam and build up too ("*SEES THE*" -> "*SEES THE STATUE*")
+if B.get('build_up'):
+    wt = {round(w['a'], 3): w for w in words}
+    out = []
+    for d in dz:
+        t0, t1, txt, st, acc, y = d[:6]
+        grp = [w for w in words if t0 - 1e-3 <= w['a'] < t1 - 1e-3]
+        toks = txt.split(' ')
+        if len(grp) < 2 or len(toks) != len(grp): out.append(d); continue
+        for j, w in enumerate(grp):
+            a = t0 if j == 0 else round(w['a'], 3); b = round(grp[j + 1]['a'], 3) if j + 1 < len(grp) else t1
+            out.append([a, b, ' '.join(toks[:j + 1]), st, acc, y, t0, t1])
+    dz = out
+CO_Y = SEAM + 120 if B.get('build_up') else None
 for t0, t1, txt, st, *y in B.get('callouts', []):
-    dz.append([t0, t1, txt, st, None, y[0] if y else (FULL_Y if any(a - 0.05 <= t0 < b for a, b in B.get('full', [])) else SEAM)])
-for t0, t1, code in B.get('emoji', []):
-    emo.append([t0, t1, code, 540, SEAM - 210, 140])
+    yy = y[0] if y else (FULL_Y if any(a - 0.05 <= t0 < b for a, b in B.get('full', [])) else (CO_Y or SEAM))
+    toks = txt.strip('*').split(' ')
+    if B.get('build_up') and len(toks) > 1:
+        step = min(0.14, (t1 - t0) / (len(toks) + 1))
+        for j in range(len(toks)):
+            a = round(t0 + j * step, 3); b = round(t0 + (j + 1) * step, 3) if j + 1 < len(toks) else t1
+            dz.append([a, b, '*' + ' '.join(toks[:j + 1]) + '*', st, None, yy, t0, t1])
+    else:
+        dz.append([t0, t1, txt, st, None, yy])
+for t0, t1, code, *pos in B.get('emoji', []):
+    if pos and pos[0] == 'game': emo.append([t0, t1, code, 540, SEAM + 330, 230])      # big, over the gameplay
+    else: emo.append([t0, t1, code, 540, SEAM - 210, 140])
 sfx = list(B.get('sfx', []))
 for d in dz:
     if d[3] == 'checking_orange_type' and d[2].startswith('*'): sfx.append([d[0], 'sfx/keyboard-typing.mp3', 0.3, 0.06 * len(d[2]) + 0.1])
 if B.get('end'):
     E = B['end']; dz = [[a, min(b, E['t']), *r] for a, b, *r in dz if a < E['t']]
     dz.append([E['t'], DUR, E['text'], E.get('style', 'aura_crimson_bevel'), None, E.get('y', SEAM)])
-    if E.get('emoji'): emo.append([E['t'], DUR, E['emoji'], 540, SEAM - 210, 140])
+    if E.get('emoji'):
+        ems = E['emoji'] if isinstance(E['emoji'], list) else [E['emoji']]
+        for k, code in enumerate(ems): emo.append([E['t'], DUR, code, 540 + (k - (len(ems) - 1) / 2) * 130, E.get('y', SEAM) - 200, 120])
 cam = [list(k) for k in B['cam']]
 for t, m in B.get('punch', []):
     base = [k for k in cam if k[0] <= t + 1e-6 and k[4] == 'cut'][-1]; cam.append([t, base[1], base[2], round(base[3] * m, 3), 'punch'])
@@ -110,7 +137,8 @@ for r in R: print('RETENTION', r)
 if R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=DUR, src_wh=P['src_wh'], cuts=B.get('cuts', P['cuts']), face=B['face'], cam=cam, full=full, bw=bw,
            hearts=B.get('hearts', []), dz=sorted(dz), emo=emo, flash=B.get('flash', []), sfx=sfx, music=B.get('music'),
-           music_gain=B.get('music_gain'), cut_sfx=B.get('cut_sfx'), fade=B.get('fade', 0.5), layout=LAY, hook=B.get('hook'), emoji=B.get('hook_emoji'))
+           music_gain=B.get('music_gain'), cut_sfx=B.get('cut_sfx'), fade=B.get('fade', 0.5), layout=LAY, hook=B.get('hook'), emoji=B.get('hook_emoji'),
+           hook_style=B.get('hook_style'))
 out = {k: v for k, v in out.items() if v is not None}
 os.makedirs('src/split/data', exist_ok=True)
 json.dump(out, open(f'src/split/data/{NAME}.json', 'w'), indent=1, ensure_ascii=False)

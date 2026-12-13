@@ -23,11 +23,12 @@ export type Split = {
   full?: ([number, number] | [number, number, number, number])[];   // facecam takes the whole frame [t0, t1, face cx, cy]
   bw?: [number, number, string][];                   // [t0, t1, still png]: black-and-white freeze of the gameplay panel
   hearts?: [number, number, number][];               // [t0, t1, count]: hearts drain from red to black across the beat
-  dz: [number, number, string, DzStyleId, number[] | null, number][];   // [t0, t1, text, style, accent, centre y]
+  dz: ([number, number, string, DzStyleId, number[] | null, number] | [number, number, string, DzStyleId, number[] | null, number, number, number])[];   // [t0, t1, text, style, accent, centre y, (build-up: phrase start, phrase end)]
   emo?: [number, number, string, number, number, number][];             // [t0, t1, emoji code, centre x, top y, width]
   flash?: [number, string][]; sfx?: ([number, string, number] | [number, string, number, number])[];
   music?: string; music_gain?: number; cut_sfx?: number; fade?: number;
-  layout?: keyof typeof LAYOUTS; hook?: string[]; emoji?: string;   // two-line question hook in the black bar (stack layout) or on the facecam top (stackfull)
+  layout?: keyof typeof LAYOUTS; hook?: string[]; emoji?: string | string[];
+  hook_style?: 'caps';   // reference 4: Poppins ExtraBold Italic, uppercase   // two-line question hook in the black bar (stack layout) or on the facecam top (stackfull)
 };
 
 const FPS = 60, W = 1080;
@@ -38,6 +39,8 @@ export const LAYOUTS = {
   split34: {H: 1440, BAR: 0, TOPH: 715, DIV: 10},
   // user 2026-12-12 (Jynxzi): the stack layout in full 9:16, no black bar; the hook sits on the top of the facecam
   stackfull: {H: 1920, BAR: 0, TOPH: 860, DIV: 6},
+  // user 2026-12-13 (Jynxzi "with a bar", reference 4): black hook bar ~14 %, facecam, gameplay; italic caps hook with an emoji pair
+  stackbar: {H: 1920, BAR: 270, TOPH: 700, DIV: 6},
 };
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
@@ -112,13 +115,17 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
       </>}
     {flA > 0 && fl && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     {/* hook: static two centred white lines in the black bar, Apple emoji at the end (same as BarClip) */}
-    {ok && (BAR > 0 || P.layout === 'stackfull') && P.hook && <div style={{position: 'absolute', left: 30, right: 30, bottom: BAR > 0 ? H - BAR + 26 : H - 270, textAlign: 'center', color: '#fff',
-      fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
-      textShadow: BAR > 0 ? undefined : '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)',
-      fontSize: Math.min(52, Math.floor(1020 / (0.62 * Math.max(...P.hook.map((l, i) => l.length + (i === P.hook!.length - 1 && P.emoji ? 2 : 0))))))}}>
-      {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook!.length - 1 && P.emoji
-        ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 6, verticalAlign: '-0.14em'}} /> : null}</div>)}
-    </div>}
+    {ok && (BAR > 0 || P.layout === 'stackfull') && P.hook && (() => {
+      const caps = P.hook_style === 'caps', em = P.emoji ? (Array.isArray(P.emoji) ? P.emoji : [P.emoji]) : [];
+      const lines = caps ? P.hook.map((l) => l.toUpperCase()) : P.hook;
+      const cw = caps ? 0.66 : 0.62, cap = caps ? 58 : 52;
+      return <div style={{position: 'absolute', left: 30, right: 30, bottom: BAR > 0 ? H - BAR + (caps ? 22 : 26) : H - 270, textAlign: 'center', color: '#fff',
+        fontFamily: caps ? 'Poppins' : 'Montserrat', fontWeight: 800, fontStyle: caps ? 'italic' : 'normal', lineHeight: 1.1, whiteSpace: 'nowrap',
+        textShadow: BAR > 0 ? undefined : '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)',
+        fontSize: Math.min(cap, Math.floor(1020 / (cw * Math.max(...lines.map((l, i) => l.length + (i === lines.length - 1 ? 1.9 * em.length : 0))))))}}>
+        {lines.map((l, i) => <div key={i}>{l}{i === lines.length - 1 && em.map((e, k) =>
+          <Img key={k} src={staticFile(`emoji-ios/${e}.png`)} style={{height: '1em', marginLeft: k ? 2 : 8, verticalAlign: '-0.14em'}} />)}</div>)}
+      </div>; })()}
     {hb && <div style={{position: 'absolute', top: BAR + 34, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 6}}>
       {[...Array(hb[2])].map((_, i) => { const red = hb[2] - Math.floor(((s - hb[0]) / (hb[1] - hb[0])) * (hb[2] + 0.999));
         return <Img key={i} src={staticFile(`emoji-ios/${i < red ? '2764' : '1f5a4'}.png`)} style={{width: 52, height: 52}} />; })}
@@ -126,8 +133,8 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
     {(P.emo ?? []).map(([t0, t1, code, x, y, w], i) => s >= t0 && s < t1 &&
       <Img key={'e' + i} src={staticFile(`emoji-ios/${code}.png`)} style={{position: 'absolute', left: x - w / 2, top: y, width: w,
         opacity: c01((s - t0) / 0.12) * c01((t1 - s) / 0.15), transform: `scale(${0.7 + 0.3 * cubicOut((s - t0) / 0.18)}) translateY(${(4 * Math.sin((s - t0) * 2.4)).toFixed(2)}px)`}} />)}
-    {ok && P.dz.map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
-      <DzText key={'dz' + i} id={`s${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
+    {ok && P.dz.map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
+      <DzText key={'dz' + i} id={`s${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {fadeA > 0 && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: '#000', opacity: fadeA}} />}
     <OffthreadVideo src={src} style={{display: 'none'}} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
