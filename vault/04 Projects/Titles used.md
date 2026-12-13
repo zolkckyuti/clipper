@@ -370,3 +370,8 @@
 - Jynxzi: A Kid Told Jynxzi He's a 1.9 KD Siege Champ… So Jynxzi Tested Him 💀 · Jynxzi Built the Cleanest Post Malone Fit in Fortnite 🔥
 - TJR: TJR: Chase This Instead of Money (Infinite Money Glitch) 👀 · TJR Explains the Two Ways to Get Rich (And Which One He Chose) 💸
 - BYB Trevor batch 6: Trevor Lawrence Keeps His Game-Worn Jerseys… But He Never Had THIS 👀 · Trevor Lawrence Admits His Coach Taught Him More in 1 Year Than His Whole Career 😳
+
+## 2026-12-13 (batch 6: virality / retention push, no BYB)
+- Pause at the EXACT Right Moment… Fade Is Staring at YOU 👀 · The Last 2 Seconds of Fade's OPERATION NIGHTFALL Trailer Gave Me Chills 😱
+- Jynxzi Got Left in a 1v4 for the WIN… Would You Have Clutched It? 😭 · Jynxzi Found a STATUE of Jonesy in First Person Mode 🗿
+- TJR Makes 10-30K a Day… Here’s What He Thinks of Money 🤯

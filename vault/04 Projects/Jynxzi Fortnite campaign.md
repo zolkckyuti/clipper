@@ -43,3 +43,8 @@ Back to [[START HERE]] · style: [[Reference 3 - Ohnepixel split]] + [[deagzzz t
     - The cfg `fix` keys are punctuation-stripped lowercase words.
     - `merge` phrases must match the stripped tokens ("1 .9" becomes "1", "9"), so patch the prep JSON words when they don't.
     - A composite source needs the split `cuts` set by hand, in both the cfg and `src/byb/ae/<name>.json`.
+- **Batch 3 (2026-12-13, virality push):**
+  - **jyn_clutch:** "BRIAN HELP!" build-fight panic as hearts drain, then a black-and-white freeze on the elimination,
+    *2ND PLACE*, and "I got 1v4… would you have clutched that?" on the full-frame face, which asks the viewer to comment.
+  - **jyn_jonesy:** a Jonesy statue in First Person mode, "long live Jonesy", 13 s.
+  - The post-match survey screen hides the facecam, so put the closing lines on a full-frame face beat.

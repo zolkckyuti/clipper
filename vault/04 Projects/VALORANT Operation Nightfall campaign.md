@@ -52,3 +52,12 @@ Back to [[START HERE]] · style: [[Bar style]] + [[deagzzz text styles]]
   - **Square framing per trailer shot:** Fade in the alley (21.4) and in the sun (36.0) at cx 750, Fade's glare (45.3) at 780,
     the purple eyes (51.6) at 620, the key art (60.7+) at 1150. The NIGHTFALL title shots (46–52) and the "ONE WEEKEND" card are
     wider than the square, so leave them out.
+- **Batch 3 (2026-12-12):** val_brothers ("thousands of brothers" cold open), val_ult (Fade's ultimate is called Nightfall).
+- **Batch 4 (2026-12-13), user: "prioritize virality, engagement, stay-to-watch, ADHD but not overstimulating":**
+  - **Montage builder:** `kreek/val_montage.py`. It cuts many 0.3–0.6 s square shots over ONE continuous official audio range,
+    so the music never jumps.
+  - **val_pause:** Fade close-ups over the teaser music, with 3 hidden frames of the teaser portrait (Fade looking into the camera)
+    at 6.1 s. Hook: "Pause at the EXACT right moment… Fade will be staring at YOU". End card: *DID YOU CATCH IT?*
+    Built for rewatches and comments.
+  - **val_hype:** action cuts over trailer audio 36.0–53.9, ending on the synced "She's here." shot. Hook: "the last 2 seconds gave
+    me chills".

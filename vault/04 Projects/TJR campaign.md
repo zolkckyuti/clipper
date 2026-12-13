@@ -40,3 +40,8 @@ Back to [[START HERE]] · style: [[Bar style]] + the TJR reference (below) + [[d
   - **tjr_skill:** "If you get the skill of trading… the money will come eventually… you're an infinite money glitch". It ends on the
     AMG he bought a fan, with the hook swapped to "Now he's buying his fans cars". Composite source `footage/tjr/skill_mix.mkv`.
   - **tjr_cashflow:** "work your ass off for 10 years… I am on the side of cash flow… cash flowed more than most founders sell for".
+- **User (2026-12-13):** only ONE TJR clip per batch (one dedicated channel). Prioritise virality and retention.
+- **tjr_money (2026-12-13):** "Once you realize 10, 20, 30K a day is normal… money is nothing… it's a number on a screen… it'll come
+  right back".
+  - Source: TikTok 7253928507724565806, cropped to 600 px square above the burned-in captions.
+  - Captions sit at dz_y 1400, because the face is low in that crop.
