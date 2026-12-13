@@ -375,3 +375,4 @@
 - Pause at the EXACT Right Moment… Fade Is Staring at YOU 👀 · The Last 2 Seconds of Fade's OPERATION NIGHTFALL Trailer Gave Me Chills 😱
 - Jynxzi Got Left in a 1v4 for the WIN… Would You Have Clutched It? 😭 · Jynxzi Found a STATUE of Jonesy in First Person Mode 🗿
 - TJR Makes 10-30K a Day… Here’s What He Thinks of Money 🤯
+- Bar versions: Jynxzi Found a JONESY Statue in First Person Mode 😭💀 · Jynxzi Got Left in a 1v4… Would You Have Clutched It? 😭💀

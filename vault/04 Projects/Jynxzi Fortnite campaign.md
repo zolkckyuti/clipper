@@ -48,3 +48,5 @@ Back to [[START HERE]] · style: [[Reference 3 - Ohnepixel split]] + [[deagzzz t
     *2ND PLACE*, and "I got 1v4… would you have clutched that?" on the full-frame face, which asks the viewer to comment.
   - **jyn_jonesy:** a Jonesy statue in First Person mode, "long live Jonesy", 13 s.
   - The post-match survey screen hides the facecam, so put the closing lines on a full-frame face beat.
+- **2026-12-13, bar style (Reference 4):** jyn_jonesy_bar, jyn_clutch_bar (layout stackbar, caps hook + 😭💀, build-up captions).
+  - Remotion does not serve symlinks from `public/byb3`. To reuse a prepped source under a new name, hard-link it with `ln`.
