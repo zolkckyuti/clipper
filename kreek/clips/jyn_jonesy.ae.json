@@ -1,0 +1,221 @@
+{
+ "name": "jyn_jonesy",
+ "src": "footage/jyn/jonesy_src.mp4",
+ "words": [
+  "footage/jyn/jonesy_src.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "cut_ok": [
+  63.5,
+  64.75,
+  68.0,
+  68.8
+ ],
+ "pieces": [
+  [
+   "clip",
+   23.85,
+   28.5
+  ],
+  [
+   "clip",
+   30.05,
+   36.3
+  ],
+  [
+   "clip",
+   63.5,
+   64.75
+  ],
+  [
+   "clip",
+   68.0,
+   68.8
+  ]
+ ],
+ "split": {
+  "layout": "stackfull",
+  "face": [
+   0,
+   470,
+   760,
+   605
+  ],
+  "cam": [
+   [
+    0,
+    1300,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    2.3,
+    1250,
+    420,
+    1.6,
+    "cut"
+   ],
+   [
+    4.65,
+    1300,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    7.7,
+    1250,
+    420,
+    1.5,
+    "cut"
+   ],
+   [
+    10.9,
+    1300,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    12.15,
+    1300,
+    540,
+    1.1,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.4,
+    1.1
+   ],
+   [
+    1.25,
+    1.04
+   ],
+   [
+    2.1,
+    1.13
+   ],
+   [
+    2.95,
+    1.06
+   ],
+   [
+    3.8,
+    1.11
+   ],
+   [
+    4.65,
+    1.05
+   ],
+   [
+    5.5,
+    1.1
+   ],
+   [
+    6.35,
+    1.04
+   ],
+   [
+    7.2,
+    1.13
+   ],
+   [
+    8.05,
+    1.06
+   ],
+   [
+    8.9,
+    1.11
+   ],
+   [
+    9.75,
+    1.05
+   ],
+   [
+    10.6,
+    1.1
+   ],
+   [
+    11.45,
+    1.04
+   ],
+   [
+    12.3,
+    1.13
+   ]
+  ],
+  "full": [
+   [
+    8.9,
+    10.9
+   ]
+  ],
+  "callouts": [
+   [
+    12.15,
+    12.95,
+    "*LONG LIVE JONESY*",
+    "aura_crimson_bevel"
+   ]
+  ],
+  "emoji": [
+   [
+    2.4,
+    4.6,
+    "1f5ff"
+   ],
+   [
+    5.0,
+    6.4,
+    "1f62e"
+   ],
+   [
+    10.9,
+    12.15,
+    "1f62d"
+   ]
+  ],
+  "flash": [
+   [
+    2.3,
+    "#ffd400"
+   ],
+   [
+    10.9,
+    "#ffffff"
+   ]
+  ],
+  "sfx": [
+   [
+    2.3,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "hook": [
+   "Jynxzi found a STATUE of Jonesy in First Person mode",
+   "and he had questions"
+  ],
+  "hook_stake": "a statue of Jonesy",
+  "hook_emoji": "1f5ff"
+ },
+ "post": {
+  "ig": "why is there a statue of Jonesy 😭 Jynxzi in the new First Person mode #PostMalone #Jynxzi #Fortnite",
+  "tt": "\"why they got a statue of Jonesy?\" 🗿 long live Jonesy #PostMalone #Jynxzi #Fortnite",
+  "yt_title": "Jynxzi Found a STATUE of Jonesy in First Person Mode 🗿 #shorts",
+  "yt_desc": "Jynxzi spots a Jonesy statue while trying Fortnite's new First Person mode.\n\n#PostMalone #Jynxzi #Fortnite #shorts"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "name": "val_hype",
+ "src": "footage/val/src/val_hype_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.9
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "cuts": [
+   0.565,
+   2.035,
+   3.617,
+   5.03,
+   6.669,
+   8.365,
+   9.948,
+   11.531,
+   13.057,
+   14.64,
+   12.548,
+   13.566,
+   14.131,
+   15.262,
+   15.601
+  ],
+  "hook": [
+   "Riot dropped Fade's OPERATION NIGHTFALL trailer…",
+   "and the last 2 seconds gave me chills"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "the last 2 seconds",
+  "glitch": [
+   4.069,
+   8.987,
+   13.566,
+   15.601
+  ],
+  "flash": [
+   [
+    6.104,
+    "#ff2a2a"
+   ],
+   [
+    15.601,
+    "#b04bff"
+   ]
+  ],
+  "wflash": [
+   11.022
+  ],
+  "callouts": [
+   [
+    15.65,
+    17.9,
+    "*SHE'S HERE*",
+    "pink_italic",
+    1180
+   ]
+  ]
+ },
+ "post": {
+  "ig": "the last 2 seconds of the OPERATION NIGHTFALL trailer 😱 \"she's here\" #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "wait for the last 2 seconds 😱 Fade's short film drops January 22 #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "The Last 2 Seconds of Fade's OPERATION NIGHTFALL Trailer Gave Me Chills 😱 #shorts",
+  "yt_desc": "Fade's VALORANT short film OPERATION NIGHTFALL: the action, the nightmares and \"She's here.\" Coming January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

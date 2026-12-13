@@ -1,0 +1,236 @@
+{
+ "name": "tjr_money",
+ "src": "footage/tjr/tt/7253928507724565806.mp4",
+ "words": [
+  "footage/tjr/tt/7253928507724565806.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "crop": [
+  600,
+  600,
+  60,
+  0
+ ],
+ "scale": [
+  1080,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "cut_ok": [
+  6.1,
+  6.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   6.1
+  ],
+  [
+   "clip",
+   6.5,
+   8.65
+  ],
+  [
+   "clip",
+   23.45,
+   32.05
+  ],
+  [
+   "clip",
+   36.8,
+   39.1
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "TJR makes 10–30K a DAY trading…",
+   "here’s what he really thinks of money"
+  ],
+  "hook_sub": "Wait for it…",
+  "emoji": "1f92f",
+  "hook_stake": "10-30K a day",
+  "hook2": [
+   8.25,
+   [
+    "Money isn’t even real to him anymore"
+   ]
+  ],
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.1,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.25,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.85,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.35,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.05,
+    1.06
+   ],
+   [
+    3.9,
+    1.11
+   ],
+   [
+    4.75,
+    1.05
+   ],
+   [
+    5.6,
+    1.1
+   ],
+   [
+    6.45,
+    1.04
+   ],
+   [
+    7.3,
+    1.13
+   ],
+   [
+    8.15,
+    1.06
+   ],
+   [
+    9.0,
+    1.11
+   ],
+   [
+    9.85,
+    1.05
+   ],
+   [
+    10.7,
+    1.1
+   ],
+   [
+    11.55,
+    1.04
+   ],
+   [
+    12.4,
+    1.13
+   ],
+   [
+    13.25,
+    1.06
+   ],
+   [
+    14.1,
+    1.11
+   ],
+   [
+    14.95,
+    1.05
+   ],
+   [
+    15.8,
+    1.1
+   ],
+   [
+    16.65,
+    1.04
+   ],
+   [
+    17.5,
+    1.13
+   ],
+   [
+    18.35,
+    1.06
+   ]
+  ],
+  "emoji_words": {
+   "30K": "1f4b8",
+   "NOTHING,": "1f92f",
+   "NUMBER.": "1f4af"
+  },
+  "dz_words": {
+   "NOTHING,": "aura_crimson_bevel",
+   "SCREEN,": "money_lime"
+  },
+  "glitch": [
+   6.1,
+   16.85
+  ],
+  "wflash": [
+   8.25
+  ],
+  "flash": [
+   [
+    0.05,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "cut_sfx": 0.12,
+  "music": "metamorphosis",
+  "music_gain": 0.055,
+  "endcard": {
+   "t": 17.6,
+   "words": [
+    [
+     "COMING",
+     "green"
+    ]
+   ],
+   "text": "*IT’S COMING RIGHT BACK*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "once 30K days are normal, money is just a number on a screen 🤯 TJR #TJR #tjrtrades #trading #motivation",
+  "tt": "TJR makes 10-30K a day and this is what he thinks of money 🤯 #TJR #tjrtrades #trading #motivation",
+  "yt_title": "TJR Makes 10-30K a Day… Here’s What He Thinks of Money 🤯 #shorts",
+  "yt_desc": "TJR on how your relationship with money changes once 10, 20, 30K days become normal: it's just a number on a screen.\n\n#TJR #tjrtrades #trading #motivation #shorts"
+ }
+}

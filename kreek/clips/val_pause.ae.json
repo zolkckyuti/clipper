@@ -1,0 +1,170 @@
+{
+ "name": "val_pause",
+ "src": "footage/val/src/val_pause_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.3
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ]
+  ],
+  "cuts": [
+   0.469,
+   1.707,
+   2.774,
+   3.969,
+   5.035,
+   6.101,
+   6.919,
+   8.157,
+   9.352,
+   10.461,
+   11.527,
+   14.557,
+   12.338
+  ],
+  "hook": [
+   "Pause at the EXACT right moment…",
+   "Fade will be staring at YOU"
+  ],
+  "hook_sub": "Watch closely…",
+  "emoji": "1f440",
+  "hook_stake": "the exact right moment",
+  "glitch": [
+   2.518,
+   6.101,
+   9.352
+  ],
+  "flash": [
+   [
+    6.151,
+    "#b04bff"
+   ]
+  ],
+  "wflash": [
+   12.338
+  ],
+  "callouts": [
+   [
+    0.2,
+    1.7,
+    "*WATCH CLOSELY*",
+    "checking_orange_type",
+    1250
+   ]
+  ],
+  "endcard": {
+   "t": 12.4,
+   "words": [
+    [
+     "CATCH",
+     "red"
+    ]
+   ],
+   "text": "*DID YOU CATCH IT?*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "pause at the exact right moment and Fade is staring right at you 👀 did you catch it? #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "only 1% of you will pause it in time 👀 comment if you caught Fade #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Pause at the EXACT Right Moment… Fade Is Staring at YOU 👀 #shorts",
+  "yt_desc": "There's one frame of Fade looking right at you in this OPERATION NIGHTFALL edit. Did you catch it? VALORANT's short film comes January 22-24.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}
