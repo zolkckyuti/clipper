@@ -5,7 +5,12 @@
   "footage/jyn/clutch_src.words.json"
  ],
  "fix": {},
- "merge": [],
+ "merge": [
+  [
+   "brian help",
+   "BRIAN HELP!"
+  ]
+ ],
  "scale": [
   1920,
   1080
@@ -216,7 +221,7 @@
   ],
   "silence_ok": [
    [
-    7.4,
+    0.0,
     9.4
    ]
   ],
