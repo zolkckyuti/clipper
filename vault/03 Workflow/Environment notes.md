@@ -12,3 +12,4 @@ Back to [[START HERE]]
 - **whisper.cpp model download** via `@remotion/install-whisper-cpp` writes a 0-byte file here; fetch the model with curl from huggingface instead (see `scripts/transcribe.mjs`). Preferred now: `scripts/transcribe_words.py` (faster-whisper large-v3, `pip install faster-whisper`).
 - **faster-whisper + PyAV mismatch**: the script decodes audio with ffmpeg itself to avoid it.
 - First `git push` failed with 403 until GitHub was reconnected (claude.ai/connect-github).
+- **Disk (2026-12-14):** renders older than Dec 10 (all delivered) and the Dec 4–7 prepped sources were deleted to free space. They can be regenerated from the cfgs and footage.
