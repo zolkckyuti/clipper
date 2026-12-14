@@ -19,3 +19,7 @@ Back to [[START HERE]]
   - For film cues, hand-pick two hits (librosa onset peaks with matching loudness after them).
   - Example: "Apprehensive Journey", final hit 137.253 s looped to the hit at 14.106 s, 59 repeats, 2:01:27.
   - Delivered as `renders/loop_2h.mp3` and `renders/loop_2h.mp4` (cover art at 1 fps).
+  - **Heroic-only version (2026-12-14, for an awards ceremony):**
+    - Mapped key mode (major/minor), spectral centroid and loudness per 5 s, then cut out the dark 1:00–1:50 stretch and the minor-key tail.
+    - Body: 14.106–48.76 joined to 123.58–137.253 (0.4 s crossfade, texture-matched), with the 137.253 hit looping back to the 14.106 hit.
+    - 48.3 s body × 149, 2:00:23, at 128k: `renders/loop_heroic_2h.mp3` / `.mp4`.
