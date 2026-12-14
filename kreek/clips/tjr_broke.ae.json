@@ -12,6 +12,10 @@
   [
    "I'll get out of that debt.",
    "got out of that debt."
+  ],
+  [
+   "$2 ,000",
+   "$2,000"
   ]
  ],
  "sharpen": true,
@@ -52,7 +56,7 @@
  ],
  "bar": {
   "hook": [
-   "TJR was -$2,000 and the bank charged him $100 a DAY…",
+   "TJR was -$2,000 and paying $100 a DAY…",
    "this is what he did"
   ],
   "hook_sub": "Wait for it…",
