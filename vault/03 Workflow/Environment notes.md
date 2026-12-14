@@ -13,3 +13,9 @@ Back to [[START HERE]]
 - **faster-whisper + PyAV mismatch**: the script decodes audio with ffmpeg itself to avoid it.
 - First `git push` failed with 403 until GitHub was reconnected (claude.ai/connect-github).
 - **Disk (2026-12-14):** renders older than Dec 10 (all delivered) and the Dec 4–7 prepped sources were deleted to free space. They can be regenerated from the cfgs and footage.
+- **Seamless music loops (2026-12-14):** `tools/audio_loop.py <in> <out.wav> <seconds> [min_body | A B]`.
+  - It plays the intro once, repeats the body [A, B), then plays the real outro once, with equal-power crossfades.
+  - The automatic search matches chroma, MFCC and loudness. Always check the join's texture with a spectrogram.
+  - For film cues, hand-pick two hits (librosa onset peaks with matching loudness after them).
+  - Example: "Apprehensive Journey", final hit 137.253 s looped to the hit at 14.106 s, 59 repeats, 2:01:27.
+  - Delivered as `renders/loop_2h.mp3` and `renders/loop_2h.mp4` (cover art at 1 fps).
