@@ -1,0 +1,184 @@
+{
+ "name": "cube_monsters",
+ "src": "footage/cube/cube_monsters_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   1.022,
+   2.453,
+   3.986,
+   5.519,
+   6.847,
+   8.277,
+   9.707,
+   11.137,
+   12.567,
+   14.203,
+   15.839,
+   16.657
+  ],
+  "hook": [
+   "Atomic Heart's new game just showed its monsters…",
+   "and they’re actually HUGE"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "the monsters",
+  "glitch": [
+   3.986,
+   8.992,
+   13.385
+  ],
+  "flash": [
+   [
+    0.05,
+    "#ffffff"
+   ],
+   [
+    10.422,
+    "#ff2a2a"
+   ],
+   [
+    16.657,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   16.657
+  ],
+  "callouts": [
+   [
+    0.1,
+    1.0,
+    "*WAIT…*",
+    "checking_orange_type",
+    1250
+   ]
+  ],
+  "endcard": {
+   "t": 16.8,
+   "words": [
+    [
+     "SICK",
+     "green"
+    ]
+   ],
+   "text": "*OKAY THIS IS SICK*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "the monsters in the new Atomic Heart game are actually huge 😳 The CUBE trailer goes crazy #TheCube",
+  "tt": "okay this is sick… the monsters in The CUBE are massive 😳 #TheCube",
+  "yt_title": "Atomic Heart's New Game Just Showed Its Monsters… They're HUGE 😳 #shorts",
+  "yt_desc": "Monsters, mechs and a giant cube from the announcement trailer of The CUBE, the shared-world shooter set in the Atomic Heart universe.\n\n#TheCube #shorts"
+ }
+}

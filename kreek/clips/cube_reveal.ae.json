@@ -1,0 +1,166 @@
+{
+ "name": "cube_reveal",
+ "src": "footage/cube/cube_reveal_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.35
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/cube/cube_reveal_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   5.7,
+   8.3,
+   10.3,
+   11.8,
+   13.5,
+   14.5,
+   16.5
+  ],
+  "hook": [
+   "A giant CUBE showed up in the sky…",
+   "what if it was ALWAYS there?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a giant cube",
+  "flash": [
+   [
+    5.7,
+    "#ffffff"
+   ],
+   [
+    16.5,
+    "#ff6a00"
+   ]
+  ],
+  "silence_ok": [
+   [
+    3.3,
+    6.0
+   ]
+  ],
+  "endcard": {
+   "t": 16.6,
+   "words": [
+    [
+     "CUBE",
+     "red"
+    ]
+   ],
+   "text": "*THE CUBE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "a giant cube just shows up in the sky… or was it always there? 😳 Atomic Heart: The CUBE looks crazy #TheCube",
+  "tt": "what if the cube was always there 😳 this new Atomic Heart game looks insane #TheCube",
+  "yt_title": "A Giant CUBE Showed Up in the Sky… What If It Was ALWAYS There? 😳 #shorts",
+  "yt_desc": "The announcement trailer for The CUBE, the new shared-world shooter set in the Atomic Heart universe. A giant cube in the sky that might have been there all along.\n\n#TheCube #shorts"
+ }
+}
