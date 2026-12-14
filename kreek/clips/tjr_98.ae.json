@@ -1,0 +1,233 @@
+{
+ "name": "tjr_98",
+ "src": "footage/tjr/tt/7256554411965844782.mp4",
+ "words": [
+  "footage/tjr/tt/7256554411965844782.words.json"
+ ],
+ "fix": {
+  "100k": "$100K"
+ },
+ "merge": [
+  [
+   "98 %",
+   "98%"
+  ]
+ ],
+ "crop": [
+  600,
+  600,
+  60,
+  0
+ ],
+ "scale": [
+  1080,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "cut_ok": [
+  5.95,
+  7.8,
+  15.15,
+  15.3
+ ],
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   5.95
+  ],
+  [
+   "clip",
+   7.8,
+   15.15
+  ],
+  [
+   "clip",
+   15.3,
+   20.95
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "98% of traders fail…",
+   "TJR says it’s NOT for the reason you think"
+  ],
+  "hook_sub": "Wait for it…",
+  "emoji": "1f440",
+  "hook_stake": "98%",
+  "hook2": [
+   13.3,
+   [
+    "They don’t fail. They give up."
+   ]
+  ],
+  "text": "dz",
+  "dz_y": 1430,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.95,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.3,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.35,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.05,
+    1.06
+   ],
+   [
+    3.9,
+    1.11
+   ],
+   [
+    4.75,
+    1.05
+   ],
+   [
+    5.6,
+    1.1
+   ],
+   [
+    6.45,
+    1.04
+   ],
+   [
+    7.3,
+    1.13
+   ],
+   [
+    8.15,
+    1.06
+   ],
+   [
+    9.0,
+    1.11
+   ],
+   [
+    9.85,
+    1.05
+   ],
+   [
+    10.7,
+    1.1
+   ],
+   [
+    11.55,
+    1.04
+   ],
+   [
+    12.4,
+    1.13
+   ],
+   [
+    13.25,
+    1.06
+   ],
+   [
+    14.1,
+    1.11
+   ],
+   [
+    14.95,
+    1.05
+   ],
+   [
+    15.8,
+    1.1
+   ],
+   [
+    16.65,
+    1.04
+   ],
+   [
+    17.5,
+    1.13
+   ],
+   [
+    18.35,
+    1.06
+   ]
+  ],
+  "emoji_words": {
+   "YEARS,": "1f62d",
+   "$100K": "1f4b8",
+   "UP": "1f4af"
+  },
+  "dz_words": {
+   "98%": "aura_crimson_bevel",
+   "UP": "money_lime"
+  },
+  "glitch": [
+   5.95,
+   13.3
+  ],
+  "wflash": [
+   13.3
+  ],
+  "flash": [
+   [
+    0.05,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "cut_sfx": 0.12,
+  "music": "metamorphosis",
+  "music_gain": 0.05,
+  "endcard": {
+   "t": 17.65,
+   "words": [
+    [
+     "UP",
+     "green"
+    ]
+   ],
+   "text": "*DON’T GIVE UP*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "98% of traders fail… but not because they're bad. They give up or run out of money 💯 #TJR #tjrtrades #trading #motivation",
+  "tt": "you're not getting rich quick. it takes years 💯 TJR #TJR #tjrtrades #trading #motivation",
+  "yt_title": "98% of Traders Fail… TJR Says It’s NOT Why You Think 👀 #shorts",
+  "yt_desc": "TJR on why day trading takes years, not months, and why most traders don't fail: they give up or run out of money.\n\n#TJR #tjrtrades #trading #motivation #shorts"
+ }
+}

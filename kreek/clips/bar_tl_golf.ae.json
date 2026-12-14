@@ -1,0 +1,275 @@
+{
+ "name": "bar_tl_golf",
+ "src": ".work/tl/src/golf.mp4",
+ "words": [
+  ".work/tl/src/golf_s.words.json"
+ ],
+ "fix": {
+  "for": "for",
+  "julia": "Julian"
+ },
+ "merge": [
+  [
+   "for some golf course",
+   "foursome on the golf course"
+  ],
+  [
+   "goat",
+   "GOAT"
+  ]
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "cut_ok": [
+  11.25,
+  13.9,
+  16.95,
+  18.75,
+  26.5,
+  28.55,
+  31.8,
+  34.35,
+  34.7,
+  37.7,
+  44.9,
+  48.4,
+  50.45,
+  52.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   11.25,
+   13.9
+  ],
+  [
+   "clip",
+   16.95,
+   18.75
+  ],
+  [
+   "clip",
+   26.5,
+   28.55
+  ],
+  [
+   "clip",
+   31.8,
+   34.35
+  ],
+  [
+   "clip",
+   34.7,
+   37.7
+  ],
+  [
+   "clip",
+   44.9,
+   48.4
+  ],
+  [
+   "clip",
+   50.45,
+   52.45
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence named his dream golf foursome…",
+   "and his first pick is NOT who you think"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "his first pick",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    430,
+    420,
+    1.5,
+    "cut"
+   ],
+   [
+    2.65,
+    430,
+    420,
+    1.5,
+    "cut"
+   ],
+   [
+    4.45,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    6.5,
+    960,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    9.05,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    12.05,
+    960,
+    420,
+    1.35,
+    "cut"
+   ],
+   [
+    15.55,
+    960,
+    400,
+    1.6,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    1.5,
+    1.04
+   ],
+   [
+    2.4,
+    1.13
+   ],
+   [
+    3.3,
+    1.06
+   ],
+   [
+    4.2,
+    1.11
+   ],
+   [
+    5.1,
+    1.05
+   ],
+   [
+    6.0,
+    1.1
+   ],
+   [
+    6.9,
+    1.04
+   ],
+   [
+    7.8,
+    1.13
+   ],
+   [
+    8.7,
+    1.06
+   ],
+   [
+    9.6,
+    1.11
+   ],
+   [
+    10.5,
+    1.05
+   ],
+   [
+    11.4,
+    1.1
+   ],
+   [
+    12.3,
+    1.04
+   ],
+   [
+    13.2,
+    1.13
+   ],
+   [
+    14.1,
+    1.06
+   ],
+   [
+    15.0,
+    1.11
+   ],
+   [
+    15.9,
+    1.05
+   ],
+   [
+    16.8,
+    1.1
+   ]
+  ],
+  "pop_words": {
+   "TIGER.": "cutouts/tiger.png"
+  },
+  "emoji_words": {
+   "JESUS": "1f62d",
+   "UNBELIEVABLE.": "1f602"
+  },
+  "dz_words": {
+   "JESUS": "yellow_shine",
+   "GOAT": "money_lime"
+  },
+  "flash": [
+   [
+    6.5,
+    "#ffd400"
+   ],
+   [
+    12.05,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    6.5,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "silence_ok": [
+   [
+    8.850000000000001,
+    12.25
+   ]
+  ],
+  "endcard": {
+   "t": 16.15,
+   "words": [
+    [
+     "GOAT",
+     "green"
+    ]
+   ],
+   "text": "*JESUS & THE GOAT*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence's dream golf foursome starts with… Jesus 😭 then Tiger, the GOAT. Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Golf",
+  "tt": "Trevor Lawrence's dream foursome is undefeated 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "Trevor Lawrence Named His Dream Golf Foursome… His First Pick Is NOT Who You Think 😳 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, Trevor Lawrence picks his dream golf foursome: Jesus, then Tiger Woods, the GOAT. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}

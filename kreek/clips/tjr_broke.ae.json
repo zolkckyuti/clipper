@@ -1,0 +1,238 @@
+{
+ "name": "tjr_broke",
+ "src": "footage/tjr/broke_mix.mkv",
+ "words": [
+  "footage/tjr/broke_mix.words.json"
+ ],
+ "fix": {
+  "doordashed": "DoorDashed",
+  "fucking": "f*cking"
+ },
+ "merge": [
+  [
+   "I'll get out of that debt.",
+   "got out of that debt."
+  ]
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.35
+ ],
+ "cut_ok": [
+  7.05,
+  9.55,
+  16.6,
+  22.8,
+  24.85,
+  25.0
+ ],
+ "pieces": [
+  [
+   "clip",
+   0.0,
+   7.05
+  ],
+  [
+   "clip",
+   9.55,
+   16.6
+  ],
+  [
+   "clip",
+   22.8,
+   24.85
+  ],
+  [
+   "clip",
+   25.0,
+   27.5
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "TJR was -$2,000 and the bank charged him $100 a DAY…",
+   "this is what he did"
+  ],
+  "hook_sub": "Wait for it…",
+  "emoji": "1f440",
+  "hook_stake": "-$2,000",
+  "hook2": [
+   16.15,
+   [
+    "Now he’s buying his fans cars"
+   ]
+  ],
+  "text": "dz",
+  "dz_y": 1430,
+  "cuts": [
+   7.05,
+   14.1,
+   16.15
+  ],
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.05,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.1,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.15,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.35,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.05,
+    1.06
+   ],
+   [
+    3.9,
+    1.11
+   ],
+   [
+    4.75,
+    1.05
+   ],
+   [
+    5.6,
+    1.1
+   ],
+   [
+    6.45,
+    1.04
+   ],
+   [
+    7.3,
+    1.13
+   ],
+   [
+    8.15,
+    1.06
+   ],
+   [
+    9.0,
+    1.11
+   ],
+   [
+    9.85,
+    1.05
+   ],
+   [
+    10.7,
+    1.1
+   ],
+   [
+    11.55,
+    1.04
+   ],
+   [
+    12.4,
+    1.13
+   ],
+   [
+    13.25,
+    1.06
+   ],
+   [
+    14.1,
+    1.11
+   ],
+   [
+    14.95,
+    1.05
+   ],
+   [
+    15.8,
+    1.1
+   ],
+   [
+    16.65,
+    1.04
+   ],
+   [
+    17.5,
+    1.13
+   ],
+   [
+    18.35,
+    1.06
+   ]
+  ],
+  "emoji_words": {
+   "$2,000": "1f4b8",
+   "DAY": "1f62d",
+   "SLEEP": "1f480"
+  },
+  "dz_words": {
+   "DOORDASHED": "money_lime",
+   "DEBT.": "aura_crimson_bevel"
+  },
+  "glitch": [
+   7.05,
+   14.1
+  ],
+  "wflash": [
+   16.15
+  ],
+  "flash": [
+   [
+    0.05,
+    "#ff2a2a"
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "cut_sfx": 0.12,
+  "music": "metamorphosis",
+  "music_gain": 0.055,
+  "silence_ok": [
+   [
+    16.0,
+    20.0
+   ]
+  ]
+ },
+ "post": {
+  "ig": "TJR had -$2,000 in his bank account and DoorDashed 2 days straight on 3 hours of sleep to get out of debt 😤 now look at him #TJR #tjrtrades #trading #motivation",
+  "tt": "from -$2,000 and DoorDash to buying fans cars 😤 TJR #TJR #tjrtrades #trading #motivation",
+  "yt_title": "TJR Was -$2,000 in Debt… This Is What He Did 😤 #shorts",
+  "yt_desc": "TJR on the low point: -$2,000 in the bank, $100 overdraft fees a day, and DoorDashing two days straight to get out of debt while everyone else partied.\n\n#TJR #tjrtrades #trading #motivation #shorts"
+ }
+}

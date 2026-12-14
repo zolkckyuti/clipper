@@ -1,0 +1,162 @@
+{
+ "name": "val_rate",
+ "src": "footage/val/src/val_rate_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.4,
+    1.1
+   ],
+   [
+    1.3,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.1,
+    1.06
+   ],
+   [
+    4.0,
+    1.11
+   ],
+   [
+    4.9,
+    1.05
+   ],
+   [
+    5.8,
+    1.1
+   ],
+   [
+    6.7,
+    1.04
+   ],
+   [
+    7.6,
+    1.13
+   ],
+   [
+    8.5,
+    1.06
+   ],
+   [
+    9.4,
+    1.11
+   ],
+   [
+    10.3,
+    1.05
+   ],
+   [
+    11.2,
+    1.1
+   ],
+   [
+    12.1,
+    1.04
+   ],
+   [
+    13.0,
+    1.13
+   ],
+   [
+    13.9,
+    1.06
+   ],
+   [
+    14.8,
+    1.11
+   ]
+  ],
+  "cuts": [
+   0.824,
+   2.178,
+   3.532,
+   4.591,
+   5.887,
+   7.065,
+   8.478,
+   9.95,
+   11.598
+  ],
+  "hook": [
+   "Riot gave Fade a whole new look…",
+   "rate it 1-10"
+  ],
+  "hook_sub": "Be honest…",
+  "emoji": "1f440",
+  "hook_stake": "her new look",
+  "glitch": [
+   2.884,
+   7.065,
+   11.598
+  ],
+  "flash": [
+   [
+    6.476,
+    "#b04bff"
+   ]
+  ],
+  "wflash": [
+   13.011
+  ],
+  "callouts": [
+   [
+    9.95,
+    11.5,
+    "*FADE*",
+    "aura_crimson_bevel",
+    1250
+   ]
+  ],
+  "endcard": {
+   "t": 13.1,
+   "words": [
+    [
+     "1-10",
+     "red"
+    ]
+   ],
+   "text": "*RATE IT 1-10*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Fade's new look in OPERATION NIGHTFALL… rate it 1-10 👇 #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "be honest, rate Fade's new look 1-10 👇 #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Riot Gave Fade a Whole New Look… Rate It 1-10 👇 #shorts",
+  "yt_desc": "Fade's look in OPERATION NIGHTFALL, the VALORANT short film coming January 22-24. Rate it 1-10 in the comments.\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "name": "bar_tl_josh",
+ "src": ".work/tl/src/teammate.mp4",
+ "words": [
+  ".work/tl/src/teammate_s.words.json"
+ ],
+ "fix": {
+  "prison": "prizm."
+ },
+ "merge": [
+  [
+   "Heinz Allen",
+   "Hines-Allen"
+  ],
+  [
+   "Josh Heinz",
+   "Josh Hines-"
+  ]
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "cut_ok": [
+  2.25,
+  4.4,
+  4.8,
+  6.3,
+  11.55,
+  12.85,
+  13.85,
+  16.9,
+  17.6,
+  25.7
+ ],
+ "pieces": [
+  [
+   "clip",
+   2.25,
+   4.4
+  ],
+  [
+   "clip",
+   4.8,
+   6.3
+  ],
+  [
+   "clip",
+   11.55,
+   12.85
+  ],
+  [
+   "clip",
+   13.85,
+   16.9
+  ],
+  [
+   "clip",
+   17.6,
+   25.7
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "They pulled a Josh Allen TRUE GOLD with Trevor Lawrence…",
+   "and he said THIS"
+  ],
+  "emoji": "1f480",
+  "hook_stake": "true gold",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    2.15,
+    1000,
+    640,
+    1.6,
+    "cut"
+   ],
+   [
+    3.65,
+    400,
+    380,
+    1.45,
+    "cut"
+   ],
+   [
+    4.95,
+    1020,
+    420,
+    1.5,
+    "cut"
+   ],
+   [
+    8.0,
+    1020,
+    420,
+    1.5,
+    "cut"
+   ],
+   [
+    11.0,
+    960,
+    507,
+    1.0,
+    "cut"
+   ],
+   [
+    13.2,
+    1020,
+    420,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    1.5,
+    1.04
+   ],
+   [
+    2.4,
+    1.13
+   ],
+   [
+    3.3,
+    1.06
+   ],
+   [
+    4.2,
+    1.11
+   ],
+   [
+    5.1,
+    1.05
+   ],
+   [
+    6.0,
+    1.1
+   ],
+   [
+    6.9,
+    1.04
+   ],
+   [
+    7.8,
+    1.13
+   ],
+   [
+    8.7,
+    1.06
+   ],
+   [
+    9.6,
+    1.11
+   ],
+   [
+    10.5,
+    1.05
+   ],
+   [
+    11.4,
+    1.1
+   ],
+   [
+    12.3,
+    1.04
+   ],
+   [
+    13.2,
+    1.13
+   ],
+   [
+    14.1,
+    1.06
+   ],
+   [
+    15.0,
+    1.11
+   ]
+  ],
+  "pops": [
+   [
+    12.0,
+    16.1,
+    "cutouts/hines_allen.png",
+    800,
+    470,
+    380
+   ]
+  ],
+  "emoji_words": {
+   "GOLD": "1f525",
+   "FIRE.": "1f525",
+   "NAME": "1f480"
+  },
+  "dz_words": {
+   "GOLD": "yellow_shine",
+   "HINES-ALLEN.": "money_lime"
+  },
+  "flash": [
+   [
+    3.65,
+    "#ffd400"
+   ],
+   [
+    12.0,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    3.65,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 15.1,
+   "words": [
+    [
+     "NAME",
+     "blue"
+    ]
+   ],
+   "text": "*BEFORE HE CHANGED HIS NAME*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "they pulled a Josh Allen true gold… and Trevor said it's the real Josh Hines-Allen 💀 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #Jaguars",
+  "tt": "\"this is Josh Hines-Allen before he changed his name\" 💀 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "They Pulled a Josh Allen TRUE GOLD With Trevor Lawrence… and He Said THIS 💀 #shorts",
+  "yt_desc": "A Josh Allen true gold prizm comes out on the Backyard Breaks stream with Trevor Lawrence, and the Jaguars joke writes itself. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}
