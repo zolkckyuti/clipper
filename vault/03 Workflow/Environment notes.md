@@ -23,3 +23,7 @@ Back to [[START HERE]]
     - Mapped key mode (major/minor), spectral centroid and loudness per 5 s, then cut out the dark 1:00–1:50 stretch and the minor-key tail.
     - Body: 14.106–48.76 joined to 123.58–137.253 (0.4 s crossfade, texture-matched), with the 137.253 hit looping back to the 14.106 hit.
     - 48.3 s body × 149, 2:00:23, at 128k: `renders/loop_heroic_2h.mp3` / `.mp4`.
+    - **v2 after the user said "cut is too sudden":** never jump hit-to-hit with a 20 ms crossfade.
+      - Let the hit ring out (about 1 s), then use a 2 s equal-power blend into the quiet build-up before the target section (138.25–140.25 → 9.0–11.0).
+      - The swell join is a 1.2 s blend (49.0–50.2 → 122.6–123.8).
+      - The 57.65 s cycle repeats 129 times. A 75 s preview of both joins: `renders/loop_heroic_preview.mp3`.
