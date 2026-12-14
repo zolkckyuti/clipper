@@ -61,3 +61,6 @@ Back to [[START HERE]] · style: [[Bar style]] + [[deagzzz text styles]]
     Built for rewatches and comments.
   - **val_hype:** action cuts over trailer audio 36.0–53.9, ending on the synced "She's here." shot. Hook: "the last 2 seconds gave
     me chills".
+- **Batch 5 (2026-12-14):** val_rate ("rate it 1-10", teaser music) and val_pov ("POV: Fade pulls you into her nightmare", the
+  trailer's eerie opening as the music bed). Built with `kreek/val_montage.py`. Never let a montage shot run past 52.87 s:
+  the "ONE WEEKEND" card follows, and it crops badly.

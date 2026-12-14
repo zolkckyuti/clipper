@@ -83,3 +83,8 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
   - Whisper sometimes squashes a question into 0.05 s. Spread those word times in `src/byb/ae/<name>.json` before building.
   - Back-to-back words with no gap make the cut snap jump to the next gap; list the snapped boundary in `cut_ok`.
 - **Disk:** chromium refuses to render under about 1 GB free. Delete delivered renders and prepped sources (`public/byb3/*_src.mp4`, gitignored).
+- **2026-12-14 batch 7:** bar_tl_golf (dream foursome → "throw Jesus in there" → Tiger, the GOAT, with a Tiger cutout) and bar_tl_josh
+  (Josh Allen true gold → "the real Josh Hines-Allen before he changed his name", with a Hines-Allen cutout). Both were older moments,
+  first clipped in the Nov style.
+  - Small.en transcripts: `.work/tl/src/golf_s.words.json` and `teammate_s.words.json`.
+  - Never merge words into one multi-word token: the caption renders without spaces. Split it back in the prep JSON.

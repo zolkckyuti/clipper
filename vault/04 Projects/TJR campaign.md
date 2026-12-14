@@ -45,3 +45,11 @@ Back to [[START HERE]] · style: [[Bar style]] + the TJR reference (below) + [[d
   right back".
   - Source: TikTok 7253928507724565806, cropped to 600 px square above the burned-in captions.
   - Captions sit at dz_y 1400, because the face is low in that crop.
+- **Batch 7 (2026-12-14):**
+  - **tjr_broke:** "-$2,000 in the bank, $100 a day in fees, DoorDashed 2 days straight on 3 hours of sleep". It ends on the AMG B-roll
+    with the hook swapped to "Now he's buying his fans cars".
+  - **tjr_98:** "98% of traders fail… they give up or run out of money". The hook swaps on "give up".
+  - **Lessons:**
+    - Put `hook2` on the exact payoff word (read its time from the prep JSON), never on a piece start, or it spoils the line.
+    - Merge "$2 ,000" into one token in the prep JSON.
+- **Source:** the 2023 TikToks (podcast set). Crop 600x600 at (60,0) to stay above the burned-in captions.

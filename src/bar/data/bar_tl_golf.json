@@ -290,12 +290,64 @@
    },
    {
     "f0": 94,
-    "f1": 148,
+    "f1": 107,
     "lines": [
      [
       {
-       "t": "FOURSOMEONTHEGOLFCOURSE",
+       "t": "FOURSOME",
        "f": 94,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 107,
+    "f1": 119,
+    "lines": [
+     [
+      {
+       "t": "ON",
+       "f": 107,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 119,
+    "f1": 132,
+    "lines": [
+     [
+      {
+       "t": "THE",
+       "f": 119,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 132,
+    "f1": 144,
+    "lines": [
+     [
+      {
+       "t": "GOLF",
+       "f": 132,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 144,
+    "f1": 163,
+    "lines": [
+     [
+      {
+       "t": "COURSE?",
+       "f": 144,
        "c": "yellow"
       }
      ]
@@ -1120,8 +1172,40 @@
   ],
   [
    1.567,
-   2.467,
-   "FOURSOMEONTHEGOLFCOURSE",
+   1.783,
+   "FOURSOME",
+   "pink_italic",
+   null,
+   1180
+  ],
+  [
+   1.783,
+   1.983,
+   "ON",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   1.983,
+   2.2,
+   "THE",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   2.2,
+   2.4,
+   "GOLF",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   2.4,
+   2.717,
+   "COURSE?",
    "pink_italic",
    null,
    1180
