@@ -1,0 +1,186 @@
+{
+ "name": "cube_gravity",
+ "src": "footage/cube/cube_gravity_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.85
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/cube/cube_gravity_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.5,
+    1.13
+   ]
+  ],
+  "cuts": [
+   2.065,
+   4.758,
+   7.63,
+   9.784,
+   12.746,
+   14.362,
+   16.158
+  ],
+  "hook": [
+   "Gravity worked for 300 years\u2026",
+   "until THIS showed up"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "300 years",
+  "flash": [
+   [
+    4.758,
+    "#ffffff"
+   ],
+   [
+    14.362,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   16.158
+  ],
+  "silence_ok": [
+   [
+    12.7,
+    16.2
+   ],
+   [
+    14.4,
+    18.85
+   ]
+  ],
+  "callouts": [
+   [
+    14.5,
+    16.1,
+    "*WAIT, WHAT?*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 16.3,
+   "words": [
+    [
+     "CUBE",
+     "red"
+    ]
+   ],
+   "text": "*THE CUBE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "300 years of gravity\u2026 gone because of ONE cube \ud83d\ude31 Atomic Heart: The CUBE #TheCube",
+  "tt": "gravity worked for 300 years\u2026 then the cube showed up \ud83d\ude31 #TheCube",
+  "yt_title": "Gravity Worked for 300 Years\u2026 Until THIS Showed Up \ud83d\ude31 #shorts",
+  "yt_desc": "Everything that has mass falls down. It always did, until the cube. The trailer for The CUBE, the new shared-world shooter set in the Atomic Heart universe.\n\n#TheCube #shorts"
+ }
+}

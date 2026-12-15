@@ -1,0 +1,155 @@
+{
+ "name": "m5_pace",
+ "src": "footage/mar3/m5_pace_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   14.7
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/mar3/m5_pace_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.4,
+   2.45,
+   3.675,
+   4.55,
+   5.6,
+   6.65,
+   7.962,
+   9.012,
+   10.324,
+   11.374,
+   12.424,
+   13.299
+  ],
+  "hook": [
+   "Bungie rebuilt Marathon's Deathmatch",
+   "around ONE thing"
+  ],
+  "emoji": "1f525",
+  "hook_stake": "ONE thing",
+  "flash": [
+   [
+    3.675,
+    "#ff2bd6"
+   ],
+   [
+    9.012,
+    "#2b7bff"
+   ]
+  ],
+  "callouts": [
+   [
+    0.15,
+    2.4,
+    "*3V3 DEATHMATCH*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    6.0,
+    7.9,
+    "*TIME TO KILL*",
+    "checking_orange_type",
+    880
+   ]
+  ],
+  "foot": "Download and play Marathon for free until December 15",
+  "foot_t": 12.0
+ },
+ "post": {
+  "ig": "Bungie rebuilt Marathon's Deathmatch around ONE thing \ud83d\udd25 Download and play Marathon for free until December 15 #BungiePartner #Marathon #MarathonGame",
+  "tt": "Bungie rebuilt Marathon's 3v3 Deathmatch around ONE thing \ud83d\udd25 Play free until December 15 #BungiePartner #Marathon #MarathonGame #fps",
+  "yt_title": "Bungie Rebuilt Marathon's Deathmatch Around ONE Thing \ud83d\udd25 #shorts",
+  "yt_desc": "The Marathon devs on tuning 3v3 Deathmatch: faster respawns, a new time to kill, less time sitting on a med. Download and play Marathon for free until December 15 on Steam, PlayStation and Xbox.\n\n#BungiePartner #Marathon #MarathonGame #shorts"
+ }
+}

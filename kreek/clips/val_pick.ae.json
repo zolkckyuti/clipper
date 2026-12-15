@@ -1,0 +1,184 @@
+{
+ "name": "val_pick",
+ "src": "footage/val/src/val_pick_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.8
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "cuts": [
+   2.072,
+   4.144,
+   5.439,
+   6.799,
+   8.289,
+   9.325,
+   11.268,
+   12.693,
+   13.729
+  ],
+  "hook": [
+   "Fade has 3 looks in Nightfall\u2026",
+   "which one is the real her?"
+  ],
+  "hook_sub": "Pick ONE\u2026",
+  "emoji": "1f440",
+  "hook_stake": "3 looks",
+  "glitch": [
+   5.439,
+   9.325,
+   12.693
+  ],
+  "flash": [
+   [
+    9.325,
+    "#b04bff"
+   ]
+  ],
+  "wflash": [
+   13.729
+  ],
+  "callouts": [
+   [
+    0.2,
+    2.0,
+    "*1*",
+    "aura_crimson_bevel",
+    760
+   ],
+   [
+    5.44,
+    7.2,
+    "*2*",
+    "aura_crimson_bevel",
+    760
+   ],
+   [
+    9.33,
+    11.1,
+    "*3*",
+    "aura_crimson_bevel",
+    760
+   ]
+  ],
+  "endcard": {
+   "t": 13.8,
+   "words": [
+    [
+     "1,",
+     "red"
+    ],
+    [
+     "2",
+     "red"
+    ],
+    [
+     "3?",
+     "red"
+    ]
+   ],
+   "text": "*COMMENT 1, 2 OR 3?*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Fade has 3 looks in OPERATION NIGHTFALL\u2026 which one is the real her? Comment 1, 2 or 3 \ud83d\udc47 #valorant #valorantoperationnightfall #fadevalorant",
+  "tt": "pick one: 1, 2 or 3? \ud83d\udc47 Fade in Operation Nightfall #valorant #valorantoperationnightfall #fadevalorant",
+  "yt_title": "Fade Has 3 Looks in Nightfall\u2026 Which One Is the Real Her? \ud83d\udc40 #shorts",
+  "yt_desc": "Three sides of Fade from OPERATION NIGHTFALL, the VALORANT short film. Pick your favourite: 1, 2 or 3?\n\n#valorant #valorantoperationnightfall #fadevalorant #shorts"
+ }
+}
