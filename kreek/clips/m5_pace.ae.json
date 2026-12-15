@@ -144,7 +144,13 @@
    ]
   ],
   "foot": "Download and play Marathon for free until December 15",
-  "foot_t": 12.0
+  "foot_t": 12.0,
+  "silence_ok": [
+   [
+    3.8,
+    4.6
+   ]
+  ]
  },
  "post": {
   "ig": "Bungie rebuilt Marathon's Deathmatch around ONE thing \ud83d\udd25 Download and play Marathon for free until December 15 #BungiePartner #Marathon #MarathonGame",
