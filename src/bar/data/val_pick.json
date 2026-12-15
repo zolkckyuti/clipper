@@ -203,27 +203,27 @@
  "dz": [
   [
    0.2,
-   2.0,
-   "*1*",
-   "aura_crimson_bevel",
+   5.3,
+   "*LOOK 1*",
+   "money_lime",
    null,
-   760
+   1620
   ],
   [
    5.44,
-   7.2,
-   "*2*",
-   "aura_crimson_bevel",
+   9.2,
+   "*LOOK 2*",
+   "money_lime",
    null,
-   760
+   1620
   ],
   [
    9.33,
-   11.1,
-   "*3*",
-   "aura_crimson_bevel",
+   12.6,
+   "*LOOK 3*",
+   "money_lime",
    null,
-   760
+   1620
   ],
   [
    13.8,

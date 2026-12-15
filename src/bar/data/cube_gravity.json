@@ -516,19 +516,6 @@
       }
      ]
     ]
-   },
-   {
-    "f0": 978,
-    "f1": 1131,
-    "lines": [
-     [
-      {
-       "t": "CUBE",
-       "f": 978,
-       "c": "red"
-      }
-     ]
-    ]
    }
   ],
   "capY": 912,
@@ -538,7 +525,6 @@
    "font": "montserrat"
   }
  },
- "snow": 16.3,
  "dz": [
   [
    0.05,
@@ -747,14 +733,6 @@
    "aura_crimson_bevel",
    null,
    880
-  ],
-  [
-   16.3,
-   18.85,
-   "*THE CUBE*",
-   "ending_gold_sweep",
-   null,
-   640
   ]
  ]
 }
