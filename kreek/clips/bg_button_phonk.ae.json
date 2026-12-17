@@ -1,0 +1,274 @@
+{
+ "name": "bg_button_phonk",
+ "src": "footage/bg/bg_button_mix.mkv",
+ "words": [
+  "footage/bg/bg_button_mix.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.4
+  ]
+ ],
+ "cut_ok": [
+  0,
+  18.4
+ ],
+ "bar": {
+  "hook": [
+   "$500,000 was ONE button away…",
+   "would you have pressed it?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "$500,000",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    1380,
+    420,
+    1.15,
+    "cut"
+   ],
+   [
+    1.5,
+    900,
+    480,
+    1.0,
+    "cut"
+   ],
+   [
+    2.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.0,
+    800,
+    420,
+    1.0,
+    "cut"
+   ],
+   [
+    5.4,
+    900,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    7.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.4,
+    960,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    11.3,
+    700,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    15.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.5,
+    800,
+    560,
+    1.0,
+    "cut"
+   ],
+   [
+    16.4,
+    960,
+    600,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "dz_words": {
+   "MILLION": "money_lime",
+   "MONEY!": "money_lime"
+  },
+  "emoji_words": {
+   "MONEY!": "1f4b0",
+   "WAY!": "1f631",
+   "JOUST.": "1f62d"
+  },
+  "flash": [
+   [
+    7.4,
+    "#ffffff"
+   ],
+   [
+    15.0,
+    "#ff2b2b"
+   ]
+  ],
+  "wflash": [
+   11.3
+  ],
+  "callouts": [
+   [
+    1.5,
+    2.4,
+    "*$500,000 BUTTON*",
+    "money_lime",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    8.4,
+    11.3
+   ],
+   [
+    0,
+    0.1
+   ]
+  ],
+  "endcard": {
+   "t": 16.4,
+   "words": [
+    [
+     "OVER",
+     "red"
+    ]
+   ],
+   "text": "*ONE MISTAKE AND IT'S OVER*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "cuts": [
+   1.5,
+   2.4,
+   4.0,
+   5.4,
+   7.4,
+   8.4,
+   11.3,
+   15.0,
+   15.5,
+   16.4
+  ],
+  "music": "uranium_bgb",
+  "music_gain": 0.11
+ },
+ "post": {
+  "ig": "$500,000 was one button away… and then the joust happened 😳 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "tt": "half a million dollars was one button away… would you have pressed it? 😳 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "yt_title": "$500,000 Was ONE Button Away… Would You Have Pressed It? 😳 #shorts",
+  "yt_desc": "A half a million dollar button right next to him, then a joust where one mistake ends it all. Beast Games: World Champions is on Prime Video.\n\n#PrimePartner #BeastGames #shorts"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "name": "bg_operation_phonk",
+ "src": "footage/bg/src/e3_01.mp4",
+ "words": [
+  "footage/bg/scan/e3_01.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   11.6,
+   18.8
+  ],
+  [
+   "clip",
+   19.3,
+   24.4
+  ],
+  [
+   "clip",
+   38.3,
+   44.3
+  ]
+ ],
+ "cut_ok": [
+  11.6,
+  18.8,
+  19.3,
+  24.4,
+  38.3,
+  44.3
+ ],
+ "bar": {
+  "hook": [
+   "Touch the metal ONCE…",
+   "and you go home for good"
+  ],
+  "emoji": "1f62c",
+  "hook_stake": "go home for good",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "dz_words": {
+   "METAL": "aura_crimson_bevel",
+   "SHATTERS.": "aura_crimson_bevel",
+   "SURGERY.": "money_lime"
+  },
+  "emoji_words": {
+   "GOD!": "1f631",
+   "GOOD.": "1f480",
+   "SURGERY.": "1f62d"
+  },
+  "silence_ok": [
+   [
+    2.5,
+    4.7
+   ]
+  ],
+  "endcard": {
+   "t": 16.4,
+   "words": [
+    [
+     "SURGEON",
+     "red"
+    ]
+   ],
+   "text": "*HE'S A SPINE SURGEON*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "cam": [
+   [
+    0,
+    800,
+    420,
+    1.15,
+    "cut"
+   ],
+   [
+    3.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.0,
+    800,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.5,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.5,
+    700,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.0,
+    1360,
+    560,
+    1.1,
+    "cut"
+   ],
+   [
+    11.0,
+    1150,
+    560,
+    1.0,
+    "cut"
+   ],
+   [
+    12.3,
+    1240,
+    460,
+    1.2,
+    "cut"
+   ],
+   [
+    13.5,
+    1340,
+    560,
+    1.0,
+    "cut"
+   ],
+   [
+    14.5,
+    760,
+    440,
+    1.15,
+    "cut"
+   ],
+   [
+    16.5,
+    760,
+    400,
+    1.5,
+    "cut"
+   ]
+  ],
+  "cuts": [
+   3.0,
+   4.0,
+   4.5,
+   6.5,
+   7.2,
+   7.5,
+   9.0,
+   11.0,
+   12.3,
+   13.5,
+   14.5
+  ],
+  "flash": [
+   [
+    3.5,
+    "#ff2b2b"
+   ],
+   [
+    12.3,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   7.2
+  ],
+  "music": "sigilo_bgo",
+  "music_gain": 0.11
+ },
+ "post": {
+  "ig": "one touch of the metal and your heart shatters… and this guy does spine surgery for a living 😭 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "tt": "touch the metal once and you go home for good 😬 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "yt_title": "Touch the Metal ONCE… and You Go Home for Good 😬 #shorts",
+  "yt_desc": "Operation World Wonder: pull every piece out with tweezers, touch the metal sides and your heart shatters. One contestant is a spine surgeon. Beast Games: World Champions is on Prime Video.\n\n#PrimePartner #BeastGames #shorts"
+ }
+}
