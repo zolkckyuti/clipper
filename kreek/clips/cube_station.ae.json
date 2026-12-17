@@ -1,0 +1,178 @@
+{
+ "name": "cube_station",
+ "src": "footage/cube/cube_station_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.5
+  ]
+ ],
+ "fix": {
+  "monologue": "monolith."
+ },
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "words": [
+  "footage/cube/cube_station_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   1.5,
+   3.0,
+   5.0,
+   6.0,
+   8.7,
+   10.2,
+   11.7,
+   13.7,
+   15.9,
+   17.65
+  ],
+  "hook": [
+   "Thousands of people built a whole city…",
+   "just to fight THIS"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "thousands of people",
+  "flash": [
+   [
+    8.7,
+    "#ffffff"
+   ],
+   [
+    15.9,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   10.2
+  ],
+  "glitch": [
+   11.7
+  ],
+  "dz_words": {
+   "MONOLITH.": "aura_crimson_bevel",
+   "THOUSANDS": "money_lime"
+  },
+  "callouts": [
+   [
+    8.75,
+    10.15,
+    "*THE CUBE*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    0,
+    18.5
+   ]
+  ]
+ },
+ "post": {
+  "ig": "thousands of people built a whole city just to fight the cube 😳 Atomic Heart: The CUBE #TheCube",
+  "tt": "they built an entire city to fight a giant steel cube 😳 #TheCube",
+  "yt_title": "Thousands of People Built a Whole City… Just to Fight THIS 😳 #shorts",
+  "yt_desc": "Vine Station: thousands of people united against a mysterious steel monolith. From the trailer for The CUBE, the new shared-world shooter set in the Atomic Heart universe.\n\n#TheCube #shorts"
+ }
+}

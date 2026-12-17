@@ -1,0 +1,253 @@
+{
+ "name": "bar_tl_mills",
+ "src": ".work/tl/src/mills.mp4",
+ "words": [
+  ".work/tl/src/mills.words.json"
+ ],
+ "fix": {
+  "davis": "Davis",
+  "mills": "Mills.",
+  "mike": "Mike",
+  "glennon": "Glennon",
+  "trevor": "Trevor.",
+  "red": "Red",
+  "wave": "Wave."
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   8.65,
+   12.6
+  ],
+  [
+   "clip",
+   0.0,
+   3.76
+  ],
+  [
+   "clip",
+   5.32,
+   7.6
+  ],
+  [
+   "clip",
+   8.65,
+   14.27
+  ]
+ ],
+ "bar": {
+  "hook": [
+   "They pulled a Davis Mills card…",
+   "and Trevor Lawrence couldn't hold it in"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "a Davis Mills card",
+  "text": "dz",
+  "dz_y": 1180,
+  "cam": [
+   [
+    0,
+    960,
+    500,
+    1.15,
+    "cut"
+   ],
+   [
+    1.2,
+    960,
+    520,
+    1.3,
+    "cut"
+   ],
+   [
+    3.95,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.8,
+    960,
+    520,
+    1.2,
+    "cut"
+   ],
+   [
+    7.71,
+    960,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    9.99,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.6,
+    880,
+    520,
+    1.35,
+    "cut"
+   ],
+   [
+    13.3,
+    880,
+    500,
+    1.75,
+    "cut"
+   ]
+  ],
+  "dz_words": {
+   "GLENNON": "yellow_shine",
+   "NECK": "money_lime"
+  },
+  "emoji_words": {
+   "NECK": "1f992",
+   "TREVOR.": "1f602"
+  },
+  "flash": [
+   [
+    3.95,
+    "#ffffff"
+   ],
+   [
+    13.3,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    13.3,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "music": "closeeyes",
+  "music_gain": 0.04,
+  "endcard": {
+   "t": 13.5,
+   "words": [
+    [
+     "NECK",
+     "green"
+    ]
+   ],
+   "text": "*LONGER NECK THAN GLENNON*",
+   "style": "ending_gold_sweep"
+  },
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "silence_ok": [
+   [
+    13.1,
+    15.7
+   ],
+   [
+    2.9,
+    4.1
+   ],
+   [
+    8.3,
+    10.2
+   ]
+  ]
+ },
+ "post": {
+  "ig": "They pulled a Davis Mills card in front of Trevor Lawrence… \"longer neck than Mike Glennon\" 😭 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "tt": "the Mike Glennon neck comparison had Trevor Lawrence DONE 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "They Pulled a Davis Mills Card… and Trevor Lawrence Couldn't Hold It In 😭 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, a Davis Mills card gets pulled and the Mike Glennon neck comparison has Trevor Lawrence laughing. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ },
+ "cut_ok": [
+  8.65,
+  12.6,
+  0.0,
+  3.76,
+  5.32,
+  7.6,
+  14.27
+ ]
+}
