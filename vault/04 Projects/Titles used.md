@@ -383,3 +383,4 @@
 - Riot Gave Fade a Whole New Look… Rate It 1-10 👇 · POV: Fade Pulls You Into Her Nightmare 😱
 - The CUBE: A Giant CUBE Showed Up in the Sky… What If It Was ALWAYS There? 😳 · Atomic Heart's New Game Just Showed Its Monsters… They're HUGE 😳
 - Batch 2026-12-15: Gravity Worked for 300 Years… Until THIS Showed Up 😱 (CUBE) · Fade Has 3 Looks in Nightfall… Which One Is the Real Her? 👀 (VALORANT) · Bungie Rebuilt Marathon's Deathmatch Around ONE Thing 🔥 (Marathon)
+- Batch 2026-12-17: They Pulled a Davis Mills Card… and Trevor Lawrence Couldn't Hold It In 😭 (BYB) · Thousands of People Built a Whole City… Just to Fight THIS 😳 (CUBE) · $500,000 Was ONE Button Away… Would You Have Pressed It? 😳 (Beast Games) · Touch the Metal ONCE… and You Go Home for Good 😬 (Beast Games)
