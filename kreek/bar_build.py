@@ -96,7 +96,7 @@ if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "g
     caps.append(dict(f0=f0, f1=int(round(P['dur'] * FPS)), lines=[[dict(t=t, f=f0, c=c) for t, c in ec['words']]]))
     for t0, t1, y in B.get('cap_y_at', []):   # the end card follows the same off-card placement as the captions
         if t0 - 0.02 <= ec['t'] < t1: caps[-1]['yk'] = [[f0, y]]
-    out['cap']['caps'] = caps; out['snow'] = ec.get('snow', ec['t'])
+    out['cap']['caps'] = caps; out['snow'] = ec.get('snow', ec['t']) if os.path.exists('public/xs/vipfx/snow.mp4') else None
 # deagzzz text styles (user training 2026-12-07, src/dz/DzText.tsx): "text": "dz" swaps the copied XS captions for the
 # 11 measured deagzzz styles. Words stay one at a time (standing rule); the colour changes between captions by cycling the
 # four caption styles, "dz_words" pins a style to a key word (e.g. a name in split_green_red), "callouts" adds the

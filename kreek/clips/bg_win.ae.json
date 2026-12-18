@@ -215,12 +215,19 @@
    "text": "*RIGHT AWAY*",
    "style": "ending_gold_sweep",
    "y": 640
-  }
+  },
+  "silence_ok": [
+   [
+    1.85,
+    2.9
+   ]
+  ]
  },
  "post": {
   "ig": "he came to win… until Jimmy offered him a million dollars 💀 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
   "tt": "\"I came here to win\" lasted about 3 seconds 💀 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
   "yt_title": "\"I Came Here to WIN\"… Then He Heard $1,000,000 💀 #shorts",
   "yt_desc": "A slap boxing champion says he came to win, then gets asked if he would leave for a million dollars. Beast Games: World Champions is on Prime Video.\n\n#PrimePartner #BeastGames #shorts"
- }
+ },
+ "cc_fallback": "poori_cc1"
 }

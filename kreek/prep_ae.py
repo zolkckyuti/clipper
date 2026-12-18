@@ -22,6 +22,12 @@ WARM = 'colorbalance=rs=0.06:gs=0.01:bs=-0.06:rm=0.04:bm=-0.04:rh=0.03:bh=-0.03,
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from grades import GRADES
+# The .ffx packs are paid and gitignored (footage/packs/aepack, from the user's presets_used.zip). When they are missing in a
+# fresh container, cfg "cc_fallback" names an in-repo grades.py chain to use instead of ae_cc (re-render once the zip is back).
+_FFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'footage', 'packs', 'aepack')
+if CFG.get('ae_cc') and not os.path.exists(os.path.join(_FFX, CFG['ae_cc'][0] + '.ffx')):
+    if not CFG.get('cc_fallback'): sys.exit(f"{CFG['ae_cc'][0]}.ffx missing (footage/packs/aepack): upload presets_used.zip or set cfg cc_fallback")
+    print(f"WARN {CFG['ae_cc'][0]}.ffx missing: grading with grades.py {CFG['cc_fallback']} instead"); CFG['grade'] = CFG['cc_fallback']; CFG['ae_cc'] = None
 if CFG.get('grade'): WARM = GRADES.get(CFG['grade'], CFG['grade']) + ',' + WARM
 # user rule 2026-12-06 "let speaker finish speaking before cutting": snap piece ends/starts off words, stop on mid-sentence cuts
 import cut_lint
