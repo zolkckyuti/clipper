@@ -19,7 +19,8 @@ export type Bar = {
   flash?: [number, string][];                     // one-beat full-frame tint [t, css colour]
   sfx?: ([number, string, number] | [number, string, number, number])[];   // [t, path, volume, optional length s]
   music?: string; music_gain?: number; cut_sfx?: number;
-  logo?: string;                                  // only when the campaign brief requires a brand logo (Aspire): official file
+  logo?: string; logo_pos?: [number, number, number];   // logo_pos [left, top, width]: a required campaign watermark (Read The Room)
+                                    // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   foot_t?: number;                                // show the foot text only from this time (Marathon Phase 2: the closing line ends every clip)
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
@@ -114,7 +115,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
     {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - 330 : 1920 - 396, textAlign: 'center', color: '#fff',
-      textShadow: P.full ? '0 3px 10px rgba(0,0,0,.9), 0 0 3px rgba(0,0,0,.9)' : undefined,
+      textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,   // full 9:16: a hard black outline so the white hook reads on bright footage
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
       opacity: hA,
@@ -138,7 +139,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     {ok && !P.dz && <Captions d={d} />}
     {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
-    {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
+    {P.logo && <Img src={staticFile(P.logo)} style={P.logo_pos ? {position: 'absolute', left: P.logo_pos[0], top: P.logo_pos[1], width: P.logo_pos[2], opacity: 0.9} : {position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
     {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
       opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}

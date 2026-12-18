@@ -1,0 +1,281 @@
+{
+ "name": "rtr_contract",
+ "src": "footage/rtr/ep7.mp4",
+ "words": [
+  "footage/rtr/ep7.fixed.words.json"
+ ],
+ "fix": {
+  "pc": "PC"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   253.25,
+   254.75
+  ],
+  [
+   "clip",
+   261.65,
+   271.1
+  ],
+  [
+   "clip",
+   275.05,
+   283.92
+  ]
+ ],
+ "cut_ok": [
+  253.25,
+  254.75,
+  261.65,
+  271.1,
+  275.05,
+  283.92
+ ],
+ "bar": {
+  "full": true,
+  "build_up": true,
+  "hook": [
+   "His dad made him sign a CONTRACT…",
+   "for a $1,600 PC"
+  ],
+  "emoji": "1f4dc",
+  "hook_stake": "$1,600",
+  "text": "dz",
+  "dz_y": 1250,
+  "music": "eclipser",
+  "music_gain": 0.09,
+  "logo": "rtr/wordmark.png",
+  "logo_pos": [
+   40,
+   1745,
+   230
+  ],
+  "cam": [
+   [
+    0,
+    830,
+    450,
+    1.15,
+    "cut"
+   ],
+   [
+    1.5,
+    830,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.3,
+    840,
+    400,
+    1.3,
+    "cut"
+   ],
+   [
+    4.8,
+    830,
+    450,
+    1.15,
+    "cut"
+   ],
+   [
+    6.4,
+    830,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.8,
+    840,
+    400,
+    1.3,
+    "cut"
+   ],
+   [
+    9.4,
+    830,
+    450,
+    1.15,
+    "cut"
+   ],
+   [
+    10.95,
+    830,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.6,
+    840,
+    400,
+    1.3,
+    "cut"
+   ],
+   [
+    14.0,
+    830,
+    450,
+    1.15,
+    "cut"
+   ],
+   [
+    15.6,
+    830,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.2,
+    840,
+    400,
+    1.3,
+    "cut"
+   ],
+   [
+    18.6,
+    840,
+    340,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "dz_words": {
+   "CONTRACT": "aura_crimson_bevel",
+   "$1,600": "money_lime",
+   "PLUMBER": "yellow_shine",
+   "WEEKS,": "cyan_italic",
+   "MIND": "money_lime"
+  },
+  "emoji_words": {
+   "CONTRACT": "1f4dc",
+   "PLUMBER": "1f62e",
+   "BUCKS": "1f4b5",
+   "MIND": "1f92f"
+  },
+  "flash": [
+   [
+    1.5,
+    "#ffffff"
+   ],
+   [
+    10.95,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   17.2
+  ],
+  "endcard": {
+   "t": 18.3,
+   "words": [
+    [
+     "CLIX",
+     "red"
+    ]
+   ],
+   "text": "*W CLIX*",
+   "style": "aura_crimson_bevel",
+   "y": 1250
+  }
+ },
+ "post": {
+  "ig": "Clix's dad made him sign a contract for a $1,600 PC… he paid it back in two weeks 😳 #ReadTheRoomPodcast #Clix",
+  "tt": "his dad wrote up a contract for his first PC 😳 #ReadTheRoomPodcast #Clix",
+  "yt_title": "His Dad Made Him Sign a CONTRACT for a $1,600 PC… #shorts",
+  "yt_desc": "Clix tells Kyle Kuzma how his dad, a plumber, wrote up a contract for his first $1,600 gaming PC, and how he paid it back in two weeks. From Read The Room with Kyle Kuzma.\n\n#ReadTheRoomPodcast #Clix #shorts"
+ }
+}
