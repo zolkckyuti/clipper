@@ -1,0 +1,226 @@
+{
+ "name": "bg_win",
+ "src": "footage/bg/bg_win_mix.mkv",
+ "words": [
+  "footage/bg/bg_win_mix.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   13.7
+  ]
+ ],
+ "cut_ok": [
+  0,
+  13.7
+ ],
+ "bar": {
+  "hook": [
+   "\"I came here to WIN\"…",
+   "then he heard $1,000,000"
+  ],
+  "emoji": "1f480",
+  "hook_stake": "$1,000,000",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "music": "taktak",
+  "music_gain": 0.11,
+  "cam": [
+   [
+    0,
+    960,
+    500,
+    1.0,
+    "cut"
+   ],
+   [
+    2.0,
+    800,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.0,
+    960,
+    480,
+    1.25,
+    "cut"
+   ],
+   [
+    4.6,
+    960,
+    470,
+    1.5,
+    "cut"
+   ],
+   [
+    6.0,
+    1050,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.9,
+    1100,
+    500,
+    1.2,
+    "cut"
+   ],
+   [
+    9.3,
+    1100,
+    480,
+    1.5,
+    "cut"
+   ],
+   [
+    11.4,
+    960,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    12.5,
+    960,
+    500,
+    1.3,
+    "cut"
+   ]
+  ],
+  "cuts": [
+   2.0,
+   3.0,
+   6.0,
+   7.9,
+   11.4
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ]
+  ],
+  "dz_words": {
+   "WIN.": "yellow_shine",
+   "MILLION": "money_lime",
+   "DOLLARS,": "money_lime"
+  },
+  "emoji_words": {
+   "YEAH,": "1f602",
+   "DOLLARS,": "1f4b0",
+   "AWAY.": "1f480"
+  },
+  "flash": [
+   [
+    6.0,
+    "#ffd400"
+   ],
+   [
+    11.4,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   7.9
+  ],
+  "callouts": [
+   [
+    6.1,
+    7.85,
+    "*$1,000,000*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 12.4,
+   "words": [
+    [
+     "AWAY",
+     "red"
+    ]
+   ],
+   "text": "*RIGHT AWAY*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "he came to win… until Jimmy offered him a million dollars 💀 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "tt": "\"I came here to win\" lasted about 3 seconds 💀 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "yt_title": "\"I Came Here to WIN\"… Then He Heard $1,000,000 💀 #shorts",
+  "yt_desc": "A slap boxing champion says he came to win, then gets asked if he would leave for a million dollars. Beast Games: World Champions is on Prime Video.\n\n#PrimePartner #BeastGames #shorts"
+ }
+}

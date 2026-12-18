@@ -1,0 +1,257 @@
+{
+ "name": "bar_tl_whack",
+ "src": ".work/tl/src/trevors.mp4",
+ "words": [
+  ".work/tl/src/trevors.words.json"
+ ],
+ "fix": {
+  "trevor's.": "Trevors."
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   61.5,
+   63.1
+  ],
+  [
+   "clip",
+   64.2,
+   66.75
+  ],
+  [
+   "clip",
+   68.55,
+   72.0
+  ],
+  [
+   "clip",
+   78.55,
+   83.9
+  ],
+  [
+   "clip",
+   91.65,
+   98.5
+  ]
+ ],
+ "cut_ok": [
+  61.5,
+  63.1,
+  64.2,
+  66.75,
+  68.55,
+  72.0,
+  78.55,
+  83.9,
+  91.65,
+  98.5
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence found these guys on his Instagram…",
+   "and his first reaction was brutal"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "his first reaction",
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "balkan",
+  "music_gain": 0.12,
+  "cam": [
+   [
+    0,
+    390,
+    520,
+    1.6,
+    "cut"
+   ],
+   [
+    1.6,
+    1008,
+    520,
+    1.5,
+    "cut"
+   ],
+   [
+    4.15,
+    1008,
+    500,
+    1.8,
+    "cut"
+   ],
+   [
+    7.6,
+    1008,
+    520,
+    1.4,
+    "cut"
+   ],
+   [
+    10.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.95,
+    1008,
+    520,
+    1.5,
+    "cut"
+   ],
+   [
+    16.5,
+    1008,
+    500,
+    1.75,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.5,
+    1.13
+   ]
+  ],
+  "dz_words": {
+   "WHACK.": "aura_crimson_bevel",
+   "FUNNY.": "money_lime",
+   "INSTAGRAM.": "yellow_shine"
+  },
+  "emoji_words": {
+   "WHACK.": "1f480",
+   "FUNNY.": "1f602"
+  },
+  "flash": [
+   [
+    7.6,
+    "#ffffff"
+   ],
+   [
+    12.95,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    10.3,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "silence_ok": [
+   [
+    10.2,
+    13.1
+   ]
+  ],
+  "endcard": {
+   "t": 18.4,
+   "words": [
+    [
+     "FUNNY",
+     "green"
+    ]
+   ],
+   "text": "*FROM WHACK TO FUNNY*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence found the Traveling Trevors on his Instagram… first reaction: \"these guys are whack\" 😭 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "tt": "Trevor Lawrence's honest first reaction to the Traveling Trevors 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL",
+  "yt_title": "Trevor Lawrence Found These Guys on His Instagram… His First Reaction Was Brutal 😭 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, Trevor Lawrence tells the Traveling Trevors how their videos showed up in his Instagram algorithm, and what he thought of the first one. Watch the next break live on Whatnot.\n\n@backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #shorts"
+ }
+}
