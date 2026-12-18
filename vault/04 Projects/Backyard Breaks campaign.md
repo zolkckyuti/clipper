@@ -88,3 +88,6 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
   first clipped in the Nov style.
   - Small.en transcripts: `.work/tl/src/golf_s.words.json` and `teammate_s.words.json`.
   - Never merge words into one multi-word token: the caption renders without spaces. Split it back in the prep JSON.
+
+## Posting text rule (user, 2026-12-18)
+- Every BYB x TL post: the clickable `@backyardbreaks` handle in the YT description (on its own line, "Follow @backyardbreaks for more breaks."), and `#Whatnot` in the IG caption, the TikTok caption and the YT description.
