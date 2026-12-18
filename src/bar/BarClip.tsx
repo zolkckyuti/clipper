@@ -24,7 +24,7 @@ export type Bar = {
   foot_t?: number;                                // show the foot text only from this time (Marathon Phase 2: the closing line ends every clip)
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
-  dz?: [number, number, string, DzStyleId, number[] | null, number][];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y] (src/dz)
+  dz?: ([number, number, string, DzStyleId, number[] | null, number] | [number, number, string, DzStyleId, number[] | null, number, number, number])[];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y, (build-up: phrase start, phrase end)] (src/dz)
   full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
   // TJR reference (user 2026-12-12): a small third hook line ("Wait for it..."), a hook swap at the payoff, RGB-split glitch cuts, white fades
@@ -136,8 +136,8 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
         WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st,
         transform: `${st.transform} rotate(${rot ?? 0}deg)`}} />; })}
     {ok && !P.dz && <Captions d={d} />}
-    {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y], i) => s >= t0 && s < t1 &&
-      <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - t0} dur={t1 - t0} y={y} />)}
+    {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
+      <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={{position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
     {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
       opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),

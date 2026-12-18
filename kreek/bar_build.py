@@ -115,6 +115,25 @@ if B.get('text') == 'dz':
             continue
         st = pin.get(key, DZ_CYCLE[i % len(DZ_CYCLE)])
         dz.append([round(c['f0'] / FPS, 3), round(c['f1'] / FPS, 3), txt.rstrip(','), st, [] if st == 'white_yellow_accent' else None, cy])
+    # "build_up" (user reference 2026-12-18, Read The Room x Clix): phrases of up to 3 words that build up word by word, one style
+    # per phrase, like the split pipeline's reference-4 captions; a phrase ends on punctuation, a 0.3 s gap or the end card
+    if B.get('build_up'):
+        cps = [c for c in caps if not (c is caps[-1] and B.get('endcard'))]
+        ph, cur = [], []
+        for c in cps:
+            cur.append(c); w = ' '.join(x['t'] for ln in c['lines'] for x in ln)
+            nxt = cps[cps.index(c) + 1] if c is not cps[-1] else None
+            if len(cur) == 3 or w[-1:] in '.,?!' or nxt is None or nxt['f0'] - c['f1'] > 0.3 * FPS: ph.append(cur); cur = []
+        ec = [d for d in dz if B.get('endcard') and d[0] >= round(caps[-1]['f0'] / FPS, 3) - 1e-3]
+        dz = []
+        for i, grp in enumerate(ph):
+            toks = [' '.join(x['t'] for ln in c['lines'] for x in ln).rstrip(',') for c in grp]
+            p0, p1 = round(grp[0]['f0'] / FPS, 3), round(grp[-1]['f1'] / FPS, 3)
+            st = next((pin[t.upper().strip(',.?!')] for t in toks if t.upper().strip(',.?!') in pin), DZ_CYCLE[i % len(DZ_CYCLE)])
+            for j, c in enumerate(grp):
+                a = p0 if j == 0 else round(c['f0'] / FPS, 3); b = round(grp[j + 1]['f0'] / FPS, 3) if j + 1 < len(grp) else p1
+                dz.append([a, b, ' '.join(toks[:j + 1]), st, [] if st == 'white_yellow_accent' else None, cy, p0, p1])
+        dz += ec
     for t0, t1, txt, st, *y in B.get('callouts', []):
         dz.append([t0, t1, txt, st, None, y[0] if y else 845])
         if st == 'checking_orange_type': out['sfx'] = out.get('sfx', []) + [[t0, 'sfx/keyboard-typing.mp3', 0.35, 0.06 * len(txt) + 0.1]]
