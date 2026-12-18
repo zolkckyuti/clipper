@@ -1,0 +1,209 @@
+{
+ "name": "bg_families",
+ "src": "footage/bg/src/e2_05.mp4",
+ "words": [
+  "footage/bg/src/e2_05.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   0,
+   14.4
+  ]
+ ],
+ "cut_ok": [
+  0,
+  14.4
+ ],
+ "bar": {
+  "hook": [
+   "$500,000 was ONE arm length away…",
+   "and the answer was NO"
+  ],
+  "emoji": "1f979",
+  "hook_stake": "$500,000",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "music": "amor",
+  "music_gain": 0.1,
+  "cam": [
+   [
+    0,
+    720,
+    560,
+    1.0,
+    "cut"
+   ],
+   [
+    2.4,
+    880,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    5.4,
+    960,
+    420,
+    1.1,
+    "cut"
+   ],
+   [
+    8.0,
+    960,
+    400,
+    1.45,
+    "cut"
+   ],
+   [
+    10.9,
+    900,
+    480,
+    1.2,
+    "cut"
+   ],
+   [
+    12.0,
+    720,
+    560,
+    1.0,
+    "cut"
+   ],
+   [
+    13.0,
+    880,
+    480,
+    1.3,
+    "cut"
+   ]
+  ],
+  "cuts": [
+   2.4,
+   5.4,
+   8.0,
+   10.9,
+   12.0
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ]
+  ],
+  "dz_words": {
+   "MILLION": "money_lime",
+   "NO,": "aura_crimson_bevel",
+   "FAMILIES": "yellow_shine"
+  },
+  "emoji_words": {
+   "ACCOUNT": "1f4b0",
+   "NO,": "274c",
+   "FAMILIES": "1f979"
+  },
+  "flash": [
+   [
+    10.9,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   5.4
+  ],
+  "callouts": [
+   [
+    0.15,
+    2.3,
+    "*$500,000*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 12.9,
+   "words": [
+    [
+     "FAMILIES",
+     "red"
+    ]
+   ],
+   "text": "*THEY'VE GOT FAMILIES*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "$500,000 was one arm length away… and he said no because of the families 🥹 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "tt": "half a million dollars one arm length away and the answer was no 🥹 Beast Games: World Champions is on Prime Video. #PrimePartner #BeastGames",
+  "yt_title": "$500,000 Was ONE Arm Length Away… and the Answer Was NO 🥹 #shorts",
+  "yt_desc": "Half a million dollars, one arm length away. \"They've got families and I don't want to take that away from them.\" Beast Games: World Champions is on Prime Video.\n\n#PrimePartner #BeastGames #shorts"
+ }
+}

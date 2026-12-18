@@ -1,0 +1,274 @@
+{
+ "name": "bx_cars",
+ "src": "footage/boxabl/rug11.mp4",
+ "words": [
+  "footage/boxabl/rug11.words.json"
+ ],
+ "fix": {
+  "boxable": "BOXABL"
+ },
+ "merge": [],
+ "scale": [
+  1728,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   8.65,
+   13.9
+  ],
+  [
+   "clip",
+   14.1,
+   21.85
+  ],
+  [
+   "clip",
+   23.9,
+   30.6
+  ]
+ ],
+ "cut_ok": [
+  8.65,
+  13.9,
+  14.1,
+  21.85,
+  23.9,
+  30.6
+ ],
+ "bar": {
+  "hook": [
+   "They stacked 6 CARS on this BOXABL home…",
+   "then dropped one from 50 feet"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "6 cars",
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "pegadora",
+  "music_gain": 0.1,
+  "cam": [
+   [
+    0,
+    780,
+    450,
+    1.2,
+    "cut"
+   ],
+   [
+    2.6,
+    780,
+    430,
+    1.45,
+    "cut"
+   ],
+   [
+    5.25,
+    864,
+    440,
+    1.15,
+    "cut"
+   ],
+   [
+    7.2,
+    864,
+    420,
+    1.35,
+    "cut"
+   ],
+   [
+    9.15,
+    860,
+    450,
+    1.2,
+    "cut"
+   ],
+   [
+    11.2,
+    860,
+    430,
+    1.45,
+    "cut"
+   ],
+   [
+    13.0,
+    1150,
+    450,
+    1.2,
+    "cut"
+   ],
+   [
+    15.6,
+    860,
+    440,
+    1.3,
+    "cut"
+   ],
+   [
+    17.9,
+    860,
+    430,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.5,
+    1.13
+   ]
+  ],
+  "dz_words": {
+   "STRONG,": "aura_crimson_bevel",
+   "SIX": "money_lime",
+   "40": "money_lime",
+   "50": "money_lime",
+   "SMASHED": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "WIND.": "1f62e",
+   "CARS.": "1f92f",
+   "ROOF.": "1f631"
+  },
+  "flash": [
+   [
+    5.25,
+    "#ffffff"
+   ],
+   [
+    13.0,
+    "#ff2b2b"
+   ]
+  ],
+  "wflash": [
+   17.9
+  ],
+  "sfx": [
+   [
+    5.25,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.22
+   ]
+  ],
+  "callouts": [
+   [
+    5.3,
+    7.1,
+    "*6 CARS ON THE ROOF*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 18.5,
+   "words": [
+    [
+     "50",
+     "red"
+    ]
+   ],
+   "text": "*DROPPED FROM 50 FEET*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "silence_ok": [
+   [
+    9.2,
+    10.0
+   ]
+  ]
+ },
+ "post": {
+  "ig": "people said these homes weren't strong… so @boxabl stacked 6 cars on the roof and dropped one from 50 feet 😳 The BOXABL Casita is a foldable home built in a factory. #Boxabl #FoldableHome #TinyHome",
+  "tt": "they stacked 6 cars on a foldable BOXABL home 😳 @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "They Stacked 6 CARS on This BOXABL Home… Then Dropped One From 50 Feet 😳 #shorts",
+  "yt_desc": "People online said foldable homes aren't strong, so BOXABL stacked six cars on the roof of the Casita and dropped a car from 50 feet. From FaZe Rug's BOXABL factory tour. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
