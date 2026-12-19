@@ -34,3 +34,18 @@ Back to [[START HERE]] · style: [[Bar style]]
 - **Clips (2026-12-14), built with `kreek/cube_build.py`** (square crops of the 4K source; audio ranges listed separately from the shots):
   - **cube_reveal:** "it's in the sky, a giant cube… what if it was always there…", with L-cuts over cube and world shots.
   - **cube_monsters:** 23 fast monster and fight shots over trailer audio 52–70.5.
+
+## Wave 2: Gameplay Reaction (2026-12-19)
+- **Brief:** Doc "ClipFarm x Atomic Heart: The Cube, Wave 2". $1.50 per 1K, $350 max, $2.25 min payout. Posting Dec 18–31.
+- **User rule:** gameplay only, not even the trailer.
+- **Brief rules:** only the Dropbox gameplay or trailer files; no split-screen; clip sound or app sounds only, so no added music
+  or SFX; no tags, no ad words; #TheCube optional; posts stay up 30 days; likes visible; 0.5 %+ engagement; 40 %+ T1; gaming pages
+  only (meme or entertainment pages if they already post gaming); one edit per post. Best moment: "the world turns mid-fight".
+- **Footage:** Dropbox gameplay zip (2 GB, stored): Aztecross (23 min), MathChief 1 and 2, Punish (29 min). These are narrated breakdowns
+  that cut trailer b-roll in, so use only the gameplay stretches. Saved to `footage/cube2/src/{azte,math1,math2,punish}.mp4`, with
+  small.en transcripts in `tx.txt` and `*.words.json`.
+- **Clips (mix_build):**
+  - cg_rotate: Aztecross "rotating the same way for all servers… gravity will literally shift you sideways", over floating rocks
+    and the tilted cross-section world.
+  - cg_boss: the tractor giant ("straight up a transformer") and the hammer boss. The turnip line was cut because no turnip footage exists.
+- **Unused:** MathChief's train that rides the cube's rotation (math2 0–100 s, talk only); the social hub with a house and animals (math2 ~436–470 s).

@@ -1,0 +1,184 @@
+{
+ "name": "cg_rotate",
+ "src": "footage/cube2/cg_rotate_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.78
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/cube2/cg_rotate_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.561,
+   2.927,
+   4.488,
+   6.049,
+   7.415,
+   8.586,
+   10.147,
+   11.513,
+   13.269,
+   15.025
+  ],
+  "hook": [
+   "Apparently the map can just do this…",
+   "and EVERY server sees it at once"
+  ],
+  "emoji": "1f92f",
+  "hook_stake": "every server",
+  "flash": [
+   [
+    2.927,
+    "#ffffff"
+   ],
+   [
+    11.513,
+    "#2b7bff"
+   ]
+  ],
+  "wflash": [
+   13.269
+  ],
+  "glitch": [
+   8.586
+  ],
+  "dz_words": {
+   "GRAVITY": "aura_crimson_bevel",
+   "SIDEWAYS": "money_lime",
+   "WILD": "yellow_shine"
+  },
+  "emoji_words": {
+   "WILD": "1f92f",
+   "SIDEWAYS": "1f631"
+  },
+  "callouts": [
+   [
+    2.95,
+    4.45,
+    "*WAIT, WHAT?*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 15.0,
+   "words": [
+    [
+     "SIDEWAYS",
+     "red"
+    ]
+   ],
+   "text": "*GRAVITY GOES SIDEWAYS*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "the whole map in The CUBE rotates… and everyone on every server sees the same thing 🤯 #TheCube",
+  "tt": "apparently the map can just do this 🤯 #TheCube",
+  "yt_title": "Apparently the Map Can Just Do This… and EVERY Server Sees It 🤯 #shorts",
+  "yt_desc": "In Atomic Heart: The CUBE the cube keeps rotating the same way on every server, and in the cross sections gravity shifts you sideways. Gameplay from The CUBE.\n\n#TheCube #shorts"
+ }
+}

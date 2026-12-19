@@ -1,0 +1,182 @@
+{
+ "name": "cg_boss",
+ "src": "footage/cube2/cg_boss_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.43
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/cube2/cg_boss_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.303,
+   2.606,
+   4.059,
+   6.564,
+   9.119,
+   11.123,
+   13.127
+  ],
+  "hook": [
+   "This new shooter has a boss that's",
+   "straight up a TRANSFORMER"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "a boss",
+  "flash": [
+   [
+    4.059,
+    "#ff6a00"
+   ],
+   [
+    9.119,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   11.123
+  ],
+  "glitch": [
+   6.564
+  ],
+  "dz_words": {
+   "TRANSFORMER": "money_lime",
+   "HAMMER": "aura_crimson_bevel",
+   "FIRE": "aura_crimson_bevel",
+   "BOSSES": "yellow_shine"
+  },
+  "emoji_words": {
+   "TRANSFORMER": "1f92f",
+   "ATTACK": "1f525"
+  },
+  "callouts": [
+   [
+    4.1,
+    6.5,
+    "*TRACTOR GIANT*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 13.9,
+   "words": [
+    [
+     "SICK",
+     "red"
+    ]
+   ],
+   "text": "*OKAY, THIS IS SICK*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "a boss that's literally a giant tractor transformer, and another one with a hammer that just jumps everywhere 😳 #TheCube",
+  "tt": "this boss is straight up a transformer 😳 #TheCube",
+  "yt_title": "This New Shooter Has a Boss That's Straight Up a TRANSFORMER 😱 #shorts",
+  "yt_desc": "The tractor giant and a hammer boss with a fire attack in Atomic Heart: The CUBE. Gameplay from The CUBE.\n\n#TheCube #shorts"
+ }
+}
