@@ -1,0 +1,180 @@
+{
+ "name": "cg_vine",
+ "src": "footage/cube2/cg_vine_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.57
+  ]
+ ],
+ "fix": {
+  "pcs": "PCs"
+ },
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/cube2/cg_vine_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "cuts": [
+   1.19,
+   2.281,
+   3.57,
+   5.018,
+   6.307,
+   7.497,
+   8.727,
+   10.155,
+   11.643,
+   13.17,
+   14.36
+  ],
+  "hook": [
+   "Wait, you can actually have",
+   "your OWN HOUSE in this shooter?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "your own house",
+  "flash": [
+   [
+    5.018,
+    "#ffffff"
+   ],
+   [
+    10.155,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   13.17
+  ],
+  "glitch": [
+   7.497
+  ],
+  "dz_words": {
+   "HOUSE": "money_lime",
+   "ANIMALS": "yellow_shine",
+   "MONSTERS,": "aura_crimson_bevel",
+   "RIDICULOUS": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "HOUSE": "1f633",
+   "COOL.": "1f525"
+  },
+  "callouts": [
+   [
+    10.2,
+    11.6,
+    "*YOUR OWN HOUSE*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 14.3,
+   "words": [
+    [
+     "SICK",
+     "red"
+    ]
+   ],
+   "text": "*OKAY, THIS IS SICK*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "fight ridiculous monsters on the cube, then come back to your own house and pets in The Vine 😳 #TheCube",
+  "tt": "wait, you can have your own house in this shooter? 😳 #TheCube",
+  "yt_title": "Wait, You Can Have Your OWN HOUSE in This Shooter? 😳 #shorts",
+  "yt_desc": "The Vine in Atomic Heart: The CUBE: bars, minigames, labs, PCs, and your own house and animals to come back to after fighting monsters on the cube. Gameplay from The CUBE.\n\n#TheCube #shorts"
+ }
+}

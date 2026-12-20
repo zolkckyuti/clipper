@@ -1,0 +1,303 @@
+{
+ "name": "bar_tl_goat3",
+ "src": ".work/tl/src/goat.mp4",
+ "words": [
+  ".work/tl/src/goat.fix.words.json"
+ ],
+ "fix": {
+  "nba": "NBA",
+  "goat?": "GOAT?"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   13.2,
+   15.7
+  ],
+  [
+   "clip",
+   2.35,
+   7.55
+  ],
+  [
+   "clip",
+   10.6,
+   13.2
+  ],
+  [
+   "clip",
+   13.2,
+   18.8
+  ]
+ ],
+ "cut_ok": [
+  13.2,
+  15.7,
+  2.35,
+  7.55,
+  10.6,
+  18.8
+ ],
+ "bar": {
+  "hook": [
+   "Trevor Lawrence was asked his NBA GOAT…",
+   "and it's NOT Jordan or LeBron"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "NBA GOAT",
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "abnormal",
+  "music_gain": 0.11,
+  "cam": [
+   [
+    0,
+    980,
+    533,
+    1.5,
+    "cut"
+   ],
+   [
+    1.3,
+    980,
+    520,
+    1.8,
+    "cut"
+   ],
+   [
+    2.5,
+    433,
+    533,
+    1.4,
+    "cut"
+   ],
+   [
+    4.2,
+    980,
+    533,
+    1.2,
+    "cut"
+   ],
+   [
+    5.6,
+    980,
+    520,
+    1.6,
+    "cut"
+   ],
+   [
+    7.7,
+    980,
+    533,
+    1.3,
+    "cut"
+   ],
+   [
+    9.0,
+    980,
+    520,
+    1.7,
+    "cut"
+   ],
+   [
+    10.3,
+    980,
+    533,
+    1.4,
+    "cut"
+   ],
+   [
+    11.6,
+    433,
+    533,
+    1.3,
+    "cut"
+   ],
+   [
+    13.4,
+    980,
+    533,
+    1.0,
+    "cut"
+   ],
+   [
+    14.6,
+    980,
+    520,
+    1.5,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "dz_words": {
+   "DELLAVEDOVA.": "money_lime",
+   "GOAT?": "yellow_shine",
+   "TENSION.": "aura_crimson_bevel"
+  },
+  "pops": [
+   [
+    0.4,
+    2.3,
+    "cutouts/delly1.png",
+    820,
+    480,
+    360
+   ],
+   [
+    7.8,
+    9.1,
+    "cutouts/jordan.png",
+    200,
+    520,
+    330
+   ],
+   [
+    8.4,
+    9.7,
+    "cutouts/lebron.png",
+    870,
+    520,
+    330
+   ],
+   [
+    11.3,
+    12.7,
+    "cutouts/delly3.png",
+    820,
+    480,
+    360
+   ]
+  ],
+  "emoji_words": {
+   "NO.": "1f480"
+  },
+  "flash": [
+   [
+    2.5,
+    "#ffffff"
+   ],
+   [
+    10.3,
+    "#2b7bff"
+   ]
+  ],
+  "sfx": [
+   [
+    10.3,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "silence_ok": [
+   [
+    7.6,
+    10.4
+   ],
+   [
+    12.6,
+    14.2
+   ],
+   [
+    3.7,
+    5.0
+   ]
+  ],
+  "endcard": {
+   "t": 14.2,
+   "words": [
+    [
+     "DELLY",
+     "green"
+    ]
+   ],
+   "text": "*DELLY IS THE GOAT*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "Trevor Lawrence was asked his NBA GOAT… and he said Matthew Dellavedova 😭 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot",
+  "tt": "Trevor Lawrence's NBA GOAT is NOT who you think 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot",
+  "yt_title": "Trevor Lawrence Was Asked His NBA GOAT… and It's NOT Jordan or LeBron 😭 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, Trevor Lawrence gets asked who his NBA GOAT is, thinks about it, and picks Matthew Dellavedova. Watch the next break live on Whatnot.\n\nFollow @backyardbreaks for more breaks.\n\n#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts"
+ }
+}

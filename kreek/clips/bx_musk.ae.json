@@ -1,0 +1,171 @@
+{
+ "name": "bx_musk",
+ "src": "footage/boxabl/bx_musk_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   12.9
+  ]
+ ],
+ "fix": {
+  "musk.": "Musk.",
+  "spacex,": "SpaceX,"
+ },
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/boxabl/bx_musk_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "pereka",
+  "music_gain": 0.1,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ]
+  ],
+  "cuts": [
+   1.6,
+   3.2,
+   4.8,
+   6.4,
+   7.4,
+   8.45,
+   9.95,
+   11.45
+  ],
+  "hook": [
+   "Elon Musk wanted ALL 3",
+   "of the first BOXABL homes"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "all 3",
+  "flash": [
+   [
+    1.6,
+    "#ffffff"
+   ],
+   [
+    8.45,
+    "#2b7bff"
+   ]
+  ],
+  "wflash": [
+   11.45
+  ],
+  "dz_words": {
+   "MUSK.": "money_lime",
+   "THREE": "yellow_shine",
+   "TWO.": "aura_crimson_bevel",
+   "SPACEX,": "cyan_italic"
+  },
+  "emoji_words": {
+   "MUSK.": "1f680",
+   "TWO.": "1f602",
+   "SITE.": "1f92f"
+  },
+  "callouts": [
+   [
+    1.65,
+    3.15,
+    "*THE BOXABL CASITA*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 11.45,
+   "words": [
+    [
+     "BACKYARD",
+     "red"
+    ]
+   ],
+   "text": "*ELON'S BACKYARD*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "silence_ok": [
+   [
+    5.3,
+    6.2
+   ]
+  ]
+ },
+ "post": {
+  "ig": "the first BOXABL Casita prototypes… one went to Elon Musk, and he wanted all three 😳 now it's in his backyard in Texas @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "Elon wanted all 3 of the first BOXABL homes 😳 @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "Elon Musk Wanted ALL 3 of the First BOXABL Homes 😳 #shorts",
+  "yt_desc": "BOXABL built three prototypes of its foldable Casita home. One went to Elon Musk, who wanted all three, and it's now in his backyard in Texas. From FaZe Rug's BOXABL factory tour and a BOXABL Casita tour. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

@@ -387,3 +387,4 @@
 - Batch 2026-12-18: "I Came Here to WIN"… Then He Heard $1,000,000 💀 (Beast Games) · Trevor Lawrence Found These Guys on His Instagram… His First Reaction Was Brutal 😭 (BYB)
 - Batch 2026-12-18b: $500,000 Was ONE Arm Length Away… and the Answer Was NO 🥹 (Beast Games) · Trevor Lawrence Throws BETTER Going Left… Because of What His Youth Coaches Did 😳 (BYB) · They Stacked 6 CARS on This BOXABL Home… Then Dropped One From 50 Feet 😳 (Boxabl) · His Dad Made Him Sign a CONTRACT for a $1,600 PC… (Clix)
 - Batch 2026-12-19: Apparently the Map Can Just Do This… and EVERY Server Sees It 🤯 (CUBE W2) · This New Shooter Has a Boss That's Straight Up a TRANSFORMER 😱 (CUBE W2)
+- Batch 2026-12-20: Wait, You Can Have Your OWN HOUSE in This Shooter? 😳 (CUBE W2) · Trevor Lawrence Was Asked His NBA GOAT… and It's NOT Jordan or LeBron 😭 (BYB) · He Started With 50 Grand… This Year He Gave Away 870 Grand 🤯 (Clix) · Elon Musk Wanted ALL 3 of the First BOXABL Homes 😳 (Boxabl)
