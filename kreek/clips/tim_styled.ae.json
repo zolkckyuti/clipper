@@ -1,0 +1,285 @@
+{
+ "name": "tim_styled",
+ "src": "footage/tim/c.mp4",
+ "words": [
+  "footage/tim/c.words.json"
+ ],
+ "fix": {
+  "40": "40"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "cut_ok": [
+  15.05,
+  17.2,
+  26.35,
+  43.0,
+  43.33
+ ],
+ "pieces": [
+  [
+   "clip",
+   15.05,
+   17.2
+  ],
+  [
+   "clip",
+   26.35,
+   43.0
+  ]
+ ],
+ "split": {
+  "layout": "stackbar",
+  "face": [
+   0,
+   405,
+   475,
+   265
+  ],
+  "cam": [
+   [
+    0,
+    1150,
+    520,
+    1.2,
+    "cut"
+   ],
+   [
+    2.15,
+    1150,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    3.4,
+    1150,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    5.3,
+    1100,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    7.0,
+    1150,
+    560,
+    1.2,
+    "cut"
+   ],
+   [
+    8.8,
+    1100,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.7,
+    1150,
+    560,
+    1.25,
+    "cut"
+   ],
+   [
+    12.9,
+    1100,
+    520,
+    1.05,
+    "cut"
+   ],
+   [
+    14.6,
+    1150,
+    540,
+    1.2,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.4,
+    1.1
+   ],
+   [
+    1.3,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.1,
+    1.06
+   ],
+   [
+    4.0,
+    1.11
+   ],
+   [
+    4.9,
+    1.05
+   ],
+   [
+    5.8,
+    1.1
+   ],
+   [
+    6.7,
+    1.04
+   ],
+   [
+    7.6,
+    1.13
+   ],
+   [
+    8.5,
+    1.06
+   ],
+   [
+    9.4,
+    1.11
+   ],
+   [
+    10.3,
+    1.05
+   ],
+   [
+    11.2,
+    1.1
+   ],
+   [
+    12.1,
+    1.04
+   ],
+   [
+    13.0,
+    1.13
+   ],
+   [
+    13.9,
+    1.06
+   ],
+   [
+    14.8,
+    1.11
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.6,
+    1.1
+   ],
+   [
+    17.5,
+    1.04
+   ],
+   [
+    18.4,
+    1.13
+   ]
+  ],
+  "full": [
+   [
+    16.0,
+    18.85
+   ]
+  ],
+  "callouts": [
+   [
+    5.4,
+    7.0,
+    "*SQUAD WIPED*",
+    "aura_crimson_bevel"
+   ],
+   [
+    10.7,
+    12.8,
+    "*SHOOTS THEIR BODIES*",
+    "checking_orange_type"
+   ]
+  ],
+  "emoji": [
+   [
+    7.2,
+    8.8,
+    "1f525",
+    "game"
+   ],
+   [
+    10.8,
+    12.6,
+    "1f480",
+    "game"
+   ]
+  ],
+  "flash": [
+   [
+    5.3,
+    "#ffffff"
+   ],
+   [
+    16.0,
+    "#ff2b2b"
+   ]
+  ],
+  "sfx": [
+   [
+    16.0,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "music": "spooky",
+  "music_gain": 0.06,
+  "hook": [
+   "Tim got knocked in First Person…",
+   "but his squad got REVENGE"
+  ],
+  "hook_stake": "his squad",
+  "hook_emoji": [
+   "1f62d",
+   "1f480"
+  ],
+  "build_up": true,
+  "hook_style": "caps",
+  "end": {
+   "t": 16.0,
+   "text": "*STYLED ON BY A 40 YEAR OLD*",
+   "style": "aura_crimson_bevel",
+   "emoji": [
+    "1f62d",
+    "1f480"
+   ]
+  },
+  "silence_ok": [
+   [
+    1.4,
+    6.3
+   ]
+  ]
+ },
+ "post": {
+  "ig": "Tim got knocked but the squad wiped them… then he shot their bodies 💀 \"you got styled on by a 40 year old\" #FortniteFP",
+  "tt": "\"you got styled on by a 40 year old\" 😭 #FortniteFP",
+  "yt_title": "Tim Got Knocked in First Person… but His Squad Got REVENGE 😭 #shorts",
+  "yt_desc": "TimTheTatman gets knocked in Fortnite First-Person, his squad wipes the other team, and he lets them know they got styled on by a 40 year old. #FortniteFP\n\n#FortniteFP #TimTheTatman #Fortnite #shorts"
+ }
+}
