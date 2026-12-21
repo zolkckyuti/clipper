@@ -72,7 +72,7 @@ for r in _R: print('RETENTION', r)
 if _R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam, hook=B['hook'], emoji=B.get('emoji'),
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
-           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), logo_pos=B.get('logo_pos'), foot=B.get('foot'), foot_t=B.get('foot_t'), full=B.get('full'),
+           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), logo_pos=B.get('logo_pos'), foot=B.get('foot'), foot_t=B.get('foot_t'), full=B.get('full'), bw=B.get('bw'),
            hook_sub=B.get('hook_sub'), hook2=B.get('hook2'), glitch=B.get('glitch'), wflash=B.get('wflash'),   # TJR reference style (2026-12-12)
            cap=dict(caps=caps, capY=B.get('cap_y', 912), capStyle=dict(A7.CAP_STYLE)))
 # image pop-ups: explicit [[t0, t1, path, x, y, w]] and/or "pop_words": {"YOUTUBE": "pops/youtube.png"} placed on the
@@ -132,6 +132,9 @@ if B.get('text') == 'dz':
             st = next((pin[t.upper().strip(',.?!')] for t in toks if t.upper().strip(',.?!') in pin), DZ_CYCLE[i % len(DZ_CYCLE)])
             for j, c in enumerate(grp):
                 a = p0 if j == 0 else round(c['f0'] / FPS, 3); b = round(grp[j + 1]['f0'] / FPS, 3) if j + 1 < len(grp) else p1
+                # deagzzz: a key word inside a phrase is coloured (cfg "accent": words) via the white_yellow_accent style
+                ak = [k for k, t in enumerate(toks[:j + 1]) if t.upper().strip(',.?!') in {x.upper() for x in B.get('accent', [])}]
+                if ak: dz.append([a, b, ' '.join(toks[:j + 1]), 'white_yellow_accent', ak, cy, p0, p1]); continue
                 dz.append([a, b, ' '.join(toks[:j + 1]), st, [] if st == 'white_yellow_accent' else None, cy, p0, p1])
         dz += ec
     for t0, t1, txt, st, *y in B.get('callouts', []):

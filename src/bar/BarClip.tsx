@@ -26,6 +26,7 @@ export type Bar = {
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
   dz?: ([number, number, string, DzStyleId, number[] | null, number] | [number, number, string, DzStyleId, number[] | null, number, number, number])[];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y, (build-up: phrase start, phrase end)] (src/dz)
+  bw?: [number, number][];                       // deagzzz black-and-white beats [t0, t1] on the key reaction (user reference 2026-12-21)
   full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
   // TJR reference (user 2026-12-12): a small third hook line ("Wait for it..."), a hook swap at the payoff, RGB-split glitch cuts, white fades
@@ -96,7 +97,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const hA = P.hook2 ? c01(Math.abs(s - P.hook2[0]) / 0.12) : 1;
   const d: FData = {name: P.name, fps: FPS, frames: Math.round(P.dur * FPS), src: '', audio: '', clips: [], ev: [], ...P.cap};
   return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
-    <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden', filter: (P.bw ?? []).some(([a, b]) => s >= a && s < b) ? 'grayscale(1) contrast(1.15)' : undefined}}>
       <AbsoluteFill style={{transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
         {gk > 0
           ? <AbsoluteFill style={{background: '#000'}}>
