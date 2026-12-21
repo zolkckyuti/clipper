@@ -1,0 +1,282 @@
+{
+ "name": "nico_shot",
+ "src": "footage/nico/z24.mp4",
+ "words": [
+  "footage/nico/z24.words.json"
+ ],
+ "fix": {
+  "i": "I",
+  "i'm": "I'm"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   602.85,
+   603.95
+  ],
+  [
+   "clip",
+   589.35,
+   603.95
+  ],
+  [
+   "clip",
+   609.3,
+   612.3
+  ]
+ ],
+ "cut_ok": [
+  602.85,
+  603.95,
+  589.35,
+  609.3,
+  612.3
+ ],
+ "bar": {
+  "hook": [
+   "The Zoom teacher read this card out loud…",
+   "and he took it PERSONALLY"
+  ],
+  "emoji": "1f480",
+  "hook_stake": "this card",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    960,
+    450,
+    1.5,
+    "cut"
+   ],
+   [
+    1.1,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    3.7,
+    960,
+    460,
+    1.35,
+    "cut"
+   ],
+   [
+    5.4,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    7.4,
+    960,
+    460,
+    1.4,
+    "cut"
+   ],
+   [
+    9.3,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    11.2,
+    960,
+    450,
+    1.45,
+    "cut"
+   ],
+   [
+    12.7,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    14.2,
+    960,
+    450,
+    1.5,
+    "cut"
+   ],
+   [
+    15.7,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    17.1,
+    960,
+    460,
+    1.4,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "dz_words": {
+   "FRIENDS": "aura_crimson_bevel",
+   "SHOT": "money_lime",
+   "ME?": "money_lime"
+  },
+  "emoji_words": {
+   "FRIENDS": "1f62d",
+   "ME?": "1f480"
+  },
+  "flash": [
+   [
+    0,
+    "#ff2b2b"
+   ],
+   [
+    14.35,
+    "#ff2b2b"
+   ]
+  ],
+  "bw": [
+   [
+    0,
+    1.1
+   ],
+   [
+    14.4,
+    15.7
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ],
+   [
+    14.35,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.28
+   ]
+  ],
+  "callouts": [
+   [
+    1.25,
+    3.5,
+    "*INDEX CARD*",
+    "checking_orange_type",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 15.7,
+   "words": [
+    [
+     "SHOT",
+     "red"
+    ]
+   ],
+   "text": "*WAS THAT A SHOT AT ME?*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "the zoom teacher really said \"I don't have any friends right now\" 💀 #NicoIsCold #zoomtrolling",
+  "tt": "he took the index card personally 💀 #NicoIsCold #zoomtrolling #zoom",
+  "yt_title": "The Zoom Teacher Read This Card Out Loud… and He Took It PERSONALLY 💀 #shorts",
+  "yt_desc": "A self-help Zoom class, an index card about having no friends, and one student who takes it personally. From NicoIsCold's Zoom trolling.\n\n#NicoIsCold #zoomtrolling #shorts"
+ }
+}

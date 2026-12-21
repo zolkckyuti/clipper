@@ -1,0 +1,260 @@
+{
+ "name": "rtr_tapcap",
+ "src": "footage/rtr/ep7.mp4",
+ "words": [
+  "footage/rtr/ep7.fix3.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   1175.6,
+   1179.3
+  ],
+  [
+   "clip",
+   1182.9,
+   1194.1
+  ]
+ ],
+ "cut_ok": [
+  1175.6,
+  1179.3,
+  1182.9,
+  1194.1
+ ],
+ "bar": {
+  "full": true,
+  "build_up": true,
+  "hook": [
+   "This little toy from Clix's company",
+   "just sold for $11,000…"
+  ],
+  "emoji": "1f92f",
+  "hook_stake": "$11,000",
+  "text": "dz",
+  "dz_y": 1250,
+  "music": "eclipser",
+  "music_gain": 0.08,
+  "logo": "rtr/wordmark.png",
+  "logo_pos": [
+   40,
+   1745,
+   230
+  ],
+  "cam": [
+   [
+    0,
+    470,
+    400,
+    1.6,
+    "cut"
+   ],
+   [
+    1.8,
+    470,
+    390,
+    1.9,
+    "cut"
+   ],
+   [
+    3.7,
+    480,
+    460,
+    1.0,
+    "cut"
+   ],
+   [
+    5.4,
+    480,
+    460,
+    1.3,
+    "cut"
+   ],
+   [
+    7.0,
+    1350,
+    460,
+    1.05,
+    "cut"
+   ],
+   [
+    8.4,
+    480,
+    460,
+    1.05,
+    "cut"
+   ],
+   [
+    10.05,
+    480,
+    460,
+    1.35,
+    "cut"
+   ],
+   [
+    11.8,
+    480,
+    460,
+    1.05,
+    "cut"
+   ],
+   [
+    13.4,
+    480,
+    460,
+    1.45,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "accent": [
+   "$11,000.",
+   "102.",
+   "$10.6K",
+   "THOUSAND."
+  ],
+  "dz_words": {
+   "SLIME": "cyan_italic",
+   "RARE": "aura_crimson_bevel",
+   "EBAY": "yellow_shine"
+  },
+  "emoji_words": {
+   "$11,000.": "1f4b0",
+   "RARE": "1f48e",
+   "THOUSAND.": "1f92f"
+  },
+  "flash": [
+   [
+    3.7,
+    "#00ff6a"
+   ],
+   [
+    10.05,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   13.4
+  ],
+  "bw": [
+   [
+    3.7,
+    4.2
+   ]
+  ],
+  "callouts": [
+   [
+    0.2,
+    1.7,
+    "*GREEN SLIME GUY*",
+    "money_lime",
+    1050
+   ]
+  ],
+  "endcard": {
+   "t": 13.2,
+   "words": [
+    [
+     "THOUSAND",
+     "green"
+    ]
+   ],
+   "text": "*30 SOLD FOR OVER A THOUSAND*",
+   "style": "aura_crimson_bevel",
+   "y": 1250
+  },
+  "silence_ok": [
+   [
+    6.9,
+    7.9
+   ]
+  ]
+ },
+ "post": {
+  "ig": "Clix's green slime Tap Cap sold for $11,000… one in every 102 😳 #ReadTheRoomPodcast #Clix",
+  "tt": "this little toy from Clix's company sold for $11,000 🤯 #ReadTheRoomPodcast #Clix",
+  "yt_title": "This Little Toy From Clix's Company Just Sold for $11,000… #shorts",
+  "yt_desc": "Clix shows Kyle Kuzma the green slime Tap Cap: one in every 102, and one sold for $11,000, with about 30 people selling theirs for over a thousand. From Read The Room with Kyle Kuzma.\n\n#ReadTheRoomPodcast #Clix #shorts"
+ }
+}

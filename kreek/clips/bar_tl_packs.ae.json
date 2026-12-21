@@ -1,0 +1,241 @@
+{
+ "name": "bar_tl_packs",
+ "src": ".work/tl/src/packs.mp4",
+ "words": [
+  ".work/tl/src/packs.fix.words.json"
+ ],
+ "fix": {
+  "backyardpacks": "BackyardPacks",
+  ".com": ".com"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   17.45,
+   23.15
+  ],
+  [
+   "clip",
+   2.55,
+   11.2
+  ],
+  [
+   "clip",
+   23.25,
+   25.05
+  ]
+ ],
+ "cut_ok": [
+  17.45,
+  23.15,
+  2.55,
+  11.2,
+  23.25,
+  25.05
+ ],
+ "bar": {
+  "hook": [
+   "Every pack you open is a Trevor Lawrence…",
+   "and they told him to his face"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "every pack",
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "sigilo",
+  "music_gain": 0.1,
+  "cam": [
+   [
+    0,
+    240,
+    450,
+    1.5,
+    "cut"
+   ],
+   [
+    1.8,
+    930,
+    450,
+    1.6,
+    "cut"
+   ],
+   [
+    3.9,
+    930,
+    450,
+    1.9,
+    "cut"
+   ],
+   [
+    5.7,
+    240,
+    450,
+    1.4,
+    "cut"
+   ],
+   [
+    7.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.6,
+    240,
+    450,
+    1.5,
+    "cut"
+   ],
+   [
+    11.8,
+    960,
+    540,
+    1.05,
+    "cut"
+   ],
+   [
+    14.35,
+    930,
+    450,
+    1.7,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ]
+  ],
+  "accent": [
+   "TREVOR",
+   "WEIRD.",
+   "T-LAW"
+  ],
+  "dz_words": {
+   "WEIRD.": "aura_crimson_bevel",
+   "LAWRENCE.": "money_lime",
+   "CARD?": "yellow_shine"
+  },
+  "emoji_words": {
+   "WEIRD.": "1f62d",
+   "CARD?": "1f633"
+  },
+  "flash": [
+   [
+    5.7,
+    "#ffffff"
+   ],
+   [
+    14.35,
+    "#2b7bff"
+   ]
+  ],
+  "bw": [
+   [
+    3.9,
+    4.4
+   ]
+  ],
+  "sfx": [
+   [
+    14.35,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "endcard": {
+   "t": 14.6,
+   "words": [
+    [
+     "WEIRD",
+     "red"
+    ]
+   ],
+   "text": "*IT'S KIND OF WEIRD*",
+   "style": "ending_gold_sweep"
+  }
+ },
+ "post": {
+  "ig": "they made packs where every card you open is Trevor Lawrence… and told him to his face 😭 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "tt": "every pack you open would be a Trevor Lawrence 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "yt_title": "Every Pack You Open Is a Trevor Lawrence… and They Told Him to His Face 😭 #shorts",
+  "yt_desc": "On the Backyard Breaks stream, Grant tells Trevor Lawrence about BackyardPacks.com and the T-Law packs, where every pack you open would be a Trevor Lawrence. Watch the next break live on Whatnot.\n\nFollow @BackyardBreaks for more breaks.\n\n#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls"
+ }
+}

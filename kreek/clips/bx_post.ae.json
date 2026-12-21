@@ -1,0 +1,177 @@
+{
+ "name": "bx_post",
+ "src": "footage/boxabl/bx_post_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/boxabl/bx_post_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "amor",
+  "music_gain": 0.09,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ]
+  ],
+  "cuts": [
+   2.2,
+   4.1,
+   6.1,
+   7.6,
+   9.1,
+   10.6,
+   12.2,
+   13.7,
+   15.2
+  ],
+  "hook": [
+   "Post Malone said this about",
+   "the foldable BOXABL home"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Post Malone",
+  "accent": [
+   "BOXABL",
+   "AMAZON.",
+   "$50,000"
+  ],
+  "dz_words": {
+   "COOL": "money_lime",
+   "AFFORDABLE.": "yellow_shine",
+   "MUSK": "cyan_italic"
+  },
+  "emoji_words": {
+   "AMAZON.": "1f602",
+   "HOME?": "1f633",
+   "SPECIAL": "1f525"
+  },
+  "flash": [
+   [
+    2.2,
+    "#ffffff"
+   ],
+   [
+    10.6,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   13.7
+  ],
+  "callouts": [
+   [
+    2.25,
+    4.05,
+    "*THE BOXABL CASITA*",
+    "money_lime",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    5.9,
+    6.3
+   ]
+  ]
+ },
+ "post": {
+  "ig": "Post Malone on the BOXABL Casita: \"so easy to set up… it's like you just order it on Amazon\" 😳 @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "Post Malone thinks the BOXABL home is so cool 😳 @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "Post Malone Said This About the Foldable BOXABL Home 😳 #shorts",
+  "yt_desc": "Post Malone on BOXABL's foldable homes, plus a look around the BOXABL Casita: the living room, kitchen and bedroom. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

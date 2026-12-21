@@ -91,3 +91,13 @@ Back to [[START HERE]] · style: [[VverPaldo style]] + [[KreekCraft GTA 6 campai
 
 ## Posting text rule (user, 2026-12-18)
 - Every BYB x TL post: the clickable `@backyardbreaks` handle in the YT description (on its own line, "Follow @backyardbreaks for more breaks."), and `#Whatnot` in the IG caption, the TikTok caption and the YT description.
+
+## YT description format (user, 2026-12-21; replaces the 2026-12-18 line)
+```
+(clip context). Watch the next break live on Whatnot.
+
+Follow @BackyardBreaks for more breaks.
+
+#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls
+```
+- `@BackyardBreaks` must be the clickable mention. IG/TT captions also carry #Whatnot and #BBPulls.

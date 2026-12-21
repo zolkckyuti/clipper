@@ -1,0 +1,190 @@
+{
+ "name": "cg_giant",
+ "src": "footage/cube2/cg_giant_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.15
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/cube2/cg_giant_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   2.607,
+   5.114,
+   8.323,
+   11.632,
+   14.841
+  ],
+  "hook": [
+   "They call this thing a GIANT…",
+   "the most dangerous creature on the cube"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "most dangerous",
+  "flash": [
+   [
+    2.607,
+    "#ff6a00"
+   ],
+   [
+    8.323,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   14.841
+  ],
+  "glitch": [
+   5.114,
+   11.632
+  ],
+  "bw": [
+   [
+    2.607,
+    3.1
+   ]
+  ],
+  "dz_words": {
+   "GIANTS": "aura_crimson_bevel",
+   "DANGEROUS": "aura_crimson_bevel",
+   "CUBE.": "money_lime"
+  },
+  "emoji_words": {
+   "CUBE.": "1f631"
+  },
+  "callouts": [
+   [
+    5.2,
+    7.6,
+    "*GIANT FIGHT*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    11.7,
+    13.6,
+    "*OKAY, THIS IS SICK*",
+    "money_lime",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    5.0,
+    18.15
+   ]
+  ]
+ },
+ "post": {
+  "ig": "\"giants are the most dangerous creatures born of the cube\"… then you actually fight one 😱 #TheCube",
+  "tt": "they weren't lying about the giants 😱 #TheCube",
+  "yt_title": "They Call This Thing a GIANT… the Most Dangerous Creature on the Cube 😱 #shorts",
+  "yt_desc": "An NPC warns that giants are the most dangerous creatures born of the cube, then the fight starts. Gameplay from Atomic Heart: The CUBE.\n\n#TheCube #shorts"
+ }
+}
