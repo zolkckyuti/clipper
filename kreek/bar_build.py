@@ -50,6 +50,15 @@ if CFG.get('shot_cam') and not B.get('cam'):   # portrait reels: every scene cut
     P['cam'] = [[round(t, 3), P['src_wh'][0] / 2, P['src_wh'][1] / 2, 1.0, 'cut'] for i, t in enumerate(_c) if i == 0 or t - _c[i - 1] > 0.25]
 cam = B.get('cam') or P.get('cam') or [[0, P['src_wh'][0] / 2, P['src_wh'][1] / 2, 1.0, 'cut']]
 cam = [[k[0], k[1], k[2], round(k[3] * B.get('cam_zoom', 1.0), 3), k[4]] for k in cam]   # e.g. pod_cam framings (made for 9:16) tightened for the square
+# snap crop switches to the real picture cuts of the prepped file (2026-12-22): prep can move a cut by 1-2 frames, and a crop that
+# switches early shows one frame of the old shot in the new framing
+import re as _re, subprocess as _sq
+_e = _sq.run(['ffmpeg', '-i', f'public/byb3/{NAME}_src.mp4', '-vf', "scale=320:-1,select='gt(scene,0.2)',showinfo", '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+_pc = [float(x) for x in _re.findall(r'pts_time:([\d.]+)', _e)]; _moved = 0
+for k in cam:
+    near = min(_pc, key=lambda x: abs(x - k[0]), default=None)
+    if k[4] == 'cut' and k[0] > 0 and near is not None and 0.002 < abs(near - k[0]) <= 0.09: k[0] = round(near - 0.001, 4); _moved += 1
+if _moved: print(f'{NAME}: {_moved} crop switches snapped to picture cuts')
 for t, m in B.get('punch', []):   # eased punch-in on a key moment: the current shot's framing x m, held until the next cut
     base = [k for k in cam if k[0] <= t + 1e-6 and k[4] == 'cut'][-1]
     cam.append([t, base[1], base[2], round(base[3] * m, 3), 'punch'])
