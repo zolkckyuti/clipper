@@ -1,0 +1,292 @@
+{
+ "name": "nico_face",
+ "src": "footage/nico/z28.mp4",
+ "words": [
+  "footage/nico/z28.words.json"
+ ],
+ "fix": {
+  "i": "I"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "pieces": [
+  [
+   "clip",
+   135.45,
+   138.65
+  ],
+  [
+   "clip",
+   127.75,
+   143.2
+  ]
+ ],
+ "cut_ok": [
+  135.45,
+  138.65,
+  127.75,
+  143.2
+ ],
+ "bar": {
+  "hook": [
+   "She said her face looked like a horror show…",
+   "and he said THIS 💀"
+  ],
+  "emoji": "1f480",
+  "hook_stake": "a horror show",
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    960,
+    470,
+    1.3,
+    "cut"
+   ],
+   [
+    1.6,
+    960,
+    460,
+    1.5,
+    "cut"
+   ],
+   [
+    3.2,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    5.0,
+    960,
+    460,
+    1.35,
+    "cut"
+   ],
+   [
+    6.9,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    8.4,
+    960,
+    460,
+    1.4,
+    "cut"
+   ],
+   [
+    10.0,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    11.6,
+    960,
+    460,
+    1.45,
+    "cut"
+   ],
+   [
+    13.2,
+    960,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    15.0,
+    960,
+    460,
+    1.4,
+    "cut"
+   ],
+   [
+    16.8,
+    960,
+    470,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "accent": [
+   "FACE,",
+   "HORROR",
+   "BURNED."
+  ],
+  "dz_words": {
+   "WOW.": "aura_crimson_bevel",
+   "SHOW.": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "WOW.": "1f62d",
+   "BURNED.": "1f525"
+  },
+  "flash": [
+   [
+    0,
+    "#ff2b2b"
+   ],
+   [
+    10.9,
+    "#ffffff"
+   ]
+  ],
+  "bw": [
+   [
+    0,
+    3.2
+   ],
+   [
+    10.9,
+    11.6
+   ]
+  ],
+  "sfx": [
+   [
+    0.05,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "callouts": [
+   [
+    3.3,
+    5.2,
+    "*KNITTING CLASS*",
+    "checking_orange_type",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    1.0,
+    3.6
+   ],
+   [
+    14.0,
+    14.9
+   ],
+   [
+    16.7,
+    18.3
+   ]
+  ],
+  "endcard": {
+   "t": 16.4,
+   "words": [
+    [
+     "BURNED",
+     "red"
+    ]
+   ],
+   "text": "*YOU GOT BURNED*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "\"I could have your face\" 💀 the knitting class did not see that coming #NicoIsCold #zoomtrolling",
+  "tt": "she said her face looked like a horror show and he said this 💀 #NicoIsCold #zoomtrolling #zoom",
+  "yt_title": "She Said Her Face Looked Like a Horror Show… and He Said THIS 💀 #shorts",
+  "yt_desc": "A knitting class on Zoom, a camera that stays off, and one reply nobody expected. From NicoIsCold's Zoom trolling.\n\n#NicoIsCold #zoomtrolling #shorts"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "name": "bx_two",
+ "src": "footage/boxabl/bx_two_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.95
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [
+  "footage/boxabl/bx_two_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "music": "balkan",
+  "music_gain": 0.08,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ]
+  ],
+  "cuts": [
+   2.4,
+   4.8,
+   7.2,
+   9.65,
+   12.15,
+   14.55
+  ],
+  "hook": [
+   "This is NOT a tiny home…",
+   "BOXABL just showed a 2-STORY house"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "2-story house",
+  "accent": [
+   "TWO-STORY",
+   "THREE",
+   "DECK."
+  ],
+  "dz_words": {
+   "TINY": "aura_crimson_bevel",
+   "BOXABL.": "money_lime"
+  },
+  "emoji_words": {
+   "HOME.": "1f633",
+   "DECK.": "1f525"
+  },
+  "flash": [
+   [
+    4.8,
+    "#ffffff"
+   ],
+   [
+    9.65,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   14.55
+  ],
+  "callouts": [
+   [
+    4.85,
+    7.1,
+    "*THE 2-STORY BOXABL*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 15.2,
+   "words": [
+    [
+     "DECK",
+     "green"
+    ]
+   ],
+   "text": "*3 BED, 2.5 BATH*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "BOXABL isn't just tiny homes anymore… a two-story, three bed, two and a half bath home with a massive deck 😳 @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "this is NOT a tiny home 😳 @boxabl #Boxabl #FoldableHome",
+  "yt_title": "This Is NOT a Tiny Home… BOXABL Just Showed a 2-Story House 😳 #shorts",
+  "yt_desc": "BOXABL connected its Casita modules into a two-story single-family home: three bed, two and a half bath, with a massive deck, shown at the International Builders' Show in Las Vegas. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

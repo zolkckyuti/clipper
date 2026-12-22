@@ -49,3 +49,6 @@ Back to [[START HERE]] · style: [[Bar style]]
     and the tilted cross-section world.
   - cg_boss: the tractor giant ("straight up a transformer") and the hammer boss. The turnip line was cut because no turnip footage exists.
 - **Unused:** MathChief's train that rides the cube's rotation (math2 0–100 s, talk only); the social hub with a house and animals (math2 ~436–470 s).
+
+- 2026-12-21: Wave 2 added "Long Gameplay.mov" (4K60 ProRes-size h264, 18.6 GB, 25.7 min, raw gameplay, no voice) to the Dropbox gameplay folder. Kept at footage/cube2/src2/; cut only the needed windows to 1080p (cut/s1 = 1033-1068 s snow fight + explosion, s2 = 1335-1355 s ice wall + lightning boss). Wave 1 closed Dec 21 3 PM EST.
+- cg_ice (2026-12-22): explosion cold open + ice/lightning boss fight, game sound only.

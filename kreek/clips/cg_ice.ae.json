@@ -1,0 +1,251 @@
+{
+ "name": "cg_ice",
+ "src": "footage/cube2/cg_ice_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.0,
+    960,
+    520,
+    1.2,
+    "cut"
+   ],
+   [
+    9.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.0,
+    960,
+    520,
+    1.25,
+    "cut"
+   ],
+   [
+    15.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.4,
+    1.1
+   ],
+   [
+    1.2,
+    1.04
+   ],
+   [
+    2.0,
+    1.13
+   ],
+   [
+    2.8,
+    1.06
+   ],
+   [
+    3.6,
+    1.11
+   ],
+   [
+    4.4,
+    1.05
+   ],
+   [
+    5.2,
+    1.1
+   ],
+   [
+    6.0,
+    1.04
+   ],
+   [
+    6.8,
+    1.13
+   ],
+   [
+    7.6,
+    1.06
+   ],
+   [
+    8.4,
+    1.11
+   ],
+   [
+    9.2,
+    1.05
+   ],
+   [
+    10.0,
+    1.1
+   ],
+   [
+    10.8,
+    1.04
+   ],
+   [
+    11.6,
+    1.13
+   ],
+   [
+    12.4,
+    1.06
+   ],
+   [
+    13.2,
+    1.11
+   ],
+   [
+    14.0,
+    1.05
+   ],
+   [
+    14.8,
+    1.1
+   ],
+   [
+    15.6,
+    1.04
+   ],
+   [
+    16.4,
+    1.13
+   ],
+   [
+    17.2,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.5,
+   3.0,
+   4.5,
+   6.0,
+   7.5,
+   9.5,
+   11.0,
+   12.5,
+   14.0,
+   15.5
+  ],
+  "hook": [
+   "WAIT, you can actually freeze",
+   "a whole wall in this game?"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "a whole wall",
+  "flash": [
+   [
+    0.5,
+    "#ff6a00"
+   ],
+   [
+    3.0,
+    "#ffffff"
+   ],
+   [
+    9.5,
+    "#4fd7ff"
+   ]
+  ],
+  "wflash": [
+   14.0
+  ],
+  "glitch": [
+   6.0,
+   12.5
+  ],
+  "bw": [
+   [
+    3.0,
+    3.5
+   ]
+  ],
+  "callouts": [
+   [
+    3.1,
+    5.6,
+    "*BOSS FIGHT*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    9.6,
+    12.0,
+    "*ICE WALL*",
+    "checking_orange_type",
+    880
+   ],
+   [
+    14.1,
+    16.2,
+    "*OKAY, THIS IS SICK*",
+    "money_lime",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    0,
+    17.6
+   ]
+  ],
+  "endcard": {
+   "t": 16.3,
+   "words": [
+    [
+     "CUBE",
+     "red"
+    ]
+   ],
+   "text": "*THE CUBE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "freezing a whole wall mid boss fight in The CUBE 🥶 #TheCube",
+  "tt": "wait, you can actually do this? 🥶 #TheCube",
+  "yt_title": "WAIT, You Can Actually Freeze a Whole Wall in This Game? 🥶 #shorts",
+  "yt_desc": "Ice powers, lightning and a giant monster: a boss fight from the new Atomic Heart: The CUBE gameplay. Gameplay from The CUBE.\n\n#TheCube #shorts"
+ }
+}

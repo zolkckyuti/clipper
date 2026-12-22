@@ -13,5 +13,6 @@ import op2_math from './data/op2_math.json';
 import op2_storm from './data/op2_storm.json';
 import op2_win from './data/op2_win.json';
 import split_op_worthy from './data/split_op_worthy.json';
+import tim_streak from './data/tim_streak.json';
 import tim_styled from './data/tim_styled.json';
-export const SPLITS: Record<string, Split> = {jyn_champ, jyn_clutch, jyn_clutch_bar, jyn_fit, jyn_jonesy, jyn_jonesy_bar, jyn_posty, jyn_tilted, op2_bubble, op2_math, op2_storm, op2_win, split_op_worthy, tim_styled} as unknown as Record<string, Split>;
+export const SPLITS: Record<string, Split> = {jyn_champ, jyn_clutch, jyn_clutch_bar, jyn_fit, jyn_jonesy, jyn_jonesy_bar, jyn_posty, jyn_tilted, op2_bubble, op2_math, op2_storm, op2_win, split_op_worthy, tim_streak, tim_styled} as unknown as Record<string, Split>;

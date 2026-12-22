@@ -1,0 +1,289 @@
+{
+ "name": "tim_streak",
+ "src": "footage/tim/d.mp4",
+ "words": [
+  "footage/tim/d.fix.words.json"
+ ],
+ "fix": {
+  "w,": "W,"
+ },
+ "merge": [],
+ "scale": [
+  1920,
+  1080
+ ],
+ "sharpen": true,
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "cut_ok": [
+  3.0,
+  22.9
+ ],
+ "pieces": [
+  [
+   "clip",
+   3.0,
+   22.9
+  ]
+ ],
+ "split": {
+  "layout": "stackbar",
+  "face": [
+   0,
+   405,
+   475,
+   265
+  ],
+  "cam": [
+   [
+    0,
+    1150,
+    560,
+    1.25,
+    "cut"
+   ],
+   [
+    1.8,
+    1150,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    3.6,
+    1150,
+    560,
+    1.3,
+    "cut"
+   ],
+   [
+    5.4,
+    1150,
+    540,
+    1.1,
+    "cut"
+   ],
+   [
+    7.2,
+    1150,
+    560,
+    1.35,
+    "cut"
+   ],
+   [
+    9.0,
+    1100,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    11.0,
+    1150,
+    540,
+    1.15,
+    "cut"
+   ],
+   [
+    13.0,
+    1100,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    15.0,
+    1150,
+    540,
+    1.2,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.4,
+    1.1
+   ],
+   [
+    1.3,
+    1.04
+   ],
+   [
+    2.2,
+    1.13
+   ],
+   [
+    3.1,
+    1.06
+   ],
+   [
+    4.0,
+    1.11
+   ],
+   [
+    4.9,
+    1.05
+   ],
+   [
+    5.8,
+    1.1
+   ],
+   [
+    6.7,
+    1.04
+   ],
+   [
+    7.6,
+    1.13
+   ],
+   [
+    8.5,
+    1.06
+   ],
+   [
+    9.4,
+    1.11
+   ],
+   [
+    10.3,
+    1.05
+   ],
+   [
+    11.2,
+    1.1
+   ],
+   [
+    12.1,
+    1.04
+   ],
+   [
+    13.0,
+    1.13
+   ],
+   [
+    13.9,
+    1.06
+   ],
+   [
+    14.8,
+    1.11
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.6,
+    1.1
+   ],
+   [
+    17.5,
+    1.04
+   ],
+   [
+    18.4,
+    1.13
+   ],
+   [
+    19.3,
+    1.06
+   ]
+  ],
+  "full": [
+   [
+    16.3,
+    19.9
+   ]
+  ],
+  "callouts": [
+   [
+    4.3,
+    6.6,
+    "*FINAL FIGHT*",
+    "aura_crimson_bevel"
+   ],
+   [
+    9.0,
+    10.8,
+    "*#1 VICTORY*",
+    "money_lime"
+   ]
+  ],
+  "emoji": [
+   [
+    9.1,
+    10.6,
+    "1f525",
+    "game"
+   ],
+   [
+    13.0,
+    14.8,
+    "1f3c6",
+    "game"
+   ]
+  ],
+  "flash": [
+   [
+    9.0,
+    "#ffffff"
+   ],
+   [
+    16.3,
+    "#ffd400"
+   ]
+  ],
+  "sfx": [
+   [
+    9.0,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "music": "abnormal",
+  "music_gain": 0.06,
+  "hook": [
+   "The final fight in First Person…",
+   "and Tim's squad was on a WIN STREAK"
+  ],
+  "hook_stake": "a win streak",
+  "hook_emoji": [
+   "1f633",
+   "1f525"
+  ],
+  "build_up": true,
+  "hook_style": "caps",
+  "end": {
+   "t": 16.3,
+   "text": "*SEVEN AT SEVEN*",
+   "style": "aura_crimson_bevel",
+   "emoji": [
+    "1f525",
+    "1f3c6"
+   ]
+  },
+  "silence_ok": [
+   [
+    3.8,
+    10.2
+   ],
+   [
+    12.0,
+    16.5
+   ],
+   [
+    18.0,
+    19.9
+   ]
+  ]
+ },
+ "post": {
+  "ig": "final fight in First Person and the squad keeps the win streak alive 🔥 \"we're on a win streak, seven at seven\" #FortniteFP",
+  "tt": "Tim's squad keeps the streak alive 🔥 #FortniteFP",
+  "yt_title": "The Final Fight in First Person… and Tim's Squad Was on a WIN STREAK 🔥 #shorts",
+  "yt_desc": "TimTheTatman's squad wins the final fight in Fortnite First-Person and keeps the win streak going. #FortniteFP\n\n#FortniteFP #TimTheTatman #Fortnite #shorts"
+ }
+}
