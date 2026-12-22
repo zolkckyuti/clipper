@@ -25,7 +25,7 @@ if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', '
 if not (B.get('punch') or any(k[4] == 'punch' for k in P.get('cam', []))) or not (B.get('flash') or B.get('cuts') or P['cuts']):
     sys.exit(f'{NAME}: AE style needs punch-ins plus flashes or zoom-blur cuts (bar "punch", "flash", "cuts")')
 FPS = 60
-CYCLE = ['white', 'yellow', 'green', 'cyan']
+CYCLE = B.get('cap_cycle', ['white', 'yellow', 'green', 'cyan'])   # ["white"] when a brief asks for white captions (Nana Hats)
 S = types.SimpleNamespace(**{k: getattr(A7, k) for k in dir(A7) if k.isupper()})
 S.MAX_WORDS = 1; S.CAP_PRESETS = None; S.CAP_OVERRIDES = []; S.BREAK_BEFORE = []
 S.COLORS = {k.upper(): v for k, v in B.get('colors', {}).items()}
@@ -65,14 +65,14 @@ _hold = max(b - a for a, b in zip(_vis, _vis[1:]))
 if _hold > 2.5: _R.append(f'one picture held {_hold:.1f}s (max 2.5 s: add a reaction shot, punch-in or cutaway)')
 for a, b in zip(_ws, _ws[1:]):
     if b['a'] - a['b'] > 0.6 and not any(t0 - 0.1 <= a['b'] and b['a'] <= t1 + 0.1 for t0, t1 in B.get('silence_ok', [])): _R.append(f"dead air {b['a'] - a['b']:.1f}s at {a['b']:.1f}s"); break
-if P['dur'] > 20.0: _R.append(f"{P['dur']:.1f}s long (max 20 s)")
+if P['dur'] > B.get('max_len', 20.0): _R.append(f"{P['dur']:.1f}s long (max {B.get('max_len', 20.0):g} s; set bar \"max_len\" only when the brief asks for longer)")
 if not any(ch.isdigit() for ch in ' '.join(B['hook'])) and not B.get('hook_stake'):
     _R.append('hook has no number; name the concrete stake in "hook_stake" if it is not a number')
 for r in _R: print('RETENTION', r)
 if _R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (see vault "Retention playbook")')
 out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam, hook=B['hook'], emoji=B.get('emoji'),
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
-           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), logo_pos=B.get('logo_pos'), foot=B.get('foot'), foot_t=B.get('foot_t'), full=B.get('full'), bw=B.get('bw'),
+           cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), logo_pos=B.get('logo_pos'), foot=B.get('foot'), foot_t=B.get('foot_t'), foot_y=B.get('foot_y'), full=B.get('full'), bw=B.get('bw'),
            hook_sub=B.get('hook_sub'), hook2=B.get('hook2'), glitch=B.get('glitch'), wflash=B.get('wflash'),   # TJR reference style (2026-12-12)
            cap=dict(caps=caps, capY=B.get('cap_y', 912), capStyle=dict(A7.CAP_STYLE)))
 # image pop-ups: explicit [[t0, t1, path, x, y, w]] and/or "pop_words": {"YOUTUBE": "pops/youtube.png"} placed on the

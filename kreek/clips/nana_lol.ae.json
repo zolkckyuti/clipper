@@ -1,0 +1,169 @@
+{
+ "name": "nana_lol",
+ "src": "footage/nana/nana_lol.mkv",
+ "words": [
+  "footage/nana/nana_lol.words.json"
+ ],
+ "fps": 30,
+ "sharpen": true,
+ "fix": {
+  "10%": "10 PERCENT"
+ },
+ "merge": [
+  [
+   "the moon is to the moon",
+   "To the moon"
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.133
+  ]
+ ],
+ "cut_ok": [
+  0,
+  18.133
+ ],
+ "bar": {
+  "full": true,
+  "cap_cycle": [
+   "white"
+  ],
+  "cap_y": 1130,
+  "max_len": 30,
+  "cam": [
+   [
+    0,
+    835,
+    470,
+    1.25,
+    "cut"
+   ],
+   [
+    0.1343,
+    835,
+    470,
+    1.25,
+    "cut"
+   ],
+   [
+    2.7677,
+    880,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    5.301,
+    865,
+    460,
+    1.2,
+    "cut"
+   ],
+   [
+    6.401,
+    955,
+    500,
+    1.05,
+    "cut"
+   ],
+   [
+    8.101,
+    830,
+    470,
+    1.2,
+    "cut"
+   ],
+   [
+    12.0677,
+    955,
+    500,
+    1.05,
+    "cut"
+   ],
+   [
+    14.9343,
+    835,
+    480,
+    1.15,
+    "cut"
+   ],
+   [
+    15.7677,
+    895,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    17.1343,
+    930,
+    480,
+    1.1,
+    "cut"
+   ],
+   [
+    17.4343,
+    900,
+    520,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.45,
+    1.12
+   ],
+   [
+    4.03,
+    1.12
+   ],
+   [
+    7.25,
+    1.12
+   ],
+   [
+    9.42,
+    1.12
+   ],
+   [
+    10.75,
+    1.04
+   ],
+   [
+    13.5,
+    1.12
+   ]
+  ],
+  "cuts": [],
+  "cut_sfx": 0.12,
+  "flash": [],
+  "hook": [
+   "Kevin asked for a CHEAPER one…",
+   "1 answer broke the whole Tank"
+  ],
+  "emoji": "1f602",
+  "foot": "Nana Hats: Amazon, TikTok Shop,\nnanahats.com",
+  "foot_t": 15.2,
+  "foot_y": 1420,
+  "silence_ok": [
+   [
+    0,
+    19
+   ]
+  ]
+ },
+ "post": {
+  "ig": "“No offense, Kevin” 😂 the whole Tank lost it. Banana hats by @nana.hats, on Amazon, TikTok Shop and nanahats.com #sharktank #nanahats #funny",
+  "tt": "Lori could not stop laughing at this answer 😭🍌 Nana Hats are on TikTok Shop @nana.hats #sharktank #nanahats #kevinoleary",
+  "yt_title": "Kevin Wanted It Cheaper… This Answer Broke the Whole Shark Tank 😂 #shorts",
+  "yt_desc": "Kevin O’Leary asks why Nana Hats need the magnet, and founder Sean Adler has the answer ready.\nWhere to get one: Amazon, TikTok Shop and nanahats.com\n@nana.hats\n\n#nanahats #sharktank #shorts"
+ }
+}

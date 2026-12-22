@@ -42,6 +42,13 @@ crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one came
 vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
 if CFG.get('scale'): vf_crop += f"scale={CFG['scale'][0]}:{CFG['scale'][1]}:flags=lanczos,"
 if CFG.get('sharpen'): vf_crop += 'unsharp=5:5:0.7:5:5:0.0,'   # 1080p sources upscaled for 9:16 crops: a little luma sharpening   # e.g. 4K podcast -> 2880x1620 (sharp 9:16 crops, lighter to decode)
+# Colour matrix (2026-12-22): ffmpeg's automatic RGB conversions use bt601, Chrome reads HD video as bt709. Bt709 footage used to come
+# out shifted (red +12/+17, green -15/-22). Every piece is converted to bt601 for the filters, and the finished file back to tagged bt709.
+def csp(src):
+    w, h, m = (subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,color_space', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(',') + [''])[:3]
+    m = {'bt709': 'bt709', 'bt470bg': 'bt601', 'smpte170m': 'bt601', 'bt2020nc': 'bt2020'}.get(m, 'bt709' if min(int(w), int(h)) >= 700 else 'bt601')
+    return f'scale=in_color_matrix={m}:out_color_matrix=bt601,'
+TO709 = ['-vf', 'scale=in_color_matrix=bt601:out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv']
 os.makedirs('public/byb3', exist_ok=True); os.makedirs('src/byb/ae', exist_ok=True); os.makedirs('.work/byb3/parts', exist_ok=True)
 parts, words, table, cuts, o = [], [], [], [], 0.0
 prev_end = None
@@ -49,7 +56,7 @@ for i, p in enumerate(CFG['pieces']):
     kind = p[0]; f = f'.work/byb3/parts/{NAME}_{i}.mkv'
     if kind == 'freeze':
         t, hold = p[1] - OFF, p[2]
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', SRC, '-frames:v', '1', '-vf', f'{vf_crop}scale=trunc(iw/2)*2:trunc(ih/2)*2', '.work/byb3/parts/fz.png'], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', SRC, '-frames:v', '1', '-vf', f'{csp(SRC)}{vf_crop}scale=trunc(iw/2)*2:trunc(ih/2)*2', '.work/byb3/parts/fz.png'], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', '.work/byb3/parts/fz.png', '-f', 'lavfi', '-t', f'{hold:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
                         '-vf', f'fps={FPS},{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
         table.append({'kind': 'freeze', 'a': round(o, 3), 'b': round(o + hold, 3), 'src': t}); o += hold; prev_end = t
@@ -58,7 +65,7 @@ for i, p in enumerate(CFG['pieces']):
     a, b = p[1] - OFF, p[2] - OFF; rate = p[3] if kind == 'slow' else 1.0
     if prev_end is not None and (abs(a - prev_end) > 0.05 or psrc != SRC): cuts.append(round(o, 3))
     d = (b - a) / rate
-    vf = f'{vf_crop}setpts=PTS/{rate},fps={FPS},scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
+    vf = f'{csp(psrc)}{vf_crop}setpts=PTS/{rate},fps={FPS},scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
     if kind == 'slow':
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', psrc, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf, '-map', '0:v', '-map', '1:a',
                         '-t', f'{d:.3f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
@@ -80,7 +87,7 @@ for phrase, rep in CFG.get('merge', []):
         i += 1
 open('.work/byb3/parts/list.txt', 'w').write('\n'.join(parts) + '\n')
 out = f'public/byb3/{NAME}_src.mp4'
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '.work/byb3/parts/list.txt', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '.work/byb3/parts/list.txt', *([] if CFG.get('ae_cc') else TO709), '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
                 '-r', str(FPS), '-g', '30', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
 if CFG.get('ae_cc'):   # cfg "ae_cc": [GOLD_CC|PERFECT_CC|QUALITY_CC, mix]: the .ffx pack CC model (tools/xs/ae_cc.py) over the whole baked source
     import shutil
@@ -101,7 +108,7 @@ if CFG.get('ae_cc'):   # cfg "ae_cc": [GOLD_CC|PERFECT_CC|QUALITY_CC, mix]: the 
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', gv + '.txt', '-c', 'copy', gv], check=True)
     for _, _, o_ in halves: os.remove(o_)
     os.remove(gv + '.txt')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', gv, '-i', tmp, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', gv, '-i', tmp, '-map', '0:v', '-map', '1:a', *TO709, '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
                     '-r', str(FPS), '-g', '30', '-c:a', 'copy', '-movflags', '+faststart', out], check=True)
     os.remove(tmp); os.remove(gv)
 wh = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().split(',')

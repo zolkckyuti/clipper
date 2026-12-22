@@ -1,0 +1,192 @@
+{
+ "name": "nana_150k",
+ "src": "footage/nana/nana_150k.mkv",
+ "words": [
+  "footage/nana/nana_150k.words.json"
+ ],
+ "fps": 30,
+ "sharpen": true,
+ "fix": {
+  "10%": "10 PERCENT"
+ },
+ "merge": [
+  [
+   "the moon is to the moon",
+   "To the moon"
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   22.867
+  ]
+ ],
+ "cut_ok": [
+  0,
+  22.867
+ ],
+ "bar": {
+  "full": true,
+  "cap_cycle": [
+   "white"
+  ],
+  "cap_y": 1130,
+  "max_len": 30,
+  "cam": [
+   [
+    0,
+    760,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    1.3677,
+    835,
+    480,
+    1.1,
+    "cut"
+   ],
+   [
+    3.7677,
+    1014,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    4.2343,
+    1000,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    5.201,
+    1080,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.6677,
+    760,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    6.8677,
+    870,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    7.8343,
+    1000,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    9.5677,
+    951,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    11.001,
+    990,
+    600,
+    1.05,
+    "cut"
+   ],
+   [
+    12.2343,
+    1014,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    13.4677,
+    957,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    15.0677,
+    1060,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    15.601,
+    850,
+    436,
+    1.25,
+    "cut"
+   ],
+   [
+    21.4677,
+    1190,
+    436,
+    1.25,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.57,
+    1.12
+   ],
+   [
+    8.7,
+    1.12
+   ],
+   [
+    17.07,
+    1.12
+   ],
+   [
+    18.53,
+    1.04
+   ],
+   [
+    20.0,
+    1.12
+   ]
+  ],
+  "cuts": [
+   4.233,
+   6.867,
+   15.067
+  ],
+  "cut_sfx": 0.12,
+  "flash": [],
+  "hook": [
+   "He put HATS on bananas…",
+   "and asked for $150,000"
+  ],
+  "emoji": "1f633",
+  "foot": "Nana Hats: Amazon, TikTok Shop,\nnanahats.com",
+  "foot_t": 20.2,
+  "foot_y": 1420,
+  "silence_ok": []
+ },
+ "post": {
+  "ig": "He really walked into Shark Tank with hats for bananas 🍌🎩 Nana Hats are on Amazon, TikTok Shop and nanahats.com @nana.hats #sharktank #nanahats #kitchengadgets",
+  "tt": "hats for bananas are a real thing and he asked the Sharks for $150K 😭🍌 get yours on TikTok Shop @nana.hats #sharktank #nanahats #tiktokshop",
+  "yt_title": "He Put HATS on Bananas… and Asked the Sharks for $150,000 😳 #shorts",
+  "yt_desc": "Sean Adler pitches Nana Hats on Shark Tank: silicone banana caps with swappable magnetic character hats.\nWhere to get one: Amazon, TikTok Shop and nanahats.com\n@nana.hats\n\n#nanahats #sharktank #shorts"
+ }
+}

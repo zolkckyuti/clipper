@@ -1,0 +1,210 @@
+{
+ "name": "nana_sales",
+ "src": "footage/nana/nana_sales.mkv",
+ "words": [
+  "footage/nana/nana_sales.words.json"
+ ],
+ "fps": 30,
+ "sharpen": true,
+ "fix": {
+  "10%": "10 PERCENT"
+ },
+ "merge": [
+  [
+   "the moon is to the moon",
+   "To the moon"
+  ]
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   24.3
+  ]
+ ],
+ "cut_ok": [
+  0,
+  24.3
+ ],
+ "bar": {
+  "full": true,
+  "cap_cycle": [
+   "white"
+  ],
+  "cap_y": 1130,
+  "max_len": 30,
+  "cam": [
+   [
+    0,
+    890,
+    440,
+    1.15,
+    "cut"
+   ],
+   [
+    3.0677,
+    1112,
+    500,
+    1.05,
+    "cut"
+   ],
+   [
+    4.6343,
+    900,
+    460,
+    1.15,
+    "cut"
+   ],
+   [
+    4.7343,
+    840,
+    440,
+    1.15,
+    "cut"
+   ],
+   [
+    6.2343,
+    1290,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    10.1677,
+    835,
+    460,
+    1.0,
+    "cut"
+   ],
+   [
+    11.3343,
+    845,
+    470,
+    1.1,
+    "cut"
+   ],
+   [
+    12.601,
+    840,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.8677,
+    955,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    14.9677,
+    1290,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    16.4343,
+    1290,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    16.901,
+    957,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    17.9343,
+    630,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    19.3343,
+    1000,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    20.9677,
+    1014,
+    540,
+    1,
+    "cut"
+   ],
+   [
+    22.1343,
+    990,
+    600,
+    1.05,
+    "cut"
+   ],
+   [
+    22.6677,
+    850,
+    470,
+    1.15,
+    "cut"
+   ],
+   [
+    23.601,
+    920,
+    460,
+    1.15,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.53,
+    1.12
+   ],
+   [
+    7.55,
+    1.12
+   ],
+   [
+    8.86,
+    1.04
+   ]
+  ],
+  "cuts": [
+   4.733,
+   16.433
+  ],
+  "cut_sfx": 0.12,
+  "flash": [],
+  "hook": [
+   "He sells HATS for bananas…",
+   "wait for his sales numbers"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "sales numbers",
+  "foot": "Nana Hats: Amazon, TikTok Shop,\nnanahats.com",
+  "foot_t": 21.3,
+  "foot_y": 1420,
+  "silence_ok": [
+   [
+    0,
+    30
+   ]
+  ]
+ },
+ "post": {
+  "ig": "The Sharks were not ready for the banana hat numbers 🤯🍌 Nana Hats: Amazon, TikTok Shop, nanahats.com @nana.hats #sharktank #nanahats #smallbusiness",
+  "tt": "wait for his sales numbers… on BANANA HATS 😳🍌 find them on TikTok Shop @nana.hats #sharktank #nanahats #sidehustle",
+  "yt_title": "He Sells Hats for BANANAS… Then the Sharks Heard His Numbers 🤯 #shorts",
+  "yt_desc": "Nana Hats founder Sean Adler tells the Sharks what his banana hat business did in a year.\nWhere to get one: Amazon, TikTok Shop and nanahats.com\n@nana.hats\n\n#nanahats #sharktank #shorts"
+ }
+}

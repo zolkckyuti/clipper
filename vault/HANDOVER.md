@@ -33,8 +33,8 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 - Never help get around a platform's age, ID or payout rules.
 
 ## The pipeline (one command chain per clip)
-1. Footage → transcript: `python3 <scratch>/tx.py file.mp4` (faster-whisper small.en, word times → `file.words.json`;
-   the script is 10 lines, see `kreek/txw.py` for the same thing with large-v3).
+1. Footage → transcript: `python3 kreek/tx.py file.mp4` (faster-whisper small.en, word times → `file.words.json`;
+   in git as `kreek/tx.py`; `kreek/txw.py` is the same with large-v3).
 2. Optional composite: `kreek/mix_build.py spec.json` (shots + separate audio ranges, square crops) or
    `kreek/cat_build.py spec.json` (concatenate source ranges with their own audio).
 3. Clip config `kreek/clips/<name>.ae.json` → `python3 kreek/prep_ae.py` (cuts, CC, cut lint: never cut mid-word or
@@ -46,8 +46,7 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
    it loops `kreek/render_bar.sh` + `kreek/post_text.py`) or `bash kreek/render_split.sh <name>`.
 6. Check a frame sheet (ffmpeg tile) before sending. Common misses: crop on a shoulder instead of the face,
    end-card text too wide, burned-in subtitles in the source showing under ours.
-- Fresh container setup: `npm ci`, `pip install yt-dlp faster-whisper "opencv-python-headless<5"`, and
-  `cp public/sfx/mg-swoosh.mp3 public/res/swoosh.mp3` (BarClip cut whoosh). Chromium is preinstalled.
+- Fresh container setup: `npm ci`, `pip install yt-dlp faster-whisper "opencv-python-headless<5"`. Chromium is preinstalled.
 - Downloads: Google Drive "quota exceeded" → `yt-dlp` on the Drive view URL still works. YouTube is bot-checked
   (never bypass). Twitch VOD windows: `tools/twitch_seg_window.py`. frame.io: Playwright to sniff the HLS `main.m3u8`, then
   `tools/hls_window.py` (it sends a curl user agent; frame.io refuses Python's default one). Dropbox: ffmpeg cuts a
@@ -56,6 +55,10 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
   `"fps": 30` in the cfg: half the frames to grade, and the template still renders at 60. Keep 60 for real 60 fps gameplay.
 - **One heavy job at a time:** a grade and a Remotion render together ran the 15 GB container out of memory
   (compositor SIGKILL). Queue them in one script: grade, build, render, next clip.
+
+- **Colour matrix (fixed 2026-12-22):** ffmpeg converted HD footage with the SD matrix and Chrome read it as HD, so every earlier clip
+  had shifted colours (red up, green down). `prep_ae.py` now hands Remotion a tagged bt709 file and both render scripts output bt709.
+- **Cam cuts on composites:** put shot lengths on the 1/30 s grid (`mix_build.py` keeps them exact), or crops switch a frame early.
 
 ## Live campaigns (2026-12-22) and their must-haves
 | Campaign | Must-haves | Note |
@@ -66,6 +69,7 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 | The CUBE Wave 2 | **gameplay only** (no trailer), clip sound only, no tags or ad words, `#TheCube` optional; posts Dec 18–31 | Atomic Heart The CUBE campaign.md |
 | NicoIsCold | Zoom trolling long-forms only; `#NicoIsCold`; crop above his burned-in subs; funniest line first | NicoIsCold and TimTheTatman campaigns.md |
 | TimTheTatman FortniteFP | VOD 2962112970 00:39:25–2:13:45 only; first-person gameplay; `#FortniteFP`; **closes Dec 23 8 PM PT** | same note |
+| Nana Hats | TikTok + IG only; white word-by-word captions, full 9:16, 15–30 s; `@nana.hats` + where to buy; no baked-in music | Nana Hats campaign.md |
 | Beast Games | paused by the user ("no more beast games") | Beast Games World Champions campaign.md |
 | VALORANT, Marathon, CUBE Wave 1, Jynxzi, TJR | ended or paused | their notes |
 
@@ -73,7 +77,7 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 1. **CC packs are back** (2026-12-22, second batch uses the real ones). Clips made 2026-12-18 to 2026-12-22 (first
    batch) used the stand-in grade: re-render anything still unposted.
 2. Done: `kreek/rend.sh` is now in git (it used to live only in gitignored `.work/`).
-3. **`public/res/swoosh.mp3` is gitignored** but BarClip needs it: commit a copy or point BarClip at `public/sfx/`.
+3. Done: the cut whoosh now plays from `public/sfx/mg-swoosh.mp3`, which is in git (no more copying to `public/res/`).
 4. **Retention lint is noisy on music/gameplay clips** (dead-air flags on game sound with no speech); many configs
    carry a blanket `silence_ok`. A lint that only checks speech gaps would be cleaner.
 5. `vault/START HERE.md` still lists October rules that later ones replaced (caption placement, lengths, music);

@@ -136,9 +136,9 @@ export const SplitClip: React.FC<{clip: string}> = ({clip}) => {
     {ok && P.dz.map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`s${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {fadeA > 0 && <div style={{position: 'absolute', left: 0, top: BAR, width: W, height: H - BAR, background: '#000', opacity: fadeA}} />}
-    <OffthreadVideo src={src} style={{display: 'none'}} />
+    <Audio src={src} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
-    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.15]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
+    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'sfx/mg-swoosh.mp3', P.cut_sfx ?? 0.15]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
       .map(([t, n, v, len], i) => <Sequence key={i} from={Math.round(t * FPS)} durationInFrames={len ? Math.round(len * FPS) : undefined}>
         <Audio src={staticFile(n)} volume={(fr) => len ? v * Math.min(1, (len * FPS - fr) / 12) : v} /></Sequence>)}
   </AbsoluteFill>;

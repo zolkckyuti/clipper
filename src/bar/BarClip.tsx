@@ -23,6 +23,7 @@ export type Bar = {
                                     // only when the campaign brief requires a brand logo (Aspire): official file
   foot?: string;                                  // brief-required on-screen text, plain (Popdarts "GET POPDARTS FOR CHRISTMAS")
   foot_t?: number;                                // show the foot text only from this time (Marathon Phase 2: the closing line ends every clip)
+  foot_y?: number;                                // top px of the foot text (full 9:16: keep it above the app buttons)
   cap: Pick<FData, 'caps' | 'capY' | 'capStyle'>;
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
   dz?: ([number, number, string, DzStyleId, number[] | null, number] | [number, number, string, DzStyleId, number[] | null, number, number, number])[];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y, (build-up: phrase start, phrase end)] (src/dz)
@@ -141,12 +142,13 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={P.logo_pos ? {position: 'absolute', left: P.logo_pos[0], top: P.logo_pos[1], width: P.logo_pos[2], opacity: 0.9} : {position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
-    {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.logo ? 1700 : 1560, textAlign: 'center', color: '#fff',
+    {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.foot_y ?? (P.logo ? 1700 : 1560), textAlign: 'center', color: '#fff', whiteSpace: 'pre-line',
+      textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,
       opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}
-    <OffthreadVideo src={src} style={{display: 'none'}} />
+    <Audio src={src} />
     {P.music && <Audio src={staticFile(`tl/music/${P.music}.wav`)} volume={(fr) => mg * Math.min(1, fr / FPS / 0.4, (P.dur - fr / FPS) / 0.6)} loop />}
-    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'res/swoosh.mp3', P.cut_sfx ?? 0.2]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
+    {[...P.cuts.map((t): [number, string, number, number?] => [t - 0.1, 'sfx/mg-swoosh.mp3', P.cut_sfx ?? 0.2]), ...((P.sfx ?? []) as [number, string, number, number?][])].filter(([t]) => t >= 0)
       .map(([t, n, v, len], i) => <Sequence key={i} from={Math.round(t * FPS)} durationInFrames={len ? Math.round(len * FPS) : undefined}>
         <Audio src={staticFile(n)} volume={(fr) => len ? v * Math.min(1, (len * FPS - fr) / 12) : v} /></Sequence>)}
   </AbsoluteFill>;
