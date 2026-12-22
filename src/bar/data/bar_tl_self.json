@@ -29,18 +29,25 @@
    "punch"
   ],
   [
-   1.15,
-   700,
-   250,
-   1.8,
+   0.95,
+   320,
+   300,
+   1.7,
    "cut"
   ],
   [
    1.5,
-   700,
-   250,
-   1.872,
+   320,
+   300,
+   1.768,
    "punch"
+  ],
+  [
+   1.9,
+   1010,
+   440,
+   1.7,
+   "cut"
   ],
   [
    2.3,
@@ -212,16 +219,23 @@
   ],
   [
    14.21,
-   700,
-   250,
-   1.8,
+   320,
+   300,
+   1.7,
+   "cut"
+  ],
+  [
+   14.96,
+   1010,
+   440,
+   1.9,
    "cut"
   ],
   [
    15.0,
-   700,
-   250,
-   1.998,
+   1010,
+   440,
+   2.109,
    "punch"
   ],
   [
@@ -690,7 +704,7 @@
     "lines": [
      [
       {
-       "t": "TREVOR",
+       "t": "TREVOR.",
        "f": 587,
        "c": "green"
       }
@@ -703,7 +717,7 @@
     "lines": [
      [
       {
-       "t": "TREVOR",
+       "t": "TREVOR.",
        "f": 599,
        "c": "cyan"
       }
@@ -742,7 +756,7 @@
     "lines": [
      [
       {
-       "t": "TREVOR",
+       "t": "TREVOR.",
        "f": 671,
        "c": "green"
       }
@@ -751,13 +765,26 @@
    },
    {
     "f0": 706,
+    "f1": 716,
+    "lines": [
+     [
+      {
+       "t": "SHAUN",
+       "f": 706,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 716,
     "f1": 746,
     "lines": [
      [
       {
        "t": "ALEXANDER",
-       "f": 706,
-       "c": "cyan"
+       "f": 716,
+       "c": "white"
       }
      ]
     ]
@@ -770,7 +797,7 @@
       {
        "t": "MY",
        "f": 746,
-       "c": "white"
+       "c": "yellow"
       }
      ]
     ]
@@ -783,7 +810,7 @@
       {
        "t": "GUY.",
        "f": 755,
-       "c": "yellow"
+       "c": "green"
       }
      ]
     ]
@@ -796,7 +823,7 @@
       {
        "t": "NO.",
        "f": 767,
-       "c": "green"
+       "c": "cyan"
       }
      ]
     ]
@@ -809,7 +836,7 @@
       {
        "t": "EW.",
        "f": 796,
-       "c": "cyan"
+       "c": "white"
       }
      ]
     ]
@@ -822,7 +849,7 @@
       {
        "t": "DON'T",
        "f": 849,
-       "c": "white"
+       "c": "yellow"
       }
      ]
     ]
@@ -835,7 +862,7 @@
       {
        "t": "SHOW",
        "f": 873,
-       "c": "yellow"
+       "c": "green"
       }
      ]
     ]
@@ -848,7 +875,7 @@
       {
        "t": "THAT",
        "f": 892,
-       "c": "green"
+       "c": "cyan"
       }
      ]
     ]
@@ -861,7 +888,7 @@
       {
        "t": "MAN.",
        "f": 910,
-       "c": "cyan"
+       "c": "white"
       }
      ]
     ]
@@ -874,7 +901,7 @@
       {
        "t": "GET",
        "f": 964,
-       "c": "white"
+       "c": "yellow"
       }
      ]
     ]
@@ -887,7 +914,7 @@
       {
        "t": "THAT",
        "f": 968,
-       "c": "yellow"
+       "c": "green"
       }
      ]
     ]
@@ -900,7 +927,7 @@
       {
        "t": "OUTTA",
        "f": 980,
-       "c": "green"
+       "c": "cyan"
       }
      ]
     ]
@@ -913,7 +940,7 @@
       {
        "t": "HERE.",
        "f": 998,
-       "c": "cyan"
+       "c": "white"
       }
      ]
     ]
@@ -1258,7 +1285,7 @@
   [
    9.783,
    9.983,
-   "COME ON TREVOR",
+   "COME ON TREVOR.",
    "white_yellow_accent",
    [
     2
@@ -1270,81 +1297,83 @@
   [
    9.983,
    10.3,
-   "TREVOR",
+   "TREVOR.",
    "white_yellow_accent",
    [
     0
    ],
    1180,
    9.983,
-   11.183
+   10.3
   ],
   [
    10.3,
    10.6,
-   "TREVOR COME",
-   "white_yellow_accent",
-   [
-    0
-   ],
+   "COME",
+   "cyan_italic",
+   null,
    1180,
-   9.983,
-   11.183
+   10.3,
+   11.767
   ],
   [
    10.6,
    11.183,
-   "TREVOR COME ON",
-   "white_yellow_accent",
-   [
-    0
-   ],
+   "COME ON",
+   "cyan_italic",
+   null,
    1180,
-   9.983,
-   11.183
+   10.3,
+   11.767
   ],
   [
    11.183,
    11.767,
-   "TREVOR",
+   "COME ON TREVOR.",
    "white_yellow_accent",
    [
-    0
+    2
    ],
    1180,
-   11.183,
+   10.3,
+   11.767
+  ],
+  [
+   11.767,
+   11.933,
+   "SHAUN",
+   "white_yellow_accent",
+   [],
+   1180,
+   11.767,
    12.583
   ],
   [
-   11.767,
+   11.933,
    12.433,
-   "TREVOR ALEXANDER",
+   "SHAUN ALEXANDER",
    "white_yellow_accent",
-   [
-    0
-   ],
+   [],
    1180,
-   11.183,
+   11.767,
    12.583
   ],
   [
    12.433,
    12.583,
-   "TREVOR ALEXANDER MY",
+   "SHAUN ALEXANDER MY",
    "white_yellow_accent",
-   [
-    0
-   ],
+   [],
    1180,
-   11.183,
+   11.767,
    12.583
   ],
   [
    12.583,
    12.783,
    "GUY.",
-   "white_yellow_accent",
-   [],
+   "yellow_shine",
+   null,
    1180,
    12.583,
    12.783
@@ -1373,8 +1402,8 @@
    14.15,
    14.55,
    "DON'T",
-   "cyan_italic",
-   null,
+   "white_yellow_accent",
+   [],
    1180,
    14.15,
    15.167
@@ -1383,8 +1412,8 @@
    14.55,
    14.867,
    "DON'T SHOW",
-   "cyan_italic",
-   null,
+   "white_yellow_accent",
+   [],
    1180,
    14.15,
    15.167
@@ -1393,8 +1422,8 @@
    14.867,
    15.167,
    "DON'T SHOW THAT",
-   "cyan_italic",
-   null,
+   "white_yellow_accent",
+   [],
    1180,
    14.15,
    15.167
@@ -1403,8 +1432,8 @@
    15.167,
    16.067,
    "MAN.",
-   "white_yellow_accent",
-   [],
+   "yellow_shine",
+   null,
    1180,
    15.167,
    16.067
@@ -1413,7 +1442,7 @@
    16.067,
    16.133,
    "GET",
-   "yellow_shine",
+   "pink_italic",
    null,
    1180,
    16.067,
@@ -1423,7 +1452,7 @@
    16.133,
    16.333,
    "GET THAT",
-   "yellow_shine",
+   "pink_italic",
    null,
    1180,
    16.067,
@@ -1433,7 +1462,7 @@
    16.333,
    16.633,
    "GET THAT OUTTA",
-   "yellow_shine",
+   "pink_italic",
    null,
    1180,
    16.067,
@@ -1443,7 +1472,7 @@
    16.633,
    16.967,
    "HERE.",
-   "pink_italic",
+   "cyan_italic",
    null,
    1180,
    16.633,
