@@ -54,6 +54,8 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
   window straight from the `dl=1` link with `-user_agent "Mozilla/5.0"`.
 - **Grading speed:** `prep_ae.py` grades two halves in parallel. For 30 fps sources (podcasts, composites) set
   `"fps": 30` in the cfg: half the frames to grade, and the template still renders at 60. Keep 60 for real 60 fps gameplay.
+- **One heavy job at a time:** a grade and a Remotion render together ran the 15 GB container out of memory
+  (compositor SIGKILL). Queue them in one script: grade, build, render, next clip.
 
 ## Live campaigns (2026-12-22) and their must-haves
 | Campaign | Must-haves | Note |
