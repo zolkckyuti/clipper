@@ -57,7 +57,7 @@ _e = _sq.run(['ffmpeg', '-i', f'public/byb3/{NAME}_src.mp4', '-vf', "scale=320:-
 _pc = [float(x) for x in _re.findall(r'pts_time:([\d.]+)', _e)]; _moved = 0
 for k in cam:
     near = min(_pc, key=lambda x: abs(x - k[0]), default=None)
-    if k[4] == 'cut' and k[0] > 0 and near is not None and 0.002 < abs(near - k[0]) <= 0.09: k[0] = round(near - 0.001, 4); _moved += 1
+    if k[4] == 'cut' and k[0] > 0 and near is not None and abs(near - k[0]) <= 0.12: _moved += abs(near - k[0]) > 0.005; k[0] = round(near - 0.001, 4)   # just before the cut, so the first new frame has the new crop
 if _moved: print(f'{NAME}: {_moved} crop switches snapped to picture cuts')
 for t, m in B.get('punch', []):   # eased punch-in on a key moment: the current shot's framing x m, held until the next cut
     base = [k for k in cam if k[0] <= t + 1e-6 and k[4] == 'cut'][-1]

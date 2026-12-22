@@ -207,13 +207,15 @@ def grade_clip(src, ss, dur, out, stack_name, pre_vf=None, mix=1.0):
     pr = _j.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate', '-of', 'json', src]))['streams'][0]
     global STILL_DUR, STILL_FPS; STILL_DUR = dur + 0.5; STILL_FPS = pr['r_frame_rate']
     ins, fc = compile_ffmpeg(stack_name, pr['width'], pr['height'], '/tmp/claude-0/aeff')
-    if pre_vf: fc = fc.replace('[0:v]format=gbrp16le', f'[0:v]{pre_vf},format=gbrp16le', 1)
+    # count frames instead of trusting seek timestamps: a start time just under a frame made the masks repeat the first 3 frames
+    fc = fc.replace('[0:v]format=gbrp16le', f"[0:v]settb={'/'.join(pr['r_frame_rate'].split('/')[::-1])},setpts=N,format=gbrp16le", 1)
+    if pre_vf: fc = fc.replace('[0:v]settb', f'[0:v]{pre_vf},settb', 1)
     if mix < 0.999:   # lessen the CC: crossfade graded over the (pre-processed) source
         fc = fc.replace('format=gbrp16le[t0]', 'format=gbrp16le,split[t0][mix0]', 1)
         last = fc.rsplit(';', 1)[1]; head = fc.rsplit(';', 1)[0]
         lab = last.split(']')[0] + ']'
         fc = head + f";{lab}format=gbrpf32le[mixa];[mix0]format=gbrpf32le[mixb];[mixa][mixb]blend=all_mode=normal:all_opacity={mix:.3f},format=yuv420p[out]"
-    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{dur:.3f}', '-i', src] + ins +
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{max(0, ss - 0.002):.4f}', '-t', f'{dur:.3f}', '-i', src] + ins +
                    ['-filter_complex', fc, '-map', '[out]', '-t', f'{dur:.3f}', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', out], check=True)
 
 def grade_clip_numpy(src, ss, dur, out, stack_name, pre_vf=None):
