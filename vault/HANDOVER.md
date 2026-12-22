@@ -1,0 +1,79 @@
+---
+tags: [index, handover]
+date: 2026-12-22
+---
+# HANDOVER: read this first in a new chat
+
+Written 2026-12-22 by the previous chat, which got too long. It supersedes the older rules in [[START HERE]]
+where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded automatically.
+
+## Where everything is
+- **Repo:** GitHub `zolkckyuti/clipper`, branch **`ccr-9188a190-axwpyx`** (all work is here, not on main).
+  Commit and push after every change (a stop hook enforces it).
+- **Add to the new chat:** this repo, that branch. Nothing else is needed: every script, clip config, campaign note
+  and this file live in it.
+- **Not in git (gitignored, lost when the cloud container resets):** `footage/`, `public/byb3/`, `public/tl/music/`,
+  `renders/*.mp4`, `.work/`. Re-download footage from the links in each campaign note. `footage/packs/` (the
+  user's paid `presets_used.zip`: PERFECT/QUALITY/GOLD .ffx CCs, snow overlay, text presets) is also missing:
+  ask the user to re-upload it. Until then clips grade with `cc_fallback: "poori_cc1"`.
+- **Vault (this folder):**
+  - `vault/04 Projects/<campaign>.md`: brief, rules, footage links, clips made, unused moments.
+  - `vault/04 Projects/Titles used.md`: every YT title sent; never reuse one.
+  - `vault/02 Style Guide/`: Bar style, Retention playbook, references 2–4, deagzzz text styles.
+
+## The user and how to work with them
+- Runs a short-form clipping operation (Content Rewards / Whop / Reach campaigns). Posts from phone.
+- **Reply style:** caveman mode (`.claude/skills/caveman`): terse, answer first. Files and commits stay in normal prose.
+- **Always send the finished video with SendUserFile, `display: "render"`** (tap-to-play; "attach" opens a share
+  sheet they can't save from), plus four copy blocks per clip: `Instagram caption:`, `Tiktok caption:`, `YT Title:`,
+  `YT Description:`.
+- They ask for batches like "1 clip each for X, Y, Z". Send each clip as soon as it's done.
+- Never help get around a platform's age, ID or payout rules.
+
+## The pipeline (one command chain per clip)
+1. Footage → transcript: `python3 <scratch>/tx.py file.mp4` (faster-whisper small.en, word times → `file.words.json`;
+   the script is 10 lines, see `kreek/txw.py` for the same thing with large-v3).
+2. Optional composite: `kreek/mix_build.py spec.json` (shots + separate audio ranges, square crops) or
+   `kreek/cat_build.py spec.json` (concatenate source ranges with their own audio).
+3. Clip config `kreek/clips/<name>.ae.json` → `python3 kreek/prep_ae.py` (cuts, CC, cut lint: never cut mid-word or
+   mid-sentence; list deliberate boundaries in `cut_ok`).
+4. Build: `kreek/bar_build.py` (bar layout, or `"full": true` for 9:16) or `kreek/split_build.py` (streamer
+   facecam-over-gameplay, `"layout": "stackbar"`). Both run a **retention lint** (first word ≤0.4 s, no shot held
+   >2.5 s, dead air ≤0.6 s unless `silence_ok`, ≤20 s, hook needs a number or `hook_stake`).
+5. Render: `bash kreek/rend.sh <names>` (bar;
+   it loops `kreek/render_bar.sh` + `kreek/post_text.py`) or `bash kreek/render_split.sh <name>`.
+6. Check a frame sheet (ffmpeg tile) before sending. Common misses: crop on a shoulder instead of the face,
+   end-card text too wide, burned-in subtitles in the source showing under ours.
+- Fresh container setup: `npm ci`, `pip install yt-dlp faster-whisper "opencv-python-headless<5"`, and
+  `cp public/sfx/mg-swoosh.mp3 public/res/swoosh.mp3` (BarClip cut whoosh). Chromium is preinstalled.
+- Downloads: Google Drive "quota exceeded" → `yt-dlp` on the Drive view URL still works. YouTube is bot-checked
+  (never bypass). Twitch VOD windows: `tools/twitch_seg_window.py`. frame.io: Playwright to sniff the HLS `main.m3u8`.
+
+## Live campaigns (2026-12-22) and their must-haves
+| Campaign | Must-haves | Note |
+|---|---|---|
+| BYB x Trevor Lawrence | bar layout, phonk bed; YT desc = context + "Watch the next break live on Whatnot." + "Follow @BackyardBreaks for more breaks." + `#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls` | Backyard Breaks campaign.md |
+| Read The Room x Clix | full 9:16 + build-up captions + RTR watermark (`public/rtr/wordmark.png`); `#ReadTheRoomPodcast #Clix` | Read The Room x Clix campaign.md |
+| Boxabl | show the whole home + say BOXABL; caption mentions Boxabl + `@boxabl`; no Kanye; never the stock/ticker | Boxabl campaign.md |
+| The CUBE Wave 2 | **gameplay only** (no trailer), clip sound only, no tags or ad words, `#TheCube` optional; posts Dec 18–31 | Atomic Heart The CUBE campaign.md |
+| NicoIsCold | Zoom trolling long-forms only; `#NicoIsCold`; crop above his burned-in subs; funniest line first | NicoIsCold and TimTheTatman campaigns.md |
+| TimTheTatman FortniteFP | VOD 2962112970 00:39:25–2:13:45 only; first-person gameplay; `#FortniteFP`; **closes Dec 23 8 PM PT** | same note |
+| Beast Games | paused by the user ("no more beast games") | Beast Games World Champions campaign.md |
+| VALORANT, Marathon, CUBE Wave 1, Jynxzi, TJR | ended or paused | their notes |
+
+## Known problems worth fixing (ideas for the new chat)
+1. **Missing CC packs:** every clip since 2026-12-18 uses the stand-in grade. Get `presets_used.zip` re-uploaded and
+   re-render anything still unposted.
+2. Done: `kreek/rend.sh` is now in git (it used to live only in gitignored `.work/`).
+3. **`public/res/swoosh.mp3` is gitignored** but BarClip needs it: commit a copy or point BarClip at `public/sfx/`.
+4. **Retention lint is noisy on music/gameplay clips** (dead-air flags on game sound with no speech); many configs
+   carry a blanket `silence_ok`. A lint that only checks speech gaps would be cleaner.
+5. `vault/START HERE.md` still lists October rules that later ones replaced (caption placement, lengths, music);
+   fold the current rules from `CLAUDE.md` and this file into it.
+6. The 18.6 GB CUBE "Long Gameplay.mov" is only cut in two windows (`footage/cube2/src2/cut/`); its other fights
+   (16:15 purple creature, 21:40 freeze, 10:10 drop-in) are unused.
+
+## Prompt for the new chat (paste this)
+See the end of the previous chat, or: "Read `vault/HANDOVER.md` on branch `ccr-9188a190-axwpyx` of
+zolkckyuti/clipper, then CLAUDE.md. Set up the container as it says, fix the 'Known problems' list where you can,
+and then wait for my next batch request."
