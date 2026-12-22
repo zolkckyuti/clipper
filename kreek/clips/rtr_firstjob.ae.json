@@ -1,7 +1,7 @@
 {
  "fix": {
   "shit.": "SH*T.",
-  "shit": "SH*T",
+  "shit": "SH*T.",
   "fucking": "F***ING",
   "in": "in"
  },
@@ -271,8 +271,7 @@
   },
   "emoji_words": {
    "MCDONALD'S.": "1f354",
-   "CASHIER.": "1f4b5",
-   "PATTIES.": "1f525"
+   "CASHIER.": "1f4b5"
   },
   "sfx": [
    [
@@ -301,7 +300,7 @@
    14.83
   ],
   "endcard": {
-   "t": 15.81,
+   "t": 15.31,
    "words": [
     [
      "REAL",
