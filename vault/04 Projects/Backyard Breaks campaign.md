@@ -101,3 +101,7 @@ Follow @BackyardBreaks for more breaks.
 #BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls
 ```
 - `@BackyardBreaks` must be the clickable mention. IG/TT captions also carry #Whatnot and #BBPulls.
+
+## Batch 2026-12-22 (second)
+- **bar_tl_self** (`nt_box`, National Treasures box): "if we hit a Trevor here, we go electric" → Micah Parsons, Shaun Alexander → "Ew. Don't
+  show that, man… put it away". The card he puts away is never shown to camera, so never name it. Unused: Rod Woodson redemption (87–95 s).

@@ -18,3 +18,7 @@ Back to [[START HERE]]
 - **Clips:** rtr_contract (2026-12-18): his dad wrote up a contract for a $1,600 PC, paid back in two weeks wagering 1v1s.
 - **Unused moments:** Tap Caps green slime one sold for $11,000 / $40M valuation (1058–1190 s); "first million at 14, dropped out at 13";
   esports vs NBA debate (55–150 s); NBA average career 4 years (889–906 s).
+
+## Batch 2026-12-22 (second)
+- **rtr_firstjob** (ep. 7, 11:26–11:48): Kuzma's McDonald's job at 16, Clix reacting. No McDonald's logo (no other brand logos allowed).
+- Episode 7 source: https://f.io/hgvmHkdr (sniff the HLS master with Playwright, cut with `tools/hls_window.py`).

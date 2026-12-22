@@ -37,6 +37,7 @@ _S = cut_lint.snap(_P, _W); _errs, _warns = cut_lint.lint(_S, _W, [x - OFF for x
 for w in _warns: print('cut WARN ', w)
 if _errs: sys.exit('cut rule (let the speaker finish): ' + '; '.join(_errs) + ' | end on the sentence end or list the boundary in cfg "cut_ok"')
 CFG['pieces'] = [[p[0], p[1] + OFF, p[2] + OFF] + list(p[3:]) if p[0] != 'freeze' else p for p in _S]
+FPS = int(CFG.get('fps', 60))   # "fps": 30 for 30 fps podcast sources: half the frames to grade, the template still renders at 60
 crop = CFG.get('crop')  # optional fixed source crop [w, h, x, y] (e.g. one camera of a multi-cam layout)
 vf_crop = f'crop={crop[0]}:{crop[1]}:{crop[2]}:{crop[3]},' if crop else ''
 if CFG.get('scale'): vf_crop += f"scale={CFG['scale'][0]}:{CFG['scale'][1]}:flags=lanczos,"
@@ -50,14 +51,14 @@ for i, p in enumerate(CFG['pieces']):
         t, hold = p[1] - OFF, p[2]
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', SRC, '-frames:v', '1', '-vf', f'{vf_crop}scale=trunc(iw/2)*2:trunc(ih/2)*2', '.work/byb3/parts/fz.png'], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', '.work/byb3/parts/fz.png', '-f', 'lavfi', '-t', f'{hold:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
-                        '-vf', f'fps=60,{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
+                        '-vf', f'fps={FPS},{WARM}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-shortest', f], check=True)
         table.append({'kind': 'freeze', 'a': round(o, 3), 'b': round(o + hold, 3), 'src': t}); o += hold; prev_end = t
         parts.append(f"file '{os.path.abspath(f)}'"); continue
     psrc = p[-1].get('src', SRC) if isinstance(p[-1], dict) else SRC   # a piece may name its own source: ["clip", a, b, {"src": path}]
     a, b = p[1] - OFF, p[2] - OFF; rate = p[3] if kind == 'slow' else 1.0
     if prev_end is not None and (abs(a - prev_end) > 0.05 or psrc != SRC): cuts.append(round(o, 3))
     d = (b - a) / rate
-    vf = f'{vf_crop}setpts=PTS/{rate},fps=60,scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
+    vf = f'{vf_crop}setpts=PTS/{rate},fps={FPS},scale=trunc(iw/2)*2:trunc(ih/2)*2,{WARM}'
     if kind == 'slow':
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', psrc, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf, '-map', '0:v', '-map', '1:a',
                         '-t', f'{d:.3f}', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', f], check=True)
@@ -80,15 +81,24 @@ for phrase, rep in CFG.get('merge', []):
 open('.work/byb3/parts/list.txt', 'w').write('\n'.join(parts) + '\n')
 out = f'public/byb3/{NAME}_src.mp4'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', '.work/byb3/parts/list.txt', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
-                '-r', '60', '-g', '30', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
+                '-r', str(FPS), '-g', '30', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
 if CFG.get('ae_cc'):   # cfg "ae_cc": [GOLD_CC|PERFECT_CC|QUALITY_CC, mix]: the .ffx pack CC model (tools/xs/ae_cc.py) over the whole baked source
     import shutil
     tmp = out.replace('.mp4', '_ungraded.mp4'); shutil.move(out, tmp); gv = tmp.replace('.mp4', '_v.mp4')
     dd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', tmp], capture_output=True, text=True).stdout)
-    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs', 'ae_cc.py'), 'clip', '--mix', str(CFG['ae_cc'][1]),
-                    tmp, '0', f'{dd:.3f}', gv, CFG['ae_cc'][0]], check=True)
+    # the CC graph keeps only ~2 cores busy, so grade two halves at once (cut on a frame boundary) and join them
+    cc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'xs', 'ae_cc.py'); half = round(dd / 2 * FPS) / FPS
+    first = [sys.executable, cc, 'clip', '--mix', str(CFG['ae_cc'][1]), tmp]
+    subprocess.run(first + ['0', f'{1 / FPS:.4f}', gv, CFG['ae_cc'][0]], check=True)   # warm the shared mask/LUT cache before running in parallel
+    halves = [(0.0, half, gv.replace('.mp4', '_a.mp4')), (half, dd - half, gv.replace('.mp4', '_b.mp4'))]
+    ps = [subprocess.Popen(first + [f'{a:.4f}', f'{d:.4f}', o_, CFG['ae_cc'][0]]) for a, d, o_ in halves]
+    if any([q.wait() for q in ps]): sys.exit('ae_cc grade failed')
+    open(gv + '.txt', 'w').write(''.join(f"file '{os.path.abspath(o_)}'\n" for _, _, o_ in halves))
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', gv + '.txt', '-c', 'copy', gv], check=True)
+    for _, _, o_ in halves: os.remove(o_)
+    os.remove(gv + '.txt')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', gv, '-i', tmp, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p',
-                    '-r', '60', '-g', '30', '-c:a', 'copy', '-movflags', '+faststart', out], check=True)
+                    '-r', str(FPS), '-g', '30', '-c:a', 'copy', '-movflags', '+faststart', out], check=True)
     os.remove(tmp); os.remove(gv)
 wh = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().split(',')
 props = {'name': NAME, 'dur': round(o, 3), 'src_wh': [int(wh[0]), int(wh[1])], 'cuts': cuts, 'pieces': table, 'words': words, 'hl': CFG.get('hl', []), **CFG.get('ae', {})}

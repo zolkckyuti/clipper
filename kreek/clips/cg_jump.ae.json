@@ -1,0 +1,233 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_jump",
+ "src": "footage/cube2/cg_jump_mix.mkv",
+ "words": [],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.0
+  ]
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.0,
+    960,
+    500,
+    1.15,
+    "cut"
+   ],
+   [
+    16.0,
+    960,
+    500,
+    1.3,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.2,
+   4.6,
+   7.4,
+   9.4
+  ],
+  "hook": [
+   "He JUMPED off a floating island…",
+   "then THIS was waiting at the bottom"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "floating island",
+  "flash": [
+   [
+    1.2,
+    "#ffffff"
+   ],
+   [
+    14.0,
+    "#a050ff"
+   ]
+  ],
+  "wflash": [
+   9.4
+  ],
+  "bw": [
+   [
+    14.0,
+    14.5
+   ]
+  ],
+  "callouts": [
+   [
+    1.3,
+    3.4,
+    "*NO WAY BACK UP*",
+    "money_lime",
+    880
+   ],
+   [
+    7.45,
+    9.3,
+    "*A CITY ON A WALL??*",
+    "cyan_italic",
+    880
+   ],
+   [
+    14.05,
+    15.9,
+    "*WHAT IS THAT*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "silence_ok": [
+   [
+    0,
+    18.0
+   ]
+  ],
+  "endcard": {
+   "t": 16.6,
+   "words": [
+    [
+     "CUBE",
+     "red"
+    ]
+   ],
+   "text": "*THE CUBE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "jumping off a floating island was NOT the scary part 😱 #TheCube",
+  "tt": "wait for what is at the bottom 😱 #TheCube",
+  "yt_title": "He JUMPED Off a Floating Island… Then THIS Was Waiting at the Bottom 😱 #shorts",
+  "yt_desc": "A leap off a floating island, a glide over the city, and a fight the second the boots hit the ground. Gameplay from The CUBE.\n\n#TheCube #shorts"
+ }
+}

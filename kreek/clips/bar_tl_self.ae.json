@@ -1,0 +1,354 @@
+{
+ "fix": {
+  "trevor": "Trevor",
+  "sean": "Shaun"
+ },
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bar_tl_self",
+ "src": ".work/tl/src/nt_box.mp4",
+ "words": [
+  ".work/tl/src/nt_box.words.json"
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   78.2,
+   80.5
+  ],
+  [
+   "clip",
+   26.82,
+   32.45
+  ],
+  [
+   "clip",
+   50.62,
+   51.88
+  ],
+  [
+   "clip",
+   55.5,
+   56.55
+  ],
+  [
+   "clip",
+   57.28,
+   59.75
+  ],
+  [
+   "clip",
+   77.02,
+   77.52
+  ],
+  [
+   "clip",
+   78.2,
+   82.9
+  ]
+ ],
+ "cut_ok": [
+  78.2,
+  80.5,
+  26.82,
+  32.45,
+  50.62,
+  51.88,
+  55.5,
+  56.55,
+  57.28,
+  59.75,
+  77.02,
+  77.52,
+  78.2,
+  82.9
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "music": "abnormal",
+  "music_gain": 0.07,
+  "cam": [
+   [
+    0,
+    1010,
+    440,
+    1.9,
+    "cut"
+   ],
+   [
+    1.15,
+    700,
+    250,
+    1.8,
+    "cut"
+   ],
+   [
+    2.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.7,
+    960,
+    470,
+    1.6,
+    "cut"
+   ],
+   [
+    4.8,
+    480,
+    560,
+    1.7,
+    "cut"
+   ],
+   [
+    6.5,
+    960,
+    470,
+    1.9,
+    "cut"
+   ],
+   [
+    7.93,
+    1000,
+    560,
+    1.7,
+    "cut"
+   ],
+   [
+    9.19,
+    1010,
+    440,
+    1.8,
+    "cut"
+   ],
+   [
+    10.24,
+    700,
+    300,
+    1.7,
+    "cut"
+   ],
+   [
+    11.48,
+    1010,
+    620,
+    1.8,
+    "cut"
+   ],
+   [
+    12.71,
+    1010,
+    440,
+    2.0,
+    "cut"
+   ],
+   [
+    13.21,
+    1010,
+    440,
+    1.7,
+    "cut"
+   ],
+   [
+    14.21,
+    700,
+    250,
+    1.8,
+    "cut"
+   ],
+   [
+    15.41,
+    960,
+    460,
+    1.15,
+    "cut"
+   ],
+   [
+    16.81,
+    1010,
+    440,
+    2.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.6,
+    1.1
+   ],
+   [
+    1.5,
+    1.04
+   ],
+   [
+    2.4,
+    1.13
+   ],
+   [
+    3.3,
+    1.06
+   ],
+   [
+    4.2,
+    1.11
+   ],
+   [
+    5.1,
+    1.05
+   ],
+   [
+    6.0,
+    1.1
+   ],
+   [
+    6.9,
+    1.04
+   ],
+   [
+    7.8,
+    1.13
+   ],
+   [
+    8.7,
+    1.06
+   ],
+   [
+    9.6,
+    1.11
+   ],
+   [
+    10.5,
+    1.05
+   ],
+   [
+    11.4,
+    1.1
+   ],
+   [
+    12.3,
+    1.04
+   ],
+   [
+    13.2,
+    1.13
+   ],
+   [
+    14.1,
+    1.06
+   ],
+   [
+    15.0,
+    1.11
+   ],
+   [
+    15.9,
+    1.05
+   ],
+   [
+    16.8,
+    1.1
+   ]
+  ],
+  "hook": [
+   "Trevor Lawrence ripped this box",
+   "hunting for HIMSELF… did he hit?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "his own card",
+  "accent": [
+   "TREVOR",
+   "ELECTRIC.",
+   "PARSONS"
+  ],
+  "dz_words": {
+   "EW.": "aura_crimson_bevel",
+   "NO.": "aura_crimson_bevel",
+   "TREASURES.": "money_lime"
+  },
+  "emoji_words": {
+   "ELECTRIC.": "26a1",
+   "PARSONS": "1f440",
+   "NO.": "1f62d"
+  },
+  "flash": [
+   [
+    2.3,
+    "#ffffff"
+   ],
+   [
+    12.71,
+    "#ff2b2b"
+   ]
+  ],
+  "wflash": [
+   13.21
+  ],
+  "bw": [
+   [
+    12.71,
+    13.21
+   ]
+  ],
+  "sfx": [
+   [
+    9.19,
+    "sfx/sus-dexter.mp3",
+    0.16,
+    3.4
+   ],
+   [
+    12.71,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "callouts": [
+   [
+    9.24,
+    11.34,
+    "*HUNTING FOR HIMSELF*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 16.96,
+   "words": [
+    [
+     "NOPE",
+     "red"
+    ]
+   ],
+   "text": "*NOT TREVOR*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "silence_ok": [
+   [
+    15.31,
+    16.21
+   ]
+  ]
+ },
+ "post": {
+  "ig": "Trevor Lawrence opened a National Treasures box looking for his own card… their reaction says it all 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "tt": "Trevor Lawrence ripping packs trying to pull HIMSELF 😭 \"put it away\" @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "yt_title": "Trevor Lawrence Ripped This Box Hunting for HIMSELF… Did He Hit? 😳 #shorts",
+  "yt_desc": "Trevor Lawrence rips a National Treasures box with the Backyard Breaks crew, hoping to pull his own card.\nWatch the next break live on Whatnot.\nFollow @BackyardBreaks for more breaks.\n\n#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls"
+ }
+}

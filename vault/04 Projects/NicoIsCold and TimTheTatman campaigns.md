@@ -28,3 +28,11 @@ Back to [[START HERE]]
 - Full 9:16 face crops, cuts every 0.5–1 s, build-up phrase captions with the key word coloured, *ASTERISK* callouts, red ??? marks,
   full-frame colour tints and a B&W beat on the key reaction. Pipeline additions: BarClip `"bw": [[t0, t1]]` and bar build-up
   `"accent": [words]` (white_yellow_accent with the key word in yellow).
+
+## Batch 2026-12-22 (second)
+- **tim_level33** (VOD 2962112970, about 2:11–2:12): cold open "I'm knocked, boys", the fight, "All dead", then #1 Infinite Royale and the
+  counter going from 33 to 34. The loud "you just killed my brother" moment is in the lobby (no first-person gameplay), so it can't be used.
+- **nico_grandpa** ("33 Minutes of the Craziest Zoom Trolling", 5:48–7:06): the muted grandpa in the photography class, then
+  "I'm just paid to take care of him". This part of the video has no burned-in subtitles.
+- **Nico footage folder:** https://drive.google.com/drive/folders/1kE9N8bmKCkl3qujrOvSNXj6ivUkrOeR4 (24 min, 28 min, 33 min, vegans, slideshow).
+- Unused in the 33-minute video: the one-eye camera joke (4:01), "one party consent state" (7:22), the speed-dating class (from 8:30).

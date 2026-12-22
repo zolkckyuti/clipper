@@ -1,0 +1,188 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_hour",
+ "src": "footage/boxabl/bx_hour_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_hour_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.28
+  ]
+ ],
+ "cut_ok": [
+  0,
+  15.28
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "music": "balkan",
+  "music_gain": 0.07,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.26,
+   2.47,
+   3.72,
+   5.5,
+   6.45,
+   8.97,
+   10.23,
+   11.5,
+   13.05,
+   14.12
+  ],
+  "hook": [
+   "How is a WHOLE house built",
+   "in under 1 HOUR?? BOXABL did it"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "1 hour",
+  "accent": [
+   "HOUR",
+   "BOXABL",
+   "HOURS."
+  ],
+  "dz_words": {
+   "$50,000": "money_lime",
+   "MONTHS": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "MONTHS": "1f62d",
+   "$50,000": "1f4b0",
+   "WORLD.": "1f30d"
+  },
+  "flash": [
+   [
+    3.72,
+    "#ffffff"
+   ],
+   [
+    6.45,
+    "#ffd400"
+   ]
+  ],
+  "wflash": [
+   10.23
+  ],
+  "sfx": [
+   [
+    6.45,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.22
+   ]
+  ],
+  "callouts": [
+   [
+    6.5,
+    8.9,
+    "*IT UNFOLDS*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 14.6,
+   "words": [
+    [
+     "FOLDABLE",
+     "green"
+    ]
+   ],
+   "text": "*A HOUSE IN A BOX*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "A whole house that unfolds in under an hour 😳 this is the BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "they unfolded a WHOLE house in under an hour 😳 @boxabl #Boxabl #FoldableHome",
+  "yt_title": "How Is a WHOLE House Built in Under 1 HOUR?? 😳 #shorts",
+  "yt_desc": "Traditional homes take months. BOXABL builds the Casita in a Las Vegas factory, folds it to ship, and unfolds it on site. Price as quoted in the original video. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

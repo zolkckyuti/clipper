@@ -14,8 +14,10 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
   and this file live in it.
 - **Not in git (gitignored, lost when the cloud container resets):** `footage/`, `public/byb3/`, `public/tl/music/`,
   `renders/*.mp4`, `.work/`. Re-download footage from the links in each campaign note. `footage/packs/` (the
-  user's paid `presets_used.zip`: PERFECT/QUALITY/GOLD .ffx CCs, snow overlay, text presets) is also missing:
-  ask the user to re-upload it. Until then clips grade with `cc_fallback: "poori_cc1"`.
+  user's paid `presets_used.zip`: PERFECT/QUALITY/GOLD .ffx CCs, snow overlay, text presets) was re-uploaded and
+  tested on 2026-12-22, but it is a paid pack and stays out of git, so a new container needs the zip again. Until
+  then clips grade with `cc_fallback: "poori_cc1"`. Also regenerate `public/tl/music/*.wav` from `public/music/*.mp3`
+  (loudnorm to -20 LUFS).
 - **Vault (this folder):**
   - `vault/04 Projects/<campaign>.md`: brief, rules, footage links, clips made, unused moments.
   - `vault/04 Projects/Titles used.md`: every YT title sent; never reuse one.
@@ -47,7 +49,11 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 - Fresh container setup: `npm ci`, `pip install yt-dlp faster-whisper "opencv-python-headless<5"`, and
   `cp public/sfx/mg-swoosh.mp3 public/res/swoosh.mp3` (BarClip cut whoosh). Chromium is preinstalled.
 - Downloads: Google Drive "quota exceeded" → `yt-dlp` on the Drive view URL still works. YouTube is bot-checked
-  (never bypass). Twitch VOD windows: `tools/twitch_seg_window.py`. frame.io: Playwright to sniff the HLS `main.m3u8`.
+  (never bypass). Twitch VOD windows: `tools/twitch_seg_window.py`. frame.io: Playwright to sniff the HLS `main.m3u8`, then
+  `tools/hls_window.py` (it sends a curl user agent; frame.io refuses Python's default one). Dropbox: ffmpeg cuts a
+  window straight from the `dl=1` link with `-user_agent "Mozilla/5.0"`.
+- **Grading speed:** `prep_ae.py` grades two halves in parallel. For 30 fps sources (podcasts, composites) set
+  `"fps": 30` in the cfg: half the frames to grade, and the template still renders at 60. Keep 60 for real 60 fps gameplay.
 
 ## Live campaigns (2026-12-22) and their must-haves
 | Campaign | Must-haves | Note |
@@ -62,8 +68,8 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 | VALORANT, Marathon, CUBE Wave 1, Jynxzi, TJR | ended or paused | their notes |
 
 ## Known problems worth fixing (ideas for the new chat)
-1. **Missing CC packs:** every clip since 2026-12-18 uses the stand-in grade. Get `presets_used.zip` re-uploaded and
-   re-render anything still unposted.
+1. **CC packs are back** (2026-12-22, second batch uses the real ones). Clips made 2026-12-18 to 2026-12-22 (first
+   batch) used the stand-in grade: re-render anything still unposted.
 2. Done: `kreek/rend.sh` is now in git (it used to live only in gitignored `.work/`).
 3. **`public/res/swoosh.mp3` is gitignored** but BarClip needs it: commit a copy or point BarClip at `public/sfx/`.
 4. **Retention lint is noisy on music/gameplay clips** (dead-air flags on game sound with no speech); many configs
@@ -71,7 +77,9 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 5. `vault/START HERE.md` still lists October rules that later ones replaced (caption placement, lengths, music);
    fold the current rules from `CLAUDE.md` and this file into it.
 6. The 18.6 GB CUBE "Long Gameplay.mov" is only cut in two windows (`footage/cube2/src2/cut/`); its other fights
-   (16:15 purple creature, 21:40 freeze, 10:10 drop-in) are unused.
+   (21:40 lab and water tank, 10:10 drop-in) are unused. Folder link: Atomic Heart The CUBE campaign.md.
+7. The user's 2026-12-22 request to fix this list and review the whole pipeline was interrupted by a clip batch and is
+   still open.
 
 ## Prompt for the new chat (paste this)
 See the end of the previous chat, or: "Read `vault/HANDOVER.md` on branch `ccr-9188a190-axwpyx` of

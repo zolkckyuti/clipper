@@ -52,3 +52,10 @@ Back to [[START HERE]] · style: [[Bar style]]
 
 - 2026-12-21: Wave 2 added "Long Gameplay.mov" (4K60 ProRes-size h264, 18.6 GB, 25.7 min, raw gameplay, no voice) to the Dropbox gameplay folder. Kept at footage/cube2/src2/; cut only the needed windows to 1080p (cut/s1 = 1033-1068 s snow fight + explosion, s2 = 1335-1355 s ice wall + lightning boss). Wave 1 closed Dec 21 3 PM EST.
 - cg_ice (2026-12-22): explosion cold open + ice/lightning boss fight, game sound only.
+
+## Batch 2026-12-22 (second)
+- **cg_jump** (Long Gameplay.mov 16:10–16:46): jump off the island, glide over the city, land, purple creature fight. Own sound only.
+- **Wave 2 folder:** https://www.dropbox.com/scl/fo/kvxar4la18anam8ikbfl7/AA7tuOcpNeoVMJvh1enW3Do?rlkey=tltpl6aps86hesw9qij8p8am6&dl=0
+  (Long Gameplay.mov, Punish Gameplay, Aztecross, MathChief 1/2). ffmpeg can cut windows straight from the `dl=1` file link with
+  `-user_agent "Mozilla/5.0" -ss <start>`, so the 18.6 GB file never has to be downloaded.
+- Still unused: the lab fight and underwater tank (21:30–22:14), the forest drop-in (10:10–10:42).

@@ -17,3 +17,10 @@ Back to [[START HERE]]
   with SFX and trending audio; news-style Elon coverage. Viral lines: FaZe Rug "the first prototype… one of those three went to Musk".
 - **Clips:** bx_cars (2026-12-18): FaZe Rug tour, six cars stacked on the roof, a car dropped from 50 feet (rug11.mp4). FaZe's clips
   have burned-in subtitles near the bottom: keep the crop above them.
+
+## Batch 2026-12-22 (second)
+- **bx_hour** (Enes Yilmazer tour + Graham Stephan b-roll, both from the brand's short-clips folder): the unfold in under an hour.
+  The $50,000 figure is the one spoken in the original video; the YT description says so.
+- Short clips: https://drive.google.com/drive/folders/1XrfBdpDgkQb_Dq6ZVZaPeOuLa6ZElwK7 · long-form:
+  https://drive.google.com/drive/folders/1sxVPLeJR9vuaR3H2mEtJNXzs7T0fEV2y
+- Unused: "This is a really small house. Less is more." (air2), "15,000 pounds" (rug12).

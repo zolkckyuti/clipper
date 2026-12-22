@@ -1,0 +1,347 @@
+{
+ "fix": {
+  "fucking": "F***ING",
+  "i": "I",
+  "i'm": "I'm"
+ },
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "nico_grandpa",
+ "src": "footage/nico/z33.mp4",
+ "words": [
+  "footage/nico/z33.words.json"
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   379.05,
+   380.42
+  ],
+  [
+   "clip",
+   348.8,
+   349.88
+  ],
+  [
+   "clip",
+   354.32,
+   355.74
+  ],
+  [
+   "clip",
+   358.12,
+   362.32
+  ],
+  [
+   "clip",
+   367.6,
+   369.3
+  ],
+  [
+   "clip",
+   386.28,
+   388.2
+  ],
+  [
+   "clip",
+   418.66,
+   425.9
+  ]
+ ],
+ "cut_ok": [
+  379.05,
+  380.42,
+  348.8,
+  349.88,
+  354.32,
+  355.74,
+  358.12,
+  362.32,
+  367.6,
+  369.3,
+  386.28,
+  388.2,
+  418.66,
+  425.9
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.08,
+  "music": "sneaky",
+  "music_gain": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    1.37,
+    960,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    2.237,
+    960,
+    500,
+    1.5,
+    "cut"
+   ],
+   [
+    2.45,
+    960,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    3.87,
+    960,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    4.117,
+    960,
+    500,
+    1.5,
+    "cut"
+   ],
+   [
+    5.15,
+    960,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    5.983,
+    960,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    8.07,
+    960,
+    500,
+    1.5,
+    "cut"
+   ],
+   [
+    9.77,
+    960,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    11.69,
+    960,
+    500,
+    1.25,
+    "cut"
+   ],
+   [
+    13.93,
+    960,
+    500,
+    1.5,
+    "cut"
+   ],
+   [
+    14.597,
+    960,
+    500,
+    1.35,
+    "cut"
+   ],
+   [
+    17.93,
+    960,
+    500,
+    1.25,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.5,
+    1.13
+   ]
+  ],
+  "hook": [
+   "He brought his GRANDPA to a Zoom class…",
+   "then they asked for his NAME"
+  ],
+  "emoji": "1f480",
+  "hook_stake": "his grandpa",
+  "dz_words": {
+   "GRANDPA": "money_lime",
+   "IDIOT": "aura_crimson_bevel",
+   "PAID": "money_lime"
+  },
+  "emoji_words": {
+   "UNMUTE": "1f62d",
+   "EMBARRASS": "1f926"
+  },
+  "flash": [
+   [
+    1.37,
+    "#ffffff"
+   ],
+   [
+    16.31,
+    "#ff2b2b"
+   ]
+  ],
+  "sfx": [
+   [
+    11.69,
+    "sfx/sus-dexter.mp3",
+    0.17,
+    3.0
+   ],
+   [
+    16.35,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "bw": [
+   [
+    17.93,
+    18.93
+   ]
+  ],
+  "callouts": [
+   [
+    3.97,
+    5.87,
+    "*GRANDPA IS MUTED*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 17.95,
+   "words": [
+    [
+     "NOPE",
+     "red"
+    ]
+   ],
+   "text": "*NOT HIS GRANDPA*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  },
+  "silence_ok": [
+   [
+    1.27,
+    1.87
+   ]
+  ]
+ },
+ "post": {
+  "ig": "bro brought his grandpa to a photography Zoom and it fell apart at the very first question 💀 #NicoIsCold #zoomtrolling",
+  "tt": "\"I'm just paid to take care of him\" 💀 #NicoIsCold #zoomtrolling #zoom",
+  "yt_title": "He Brought His GRANDPA to a Zoom Class… Then They Asked for His NAME 💀 #shorts",
+  "yt_desc": "A photography Zoom class, a grandpa who can't find the unmute button, and one question that ruins everything. From NicoIsCold's Zoom trolling.\n\n#NicoIsCold #zoomtrolling #shorts"
+ }
+}

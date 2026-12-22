@@ -86,3 +86,11 @@ Drop times (s) from `scripts/find_drops.py`; the first one ≥ the run-up you ne
 | blue-yung-kai.mp3 | Yung Kai – Blue (official audio) | beat in at **23.5** (≈80 BPM, 0.74 s per 2 beats) | wholesome podcast / W Speed |
 
 **Rule (user, 2026-10-25): never use the same song for every video.** Rotate card phonk, and pick podcast music by mood.
+
+## Suspense stings (user, 2026-12-22)
+| file | sound | use |
+|---|---|---|
+| sfx/x-files.mp3 | X-Files theme sting (14.9 s) | secrets, mystery openings; about 0.2 volume, 3 s |
+| sfx/sus-dexter.mp3 | "Sus" Dexter theme (11.2 s) | suspicious or tense beats before a reveal; about 0.17–0.22 volume, 3–5 s |
+
+Never in campaigns that allow only the clip's own sound (The CUBE).

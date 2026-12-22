@@ -8,7 +8,7 @@ import os, re, subprocess, sys, tempfile, urllib.parse, urllib.request
 
 master, t0, t1, out = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 want = sys.argv[5] if len(sys.argv) > 5 else '2160'
-get = lambda u: urllib.request.urlopen(u, timeout=120).read()
+get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'curl/8.5.0'}), timeout=120).read()   # frame.io 403s Python's default agent
 base = master.rsplit('/', 1)[0] + '/'
 M = get(master).decode()
 uris = re.findall(r'^(?!#)(\S+\.m3u8)', M, re.M) + re.findall(r'URI="([^"]+\.m3u8)"', M)
