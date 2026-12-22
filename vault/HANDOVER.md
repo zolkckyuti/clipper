@@ -58,6 +58,9 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 
 - **Colour matrix (fixed 2026-12-22):** ffmpeg converted HD footage with the SD matrix and Chrome read it as HD, so every earlier clip
   had shifted colours (red up, green down). `prep_ae.py` now hands Remotion a tagged bt709 file and both render scripts output bt709.
+- **Late frames in the grade (fixed 2026-12-22):** the CC's mask images ran at 25 fps, so graded frames came out 1 to 3 frames behind the
+  audio (and 60 fps gameplay a little uneven). `tools/xs/ae_cc.py` now runs them at the clip's own frame rate; `bar_build.py` also
+  snaps crop switches to the real picture cuts.
 - **Cam cuts on composites:** put shot lengths on the 1/30 s grid (`mix_build.py` keeps them exact), or crops switch a frame early.
 
 ## Live campaigns (2026-12-22) and their must-haves

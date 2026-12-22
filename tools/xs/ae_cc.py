@@ -199,12 +199,13 @@ def apply(x, stack, H, W):
     return x
 
 STILL_DUR = 60.0
+STILL_FPS = '60'   # must equal the clip's frame rate: at the 25 fps default the masks held graded frames back by 1-3 frames (2026-12-22)
 
 def grade_clip(src, ss, dur, out, stack_name, pre_vf=None, mix=1.0):
     """Grade a clip piece with the compiled ffmpeg graph (fast path; used by build_xsf GRADE='ae:NAME')."""
     import subprocess, json as _j
-    pr = _j.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'json', src]))['streams'][0]
-    global STILL_DUR; STILL_DUR = dur + 0.5
+    pr = _j.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate', '-of', 'json', src]))['streams'][0]
+    global STILL_DUR, STILL_FPS; STILL_DUR = dur + 0.5; STILL_FPS = pr['r_frame_rate']
     ins, fc = compile_ffmpeg(stack_name, pr['width'], pr['height'], '/tmp/claude-0/aeff')
     if pre_vf: fc = fc.replace('[0:v]format=gbrp16le', f'[0:v]{pre_vf},format=gbrp16le', 1)
     if mix < 0.999:   # lessen the CC: crossfade graded over the (pre-processed) source
@@ -296,7 +297,7 @@ def compile_ffmpeg(stack_name, W, H, wd):
     def still(arr, name, scale=32768.0):
         fn = f'{wd}/{stack_name}_{W}x{H}_{name}.png'
         if not os.path.exists(fn): save_mask(arr, fn, scale)
-        inputs.extend(['-loop', '1', '-t', f'{STILL_DUR:.3f}', '-i', fn]); return f'[{len(inputs) // 6}:v]'
+        inputs.extend(['-loop', '1', '-framerate', STILL_FPS, '-t', f'{STILL_DUR:.3f}', '-i', fn]); return f'[{len(inputs) // 8}:v]'
     fl.append(f'{cur}format=gbrp16le[t0]'); cur = '[t0]'
     i = 0; run = []
     def flush_point():
