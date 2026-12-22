@@ -91,8 +91,12 @@ if CFG.get('ae_cc'):   # cfg "ae_cc": [GOLD_CC|PERFECT_CC|QUALITY_CC, mix]: the 
     first = [sys.executable, cc, 'clip', '--mix', str(CFG['ae_cc'][1]), tmp]
     subprocess.run(first + ['0', f'{1 / FPS:.4f}', gv, CFG['ae_cc'][0]], check=True)   # warm the shared mask/LUT cache before running in parallel
     halves = [(0.0, half, gv.replace('.mp4', '_a.mp4')), (half, dd - half, gv.replace('.mp4', '_b.mp4'))]
-    ps = [subprocess.Popen(first + [f'{a:.4f}', f'{d:.4f}', o_, CFG['ae_cc'][0]]) for a, d, o_ in halves]
-    if any([q.wait() for q in ps]): sys.exit('ae_cc grade failed')
+    cmds = [first + [f'{a:.4f}', f'{d:.4f}', o_, CFG['ae_cc'][0]] for a, d, o_ in halves]
+    # each half needs about 3 GB: run them together only with 8 GB free (never next to a Remotion render), else one by one
+    free = int(next(l for l in open('/proc/meminfo') if l.startswith('MemAvailable')).split()[1]) / 1e6
+    if free >= 8: rc = [q.wait() for q in [subprocess.Popen(c) for c in cmds]]
+    else: rc = [subprocess.run(c).returncode for c in cmds]
+    if any(rc): sys.exit('ae_cc grade failed')
     open(gv + '.txt', 'w').write(''.join(f"file '{os.path.abspath(o_)}'\n" for _, _, o_ in halves))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', gv + '.txt', '-c', 'copy', gv], check=True)
     for _, _, o_ in halves: os.remove(o_)
