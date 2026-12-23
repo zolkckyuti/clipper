@@ -26,8 +26,8 @@ export const SHOTS: Shot[] = [
   [L[7].a - 0.1, ({u, T}) => ({bg: 'curb', haze: HZ, lit: 1.15, mv: {o: [-0.6, -0.25, 2.5 + 0.1 * u], z: 1.8}, cards: [street({t: T, eyes: 6, head: -6, hair: 0, aL: [-84, -140], aR: [132, -330], face: {mouth: 'worry', eye: 1.2, brow: 1, look: [lerp(0, 5, u), -9]}}, 24, -26.4)]}), 'c', 'jorho-swish'],
   [W(7, 4) - 0.02, ({u, T}) => ({bg: 'canyon', haze: HZ, mv: {o: [0, 0, 1 + 0.8 * u], p: 0.12 * ease(u / 0.8), r: 0.02}, cards: []}), 'u', 'mg-shimmer', 0.25],
   [L[7].b + 0.1, ({u, T}) => ({bg: 'lobby', mv: {o: [0, 0, 0.1 + 0.2 * u]}, cards: [cat({t: T, lid: 0.4, look: [0, 0], tail: 6 * S(T * 2)}, [0, 0.95, 0.02], 0.6), ...doors(ease((u - 0.25) / 0.7))]}), 'c', 'ding', 0.45],
-  [W(8, 2) - 0.06, ({u, T}) => ({bg: 'lobby', mv: {o: [0, -0.1, 0.5 + 0.2 * u], z: 1.25}, cards: [cat({t: T, lid: 0.4, look: [0, 0], head: 3 * S(u * 12), tail: 10 * S(T * 4)}, [0.05, lerp(0.7, -0.9, cl(u / 1.1)), 0.02 + 0.02 * Math.abs(S(u * 12))], 0.6)]}), 'c', 'jorho-swish'],
-  [L[8].b - 0.12, ({u, T}) => ({bg: 'lobby', mv: {o: [0.0, -0.45, 1.5 + 0.1 * u], z: 1.7}, cards: [cat({t: T, lid: lerp(0.45, 1, seg(u, 0.15, 0.25) * (1 - seg(u, 0.35, 0.45))), look: [0, 0]}, [0.12, -1.0, 0.02], 0.6)]}), 'p', 'vine-boom', 0.4],
+  [W(8, 2) - 0.06, ({u, T}) => ({bg: 'lobby', mv: {o: [0, -0.3, 0.5 + 0.2 * u], z: 1.35, p: -0.015}, cards: [cat({t: T, lid: 0.4, look: [0, 0], head: 3 * S(u * 12), tail: 10 * S(T * 4)}, [0.05, lerp(0.7, -0.9, cl(u / 1.1)), 0.02 + 0.02 * Math.abs(S(u * 12))], 0.6)]}), 'c', 'jorho-swish'],
+  [L[8].b - 0.12, ({u, T}) => ({bg: 'lobby', mv: {o: [0.0, -0.62, 1.4 + 0.1 * u], z: 1.7, p: -0.13}, cards: [cat({t: T, lid: lerp(0.45, 1, seg(u, 0.15, 0.25) * (1 - seg(u, 0.35, 0.45))), look: [0, 0]}, [0.12, -1.0, 0.02], 0.6)]}), 'p', 'vine-boom', 0.4],
 ];
 export const Spider12: React.FC = () => <Film vo={vo as never} wav="stick/spider_p12.wav" shots={SHOTS} over={(t) => t > vo.dur - 0.12 ? <rect width={1920} height={1080} fill="#000" /> : null}
   sounds={[]} music={[[0, L[5].a, 'experience-einaudi', 0.16], [L[7].b + 0.35, vo.dur, 'Curb_Credits', 0.16]]} />;
