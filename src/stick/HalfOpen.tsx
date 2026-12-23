@@ -32,7 +32,7 @@ const Shot: React.FC<{t: number}> = ({t}) => {
       <Puff x={890} y={800} t={t} at={p} /><Tag x={1010} y={sm ? 717 : 425} tx={1120} ty={sm ? 660 : 545} k={sm ? pop(t, p + 0.3) : pop(t, A(2) + 0.35)} size={62} c={sm ? '#8ff0df' : undefined}>{sm ? '2 FT 10' : '5 FT 8'}</Tag></Cam>
       <T x={1560} y={150} size={120} k={pop(t, sm ? p : S[1] + 0.1)} r={-4} c={sm ? '#8ff0df' : '#ffd23f'}>{sm ? 'TOMORROW' : 'TONIGHT'}</T><Flash t={t} at={p} /></>; }
   if (i === 2) { const dip = seg(t, A(4) + 1.6, A(4) + 2.4);
-    return <Cam x={960 + (1 - ease(k)) * 60} y={lerp(560, 520, ease(k))} z={lerp(1.02, 1.12, ease(k))}><FloorWorld t={t} blur far={0.72} />
+    return <Cam x={960 + (1 - ease(k)) * 40} y={lerp(560, 535, ease(k))} z={lerp(1.07, 1.15, ease(k))}><FloorWorld t={t} blur far={0.72} />
       <g transform="translate(1470,1015)"><path d="M-70,0Q-100,-70 -30,-96Q20,-140 74,-88Q120,-50 86,0Z" fill="#e0a860" stroke={INK} strokeWidth={7} /><path d="M-40,-56Q0,-96 50,-70" stroke="#ffe0a0" strokeWidth={9} fill="none" strokeLinecap="round" /></g>
       <Ant x={1190 - 40 * ease(k)} y={985} s={1.06} t={t} dip={dip} /><Pip id="c" t={t} x={440} y={1000} s={0.78} turn={0.75} head={-8 - dip * 4} lean={-3 - dip * 5} aL={[-70, -150]} aR={[74, -210 - dip * 40]} fR={[34, 0]} face={{mouth: dip > 0.3 ? 'worry' : 'o', eye: 1.22, lift: 12, look: [4, -4]}} />
       <Tag x={440} y={660} tx={330} ty={430} k={pop(t, A(4) + 0.5)} size={60} a="start" c="#ffd23f">YOU, NIGHT 10</Tag></Cam>; }
