@@ -11,7 +11,7 @@ const FLY = {aL: [-150, -262], aR: [150, -270], fL: [-66, -40], fR: [50, -14]} a
 const fly = (o: object = {}) => ({...FLY, ...o}) as never;
 const LEAP = L[17].a + 0.32, HIT = W(18, 3) - 0.05;
 const lying = (o: Parameters<typeof een>[0], x: number, y: number, z = 0.4, roll = Math.PI / 2) => een(o, {p: [x, y, G + z], roll, tint: CT, sh: {o: [0, 0.03, 0.012 - z], a: 0.35, b: 12, flat: true}});
-const shoe = (p: V, r: number) => thing('shoe', <Shoe />, [-40, -50, 100, 70], p, 0.2, {roll: r});
+const shoe = (p: V, r: number) => thing('shoe', <Shoe />, [-40, -50, 100, 70], p, 1.72, {roll: r});
 export const SHOTS: Shot[] = [
   [0, ({u, T}) => ({bg: 'roofl', mv: {o: [0.0, -0.05, 0.4 + 0.2 * u], z: 1.5}, cards: [roof({t: T, ...F, fL: [-34, -20 * Math.abs(S(T * 11))], fR: [34, -20 * Math.abs(S(T * 11 + 1.6))], aL: [-90, -140], aR: [92, -140], face: {mouth: 'smile', look: [0, 8]}}, -3.2, 5.2)]}), 'c', 'jorho-swish'],
   [L[1].a - 0.06, ({u, T}) => ({bg: 'roof', mv: {o: [0.1, 0.02, 0.6 + 0.15 * u], z: 1.7}, cards: [roof({t: T, ...F, head: 6 * S(T * 8), aL: [-44, -230], aR: [48, -230], face: {mouth: 'worry', eye: 1.35, lift: 9, brow: 1, look: [0, -3]}}, -4.7, 6)]}), 'p', 'huh-cat', 0.14],

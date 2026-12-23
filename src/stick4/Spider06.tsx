@@ -15,7 +15,7 @@ const inBed = (p: E, dz = 0): CardP => een({...F, ...p}, {p: [0, -0.62, -0.12 + 
 /** the seam down his back, k = how far open */
 const seam = (k: number, p: V, h = 1.72): CardP => over('seam', <g strokeLinejoin="round" strokeLinecap="round"><path d={`M0,-232 L${-9 - 10 * k},-208 L${7 - 12 * k},-190 L${-8 - 12 * k},-166 L${8 - 10 * k},-146 L0,-122 L${8 + 10 * k},-144 L${-4 + 14 * k},-164 L${9 + 12 * k},-188 L${-6 + 14 * k},-206Z`} fill="#ffd9a0" stroke={INK} strokeWidth={6} /></g>, p, h, {tint: NT});
 const Sock = ({c = '#e2574c'}: {c?: string}) => <g stroke={INK} strokeWidth={6} strokeLinejoin="round"><path d="M-16,-60 L16,-60 L16,-18 Q20,-6 40,-2 Q52,6 42,18 L-2,18 Q-18,14 -16,-8Z" fill={c} /><path d="M-19,-62 L19,-62 L19,-46 L-19,-46Z" fill="#fff" /></g>;
-const sock = (i: number, p: V, h: number, roll = 0): CardP => thing('sk' + i, <Sock c={['#e2574c', '#3fa7a0', '#f4b53c', '#6d6bd6'][i % 4]} />, [-60, -80, 130, 115], p, h, {roll, tint: NT});
+const sock = (i: number, p: V, h: number, roll = 0): CardP => thing('sk' + i, <Sock c={['#e2574c', '#3fa7a0', '#f4b53c', '#6d6bd6'][i % 4]} />, [-60, -80, 130, 115], p, h * 6, {px: 8, roll, tint: NT});
 /** two hanging spiders: the old skin above, the new one pulled out below; k 0..1 */
 const moult = (T: number, k: number, x = 0, z = 0.72): CardP[] => [spid(0.4, 0, [x, 0.3, z], 0.5, Math.PI, [0.95, 0.9, 0.8], {key: 'osp', op: 0.6, sh: undefined}), spid(T, T * 2, [x, 0.28, z - 0.02 - 0.3 * k], 0.5, Math.PI + 0.06 * S(T * 9), CT, {sh: undefined})];
 export const SHOTS: Shot[] = [
