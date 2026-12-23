@@ -130,7 +130,7 @@ You feel for it. Every hair, every eye. And far away, high up, on the ledge of t
 This is it. This is what the powers are for.
 You swing. You run. You climb, belly first, floor after floor. Ten. Twenty. Thirty.
 And then your body just stops.
-Spiders are sprinters. Many of them run on short bursts, and then they need a long rest. You've been going for an hour.
+Spiders are sprinters, not marathon runners. Push one hard, and sooner or later it has to stop. You've been going for an hour.
 So here you are. No strength. No silk. You can't jump, because of the landing. You haven't slept in four days, because of the wind.
 And up here, there is nothing but wind.
 
@@ -178,7 +178,7 @@ The cat took the elevator.
 | Eight eyes: wide motion detectors, two narrow "telescopes" | HHMI, Univ. of Massachusetts, Wikipedia (jumping spiders) | OK |
 | Twice as tall: 4x skin, 8x weight | Geometry (square-cube law) | OK |
 | Moulting: pressure splits the shell, most hang, soft afterwards | National Geographic, Cornell, Wikipedia (ecdysis) | OK; hardening takes hours to days |
-| Sprinters that need rest | J. Exp. Biol. 2005, wolf and jumping spiders on a treadmill (lactate, recovery) | CHECK the paper; the script says "many of them" |
+| Pushed hard, a spider has to stop | J. Exp. Biol. 2005, 10.1242/jeb.01497 (treadmill: a maximal sustainable speed, limited running times, some anaerobic work) | OK in this wording; abstract read, not the full paper |
 | Line glued down before every jump, steadies the landing | Chen et al., J. R. Soc. Interface, "More than a safety line" | OK |
 | Digestion outside the body | Walter 2017 (BMC Genomics), Sci. Reports 2023 | OK |
 | Many spiders eat their old web | Townley and Tillinghast 1988; Discover Wildlife | OK; mostly orb weavers |
