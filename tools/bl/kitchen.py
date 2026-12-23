@@ -57,16 +57,16 @@ for s, col in () if STORY else ((-1, (0.02, 0.6, 0.42)), (1, (0.92, 0.86, 0.75))
 light('SPOT', (tx - 0.1, ty, 1.62), 230, (1, 0.62, 0.3), 0.06, (tx - 0.1, ty, 0), spot_size=2.5, spot_blend=0.6); light('SUN', (-1.3, 6, 6.2), 17, (0.4, 0.58, 1.0), 0.01, (-0.1, -2.2, 0)); light('AREA', (0.6, -0.2, 1.5), 13, (1, 0.72, 0.42), 0.5, (0.6, -0.3, 0.9)); light('AREA', (-1.0, -4.6, 2.5), 125, (1, 0.8, 0.6), 1.3, (-0.4, -0.6, 0.7)); light('AREA', (-2.5, -3.4, 2.3), 30, (0.45, 0.55, 1.0), 1.0, (-0.8, -0.8, 0.8))
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; t = w.node_tree; e = t.nodes.new('ShaderNodeTexEnvironment'); e.image = bpy.data.images.load(str(PH / 'qwantani_moonrise_puresky/qwantani_moonrise_puresky.hdr')); bg = next(n for n in t.nodes if n.type == 'BACKGROUND'); t.links.new(e.outputs[0], bg.inputs[0]); bg.inputs[1].default_value = 0.6
 V = {'wide': dict(p=(0.35, -4.35, 1.42), a=(0.12, -0.4, 1.02), lens=26, f=2.8, sub=(-0.62, -0.95, 0)), 'floor': dict(p=(-0.04, -2.09, 0.042), a=(-0.07, -1.0, 0.19), lens=22, f=9.0, sub=(-0.17, -1.78, 0)),
-     'ceiling': dict(p=(0.45, -4.4, 0.95), a=(0.45, -0.4, 1.6), lens=24, f=4, sub=(0.35, -1.25, 2.75)), 'bite': dict(p=(1.98, -2.16, 0.85), a=(1.98, -0.9, 1.05), lens=22, f=13, sub=(1.86, -1.84, T)), 'eggs': dict(p=(2.0, -2.95, 1.42), a=(2.0, -1.0, 0.98), lens=30, f=8, sub=(2.0, -1.55, T))}[VIEW or 'wide']
+     'ceiling': dict(p=(0.45, -4.4, 0.95), a=(0.45, -0.4, 1.6), lens=24, f=4, sub=(0.35, -1.25, 2.75)), 'bite': dict(p=(1.98, -2.16, 0.815), a=(1.98, -0.9, 0.99), lens=22, f=13, sub=(1.83, -1.76, T)), 'eggs': dict(p=(2.0, -2.95, 1.42), a=(2.0, -1.0, 0.98), lens=30, f=8, sub=(2.0, -1.55, T))}[VIEW or 'wide']
 def top(x, y):
     """height of the table cloth at this spot"""
     bpy.context.view_layer.update(); h = sc.ray_cast(bpy.context.evaluated_depsgraph_get(), (x, y, 1.0), (0, 0, -1)); return h[1].z if h[0] else T
 if VIEW == 'floor': card('scared', PB, V['sub'], 0.115, V['p']); card('ant', (-590, -700, 1160, 730), (0.06, -1.73, 0), 0.115, V['p'])
 elif VIEW == 'ceiling': card('ceiling', PB, V['sub'], 1.62, V['p'], math.pi)
-elif VIEW == 'bite': card('bite', PB, (2.1, -0.8, 0), 1.36, V['p']); card('spider', (-200, -230, 400, 240), (*V['sub'][:2], top(*V['sub'][:2]) + 0.001), 0.085, V['p'])
+elif VIEW == 'bite': card('bite', PB, (2.1, -0.8, 0), 1.36, V['p']); card('spider', (-200, -230, 400, 240), (*V['sub'][:2], top(*V['sub'][:2]) + 0.001), 0.145, V['p'])
 elif VIEW == 'eggs':
     card('eggs', PB, (2.0, -0.84, 0), 1.42, V['p'])
-    for i in range(8): ex, ey = 1.62 + i * 0.105, -1.62 + 0.012 * math.sin(i * 2.4); o = ball(flat('egg', random.choice(((0.78, 0.5, 0.33), (0.86, 0.66, 0.5), (0.82, 0.57, 0.4))), 0.5, bump=0.05), (ex, ey, top(ex, ey) + 0.026), 0.027, (1, 1, 1.27)); o.rotation_euler = (math.pi / 2, 0, 0.5 * math.sin(i * 2.1))
+    for i in range(8): ex, ey = 1.7 + i * 0.1, -1.36 + 0.012 * math.sin(i * 2.4); o = ball(flat('egg', random.choice(((0.78, 0.5, 0.33), (0.86, 0.66, 0.5), (0.82, 0.57, 0.4))), 0.5, bump=0.05), (ex, ey, top(ex, ey) + 0.026), 0.027, (1, 1, 1.27)); o.rotation_euler = (math.pi / 2, 0, 0.5 * math.sin(i * 2.1))
     ph('brass_pan_01', (2.74, -1.42, top(2.74, -1.42)), 2.2); ph('jug_01', (1.36, -1.42, top(1.36, -1.42)), 0.4)
 else: card('stand', PB, V['sub'], 1.72, V['p'])
 shoot(V); render(0.4)
