@@ -27,3 +27,22 @@ Goal: long 16:9 stickman stories for a science channel. "Use the best scripts, m
 
 ## Order of work
 Script with fact table, voice, stills of every shot, fix, render, check. Every spoken fact needs a source.
+
+## Pace: never static (user, 2026-12-23)
+
+The user on the first look test: "add change in scenes or something... we dont want static". Reference: a 1.1M-view Roblox story
+TikTok (@aqibsir3060, 119 s). What it does, measured: roughly 100 shots, one every 1.2 s; a new angle or place on almost every
+sentence; every noun is shown (piggy bank, contract, calendar); one word at a time as caption; each shot has an action in it.
+
+Rules for our videos:
+
+- A new shot about every 1.1 to 1.5 s in the opening; no shot over about 1.7 s there. Slower beats are allowed later, but only on purpose.
+- Change the PLACE, not only the zoom: rotate rooms, inserts (hands, objects, calendar, face) and flat ray backgrounds.
+- Someone moves in every shot: run, jump, fall, chase, throw. Standing and blinking does not count.
+- Cuts enter with a short whip, punch or drop (0.2 s) that continues the movement.
+- One word at a time caption, bottom centre.
+- Keep narration sentences short, so each one buys a new picture.
+
+Example: `src/stick/HalfFast.tsx` (33 shots in 37 s), voice `stick/001-half/open2.txt`, places in `src/stick/sets2.tsx`
+(throat, street, bathroom, living room, garage). `src/stick/HalfOpen.tsx` is the old slow version (10 shots).
+Its music is "Monkeys Spinning Monkeys" by Kevin MacLeod: credit it in the description.

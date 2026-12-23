@@ -1,0 +1,110 @@
+{
+ "dur": 37.176,
+ "lines": [
+  {
+   "t": "You just swallowed a pill that cuts you in half.",
+   "a": 0.25,
+   "b": 2.443
+  },
+  {
+   "t": "Every, single, night.",
+   "a": 2.543,
+   "b": 3.582
+  },
+  {
+   "t": "Tonight? You're five foot eight.",
+   "a": 3.802,
+   "b": 5.214
+  },
+  {
+   "t": "Tomorrow? You can't see over the sink.",
+   "a": 5.334,
+   "b": 7.216
+  },
+  {
+   "t": "Night three? Your cat is a tiger.",
+   "a": 7.366,
+   "b": 9.154
+  },
+  {
+   "t": "Night five? You drive a toy car to the fridge.",
+   "a": 9.304,
+   "b": 11.9
+  },
+  {
+   "t": "Night ten? This ant is looking down on you.",
+   "a": 12.05,
+   "b": 14.338
+  },
+  {
+   "t": "Your sister built that pill, in her garage.",
+   "a": 14.538,
+   "b": 16.585
+  },
+  {
+   "t": "You thought it was a mint.",
+   "a": 16.705,
+   "b": 17.877
+  },
+  {
+   "t": "There is one cure.",
+   "a": 18.127,
+   "b": 19.154
+  },
+  {
+   "t": "It's on the kitchen table, twelve steps away.",
+   "a": 19.254,
+   "b": 21.566
+  },
+  {
+   "t": "But, there's pizza.",
+   "a": 21.666,
+   "b": 22.686
+  },
+  {
+   "t": "So you'll get it tomorrow.",
+   "a": 22.786,
+   "b": 24.018
+  },
+  {
+   "t": "That's the mistake.",
+   "a": 24.268,
+   "b": 25.254
+  },
+  {
+   "t": "The table never moves.",
+   "a": 25.604,
+   "b": 26.92
+  },
+  {
+   "t": "But every night, it gets twice as far.",
+   "a": 27.04,
+   "b": 29.127
+  },
+  {
+   "t": "Twelve steps.",
+   "a": 29.277,
+   "b": 30.122
+  },
+  {
+   "t": "Twenty-four.",
+   "a": 30.222,
+   "b": 31.054
+  },
+  {
+   "t": "Twelve, thousand.",
+   "a": 31.154,
+   "b": 32.158
+  },
+  {
+   "t": "And that note on the fridge?",
+   "a": 32.508,
+   "b": 33.782
+  },
+  {
+   "t": "It's been telling you how to win, the whole time.",
+   "a": 33.902,
+   "b": 36.276
+  }
+ ]
+}

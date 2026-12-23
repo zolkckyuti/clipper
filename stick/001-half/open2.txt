@@ -1,0 +1,21 @@
+0.10 | You just swallowed a pill that cuts you in half.
+0.22 | Every, single, night.
+0.12 | Tonight? You're five foot eight.
+0.15 | Tomorrow? You can't see over the sink.
+0.15 | Night three? Your cat is a tiger.
+0.15 | Night five? You drive a toy car to the fridge.
+0.20 | Night ten? This ant is looking down on you.
+0.12 | Your sister built that pill, in her garage.
+0.25 | You thought it was a mint.
+0.10 | There is one cure.
+0.10 | It's on the kitchen table, twelve steps away.
+0.10 | But, there's pizza.
+0.25 | So you'll get it tomorrow.
+0.35 | That's the mistake.
+0.12 | The table never moves.
+0.15 | But every night, it gets twice as far.
+0.10 | Twelve steps.
+0.10 | Twenty-four.
+0.35 | Twelve, thousand.
+0.12 | And that note on the fridge?
+0.90 | It's been telling you how to win, the whole time.
