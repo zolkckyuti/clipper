@@ -118,3 +118,11 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - `bash stick/shot_frames.sh <part.tsx>` prints one frame per shot. Look at all of them with `stick/stills_gl.sh` before the full render.
 - To get closer, use zoom (`z`) more than moving forward (`o`): moving far forward tears the edges of near things such as the table cloth.
 - Keep small things out of the caption area (bottom 12 % in the middle), and dark characters off dark backgrounds.
+
+### Script 002, part 3 (the sense), 2026-12-23
+
+- Built and sent: `src/stick4/Spider03.tsx`, 40 shots, 45 s, render `renders/stick_002_part3.mp4`. Parts 1 (test video), 2 and 3 exist.
+- New places: `bedroom:bed`, `bedroom:bedn` (night), `bedroom:fan`, `science:arm`, `science:leaf`, `street:curb`, `kitchen:win`, `kitchen:winop`. `street:far` must exist before the bedroom, whose window shows it.
+- Plates to render again in a new container: `bash stick/plates.sh kitchen:win kitchen:winop bedroom:bed science:leaf science:arm bedroom:bedn bedroom:fan street:curb` (about 10 minutes).
+- From part 3 on, Een has spider hairs on his arms (`hair={1}`, `wind` moves them). Keep them in later parts.
+- Framing: close-ups use zoom (`z`) with only a small forward move; hands stay at x 110 or more beside the head, or they cover his eye. The `win` view is too tight for Een, so only the cat goes there, on the sill.
