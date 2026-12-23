@@ -126,3 +126,13 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - Plates to render again in a new container: `bash stick/plates.sh kitchen:win kitchen:winop bedroom:bed science:leaf science:arm bedroom:bedn bedroom:fan street:curb` (about 10 minutes).
 - From part 3 on, Een has spider hairs on his arms (`hair={1}`, `wind` moves them). Keep them in later parts.
 - Framing: close-ups use zoom (`z`) with only a small forward move; hands stay at x 110 or more beside the head, or they cover his eye. The `win` view is too tight for Een, so only the cat goes there, on the sill.
+
+### Script 002, parts 4 to 12, 2026-12-23
+
+- All twelve parts exist as code: `src/stick4/Spider02.tsx` to `Spider12.tsx`; part 1 is `SpiderTest.tsx`. All voices are recorded (parts 5, 6 and 12 on the paid Starter plan).
+- `src/stick4/cast.tsx` holds what parts 7 to 12 share: Een with spider hairs, cat, fly, spiders, gecko, silk, rings, wind, dust, shoes.
+- User decisions: do not ask for a prompt per part ("just send when done"). **The Short is one part of the long video, kept 16:9 inside a 1080x1920 frame with black bars above and below.** This replaces the older "rebuilt for vertical" plan.
+- `thing()` size: `h` is metres per 410 drawing units, so small props need a large `h` (shoe about 1.7).
+- Framing: `o` is [right, up, forward]; raising the camera lowers the subject. A face close-up on the wall needs about `o: [0, -0.03, 0.1], z: 1.15`, or the caption covers the mouth. Small things in `street:far` need `z` around 3.
+- Always look at one still per shot before a full render. Common faults: subject below the frame, caption over a face or hand, props too small to read.
+- `stick/stills_gl.sh` makes a bundle of about 1 GB per run and deletes it at the end. If the script is killed, delete that bundle by hand; 27 leftovers once filled the disk and broke renders and a plate.
