@@ -6,21 +6,26 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import type {ReactElement} from 'react';
 import {staticFile} from 'remotion';
 export type V = [number, number, number];
-export type Plate = {mesh: THREE.Mesh; m: THREE.Matrix4; ty: number};
-type Meta = {m: number[][]; tx: number; ty: number; w: number; h: number};
+export type Plate = {mesh: THREE.Mesh; m: THREE.Matrix4; ty: number; spare: number};
+type Meta = {spare?: number; m: number[][]; tx: number; ty: number; w: number; h: number};
 const FAR = 900;
 export const loadPlate = async (n: string): Promise<Plate> => {
   const u = (e: string) => staticFile(`stick/plates/${n}.${e}`), [j, b, tex] = await Promise.all([fetch(u('json')).then((r) => r.json()) as Promise<Meta>, fetch(u('bin')).then((r) => r.arrayBuffer()), new THREE.TextureLoader().loadAsync(u('jpg'))]);
-  const d = new Float32Array(b), {w, h, tx, ty} = j, pos = new Float32Array(w * h * 3), uv = new Float32Array(w * h * 2), dep = new Float32Array(w * h), ix: number[] = [];
-  for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { const z = d[k]; pos[k * 3] = ((2 * x) / (w - 1) - 1) * tx * z; pos[k * 3 + 1] = (1 - (2 * y) / (h - 1)) * ty * z; pos[k * 3 + 2] = -z; uv[k * 2] = x / (w - 1); uv[k * 2 + 1] = 1 - y / (h - 1); dep[k] = z;
-    if (x && y) { const a = k - w - 1, c = k - w, e = k - 1; ix.push(a, e, c, c, e, k); } }
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('dep', new THREE.BufferAttribute(dep, 1)); g.setIndex(ix);
+  const d = new Float32Array(b), {w, h, tx, ty} = j, N = w * h, JUMP = 1.12;
+  // back layer: what is behind an edge, grown a little way under the thing in front, so a moving camera sees no hole
+  let src = new Int32Array(N); for (let k = 0; k < N; k++) src[k] = k;
+  for (let it = 0; it < 36; it++) { const nx = src.slice(); for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { let q = src[k]; const z = d[q] * JUMP; let best = z;
+    if (x && d[src[k - 1]] > best) { q = src[k - 1]; best = d[q]; } if (x < w - 1 && d[src[k + 1]] > best) { q = src[k + 1]; best = d[q]; } if (y && d[src[k - w]] > best) { q = src[k - w]; best = d[q]; } if (y < h - 1 && d[src[k + w]] > best) q = src[k + w]; nx[k] = q; } src = nx; }
   tex.colorSpace = THREE.NoColorSpace; tex.generateMipmaps = false; tex.minFilter = THREE.LinearFilter;
   const mat = new THREE.ShaderMaterial({uniforms: {map: {value: tex}, haze: {value: 0}}, side: THREE.DoubleSide,
     vertexShader: 'attribute float dep; varying vec2 u; varying float d; void main(){ u = uv; d = dep; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform sampler2D map; uniform float haze; varying vec2 u; varying float d; void main(){ vec3 c = texture2D(map, u).rgb; float k = d > ${FAR - 60}.0 ? 0.0 : (1.0 - exp(-d * haze)); gl_FragColor = vec4(mix(c, vec3(0.70, 0.80, 0.92), k), 1.0); }`});
-  const m = new THREE.Matrix4().set(...(j.m.flat() as Parameters<THREE.Matrix4['set']>)), mesh = new THREE.Mesh(g, mat); mesh.matrixAutoUpdate = false; mesh.matrix.copy(m); mesh.frustumCulled = false;
-  return {mesh, m, ty};
+    fragmentShader: `uniform sampler2D map; uniform float haze; varying vec2 u; varying float d; void main(){ vec3 c = texture2D(map, u).rgb; bool sky = d > ${FAR - 60}.0; float k = 1.0 - exp(-d * haze); gl_FragColor = vec4(sky && haze > 0.0 ? min(c * vec3(1.12, 1.2, 1.3), 1.0) : mix(c, vec3(0.70, 0.80, 0.92), k), 1.0); }`});
+  const layer = (back: boolean) => { const pos = new Float32Array(N * 3), uv = new Float32Array(N * 2), dep = new Float32Array(N), ix = new Uint32Array(N * 6); let n = 0;
+    for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { const q = back ? src[k] : k, z = d[q], qx = q % w, qy = (q - qx) / w; pos[k * 3] = ((2 * x) / (w - 1) - 1) * tx * z; pos[k * 3 + 1] = (1 - (2 * y) / (h - 1)) * ty * z; pos[k * 3 + 2] = -z; uv[k * 2] = qx / (w - 1); uv[k * 2 + 1] = 1 - qy / (h - 1); dep[k] = z; }
+    for (let y = 1; y < h; y++) for (let x = 1; x < w; x++) { const e = y * w + x, a = e - w - 1, b2 = e - w, c = e - 1; if (back && src[a] === a && src[b2] === b2 && src[c] === c && src[e] === e) continue; const lo = Math.min(dep[a], dep[b2], dep[c], dep[e]), hi = Math.max(dep[a], dep[b2], dep[c], dep[e]); if (hi > lo * JUMP) continue; ix[n++] = a; ix[n++] = c; ix[n++] = b2; ix[n++] = b2; ix[n++] = c; ix[n++] = e; }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('dep', new THREE.BufferAttribute(dep, 1)); g.setIndex(new THREE.BufferAttribute(ix.slice(0, n), 1)); return g; };
+  const m = new THREE.Matrix4().set(...(j.m.flat() as Parameters<THREE.Matrix4['set']>)), mesh = new THREE.Mesh(layer(false), mat), back = new THREE.Mesh(layer(true), mat); mesh.add(back); back.frustumCulled = false; mesh.matrixAutoUpdate = false; mesh.matrix.copy(m); mesh.frustumCulled = false;
+  return {mesh, m, ty, spare: j.spare ?? 0.84};
 };
 /** one drawn character on a flat card. p = the point where its feet are; n = way the card faces ('cam' or a fixed direction); wall: shadow offset */
 export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number};

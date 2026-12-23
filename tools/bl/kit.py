@@ -73,7 +73,7 @@ def plate(V, ev, out, spare=0.84):
     writes out.jpg, out.json {m: camera matrix (row major), tx, ty: tangent of half the view, w, h: depth grid} and out.bin (float32 depth)"""
     import json, time, numpy as np; t0 = time.time()
     shoot(dict(V, lens=V['lens'] * spare)); cam = sc.camera; cam.data.dof.use_dof = False; bpy.context.view_layer.update()
-    tx = 18 / (V['lens'] * spare); ty = tx * 9 / 16; w, h = 800, 450; m = cam.matrix_world; o = m.translation; R = m.to_3x3(); dg = bpy.context.evaluated_depsgraph_get(); d = np.full((h, w), 900.0, np.float32)
+    tx = 18 / (V['lens'] * spare); ty = tx * 9 / 16; w, h = 1600, 900; m = cam.matrix_world; o = m.translation; R = m.to_3x3(); dg = bpy.context.evaluated_depsgraph_get(); d = np.full((h, w), 900.0, np.float32)
     from mathutils.bvhtree import BVHTree
     vs, fs = [], []  # one search tree for the whole scene
     for i in dg.object_instances:
@@ -85,5 +85,6 @@ def plate(V, ev, out, spare=0.84):
         for i in range(w):
             r_ = R @ Vector(((2 * i / (w - 1) - 1) * tx, v, -1)); L = r_.length; hit = tree.ray_cast(o, r_ / L)[3]
             if hit is not None: d[j, i] = min(900.0, hit / L)
-    print('DEPTH', round(time.time() - t0, 1), 's'); d.tofile(out + '.bin'); json.dump(dict(m=[list(q) for q in m], tx=tx, ty=ty, w=w, h=h), open(out + '.json', 'w')); sys.stdout.flush()
+    print('DEPTH', round(time.time() - t0, 1), 's'); d.tofile(out + '.bin'); json.dump(dict(m=[list(q) for q in m], tx=tx, ty=ty, spare=spare, w=w, h=h), open(out + '.json', 'w')); sys.stdout.flush()
+    if '--depth' in sys.argv: return  # picture is there already
     global OUT; OUT = out + '.png'; render(ev); im = bpy.data.images.load(out + '.png'); im.file_format = 'JPEG'; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94; sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'; sc.view_settings.exposure = 0; im.save_render(out + '.jpg', scene=sc)
