@@ -34,7 +34,7 @@ export const loadPlate = async (n: string): Promise<Plate> => {
   return {mesh, m, ty, spare: j.spare ?? 0.84};
 };
 /** one drawn character on a flat card. p = the point where its feet are; n = way the card faces ('cam' or a fixed direction); wall: shadow offset */
-export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number; toLens?: number};
+export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number; toLens?: number; /** a picture from public/ in place of a drawing (tools/bl/prop.py) */ pic?: string; /** part of the picture shown: x0, y0, x1, y1 (0..1) */ clip?: [number, number, number, number]; /** see-through */ op?: number};
 export class Card {
   c = document.createElement('canvas'); s = document.createElement('canvas'); t = new THREE.CanvasTexture(this.c); st = new THREE.CanvasTexture(this.s); g = new THREE.Group(); a: THREE.Mesh; b: THREE.Mesh; last = '';
   constructor(public box: CardP['box'], px: number) {
@@ -45,9 +45,9 @@ export class Card {
     this.a = new THREE.Mesh(geo, mk(this.t)); this.b = new THREE.Mesh(geo, mk(this.st)); this.b.renderOrder = 1; this.a.renderOrder = 2; this.g.add(this.a, this.b);
   }
   async draw(p: CardP) {
-    const mk = renderToStaticMarkup(p.el); if (mk === this.last) return; this.last = mk; const [x, y, w, h] = this.box, im = new Image();
-    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${this.c.width}" height="${this.c.height}">${mk}</svg>`); await im.decode();
-    const g = this.c.getContext('2d')!, s = this.s.getContext('2d')!; g.clearRect(0, 0, this.c.width, this.c.height); g.filter = p.blur ? `blur(${p.blur}px)` : 'none'; g.drawImage(im, 0, 0, this.c.width, this.c.height); this.t.needsUpdate = true;
+    const mk = p.pic ? p.pic + (p.clip ?? '') : renderToStaticMarkup(p.el); if (mk === this.last) return; this.last = mk; const [x, y, w, h] = this.box, im = new Image();
+    im.src = p.pic ? staticFile(p.pic) : 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${this.c.width}" height="${this.c.height}">${mk}</svg>`); await im.decode();
+    const g = this.c.getContext('2d')!, s = this.s.getContext('2d')!; g.clearRect(0, 0, this.c.width, this.c.height); g.filter = p.blur ? `blur(${p.blur}px)` : 'none'; const [ca, cb, cc, cd] = p.clip ?? [0, 0, 1, 1]; g.drawImage(im, ca * im.width, cb * im.height, (cc - ca) * im.width, (cd - cb) * im.height, ca * this.c.width, cb * this.c.height, (cc - ca) * this.c.width, (cd - cb) * this.c.height); this.t.needsUpdate = true;
     if (p.sh) { s.globalCompositeOperation = 'source-over'; s.clearRect(0, 0, this.s.width, this.s.height); s.filter = `blur(${p.sh.b}px)`; s.drawImage(this.c, 0, 0, this.s.width, this.s.height); s.filter = 'none'; s.globalCompositeOperation = 'source-in'; s.fillStyle = '#0a0814'; s.fillRect(0, 0, this.s.width, this.s.height); this.st.needsUpdate = true; }
   }
   place(p: CardP, cam: THREE.Camera) {
@@ -57,6 +57,17 @@ export class Card {
     for (const [m, o] of [[this.a, [0, 0, 0]], [this.b, p.sh?.o ?? [0, 0, 0]]] as [THREE.Mesh, V][]) { m.matrixAutoUpdate = false; m.matrix.makeTranslation(at.x + o[0], at.y + o[1], at.z + o[2]);
       if (m === this.b && p.sh?.flat) m.matrix.multiply(new THREE.Matrix4().makeBasis(r, new THREE.Vector3(0.35, 0.75, 0), new THREE.Vector3(0, 0, 1))); else m.matrix.multiply(M);
       m.matrix.multiply(roll).scale(new THREE.Vector3(p.h, p.h, p.h)); }
-    this.b.visible = !!p.sh; (this.b.material as THREE.MeshBasicMaterial).opacity = p.sh?.a ?? 0; (this.a.material as THREE.MeshBasicMaterial).color.setRGB(...(p.tint ?? [1, 1, 1]), THREE.LinearSRGBColorSpace);
+    (this.a.material as THREE.MeshBasicMaterial).opacity = p.op ?? 1; this.b.visible = !!p.sh; (this.b.material as THREE.MeshBasicMaterial).opacity = p.sh?.a ?? 0; (this.a.material as THREE.MeshBasicMaterial).color.setRGB(...(p.tint ?? [1, 1, 1]), THREE.LinearSRGBColorSpace);
+  }
+}
+/** a silk thread through the points (metres), always facing the camera; w = width in thousandths of the distance, glint = where the light runs, 0..1 */
+export type ThreadP = {pts: V[]; w?: number; glint?: number; a?: number};
+export class Threads {
+  g = new THREE.Group(); mat = new THREE.ShaderMaterial({transparent: true, depthWrite: false, side: THREE.DoubleSide, vertexShader: 'attribute vec2 q; varying vec2 v; void main(){ v = q; gl_Position = projectionMatrix * viewMatrix * vec4(position, 1.0); }', uniforms: {glint: {value: -1}, a: {value: 1}}, fragmentShader: 'uniform float glint; uniform float a; varying vec2 v; void main(){ float e = 1.0 - abs(v.y); float g = exp(-pow((v.x - glint) * 14.0, 2.0)); float core = smoothstep(0.0, 0.5, e); gl_FragColor = vec4(mix(vec3(0.78, 0.86, 0.96), vec3(1.0), g), core * a * (0.62 + 0.38 * g)); }'});
+  set(ts: ThreadP[], cam: THREE.Camera) {
+    for (const c of [...this.g.children]) { this.g.remove(c); (c as THREE.Mesh).geometry.dispose(); ((c as THREE.Mesh).material as THREE.Material).dispose(); }
+    for (const t of ts) { const cv = new THREE.CatmullRomCurve3(t.pts.map((p) => new THREE.Vector3(...p))), N = 60, pos: number[] = [], q: number[] = [], ix: number[] = [];
+      for (let i = 0; i <= N; i++) { const k = i / N, p = cv.getPoint(k), d = cv.getTangent(k), e = p.clone().sub(cam.position), L = e.length(), s = d.cross(e).normalize().multiplyScalar(((t.w ?? 1.6) / 1000) * L * (1 + 1.1 * Math.exp(-Math.pow((k - (t.glint ?? -1)) * 14, 2)))); pos.push(p.x + s.x, p.y + s.y, p.z + s.z, p.x - s.x, p.y - s.y, p.z - s.z); q.push(k, 1, k, -1); if (i) { const b = i * 2; ix.push(b - 2, b - 1, b, b, b - 1, b + 1); } }
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('q', new THREE.Float32BufferAttribute(q, 2)); g.setIndex(ix); const m = this.mat.clone(); m.uniforms.glint.value = t.glint ?? -1; m.uniforms.a.value = t.a ?? 1; const o = new THREE.Mesh(g, m); o.frustumCulled = false; o.renderOrder = 3; this.g.add(o); }
   }
 }

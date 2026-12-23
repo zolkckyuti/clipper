@@ -41,6 +41,7 @@ import {SpitShort, SpitStills, SPIT_MS} from './inside/SpitShort';
 import {HalfOpen, HALF_OPEN_S} from './stick/HalfOpen';
 import {Paper3, PAPER3_S} from './stick3/Paper3';
 import {SpiderTest, SPIDER_TEST_S} from './stick4/SpiderTest';
+import {Spider02, SPIDER02_S} from './stick4/Spider02';
 import {HalfFast, HALF_FAST_S} from './stick/HalfFast';
 import {Max2Test} from './inside/Max2Test';
 import {RoadsterShort, RoadsterStills, ROADSTER_MS} from './inside/RoadsterShort';
@@ -131,6 +132,7 @@ export const RemotionRoot = () => (
   <Composition id="HalfOpen" component={HalfOpen} fps={30} width={1920} height={1080} durationInFrames={Math.round(HALF_OPEN_S * 30)} />
   <Composition id="Paper3" component={Paper3} fps={30} width={1920} height={1080} durationInFrames={Math.round(PAPER3_S * 30)} />
   <Composition id="SpiderTest" component={SpiderTest} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER_TEST_S * 30)} />
+  <Composition id="Spider02" component={Spider02} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER02_S * 30)} />
   <Composition id="HalfFast" component={HalfFast} fps={30} width={1920} height={1080} durationInFrames={Math.round(HALF_FAST_S * 30)} />
   <Composition id="Max2Test" component={Max2Test} fps={30} width={1920} height={1080} durationInFrames={30} />
   <Composition id="RoadsterShort" component={RoadsterShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((ROADSTER_MS / 1000) * 30)} />

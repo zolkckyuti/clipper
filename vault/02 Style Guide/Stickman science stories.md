@@ -108,3 +108,13 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - Recorded and checked word for word: parts 2, 3, 4, 7, 8, 9, 10, 11 in `stick/002-spider/voice/` (audio and word times). Part 1 is `test_revenant.mp3`.
 - Missing: parts 5, 6 and 12 (1,968 credits). ElevenLabs answered "Unusual activity", switched off free access and asked for a paid plan. Ten requests had been sent at once. Do not work around the block. After it is lifted, record one part at a time.
 - Tools: `stick/el_fetch.py` (audio and word times out of a saved status result), `stick/check_take.py` (does the take say the script).
+
+### How a part of the long video is built (part 2, 2026-12-23)
+- `stick/002-spider/pNN.txt` (lines with the pause after each) and `voice/pNN.words.json` go through `stick/vo_el.py`, which writes `spider_pNN` (sound and word times).
+- `src/stick4/film.tsx` holds everything the parts share: stage, characters as cards, silk threads, props, captions, whip cuts, sounds, music. A part is only a list of shots, see `src/stick4/Spider02.tsx`.
+- Characters: `een.tsx`, `spider.tsx`, `cat.tsx` (orange tabby, never impressed; `tailL`, `paw`, `lid`, `look`).
+- Places: `kitchen.py` views bite, wide, counter, high, fridge, shade, floor, hero; `science.py` views dna and lab. Each takes about 100 s.
+- Real-looking things that fly or fall: `tools/bl/prop.py --view kettle|pan|plant|apple|board|gift --square --w 700 --out public/stick/props/<name>.png`.
+- `bash stick/shot_frames.sh <part.tsx>` prints one frame per shot. Look at all of them with `stick/stills_gl.sh` before the full render.
+- To get closer, use zoom (`z`) more than moving forward (`o`): moving far forward tears the edges of near things such as the table cloth.
+- Keep small things out of the caption area (bottom 12 % in the middle), and dark characters off dark backgrounds.

@@ -1,11 +1,11 @@
-"""ElevenLabs take -> our voice files: python3 stick/vo_el.py <take.mp3> <word starts.txt> <script.txt> <out> [longest pause, s]
+"""ElevenLabs take -> our voice files: python3 stick/vo_el.py <take.mp3> <word starts.txt or pNN.words.json> <script.txt> <out> [longest pause, s]
 Shortens long pauses, follows the word times through the cuts. Script lines: "<pause after, s> | text" (that pause is kept after the line).
 Writes public/stick/<out>.wav and src/stick/<out>.json ({dur, lines: [{t, a, b, w: [[word, a, b]]}]})."""
 import json, subprocess, sys
 import numpy as np
 mp3, wt, script, out = sys.argv[1:5]; cap = float(sys.argv[5]) if len(sys.argv) > 5 else 0.16; sr = 48000
 x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', mp3, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
-st = [float(q) for q in open(wt).read().split()]; lines = [l.split('|', 1) for l in open(script) if '|' in l]; words = [(i, w) for i, (_, t) in enumerate(lines) for w in t.split()]; assert len(words) == len(st), (len(words), len(st))
+st = [w[1] for w in json.load(open(wt))] if wt.endswith('.json') else [float(q) for q in open(wt).read().split()]; lines = [l.split('|', 1) for l in open(script) if '|' in l]; words = [(i, w) for i, (_, t) in enumerate(lines) for w in t.split()]; assert len(words) == len(st), (len(words), len(st))
 hop = sr // 100; n = len(x) // hop; loud = np.sqrt((x[:n * hop].reshape(n, hop) ** 2).mean(1)) > 0.006; quiet = []; i = 0
 while i < n:
     j = i

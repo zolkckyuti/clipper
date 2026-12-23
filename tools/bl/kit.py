@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils import Vector
 arg = lambda n, d: type(d)(sys.argv[sys.argv.index('--' + n) + 1]) if '--' + n in sys.argv else d
 VIEW, PIP, OUT, W, SPP = arg('view', ''), Path(arg('pip', '.')), arg('out', '/tmp/k.png'), arg('w', 1920), arg('spp', 96)
-PH = Path(__file__).resolve().parents[2] / 'footage/ph'; random.seed(4)
+SQ = "--square" in sys.argv; PH = Path(__file__).resolve().parents[2] / 'footage/ph'; random.seed(4)
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; C = sc.collection
 def nodes(name):
     m = bpy.data.materials.new(name); m.use_nodes = True; t = m.node_tree; b = next(n for n in t.nodes if n.type == 'BSDF_PRINCIPLED'); return m, t, b
@@ -66,7 +66,7 @@ def shoot(V):
     cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); C.objects.link(co); sc.camera = co; co.location = V['p']; co.rotation_euler = (Vector(V['a']) - Vector(V['p'])).to_track_quat('-Z', 'Y').to_euler(); cam.lens = V['lens']; cam.clip_start = 0.005; cam.dof.use_dof = True; cam.dof.aperture_fstop = V['f']; cam.dof.focus_distance = (Vector(V['sub']) - Vector(V['p'])).length
 def render(ev):
     r = sc.render; r.engine = 'CYCLES'; cy_ = sc.cycles; cy_.device = 'CPU'; cy_.samples = SPP; cy_.use_adaptive_sampling = True; cy_.adaptive_threshold = 0.03; cy_.use_denoising = True; cy_.denoiser = 'OPENIMAGEDENOISE'; cy_.max_bounces = 7; cy_.diffuse_bounces = 4; cy_.glossy_bounces = 3; cy_.transparent_max_bounces = 12; cy_.caustics_reflective = cy_.caustics_refractive = False; cy_.sample_clamp_indirect = 6
-    r.resolution_x = W; r.resolution_y = W * 9 // 16; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Punchy'; sc.view_settings.exposure = arg('ev', ev); r.filepath = OUT; bpy.ops.render.render(write_still=True)
+    r.resolution_x = W; r.resolution_y = W if SQ else W * 9 // 16; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Punchy'; sc.view_settings.exposure = arg('ev', ev); r.filepath = OUT; bpy.ops.render.render(write_still=True)
 
 def plate(V, ev, out, spare=0.84):
     """background without characters, a little wider than the shot, plus camera and depth, for src/stick4 (the camera then moves in three.js)

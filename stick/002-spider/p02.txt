@@ -1,0 +1,22 @@
+0.12 | It starts in your kitchen.
+0.20 | Something small walks across the table.
+0.15 | You lean in.
+0.35 | It leans in too.
+0.30 | Then it jumps.
+0.20 | And behind it, for just a moment, you see a thin silver thread.
+0.30 | Forget about the thread.
+0.55 | You will.
+0.18 | Now, a normal spider bite would be boring.
+0.12 | A red bump.
+0.40 | An itch.
+0.15 | Venom can't rewrite your DNA,
+0.40 | and radiation doesn't hand out gifts.
+0.30 | But this isn't a normal spider.
+0.30 | So we'll break one rule, just once.
+0.35 | This bite turns your body into a spider's.
+0.18 | After that, no more cheating.
+0.10 | Real spiders.
+0.10 | Real physics.
+0.30 | Real you.
+0.30 | Your cat watches the whole thing.
+0.90 | Your cat is not impressed.
