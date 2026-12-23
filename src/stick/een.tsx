@@ -55,6 +55,7 @@ export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
           <Flower x={41} y={-130} r={15} a={12} line={4.5} /></>}</g>
       {!back && [[INK, 9], ['#fff', 4]].map(([c, sw]) => <path key={c} fill="none" strokeLinecap="round" stroke={c as string} strokeWidth={sw} d={`M-58,${hy + 52} Q-52,${-196 + br} -30,${-178 + br} T-34,${-108 + br}`} />)}
       <g transform={`rotate(${head},0,-262)`}><g transform={`translate(0,${hy})`} strokeLinejoin="round">
+        {back && <path d="M-60,10 L60,10 L44,104 L-44,104Z" fill={HAIR} stroke={INK} strokeWidth={7} />}
         <path d={BACK} fill={HAIR} stroke={INK} strokeWidth={7} />
         {back && !peek ? <path d="M-62,-30 Q0,-64 62,-30" stroke={SHINE} strokeWidth={9} fill="none" strokeLinecap="round" /> : <>
           <circle r={78} fill={WHITE} stroke={INK} strokeWidth={7} /><g clipPath={`url(#${id}hc)`}><path d="M-90,-20 Q-40,58 50,62 L40,90 L-90,90Z" fill={SHADE} /></g>
