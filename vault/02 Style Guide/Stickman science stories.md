@@ -103,3 +103,8 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - User on the first city: "looks really empty", "looks dead". The city must read as Manhattan: skyline, glass and setback towers, packed avenues, shops, trees, water tanks, clouds. The user called the new one "much better". Never ship an empty block-building background.
 - Voice (user pick 2026-12-23): ElevenLabs "Revenant" (`b3tuFWghbXYRa9Cs9MJf`, model `eleven_v4`), whole script in one take, not line by line. The old blended Kokoro voice was "weird". `stick/vo_el.py` shortens pauses and keeps exact word times for captions. About one credit per character; show the cost before each recording.
 - `street:<view>_b` is the same view without our building, loaded behind the front picture, so moving cameras show real city past the edge. `src/stick4/traffic.ts` drives the middle lanes, which the plates leave empty. Render `street:far` before the kitchen: its picture is the view from the window.
+
+### Voice for 002, state on 2026-12-23
+- Recorded and checked word for word: parts 2, 3, 4, 7, 8, 9, 10, 11 in `stick/002-spider/voice/` (audio and word times). Part 1 is `test_revenant.mp3`.
+- Missing: parts 5, 6 and 12 (1,968 credits). ElevenLabs answered "Unusual activity", switched off free access and asked for a paid plan. Ten requests had been sent at once. Do not work around the block. After it is lifted, record one part at a time.
+- Tools: `stick/el_fetch.py` (audio and word times out of a saved status result), `stick/check_take.py` (does the take say the script).
