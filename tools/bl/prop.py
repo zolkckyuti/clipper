@@ -1,4 +1,4 @@
-"""One real-looking prop on a clear background, for things that fly or fall: --view kettle|pan|plant|apple|board|gift|clock|fan|bus|scope|egg|eggbox|train|pizza|pizzabox|straw --out x.png [--w 800]"""
+"""One real-looking prop on a clear background, for things that fly or fall: --view kettle|pan|plant|apple|board|gift|clock|fan|bus|scope|egg|eggbox|train|pizza|pizzabox|straw|mug|cube|cube8|ldoor --out x.png [--w 800]"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent)); from kit import *
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = next(n for n in w.node_tree.nodes if n.type == 'BACKGROUND'); bg.inputs[0].default_value = (0.75, 0.82, 1, 1); bg.inputs[1].default_value = 0.35
 N = {'kettle': 'vintage_electric_kettle', 'pan': 'brass_pan_01', 'plant': 'potted_plant_04', 'apple': 'food_apple_01', 'clock': 'alarm_clock_01'}
@@ -27,6 +27,16 @@ elif VIEW in ('pizza', 'pizzabox'):
     if z: box(card_, (-1.2, -1.2, 0), (1.2, 1.2, 0.05), 0.01); [box(card_, lo, hi, 0.01) for lo, hi in (((-1.2, -1.2, 0), (1.2, -1.16, 0.26)), ((-1.2, 1.16, 0), (1.2, 1.2, 0.26)), ((-1.2, -1.2, 0), (-1.16, 1.2, 0.26)), ((1.16, -1.2, 0), (1.2, 1.2, 0.26)))]; o = box(card_, (-1.2, 1.2, 0.24), (1.2, 1.25, 2.5), 0.01); o.rotation_euler.x = -0.22; o.location.y += 0.2
     cyl(crust, (0, 0, z + 0.05), 1.0, 0.1, v=96); bpy.ops.mesh.primitive_torus_add(location=(0, 0, z + 0.1), major_radius=0.98, minor_radius=0.085, major_segments=96); bpy.context.object.data.materials.append(crust); bpy.ops.object.shade_smooth(); cyl(sau, (0, 0, z + 0.105), 0.92, 0.02, v=96); cyl(cheese, (0, 0, z + 0.12), 0.88, 0.04, v=96)
     for i in range(13): a = i * 2.4; r = 0.2 * math.sqrt(i * 1.5); cyl(pep, (r * math.cos(a), r * math.sin(a), z + 0.15), 0.13, 0.03); (i % 3 == 0) and ball(bas, (r * math.cos(a + 0.6) * 0.8, r * math.sin(a + 0.6) * 0.8, z + 0.15), 0.09, (1, 0.5, 0.15))
+elif VIEW == 'mug':
+    m = flat('m', (0.05, 0.42, 0.45), 0.18, coat=1); wh = flat('wh', (0.9, 0.88, 0.84), 0.2, coat=1); cyl(m, (0, 0, 0.5), 0.4, 1.0, v=96); cyl(wh, (0, 0, 1.0), 0.36, 0.02, v=96); cyl(flat('cof', (0.12, 0.05, 0.02), 0.1, coat=1), (0, 0, 1.012), 0.33, 0.01, v=96); bpy.ops.mesh.primitive_torus_add(location=(0, 0, 1.0), major_radius=0.38, minor_radius=0.03, major_segments=96); bpy.context.object.data.materials.append(m); bpy.ops.object.shade_smooth()
+    bpy.ops.mesh.primitive_torus_add(location=(-0.42, 0, 0.52), major_radius=0.25, minor_radius=0.06, rotation=(math.pi / 2, 0, 0), major_segments=64); bpy.context.object.data.materials.append(m); bpy.ops.object.shade_smooth(); box(wh, (-0.41, -0.405, 0.42), (0.41, -0.02, 0.5), 0.0) if False else None
+elif VIEW in ('cube', 'cube8'):
+    c = [flat('c%d' % i, q, 0.35, coat=0.5, bump=0.05) for i, q in enumerate(((0.9, 0.35, 0.04), (0.95, 0.5, 0.08)))]; n = 1 if VIEW == 'cube' else 2
+    for i in range(n):
+        for j in range(n):
+            for k in range(n): box(c[(i + j + k) % 2], (i * 1.04, j * 1.04, k * 1.04), (i * 1.04 + 1, j * 1.04 + 1, k * 1.04 + 1), 0.06, 5)
+elif VIEW == 'ldoor':
+    st = flat('st', (0.6, 0.6, 0.62), 0.3, 1.0, bump=0.05); ed = flat('ed', (0.75, 0.5, 0.2), 0.25, 1.0); box(st, (0, 0, 0), (0.72, 0.04, 2.2), 0.006); [box(ed, (0.06, -0.012, z0), (0.66, 0, z0 + 0.02), 0.003) for z0 in (0.2, 0.75, 1.3, 1.85)]; box(ed, (0.05, -0.012, 0.2), (0.07, 0, 1.87), 0.003); box(ed, (0.65, -0.012, 0.2), (0.67, 0, 1.87), 0.003)
 elif VIEW == 'straw': cyl(flat('sw', (0.9, 0.9, 0.88), 0.3), (0, 0, 0), 0.05, 2.0); [cyl(flat('sr', (0.8, 0.04, 0.04), 0.3), (0, 0, -0.9 + i * 0.3), 0.052, 0.12) for i in range(7)]
 elif VIEW == 'fan': ph('ceiling_fan', (0, 0, 0), 0.2)
 elif VIEW == 'bus':
@@ -42,6 +52,6 @@ elif VIEW == 'gift':
     r = flat('r', (0.6, 0.015, 0.03), 0.4, coat=0.3, bump=0.1); g = flat('g', (0.9, 0.6, 0.12), 0.25, 0.8); box(r, (-0.2, -0.2, 0), (0.2, 0.2, 0.3), 0.008); box(r, (-0.215, -0.215, 0.3), (0.215, 0.215, 0.37), 0.008); box(g, (-0.035, -0.22, 0), (0.035, 0.22, 0.375), 0.002); box(g, (-0.22, -0.035, 0), (0.22, 0.035, 0.375), 0.002)
     for s in (-1, 1): bpy.ops.mesh.primitive_torus_add(location=(s * 0.075, 0, 0.42), major_radius=0.065, minor_radius=0.02, rotation=(math.pi / 2, s * 0.5, 0)); bpy.context.object.data.materials.append(g); bpy.ops.object.shade_smooth()
 bpy.context.view_layer.update(); P = [o.matrix_world @ Vector(c) for o in sc.objects if o.type in ('MESH', 'FONT') for c in o.bound_box]; lo, hi = [Vector([f(p[i] for p in P) for i in range(3)]) for f in (min, max)]; c = (lo + hi) / 2; R = (hi - lo).length / 2; print('SIZE', VIEW, [round(v, 3) for v in hi - lo], 'frame', round(2 * R, 3))
-d = Vector({'board': (0, -1, 0.02), 'fan': (0.02, -0.02, -1), 'scope': (0.55, -1, 0.28), 'train': (0.42, -1, 0.16), 'egg': (0, -1, 0.2), 'straw': (0, -1, 0), 'pizza': (0, -1, 0.7), 'pizzabox': (0.12, -1, 0.7), 'bus': (-0.62, -1, 0.1)}.get(VIEW, (0, -1, 0.45))).normalized(); cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); C.objects.link(co); sc.camera = co; co.location = c + d * R * 8; co.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); cam.type = 'ORTHO'; cam.ortho_scale = 2 * R; cam.clip_start = 0.001
+d = Vector({'board': (0, -1, 0.02), 'fan': (0.02, -0.02, -1), 'scope': (0.55, -1, 0.28), 'train': (0.42, -1, 0.16), 'egg': (0, -1, 0.2), 'straw': (0, -1, 0), 'mug': (0, -1, 0.35), 'cube': (0.45, -1, 0.5), 'cube8': (0.45, -1, 0.5), 'ldoor': (0, -1, 0), 'pizza': (0, -1, 0.7), 'pizzabox': (0.12, -1, 0.7), 'bus': (-0.62, -1, 0.1)}.get(VIEW, (0, -1, 0.45))).normalized(); cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); C.objects.link(co); sc.camera = co; co.location = c + d * R * 8; co.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); cam.type = 'ORTHO'; cam.ortho_scale = 2 * R; cam.clip_start = 0.001
 light('AREA', c + Vector((-3, -4, 5)) * R, 420 * R * R, (1, 0.9, 0.78), 2 * R, c); light('AREA', c + Vector((4, -1, 2)) * R, 160 * R * R, (0.7, 0.85, 1), 2 * R, c); light('AREA', c + Vector((1, 4, 3)) * R, 260 * R * R, (1, 0.95, 0.9), 2 * R, c)
 sc.render.film_transparent = True; sc.render.image_settings.color_mode = 'RGBA'; r = sc.render; render(0.6)
