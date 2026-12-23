@@ -58,3 +58,17 @@ opening, same cuts, voice and sounds).
 - Living things are paper, things and places are 3D. Height numbers stand in the scene as paper letters.
 - Stills: `stick/stills_gl.sh Paper3 <new folder> <frames>`. Render: `GL=--gl=swangle CONC=2 bash stick/render.sh Paper3 <name>`.
 - The pace rule above still applies: no static shots.
+
+## Target look: Rick Clips (user, 2026-12-23), replaces the paper look
+
+The user called the `Paper3` test "mid" and sent references. Main target: Rick Clips ("The Spike Effect"): "those look sharp, not AI looking".
+
+- 2D stickman with a thick dark outline and flat shading, NO white paper edge, standing in a realistic 3D world.
+- World: real textures (brick, wood, tile, leather), many props, believable scale, one strong light with hard shadows, bright windows at night.
+- Shots are close or low, with depth; captions are 1-2 words, white with a black outline.
+- References in `footage/refs/stick3d/` (not in git): spike (Rick Clips), genetics, iq, weakest, blood, tutorial.
+
+Method: `tools/bl/ph.py` fetches CC0 Poly Haven models and textures into `footage/ph` (not in git). `tools/bl/kitchen.py` builds the kitchen in
+Blender (`pip install bpy` in a venv, here `/root/bl`) and renders views `wide` and `floor` with Cycles.
+A 1920x1080 frame takes about 2 minutes on this CPU, too slow for a whole video. Idea, not tested yet: bake the light of each room once in
+Blender, then render the frames in three.js. Known flaws: black corners on the window frame, an empty black picture, the pill dome looks messy.
