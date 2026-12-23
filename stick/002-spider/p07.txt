@@ -1,0 +1,23 @@
+0.12 | But the legs.
+0.25 | Tell me the legs are good.
+0.35 | The legs are very good.
+0.25 | A jumping spider can leap up to six times the length of its own body,
+0.15 | from standing still.
+0.35 | For you, that's more than ten metres.
+0.20 | Longer than a bus.
+0.25 | You are on the roof before you have decided to go.
+0.40 | There's one thing nobody mentions.
+0.30 | You also have to land.
+0.40 | A jump that long brings you down at about thirty-six kilometres an hour.
+0.20 | That's like falling from a second-floor window.
+0.35 | The spider does this all day,
+0.10 | and it's fine,
+0.10 | because it weighs almost nothing.
+0.25 | You weigh as much as...
+0.35 | you.
+0.40 | You make the jump.
+0.35 | You don't stick the landing.
+0.50 | Next to you, a tiny spider lands perfectly.
+0.30 | And there it is again.
+0.20 | That thread.
+0.35 | You're too busy lying down to think about it.

@@ -1,4 +1,4 @@
-"""One real-looking prop on a clear background, for things that fly or fall: --view kettle|pan|plant|apple|board|gift|clock|fan|bus|scope --out x.png [--w 800]"""
+"""One real-looking prop on a clear background, for things that fly or fall: --view kettle|pan|plant|apple|board|gift|clock|fan|bus|scope|egg|eggbox|train|pizza|pizzabox|straw --out x.png [--w 800]"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent)); from kit import *
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = next(n for n in w.node_tree.nodes if n.type == 'BACKGROUND'); bg.inputs[0].default_value = (0.75, 0.82, 1, 1); bg.inputs[1].default_value = 0.35
 N = {'kettle': 'vintage_electric_kettle', 'pan': 'brass_pan_01', 'plant': 'potted_plant_04', 'apple': 'food_apple_01', 'clock': 'alarm_clock_01'}
@@ -10,6 +10,24 @@ elif VIEW == 'scope':  # brass telescope looking at the camera, a little to the 
     br = flat('br', (0.85, 0.55, 0.16), 0.22, 1.0); lea = pbr('brown_leather', 0.4, (0.5, 0.22, 0.12)) if (PH / 'brown_leather').exists() else flat('lea', (0.16, 0.05, 0.03), 0.6, bump=0.4); gl = flat('gl', (0.02, 0.05, 0.12), 0.04, coat=1); H_ = math.pi / 2
     for y0, y1, r, m in ((-1.0, -0.35, 0.36, lea), (-0.35, 0.25, 0.29, lea), (0.25, 0.8, 0.22, lea)): cyl(m, (0, (y0 + y1) / 2, 0), r, y1 - y0, (H_, 0, 0), v=96); [cyl(br, (0, y, 0), r + 0.02, 0.07, (H_, 0, 0), v=96) for y in (y0, y1 - 0.03)]
     bpy.ops.mesh.primitive_torus_add(location=(0, -1.05, 0), rotation=(H_, 0, 0), major_radius=0.35, minor_radius=0.05, major_segments=96); bpy.context.object.data.materials.append(br); ball(gl, (0, -1.0, 0), 0.33, (1, 0.25, 1))
+elif VIEW == 'egg': ball(flat('egg', (0.82, 0.5, 0.3), 0.45, bump=0.15), (0, 0, 0), 0.5, (0.76, 0.76, 1.0))
+elif VIEW == 'eggbox':
+    ca = flat('ca', (0.42, 0.4, 0.38), 0.95, bump=1.0); egg = [flat('e%d' % i, c, 0.45, bump=0.15) for i, c in enumerate(((0.82, 0.5, 0.3), (0.86, 0.6, 0.42), (0.9, 0.82, 0.72)))]
+    box(ca, (-1.55, -0.55, 0), (1.55, 0.55, 0.28), 0.06, 4); [(cyl(ca, (-1.25 + i * 0.5, -0.26 + j * 0.52, 0.32), 0.24, 0.18, r2=0.27), ball(egg[(i * 2 + j) % 3], (-1.25 + i * 0.5, -0.26 + j * 0.52, 0.5), 0.27, (0.8, 0.8, 1.05))) for i in range(6) for j in range(2)]
+    o = box(ca, (-1.55, 0, 0), (1.55, 0.1, 0.95), 0.05, 4); o.location.y += 0.62; o.rotation_euler.x = -0.35
+elif VIEW == 'train':
+    st = flat('st', (0.62, 0.64, 0.67), 0.25, 1.0); red = flat('red', (0.6, 0.03, 0.03), 0.3, coat=1); gl = flat('gl', (0.02, 0.03, 0.05), 0.08, coat=1); bk = flat('bk', (0.02, 0.02, 0.022), 0.6); hl = flat('hl', (1, 0.93, 0.7), emit=8)
+    for k in range(3):
+        y = k * 9.4; box(st, (-1.5, y, 0.75), (1.5, y + 9, 3.6), 0.22, 6); box(red, (-1.52, y + 0.05, 1.5), (1.52, y + 8.95, 1.72), 0.02); box(bk, (-1.3, y + 0.3, 0.2), (1.3, y + 8.7, 0.8), 0.03)
+        for i in range(5): box(gl, (1.47, y + 0.7 + i * 1.62, 2.0), (1.53, y + 1.95 + i * 1.62, 3.0), 0.03)
+    box(red, (-1.46, -0.04, 0.9), (1.46, 0.1, 1.8), 0.05); box(gl, (-1.2, -0.05, 2.0), (-0.42, 0.1, 3.05), 0.04); box(gl, (0.42, -0.05, 2.0), (1.2, 0.1, 3.05), 0.04); box(st, (-0.36, -0.06, 0.95), (0.36, 0.1, 3.15), 0.03); box(gl, (-0.26, -0.08, 2.1), (0.26, 0.1, 2.95), 0.03); [cyl(hl, (x, -0.06, 1.35), 0.17, 0.08, (math.pi / 2, 0, 0)) for x in (-1.0, 1.0)]; box(bk, (-0.9, -0.35, 0.35), (0.9, 0.1, 0.75), 0.05)
+elif VIEW in ('pizza', 'pizzabox'):
+    crust = flat('crust', (0.62, 0.3, 0.09), 0.7, bump=0.8); cheese = flat('cheese', (0.95, 0.62, 0.14), 0.35, coat=0.4, bump=0.7); sau = flat('sau', (0.6, 0.07, 0.02), 0.5); pep = flat('pep', (0.55, 0.05, 0.03), 0.35, coat=0.5, bump=0.4); bas = flat('bas', (0.05, 0.25, 0.03), 0.5); card_ = flat('card', (0.5, 0.33, 0.18), 0.9, bump=0.3)
+    z = 0.09 if VIEW == 'pizzabox' else 0
+    if z: box(card_, (-1.2, -1.2, 0), (1.2, 1.2, 0.05), 0.01); [box(card_, lo, hi, 0.01) for lo, hi in (((-1.2, -1.2, 0), (1.2, -1.16, 0.26)), ((-1.2, 1.16, 0), (1.2, 1.2, 0.26)), ((-1.2, -1.2, 0), (-1.16, 1.2, 0.26)), ((1.16, -1.2, 0), (1.2, 1.2, 0.26)))]; o = box(card_, (-1.2, 1.2, 0.24), (1.2, 1.25, 2.5), 0.01); o.rotation_euler.x = -0.22; o.location.y += 0.2
+    cyl(crust, (0, 0, z + 0.05), 1.0, 0.1, v=96); bpy.ops.mesh.primitive_torus_add(location=(0, 0, z + 0.1), major_radius=0.98, minor_radius=0.085, major_segments=96); bpy.context.object.data.materials.append(crust); bpy.ops.object.shade_smooth(); cyl(sau, (0, 0, z + 0.105), 0.92, 0.02, v=96); cyl(cheese, (0, 0, z + 0.12), 0.88, 0.04, v=96)
+    for i in range(13): a = i * 2.4; r = 0.2 * math.sqrt(i * 1.5); cyl(pep, (r * math.cos(a), r * math.sin(a), z + 0.15), 0.13, 0.03); (i % 3 == 0) and ball(bas, (r * math.cos(a + 0.6) * 0.8, r * math.sin(a + 0.6) * 0.8, z + 0.15), 0.09, (1, 0.5, 0.15))
+elif VIEW == 'straw': cyl(flat('sw', (0.9, 0.9, 0.88), 0.3), (0, 0, 0), 0.05, 2.0); [cyl(flat('sr', (0.8, 0.04, 0.04), 0.3), (0, 0, -0.9 + i * 0.3), 0.052, 0.12) for i in range(7)]
 elif VIEW == 'fan': ph('ceiling_fan', (0, 0, 0), 0.2)
 elif VIEW == 'bus':
     white = flat('wh', (0.82, 0.84, 0.86), 0.28, coat=1); blue = flat('bl', (0.02, 0.13, 0.5), 0.3, coat=1); gl = flat('gl', (0.02, 0.035, 0.05), 0.08, coat=1); bk = flat('bk', (0.015, 0.015, 0.018), 0.6); ch = flat('ch', (0.6, 0.6, 0.62), 0.2, 1.0); hl = flat('hl', (1, 0.92, 0.7), emit=6); am = flat('am', (1, 0.42, 0.03), emit=2.5)
@@ -24,6 +42,6 @@ elif VIEW == 'gift':
     r = flat('r', (0.6, 0.015, 0.03), 0.4, coat=0.3, bump=0.1); g = flat('g', (0.9, 0.6, 0.12), 0.25, 0.8); box(r, (-0.2, -0.2, 0), (0.2, 0.2, 0.3), 0.008); box(r, (-0.215, -0.215, 0.3), (0.215, 0.215, 0.37), 0.008); box(g, (-0.035, -0.22, 0), (0.035, 0.22, 0.375), 0.002); box(g, (-0.22, -0.035, 0), (0.22, 0.035, 0.375), 0.002)
     for s in (-1, 1): bpy.ops.mesh.primitive_torus_add(location=(s * 0.075, 0, 0.42), major_radius=0.065, minor_radius=0.02, rotation=(math.pi / 2, s * 0.5, 0)); bpy.context.object.data.materials.append(g); bpy.ops.object.shade_smooth()
 bpy.context.view_layer.update(); P = [o.matrix_world @ Vector(c) for o in sc.objects if o.type in ('MESH', 'FONT') for c in o.bound_box]; lo, hi = [Vector([f(p[i] for p in P) for i in range(3)]) for f in (min, max)]; c = (lo + hi) / 2; R = (hi - lo).length / 2; print('SIZE', VIEW, [round(v, 3) for v in hi - lo], 'frame', round(2 * R, 3))
-d = Vector({'board': (0, -1, 0.02), 'fan': (0.02, -0.02, -1), 'scope': (0.55, -1, 0.28), 'bus': (-0.62, -1, 0.1)}.get(VIEW, (0, -1, 0.45))).normalized(); cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); C.objects.link(co); sc.camera = co; co.location = c + d * R * 8; co.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); cam.type = 'ORTHO'; cam.ortho_scale = 2 * R; cam.clip_start = 0.001
+d = Vector({'board': (0, -1, 0.02), 'fan': (0.02, -0.02, -1), 'scope': (0.55, -1, 0.28), 'train': (0.42, -1, 0.16), 'egg': (0, -1, 0.2), 'straw': (0, -1, 0), 'pizza': (0, -1, 0.7), 'pizzabox': (0.12, -1, 0.7), 'bus': (-0.62, -1, 0.1)}.get(VIEW, (0, -1, 0.45))).normalized(); cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); C.objects.link(co); sc.camera = co; co.location = c + d * R * 8; co.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); cam.type = 'ORTHO'; cam.ortho_scale = 2 * R; cam.clip_start = 0.001
 light('AREA', c + Vector((-3, -4, 5)) * R, 420 * R * R, (1, 0.9, 0.78), 2 * R, c); light('AREA', c + Vector((4, -1, 2)) * R, 160 * R * R, (0.7, 0.85, 1), 2 * R, c); light('AREA', c + Vector((1, 4, 3)) * R, 260 * R * R, (1, 0.95, 0.9), 2 * R, c)
 sc.render.film_transparent = True; sc.render.image_settings.color_mode = 'RGBA'; r = sc.render; render(0.6)

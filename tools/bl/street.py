@@ -183,6 +183,16 @@ z = -500 if BACK else H - 1.2; box(vent, (-2.1, -0.55, z - 3.5 + 0.02), (-1.4, -
 for c, z_ in ((-1.75, z), (-4.05, z - 3.5), (-6.35, z + 3.5), (-1.75, z - 7)):
     box(wood, (c - 0.6, -0.34, z_), (c + 0.6, -0.14, z_ + 0.2), 0.01)
     for n in range(16): ball(random.choice((clothes[0], clothes[4], grass, grass, signs[3] if False else clothes[2])), (c - 0.55 + n * 0.073, -0.24 + random.uniform(-0.06, 0.06), z_ + 0.23 + random.uniform(0, 0.09)), random.uniform(0.04, 0.065))
+if VIEW in ('roof', 'roofl', 'ledge'):  # the roof of our building, dressed
+    R = H + 12; tar = pbr('asphalt_02', 3, (0.85, 0.8, 0.78)); box(tar, (-14, 0, R), (EDGE, 14, R + 0.03), 0)
+    for lo, hi in (((-14.3, 13.7, R), (EDGE + 0.3, 14.1, R + 0.75)), ((EDGE - 0.1, -0.2, R), (EDGE + 0.3, 14.1, R + 0.75)), ((-14.3, -0.2, R), (-13.9, 14.1, R + 0.75))): box(brick, lo, hi, 0.01); box(stone, (lo[0] - 0.08, lo[1] - 0.08, R + 0.75), (hi[0] + 0.08, hi[1] + 0.08, R + 0.87), 0.02)
+    box(brick, (-13.5, 7.5, R), (-9.5, 13, R + 2.9), 0.02); box(stone, (-13.7, 7.3, R + 2.9), (-9.3, 13.2, R + 3.1), 0.02); box(green, (-12.2, 7.44, R + 0.03), (-11.1, 7.52, R + 2.15), 0.01); ball(lit, (-11.65, 7.38, R + 2.45), 0.09)
+    for x, y, k in ((-7.6, 11.6, 1.0), (-5.6, 11.9, 0.8)):
+        box(vent, (x - 0.75 * k, y - 0.6 * k, R + 0.2), (x + 0.75 * k, y + 0.6 * k, R + 0.2 + 1.1 * k), 0.03); [box(fdark, (x - 0.66 * k, y - 0.62 * k, R + 0.32 + q * 0.13 * k), (x + 0.66 * k, y - 0.6 * k, R + 0.38 + q * 0.13 * k), 0) for q in range(7)]; box(fdark, (x - 0.8 * k, y - 0.5 * k, R), (x + 0.8 * k, y + 0.5 * k, R + 0.2), 0)
+    pipe(vent, [(-9.4, 9, R + 0.25), (-8.6, 9, R + 0.25), (-8.6, 11.4, R + 0.25)], 0.09); [(cyl(vent, (x, y, R + 0.45), 0.13, 0.9), cyl(vent, (x, y, R + 0.98), 0.22, 0.2, r2=0.05)) for x, y in ((-3.2, 12.7), (0.4, 9.8), (-12.8, 4.6))]
+    for i in range(9): box(wood, (-0.2 + 0.0 * i, 11.2 + i * 0.16, R + 0.42), (1.2, 11.33 + i * 0.16, R + 0.46), 0.004) if i < 4 else None
+    [box(wood, (x, y, R), (x + 0.08, y + 0.08, R + 0.42), 0) for x in (-0.15, 1.05) for y in (11.25, 11.72)]
+    for x, y in ((-0.6, 13.1), (0.6, 13.15), (1.2, 7.0)): box(wood, (x - 0.35, y - 0.25, R), (x + 0.35, y + 0.25, R + 0.4), 0.02); [ball(random.choice((grass, clothes[0], clothes[4], grass)), (x + random.uniform(-0.3, 0.3), y + random.uniform(-0.2, 0.2), R + 0.42 + random.uniform(0, 0.16)), random.uniform(0.07, 0.13)) for _ in range(22)]
 light('SUN', (-46, -66, 60), 6.2, (1, 0.8, 0.58), 0.009, (0, 0, 0))
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; t = w.node_tree; bg = next(n for n in t.nodes if n.type == 'BACKGROUND'); N_ = t.nodes.new; g = N_('ShaderNodeTexCoord'); sp = N_('ShaderNodeSeparateXYZ'); rp = N_('ShaderNodeValToRGB'); t.links.new(g.outputs['Generated'], sp.inputs[0]); t.links.new(sp.outputs[2], rp.inputs[0])
 e = rp.color_ramp.elements; e[0].color = (0.95, 0.86, 0.76, 1); e[0].position = 0.0; e[1].position = 0.55; e[1].color = (0.07, 0.24, 0.7, 1); q_ = e.new(0.1); q_.color = (0.5, 0.68, 0.95, 1)
@@ -195,6 +205,10 @@ V = {'cling': dict(p=(-0.75, -3.0, H + 1.75), a=(1.35, 0.6, H - 0.15), lens=20, 
      'up': dict(p=(0.9, -1.7, H - 3.2), a=(0.2, 0.3, H + 1.6), lens=18, f=11, sub=(0.35, -0.09, H - 1.0)),
      'face': dict(p=(0.02, -1.25, H + 0.62), a=(0.62, 0.3, H + 0.3), lens=24, f=6, sub=(0.35, -0.09, H - 1.0)),
      'curb': dict(p=(26.0, -33.0, 1.5), a=(15.5, 6, 4.6), lens=22, f=16, sub=(26, -24, 0.16)),
+     'roof': dict(p=(-6.2, 1.4, H + 13.75), a=(-2.2, 22, H + 12.3), lens=24, f=16, sub=(0, 6, H + 12)),
+     'roofl': dict(p=(-4.6, 2.6, H + 12.3), a=(-2.6, 13, H + 13.2), lens=22, f=16, sub=(0, 6, H + 12)),
+     'swing': dict(p=(16, -46, 60), a=(16, 60, 54), lens=22, f=16, sub=(16, -30, 60)),
+     'canyon': dict(p=(20.5, -10, 1.3), a=(14, 16, 26), lens=17, f=16, sub=(16, -5, 0)),
      'far': dict(p=(14.5, -19, H + 4), a=(4.6, 3, H + 1.2), lens=26, f=16, sub=(0.35, -0.09, H - 1.0))}[VIEW or 'cling']
 flush()
 if '--plate' not in sys.argv: card('cling', PB, V['sub'], 1.72, None, emit=0.1)

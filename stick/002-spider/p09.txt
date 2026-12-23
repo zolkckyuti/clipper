@@ -1,0 +1,17 @@
+0.12 | You have never been this hungry.
+0.25 | You order a pizza.
+0.25 | You order four.
+0.30 | You take a bite.
+0.35 | And you can't swallow.
+0.40 | Spiders don't really chew.
+0.25 | Their digestion starts outside the body.
+0.25 | They bring up digestive juice, cover the food with it,
+0.12 | wait until it goes soft,
+0.12 | and drink it.
+0.55 | You look at the pizza.
+0.45 | The pizza looks at you.
+0.45 | You're so hungry.
+1.70 | And nobody is watching.
+0.60 | The cat was watching.
+0.50 | It's the worst thing you've ever done.
+0.35 | And it was delicious.

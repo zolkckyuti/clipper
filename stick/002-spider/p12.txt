@@ -1,0 +1,9 @@
+0.35 | The line holds.
+0.15 | You come down thirty floors,
+0.15 | slowly,
+0.15 | backwards,
+0.45 | and not in a way you want anyone to film.
+0.30 | You're on the ground.
+0.40 | You're alive.
+0.60 | And you look up for the cat.
+0.80 | The cat took the elevator.

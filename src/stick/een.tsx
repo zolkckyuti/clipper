@@ -11,7 +11,7 @@ const Flower: React.FC<{x: number; y: number; r: number; a?: number; line?: numb
   {[0, 72, 144, 216, 288].map((q) => <circle key={q} cy={-r * 0.55} r={r * 0.42} transform={`rotate(${q})`} fill={WHITE} />)}<circle r={r * 0.27} fill={AMBER} /></g>;
 const bent = (a: P, b: P, l: number, bend: number): P => { const m = ik(a, b, l, l, bend); return [lerp((a[0] + b[0]) / 2, m[0], 1.75), lerp((a[1] + b[1]) / 2, m[1], 1.75)]; };
 /** the six new eyes on the forehead and temples: x, y, radius, order of opening */
-const SIX: [number, number, number, number][] = [[2, -37, 10, 0], [34, -37, 10, 3], [-24, -33, 9, 1], [58, -30, 9, 4], [-44, -8, 9.5, 2], [70, -4, 7.5, 5]];
+const SIX: [number, number, number, number][] = [[2, -37, 10, 0], [34, -37, 10, 3], [-24, -33, 9, 1], [58, -30, 9, 4], [-55, -6, 9.5, 2], [70, -6, 7.5, 5]];
 const Six: React.FC<{n: number; t: number; look?: [number, number]}> = ({n, t, look}) => <>{SIX.map(([x, y, r, o]) => { const k = cl(n - o), b = (t * 0.9 + o * 0.53) % 2.6 < 0.12 ? 0.1 : 1, v = Math.floor(t * 2.2 + o * 0.7), l = look ?? [Math.sin(v * 5.1 + o * 2) * r * 0.35, Math.cos(v * 3.7 + o) * r * 0.3]; if (k < 0.03) return null; const h = Math.max(0.12, k * b);
   return <g key={o} transform={`translate(${x},${y})`}><ellipse rx={r + 3} ry={(r + 3) * h} fill={INK} />{h > 0.3 && <g transform={`translate(${l[0]},${l[1]}) scale(1,${h})`}><circle r={r * 0.62} fill={AMBER} /><circle r={r * 0.28} fill={INK} /><circle cx={r * 0.3} cy={-r * 0.35} r={r * 0.24} fill="#fff" /></g>}</g>; })}</>;
 /** the fringe, zigzag points; pushed up by k */
@@ -36,7 +36,7 @@ export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
   const {mouth = 'smile', brow = 0, lift = 0, lid = 0, eye = 1, look = [0, 0]} = face;
   const bendOf = (p: P, side: number) => (p[1] < -185 ? side : -side);
   const br = Math.sin(t * 2.6) * 2 + bob, hy = -332 + br * 1.4, ph = (t + id.length * 0.7) % 3.4, blink = ph < 0.13 ? 1 : 0;
-  const ex = 6 + turn * 8, op = (1 - lid) * (1 - blink), w = 13 * eye, h = 23 * eye;
+  const ex = 6 + turn * 8, op = (1 - lid) * (1 - blink), ek = part > 0.4 ? Math.min(eye, 1.12) : eye, w = 13 * ek, h = 23 * ek;
   const M = {smile: <path d="M-12,0 Q0,12 12,0" />, flat: <path d="M-9,3 L9,3" />, smirk: <path d="M-11,4 Q4,9 13,-5" />, worry: <path d="M-12,7 Q-6,-2 0,4 Q6,10 12,1" />,
     o: <ellipse cy={4} rx={6} ry={8} fill={INK} />, yawn: <ellipse cy={3} rx={12} ry={15} fill="#e2574c" />, yell: <path d="M-18,-8 L18,-8 Q18,18 0,18 Q-18,18 -18,-8Z" fill="#e2574c" strokeLinejoin="round" />,
     chew: <path d={`M-10,${3 + Math.sin(t * 16) * 2} Q0,${7 + Math.sin(t * 16) * 5} 10,${3 - Math.sin(t * 16) * 2}`} />}[mouth];
@@ -64,7 +64,7 @@ export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
           <g transform={`translate(${ex + 4},42)`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round">{M}</g>
           <path d={`${zig} L92,-20 Q84,-96 0,-100 Q-84,-96 -94,-20Z`} fill={HAIR} /><path d={zig} fill="none" stroke={INK} strokeWidth={6} />
           <path d="M-62,-26 Q-46,-62 -14,-72" stroke={SHINE} strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M2,-74 L10,-74" stroke={SHINE} strokeWidth={9} strokeLinecap="round" />
-          {(brow !== 0 || lift > 2) && <path d={`M${ex + 14},${-30 - lift * 0.4 - brow * 6} L${ex + 42},${-30 - lift * 0.4 + brow * 6}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</>}
+          {(brow !== 0 || lift > 2) && !(eyes > 0 && part > 0.4) && <path d={`M${ex + 14},${-30 - lift * 0.4 - brow * 6} L${ex + 42},${-30 - lift * 0.4 + brow * 6}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</>}
       </g></g>
       {back && armL}
       <Arm a={[42, -224 + br]} b={aR} bend={bendOf(aR, 1)} c={WHITE} hair={hair} sway={Math.sin(t * 9 + 1) * (0.25 + wind)} />

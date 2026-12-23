@@ -1,0 +1,33 @@
+0.12 | Something small walks up the wall next to you.
+0.30 | It's the spider.
+0.25 | Same one.
+0.35 | It isn't holding on.
+0.20 | It isn't tired.
+0.20 | The wind goes right over it.
+0.35 | It has the same hairs as you.
+0.15 | The same eyes.
+0.15 | The same legs.
+0.15 | The same silk.
+0.30 | It was never stronger than you.
+0.45 | It was just smaller.
+0.40 | That was the real power.
+0.25 | And it's the one thing the bite couldn't give you.
+0.40 | The spider looks at you.
+0.25 | It touches the wall, just for a second.
+0.30 | And it jumps.
+0.40 | And behind it, there's the thread.
+0.40 | You finally look at it.
+0.25 | Before every jump, a jumping spider glues a line to the spot where it's standing.
+0.25 | If the jump goes wrong, the line catches it.
+0.35 | It never trusted its legs.
+0.20 | It never trusted its grip.
+0.25 | It always had a way back.
+0.45 | You have one line left.
+0.20 | It's hanging off the last building,
+0.12 | and it's already been used.
+0.25 | So you do what a lot of spiders do with an old web.
+0.40 | You eat it.
+0.55 | You wait.
+0.30 | You feel it coming.
+0.30 | You touch the wall, just for a second.
+0.40 | And you let go.
