@@ -1,5 +1,5 @@
 """Realistic kitchen with the drawn stickman in it (Blender Cycles, CC0 Poly Haven assets from tools/bl/ph.py).
-/root/bl/bin/python tools/bl/kitchen.py --view wide|floor|ceiling|bite|eggs --pip DIR_OF_PNGS --out x.png [--w 1920 --spp 96 --ev 0.4]   (needs: pip install bpy)"""
+/root/bl/bin/python tools/bl/kitchen.py --view wide|floor|ceiling|bite|eggs --pip DIR_OF_PNGS --out x.png [--w 1920 --spp 96 --ev 0.4] [--plate: background, camera and depth for src/stick4, OUT without extension]   (needs: pip install bpy)"""
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent)); from kit import *
 # materials
 TEAL = (0.012, 0.17, 0.165); teal = pbr('kitchen_wood', 0.9, TEAL, rough=0.62, nor=0.5, hue=(0.05, 0.3)); wall = pbr('painted_plaster_wall', 1.7, (0.15, 0.36, 0.46), nor=1.2); floor = pbr('floor_tiles_06', 1.5, (1.9, 1.62, 1.4), rough=0.42); oak = pbr('oak_veneer_01', 0.8, (0.9, 0.62, 0.38), rough=0.75)
@@ -61,7 +61,9 @@ V = {'wide': dict(p=(0.35, -4.35, 1.42), a=(0.12, -0.4, 1.02), lens=26, f=2.8, s
 def top(x, y):
     """height of the table cloth at this spot"""
     bpy.context.view_layer.update(); h = sc.ray_cast(bpy.context.evaluated_depsgraph_get(), (x, y, 1.0), (0, 0, -1)); return h[1].z if h[0] else T
-if VIEW == 'floor': card('scared', PB, V['sub'], 0.115, V['p']); card('ant', (-590, -700, 1160, 730), (0.06, -1.73, 0), 0.115, V['p'])
+PLATE = '--plate' in sys.argv
+if PLATE: print('TABLE', top(1.83, -1.76))
+elif VIEW == 'floor': card('scared', PB, V['sub'], 0.115, V['p']); card('ant', (-590, -700, 1160, 730), (0.06, -1.73, 0), 0.115, V['p'])
 elif VIEW == 'ceiling': card('ceiling', PB, V['sub'], 1.62, V['p'], math.pi)
 elif VIEW == 'bite': card('bite', PB, (2.1, -0.8, 0), 1.36, V['p']); card('spider', (-200, -230, 400, 240), (*V['sub'][:2], top(*V['sub'][:2]) + 0.001), 0.145, V['p'])
 elif VIEW == 'eggs':
@@ -69,4 +71,5 @@ elif VIEW == 'eggs':
     for i in range(8): ex, ey = 1.7 + i * 0.1, -1.36 + 0.012 * math.sin(i * 2.4); o = ball(flat('egg', random.choice(((0.78, 0.5, 0.33), (0.86, 0.66, 0.5), (0.82, 0.57, 0.4))), 0.5, bump=0.05), (ex, ey, top(ex, ey) + 0.026), 0.027, (1, 1, 1.27)); o.rotation_euler = (math.pi / 2, 0, 0.5 * math.sin(i * 2.1))
     ph('brass_pan_01', (2.74, -1.42, top(2.74, -1.42)), 2.2); ph('jug_01', (1.36, -1.42, top(1.36, -1.42)), 0.4)
 else: card('stand', PB, V['sub'], 1.72, V['p'])
-shoot(V); render(0.4)
+if PLATE: plate(V, 1.1, OUT)
+else: shoot(V); render(0.4)

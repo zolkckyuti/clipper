@@ -1,0 +1,50 @@
+// Realistic world, fast: each background is one path-traced Blender picture (tools/bl, --plate) with its depth. Here the picture is laid back over
+// that depth as a mesh, so the camera can move through it, and the drawn characters stand inside it as cards (hidden by things in front, with a
+// soft shadow on the surface behind them). Units are metres, z is up, exactly as in Blender.
+import * as THREE from 'three';
+import {renderToStaticMarkup} from 'react-dom/server';
+import type {ReactElement} from 'react';
+import {staticFile} from 'remotion';
+export type V = [number, number, number];
+export type Plate = {mesh: THREE.Mesh; m: THREE.Matrix4; ty: number};
+type Meta = {m: number[][]; tx: number; ty: number; w: number; h: number};
+const FAR = 900;
+export const loadPlate = async (n: string): Promise<Plate> => {
+  const u = (e: string) => staticFile(`stick/plates/${n}.${e}`), [j, b, tex] = await Promise.all([fetch(u('json')).then((r) => r.json()) as Promise<Meta>, fetch(u('bin')).then((r) => r.arrayBuffer()), new THREE.TextureLoader().loadAsync(u('jpg'))]);
+  const d = new Float32Array(b), {w, h, tx, ty} = j, pos = new Float32Array(w * h * 3), uv = new Float32Array(w * h * 2), dep = new Float32Array(w * h), ix: number[] = [];
+  for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { const z = d[k]; pos[k * 3] = ((2 * x) / (w - 1) - 1) * tx * z; pos[k * 3 + 1] = (1 - (2 * y) / (h - 1)) * ty * z; pos[k * 3 + 2] = -z; uv[k * 2] = x / (w - 1); uv[k * 2 + 1] = 1 - y / (h - 1); dep[k] = z;
+    if (x && y) { const a = k - w - 1, c = k - w, e = k - 1; ix.push(a, e, c, c, e, k); } }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('dep', new THREE.BufferAttribute(dep, 1)); g.setIndex(ix);
+  tex.colorSpace = THREE.NoColorSpace; tex.generateMipmaps = false; tex.minFilter = THREE.LinearFilter;
+  const mat = new THREE.ShaderMaterial({uniforms: {map: {value: tex}, haze: {value: 0}}, side: THREE.DoubleSide,
+    vertexShader: 'attribute float dep; varying vec2 u; varying float d; void main(){ u = uv; d = dep; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `uniform sampler2D map; uniform float haze; varying vec2 u; varying float d; void main(){ vec3 c = texture2D(map, u).rgb; float k = d > ${FAR - 60}.0 ? 0.0 : (1.0 - exp(-d * haze)); gl_FragColor = vec4(mix(c, vec3(0.70, 0.80, 0.92), k), 1.0); }`});
+  const m = new THREE.Matrix4().set(...(j.m.flat() as Parameters<THREE.Matrix4['set']>)), mesh = new THREE.Mesh(g, mat); mesh.matrixAutoUpdate = false; mesh.matrix.copy(m); mesh.frustumCulled = false;
+  return {mesh, m, ty};
+};
+/** one drawn character on a flat card. p = the point where its feet are; n = way the card faces ('cam' or a fixed direction); wall: shadow offset */
+export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number};
+export class Card {
+  c = document.createElement('canvas'); s = document.createElement('canvas'); t = new THREE.CanvasTexture(this.c); st = new THREE.CanvasTexture(this.s); g = new THREE.Group(); a: THREE.Mesh; b: THREE.Mesh; last = '';
+  constructor(public box: CardP['box'], px: number) {
+    const [x, y, w, h] = box; this.c.width = Math.round(w * px); this.c.height = Math.round(h * px); this.s.width = this.c.width >> 1; this.s.height = this.c.height >> 1;
+    for (const q of [this.t, this.st]) { q.colorSpace = THREE.NoColorSpace; q.premultiplyAlpha = true; q.anisotropy = 4; }
+    const geo = new THREE.PlaneGeometry(w / 410, h / 410); geo.translate((x + w / 2) / 410, -(y + h / 2) / 410, 0);
+    const mk = (map: THREE.Texture) => new THREE.MeshBasicMaterial({map, transparent: true, premultipliedAlpha: true, side: THREE.DoubleSide, depthWrite: false, toneMapped: false});
+    this.a = new THREE.Mesh(geo, mk(this.t)); this.b = new THREE.Mesh(geo, mk(this.st)); this.b.renderOrder = 1; this.a.renderOrder = 2; this.g.add(this.a, this.b);
+  }
+  async draw(p: CardP) {
+    const mk = renderToStaticMarkup(p.el); if (mk === this.last) return; this.last = mk; const [x, y, w, h] = this.box, im = new Image();
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${this.c.width}" height="${this.c.height}">${mk}</svg>`); await im.decode();
+    const g = this.c.getContext('2d')!, s = this.s.getContext('2d')!; g.clearRect(0, 0, this.c.width, this.c.height); g.filter = p.blur ? `blur(${p.blur}px)` : 'none'; g.drawImage(im, 0, 0, this.c.width, this.c.height); this.t.needsUpdate = true;
+    if (p.sh) { s.globalCompositeOperation = 'source-over'; s.clearRect(0, 0, this.s.width, this.s.height); s.filter = `blur(${p.sh.b}px)`; s.drawImage(this.c, 0, 0, this.s.width, this.s.height); s.filter = 'none'; s.globalCompositeOperation = 'source-in'; s.fillStyle = '#0a0814'; s.fillRect(0, 0, this.s.width, this.s.height); this.st.needsUpdate = true; }
+  }
+  place(p: CardP, cam: THREE.Camera) {
+    const at = new THREE.Vector3(...p.p), n = p.n ? new THREE.Vector3(...p.n) : new THREE.Vector3(cam.position.x - at.x, cam.position.y - at.y, 0); n.normalize();
+    const up = new THREE.Vector3(0, 0, 1), r = new THREE.Vector3().crossVectors(up, n).normalize(), u = new THREE.Vector3().crossVectors(n, r), M = new THREE.Matrix4().makeBasis(r, u, n), roll = new THREE.Matrix4().makeRotationZ(p.roll ?? 0);
+    for (const [m, o] of [[this.a, [0, 0, 0]], [this.b, p.sh?.o ?? [0, 0, 0]]] as [THREE.Mesh, V][]) { m.matrixAutoUpdate = false; m.matrix.makeTranslation(at.x + o[0], at.y + o[1], at.z + o[2]);
+      if (m === this.b && p.sh?.flat) m.matrix.multiply(new THREE.Matrix4().makeBasis(r, new THREE.Vector3(0.35, 0.75, 0), new THREE.Vector3(0, 0, 1))); else m.matrix.multiply(M);
+      m.matrix.multiply(roll).scale(new THREE.Vector3(p.h, p.h, p.h)); }
+    this.b.visible = !!p.sh; (this.b.material as THREE.MeshBasicMaterial).opacity = p.sh?.a ?? 0; (this.a.material as THREE.MeshBasicMaterial).color.setRGB(...(p.tint ?? [1, 1, 1]), THREE.LinearSRGBColorSpace);
+  }
+}

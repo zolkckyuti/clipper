@@ -1,0 +1,70 @@
+{
+ "dur": 23.11,
+ "lines": [
+  {
+   "t": "You are stuck to the outside of a skyscraper.",
+   "a": 0.25,
+   "b": 2.511
+  },
+  {
+   "t": "Thirty floors up.",
+   "a": 2.611,
+   "b": 3.541
+  },
+  {
+   "t": "And you can't get down.",
+   "a": 3.721,
+   "b": 4.871
+  },
+  {
+   "t": "Your hands work.",
+   "a": 5.221,
+   "b": 6.235
+  },
+  {
+   "t": "Your feet work.",
+   "a": 6.335,
+   "b": 7.304
+  },
+  {
+   "t": "Every power from the comics works.",
+   "a": 7.404,
+   "b": 9.178
+  },
+  {
+   "t": "That is exactly the problem.",
+   "a": 9.358,
+   "b": 10.879
+  },
+  {
+   "t": "Four days ago, you thought this was the best thing that ever happened to you.",
+   "a": 11.279,
+   "b": 15.155
+  },
+  {
+   "t": "It starts in your kitchen.",
+   "a": 15.555,
+   "b": 16.827
+  },
+  {
+   "t": "Something small walks across the table.",
+   "a": 16.947,
+   "b": 18.971
+  },
+  {
+   "t": "You lean in.",
+   "a": 19.171,
+   "b": 19.973
+  },
+  {
+   "t": "It leans in too.",
+   "a": 20.123,
+   "b": 21.155
+  },
+  {
+   "t": "Then, it jumps.",
+   "a": 21.505,
+   "b": 22.41
+  }
+ ]
+}

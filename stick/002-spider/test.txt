@@ -1,0 +1,13 @@
+0.10 | You are stuck to the outside of a skyscraper.
+0.18 | Thirty floors up.
+0.35 | And you can't get down.
+0.10 | Your hands work.
+0.10 | Your feet work.
+0.18 | Every power from the comics works.
+0.40 | That is exactly the problem.
+0.40 | Four days ago, you thought this was the best thing that ever happened to you.
+0.12 | It starts in your kitchen.
+0.20 | Something small walks across the table.
+0.15 | You lean in.
+0.35 | It leans in too.
+0.70 | Then, it jumps.

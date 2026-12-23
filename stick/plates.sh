@@ -1,0 +1,3 @@
+# bash stick/plates.sh street:cling kitchen:bite ...   -> public/stick/plates/<view>.{jpg,json,bin} (Cycles background, camera, depth)
+mkdir -p public/stick/plates
+for x in "$@"; do a=$SECONDS; /root/bl/bin/python tools/bl/${x%%:*}.py --view ${x#*:} --plate --out public/stick/plates/${x#*:} --w ${W:-2240} --spp ${SPP:-16} 2>&1 | grep -E "Error|error|TABLE" | grep -v CUEW; rm -f public/stick/plates/${x#*:}.png; echo "PLATE $x $((SECONDS-a))s"; done

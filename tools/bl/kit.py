@@ -67,3 +67,23 @@ def shoot(V):
 def render(ev):
     r = sc.render; r.engine = 'CYCLES'; cy_ = sc.cycles; cy_.device = 'CPU'; cy_.samples = SPP; cy_.use_adaptive_sampling = True; cy_.adaptive_threshold = 0.03; cy_.use_denoising = True; cy_.denoiser = 'OPENIMAGEDENOISE'; cy_.max_bounces = 7; cy_.diffuse_bounces = 4; cy_.glossy_bounces = 3; cy_.transparent_max_bounces = 12; cy_.caustics_reflective = cy_.caustics_refractive = False; cy_.sample_clamp_indirect = 6
     r.resolution_x = W; r.resolution_y = W * 9 // 16; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Punchy'; sc.view_settings.exposure = arg('ev', ev); r.filepath = OUT; bpy.ops.render.render(write_still=True)
+
+def plate(V, ev, out, spare=0.84):
+    """background without characters, a little wider than the shot, plus camera and depth, for src/stick4 (the camera then moves in three.js)
+    writes out.jpg, out.json {m: camera matrix (row major), tx, ty: tangent of half the view, w, h: depth grid} and out.bin (float32 depth)"""
+    import json, time, numpy as np; t0 = time.time()
+    shoot(dict(V, lens=V['lens'] * spare)); cam = sc.camera; cam.data.dof.use_dof = False; bpy.context.view_layer.update()
+    tx = 18 / (V['lens'] * spare); ty = tx * 9 / 16; w, h = 800, 450; m = cam.matrix_world; o = m.translation; R = m.to_3x3(); dg = bpy.context.evaluated_depsgraph_get(); d = np.full((h, w), 900.0, np.float32)
+    from mathutils.bvhtree import BVHTree
+    vs, fs = [], []  # one search tree for the whole scene
+    for i in dg.object_instances:
+        if i.object.type not in ('MESH', 'CURVE', 'FONT'): continue
+        me = i.object.to_mesh(); n = len(vs); mw = i.matrix_world.copy(); vs.extend(mw @ q.co for q in me.vertices); fs.extend(tuple(n + k for k in f.vertices) for f in me.polygons); i.object.to_mesh_clear()
+    tree = BVHTree.FromPolygons(vs, fs)
+    for j in range(h):
+        v = (1 - 2 * j / (h - 1)) * ty
+        for i in range(w):
+            r_ = R @ Vector(((2 * i / (w - 1) - 1) * tx, v, -1)); L = r_.length; hit = tree.ray_cast(o, r_ / L)[3]
+            if hit is not None: d[j, i] = min(900.0, hit / L)
+    print('DEPTH', round(time.time() - t0, 1), 's'); d.tofile(out + '.bin'); json.dump(dict(m=[list(q) for q in m], tx=tx, ty=ty, w=w, h=h), open(out + '.json', 'w')); sys.stdout.flush()
+    global OUT; OUT = out + '.png'; render(ev); im = bpy.data.images.load(out + '.png'); im.file_format = 'JPEG'; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94; sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'; sc.view_settings.exposure = 0; im.save_render(out + '.jpg', scene=sc)
