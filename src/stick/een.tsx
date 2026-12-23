@@ -5,11 +5,17 @@ import React from 'react';
 import {INK, cl, ik, lerp, type PipP} from './rig';
 type P = [number, number];
 const HAIR = '#24222e', SHINE = '#74748c', CLOTH = '#2c2b38', WHITE = '#fdfbf8', SHADE = '#cfcbdd', AMBER = '#ffa51f';
-export type EenP = Omit<PipP, 'who' | 'pizza'> & {/** with back: the face still looks at the camera, over the shoulder */ peek?: boolean; /** thin spider hairs on the arms: 0 none, 1 grown (from part 3 of script 002 on) */ hair?: number; /** how hard the air moves them */ wind?: number};
+export type EenP = Omit<PipP, 'who' | 'pizza'> & {/** with back: the face still looks at the camera, over the shoulder */ peek?: boolean; /** thin spider hairs on the arms: 0 none, 1 grown (from part 3 of script 002 on) */ hair?: number; /** how hard the air moves them */ wind?: number; /** the six extra eyes (script 002, part 4 on): how many are open, 0..6 */ eyes?: number; /** fringe pushed up, 0..1: shows both big eyes and the extra ones */ part?: number; /** where the extra eyes look, each its own way when not given */ look6?: [number, number]};
 const Flower: React.FC<{x: number; y: number; r: number; a?: number; line?: number}> = ({x, y, r, a = 0, line = 0}) => <g transform={`translate(${x},${y}) rotate(${a})`}>
   {line > 0 && [0, 72, 144, 216, 288].map((q) => <circle key={q} cy={-r * 0.55} r={r * 0.42 + line} transform={`rotate(${q})`} fill={INK} />)}
   {[0, 72, 144, 216, 288].map((q) => <circle key={q} cy={-r * 0.55} r={r * 0.42} transform={`rotate(${q})`} fill={WHITE} />)}<circle r={r * 0.27} fill={AMBER} /></g>;
 const bent = (a: P, b: P, l: number, bend: number): P => { const m = ik(a, b, l, l, bend); return [lerp((a[0] + b[0]) / 2, m[0], 1.75), lerp((a[1] + b[1]) / 2, m[1], 1.75)]; };
+/** the six new eyes on the forehead and temples: x, y, radius, order of opening */
+const SIX: [number, number, number, number][] = [[2, -37, 10, 0], [34, -37, 10, 3], [-24, -33, 9, 1], [58, -30, 9, 4], [-44, -8, 9.5, 2], [70, -4, 7.5, 5]];
+const Six: React.FC<{n: number; t: number; look?: [number, number]}> = ({n, t, look}) => <>{SIX.map(([x, y, r, o]) => { const k = cl(n - o), b = (t * 0.9 + o * 0.53) % 2.6 < 0.12 ? 0.1 : 1, v = Math.floor(t * 2.2 + o * 0.7), l = look ?? [Math.sin(v * 5.1 + o * 2) * r * 0.35, Math.cos(v * 3.7 + o) * r * 0.3]; if (k < 0.03) return null; const h = Math.max(0.12, k * b);
+  return <g key={o} transform={`translate(${x},${y})`}><ellipse rx={r + 3} ry={(r + 3) * h} fill={INK} />{h > 0.3 && <g transform={`translate(${l[0]},${l[1]}) scale(1,${h})`}><circle r={r * 0.62} fill={AMBER} /><circle r={r * 0.28} fill={INK} /><circle cx={r * 0.3} cy={-r * 0.35} r={r * 0.24} fill="#fff" /></g>}</g>; })}</>;
+/** the fringe, zigzag points; pushed up by k */
+const ZP: P[] = [[-92, 30], [-74, 74], [-60, 18], [-42, 66], [-24, 8], [-8, 50], [8, -44], [58, -40], [78, 66], [92, 20]], UP: P[] = [[-92, 6], [-84, 30], [-66, -34], [-50, -36], [-34, -58], [-14, -54], [8, -64], [50, -60], [80, -20], [92, 4]];
 const mix = (a: P, b: P, k: number): P => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
 /** thin arm with a wide tee sleeve over its first part */
 const Arm: React.FC<{a: P; b: P; bend: number; c: string; hair?: number; sway?: number}> = ({a, b, bend, c, hair = 0, sway = 0}) => {
@@ -25,7 +31,8 @@ const BODY = 'M-40,-250 Q-56,-246 -58,-222 L-66,-112 Q-66,-104 -58,-104 L58,-104
 const BACK = 'M4,-104 Q12,-128 30,-140 Q32,-116 46,-100 Q64,-114 88,-114 Q76,-92 82,-70 Q102,-66 118,-46 Q98,-36 96,-10 Q112,8 116,36 Q100,34 90,40 Q96,76 88,112 Q74,76 54,60 L-54,60 Q-74,78 -88,114 Q-96,76 -90,40 Q-102,36 -118,38 Q-112,8 -96,-10 Q-100,-36 -120,-50 Q-102,-68 -82,-72 Q-80,-96 -88,-118 Q-62,-114 -42,-102 Q-34,-124 -20,-144 Q-6,-124 4,-104Z';
 const ZIG = 'M-92,30 L-74,74 L-60,18 L-42,66 L-24,8 L-8,50 L8,-44 L58,-40 L78,66 L92,20';
 
-export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, bob = 0, head = 0, aL = [-66, -120], aR = [66, -120], fL = [-24, 0], fR = [24, 0], face = {}, back, t, squash = 0, prop, cut, peek, hair = 0, wind = 0}) => {
+export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, bob = 0, head = 0, aL = [-66, -120], aR = [66, -120], fL = [-24, 0], fR = [24, 0], face = {}, back, t, squash = 0, prop, cut, peek, hair = 0, wind = 0, eyes = 0, part = 0, look6}) => {
+  const zig = part > 0 ? 'M' + ZP.map((q, i) => mix(q, UP[i], part)).join(' L') : ZIG;
   const {mouth = 'smile', brow = 0, lift = 0, lid = 0, eye = 1, look = [0, 0]} = face;
   const bendOf = (p: P, side: number) => (p[1] < -185 ? side : -side);
   const br = Math.sin(t * 2.6) * 2 + bob, hy = -332 + br * 1.4, ph = (t + id.length * 0.7) % 3.4, blink = ph < 0.13 ? 1 : 0;
@@ -52,9 +59,10 @@ export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
         {back && !peek ? <path d="M-62,-30 Q0,-64 62,-30" stroke={SHINE} strokeWidth={9} fill="none" strokeLinecap="round" /> : <>
           <circle r={78} fill={WHITE} stroke={INK} strokeWidth={7} /><g clipPath={`url(#${id}hc)`}><path d="M-90,-20 Q-40,58 50,62 L40,90 L-90,90Z" fill={SHADE} /></g>
           <ellipse cx={ex + 48} cy={34} rx={11} ry={6} fill="#ff9d8a" opacity={0.75} />
-          <g transform={`translate(${ex + 28},4)`}>{op > 0.25 ? <><g transform={`scale(1,${op})`}><rect x={-w} y={-h} width={2 * w} height={2 * h} rx={w} fill={INK} /><g transform={`translate(${look[0]},${look[1]})`}><rect x={-w * 0.58} y={h * 0.02} width={w * 1.16} height={h * 0.74} rx={w * 0.58} fill={AMBER} /><circle cx={2.5} cy={-h * 0.45} r={5.5 * eye} fill="#fff" /></g></g>{op < 0.9 && <path d={`M${-w - 5},${-h * op} L${w + 5},${-h * op}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</> : <path d={`M${-w},4 Q0,12 ${w},4`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />}</g>
+          {(part > 0.05 ? [28, -24] : [28]).map((dx) => <g key={dx} transform={`translate(${ex + dx},4)`}>{op > 0.25 ? <><g transform={`scale(1,${op})`}><rect x={-w} y={-h} width={2 * w} height={2 * h} rx={w} fill={INK} /><g transform={`translate(${look[0]},${look[1]})`}><rect x={-w * 0.58} y={h * 0.02} width={w * 1.16} height={h * 0.74} rx={w * 0.58} fill={AMBER} /><circle cx={2.5} cy={-h * 0.45} r={5.5 * eye} fill="#fff" /></g></g>{op < 0.9 && <path d={`M${-w - 5},${-h * op} L${w + 5},${-h * op}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</> : <path d={`M${-w},4 Q0,12 ${w},4`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />}</g>)}
+          {eyes > 0 && <Six n={eyes} t={t} look={look6} />}
           <g transform={`translate(${ex + 4},42)`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round">{M}</g>
-          <path d={`${ZIG} L92,-20 Q84,-96 0,-100 Q-84,-96 -94,-20Z`} fill={HAIR} /><path d={ZIG} fill="none" stroke={INK} strokeWidth={6} />
+          <path d={`${zig} L92,-20 Q84,-96 0,-100 Q-84,-96 -94,-20Z`} fill={HAIR} /><path d={zig} fill="none" stroke={INK} strokeWidth={6} />
           <path d="M-62,-26 Q-46,-62 -14,-72" stroke={SHINE} strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M2,-74 L10,-74" stroke={SHINE} strokeWidth={9} strokeLinecap="round" />
           {(brow !== 0 || lift > 2) && <path d={`M${ex + 14},${-30 - lift * 0.4 - brow * 6} L${ex + 42},${-30 - lift * 0.4 + brow * 6}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</>}
       </g></g>

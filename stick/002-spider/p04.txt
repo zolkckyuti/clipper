@@ -1,0 +1,26 @@
+0.12 | Around midnight, your forehead itches.
+0.25 | You scratch it.
+0.30 | And you poke yourself in the eye.
+0.50 | You have a new eye.
+0.40 | You have six new eyes.
+0.45 | A jumping spider has eight,
+0.12 | and they split the work.
+0.25 | The small ones see almost all the way around,
+0.15 | but all they really tell you is:
+0.25 | something moved.
+0.40 | The two big ones in front work like tiny telescopes.
+0.30 | Sharp,
+0.15 | but so narrow that you only see a small piece at a time.
+0.35 | So now you can see behind you.
+0.25 | You can see the ceiling and the floor together.
+0.30 | And you can't read a text message,
+0.20 | because it doesn't fit.
+0.70 | Something moves behind you.
+0.20 | You spin around.
+0.30 | It's the cat.
+0.35 | Something moves again.
+0.30 | Cat.
+0.45 | Something moves.
+0.35 | Still the cat.
+0.35 | You comb your hair over all of it.
+0.35 | Good thing you have the hair.
