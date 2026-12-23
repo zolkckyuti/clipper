@@ -60,7 +60,7 @@ export const Een: React.FC<EenP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
           <circle r={78} fill={WHITE} stroke={INK} strokeWidth={7} /><g clipPath={`url(#${id}hc)`}><path d="M-90,-20 Q-40,58 50,62 L40,90 L-90,90Z" fill={SHADE} /></g>
           <ellipse cx={ex + 48} cy={34} rx={11} ry={6} fill="#ff9d8a" opacity={0.75} />
           {(part > 0.05 ? [28, -24] : [28]).map((dx) => <g key={dx} transform={`translate(${ex + dx},4)`}>{op > 0.25 ? <><g transform={`scale(1,${op})`}><rect x={-w} y={-h} width={2 * w} height={2 * h} rx={w} fill={INK} /><g transform={`translate(${look[0]},${look[1]})`}><rect x={-w * 0.58} y={h * 0.02} width={w * 1.16} height={h * 0.74} rx={w * 0.58} fill={AMBER} /><circle cx={2.5} cy={-h * 0.45} r={5.5 * eye} fill="#fff" /></g></g>{op < 0.9 && <path d={`M${-w - 5},${-h * op} L${w + 5},${-h * op}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />}</> : <path d={`M${-w},4 Q0,12 ${w},4`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />}</g>)}
-          {eyes > 0 && <Six n={eyes} t={t} look={look6} />}
+          {eyes > 0 && part > 0.03 && <Six n={eyes} t={t} look={look6} />}
           <g transform={`translate(${ex + 4},42)`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round">{M}</g>
           <path d={`${zig} L92,-20 Q84,-96 0,-100 Q-84,-96 -94,-20Z`} fill={HAIR} /><path d={zig} fill="none" stroke={INK} strokeWidth={6} />
           <path d="M-62,-26 Q-46,-62 -14,-72" stroke={SHINE} strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M2,-74 L10,-74" stroke={SHINE} strokeWidth={9} strokeLinecap="round" />
