@@ -136,3 +136,8 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - Framing: `o` is [right, up, forward]; raising the camera lowers the subject. A face close-up on the wall needs about `o: [0, -0.03, 0.1], z: 1.15`, or the caption covers the mouth. Small things in `street:far` need `z` around 3.
 - Always look at one still per shot before a full render. Common faults: subject below the frame, caption over a face or hand, props too small to read.
 - `stick/stills_gl.sh` makes a bundle of about 1 GB per run and deletes it at the end. If the script is killed, delete that bundle by hand; 27 leftovers once filled the disk and broke renders and a plate.
+- Finished 2026-12-23: all 12 parts, the full video (8:49) and the Short were made. Posting text: `stick/002-spider/POST.md`.
+- Part 1 (made as a test) ends with the first lines of part 2, which suits the Short. In the full video it is cut at 16.87 s, or those lines play twice. When writing a new video, give each line to one part only.
+- `python3 stick/glitch.py <video>` finds blank or flashed frames. Run it on every render. Speed lines and silk that pass through the camera turn the whole frame white.
+- A small mistake in a finished part: render only that stretch (`--frames=A-B --muted`) and put it in with `stick/patch.sh`.
+- Render time measured: 10 to 21 minutes per part, about 2.5 hours for 9 minutes of video.
