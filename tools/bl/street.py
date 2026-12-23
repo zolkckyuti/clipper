@@ -10,6 +10,7 @@ def flush():
     for m, vs, _ in pile.values():
         fs = [tuple(i + k for k in f) for i in range(0, len(vs), 8) for f in ((0, 2, 3, 1), (4, 5, 7, 6), (0, 1, 5, 4), (2, 6, 7, 3), (0, 4, 6, 2), (1, 3, 7, 5))]
         me = bpy.data.meshes.new(m.name); me.from_pydata(vs, [], fs); me.materials.append(m); C.objects.link(bpy.data.objects.new(m.name, me))
+BACK = '--back' in sys.argv  # only what is behind our building (it still throws its shadow), so a moving camera sees real city past the edge
 H = 92.0; EDGE = 1.75; lit = flat('lit', (1, 0.66, 0.32), emit=1.7)
 brick = pbr('brick_wall_006', 2.2, (0.6, 0.54, 0.54), nor=1.6); stone = flat('stone', (0.62, 0.54, 0.43), 0.75, bump=0.5); glass = flat('glass', (0.03, 0.07, 0.11), 0.06, coat=1); frame = flat('frame', (0.75, 0.7, 0.6), 0.5)
 # our building: detailed near the camera
@@ -25,11 +26,14 @@ for fl in range(-24, 3):
     for c in range(4):  # avenue side of our building
         y = 2.0 + c * 3.0; E_ = EDGE; box(stone, (E_ - 0.05, y - 0.85, z - 0.12), (E_ + 0.16, y + 0.85, z), 0); box(stone, (E_ - 0.05, y - 0.82, z + 1.85), (E_ + 0.05, y + 0.82, z + 2.08), 0); box(lit if (fl * 7 + c * 3) % 5 == 0 else glass, (E_, y - 0.7, z), (E_ + 0.012, y + 0.7, z + 1.85), 0)
         for a_, b_, c_, d2 in ((y - 0.7, y - 0.62, z, z + 1.85), (y + 0.62, y + 0.7, z, z + 1.85), (y - 0.04, y + 0.04, z, z + 1.85), (y - 0.7, y + 0.7, z + 0.88, z + 0.96)): box(frame, (E_, a_, c_), (E_ + 0.03, b_, d2), 0)
-    box(stone, (EDGE - 0.05, -0.1, z - 0.62), (EDGE + 0.12, 14, z - 0.42), 0)
+    box(stone, (EDGE - 0.05, -0.1, z - 0.615), (EDGE + 0.12, 14, z - 0.425), 0)
 box = _b
 for o_, a_, b_ in ((0.5, 10.6, 11.2), (0.85, 11.2, 12.0), (0.3, 7.7, 8.0)): box(stone, (-14 - o_, -o_, H + a_), (EDGE + o_, 14 + o_, H + b_), 0)
 for k in range(27): box(stone, (-13.9 + k * 0.6, -0.42, H + 9.9), (-13.65 + k * 0.6, 0, H + 10.6), 0)
 for k in range(24): box(stone, (EDGE, 0.1 + k * 0.6, H + 9.9), (EDGE + 0.42, 0.35 + k * 0.6, H + 10.6), 0)
+if BACK:
+    flush(); pile.clear()
+    for o in C.objects: o.visible_camera = False
 # Manhattan: avenues every 100 m (18 m wide), cross streets every 78 m (16 m wide), our building on the corner at (EDGE, 0)
 import numpy as np
 from mathutils import noise
@@ -131,9 +135,9 @@ clothes = [flat('c%d' % i, c, 0.8) for i, c in enumerate(((0.6, 0.05, 0.05), (0.
 def person(x, y): m = random.choice(clothes); box(m, (x - 0.24, y - 0.16, 0.16), (x + 0.24, y + 0.16, 1.5), 0); box(skin, (x - 0.13, y - 0.13, 1.5), (x + 0.13, y + 0.13, 1.8), 0)
 # lanes, crossings, traffic, people
 paints = [flat('car%d' % i, c, 0.25, coat=1) for i, c in enumerate(((0.9, 0.52, 0.01), (0.9, 0.52, 0.01), (0.9, 0.52, 0.01), (0.6, 0.6, 0.62), (0.05, 0.05, 0.06), (0.5, 0.03, 0.03), (0.05, 0.13, 0.35), (0.8, 0.8, 0.78)))]; tails = [flat('tail%d' % i, c, emit=5) for i, c in enumerate(((1, 0.9, 0.7), (1, 0.05, 0.02)))]; bus = flat('bus', (0.75, 0.78, 0.82), 0.3, coat=1); busb = flat('busb', (0.03, 0.15, 0.5), 0.3, coat=1)
-def car(x, y, ax, back):
+def car(x, y, ax, back, draw=True):
     """ax 0: drives along y, 1: along x"""
-    B_ = lambda m, a0, a1, l0, l1, z0, z1: box(m, *(((x + a0, y + l0, z0), (x + a1, y + l1, z1)) if ax == 0 else ((x + l0, y + a0, z0), (x + l1, y + a1, z1))), 0)
+    B_ = lambda m, a0, a1, l0, l1, z0, z1: box(m, *(((x + a0, y + l0, z0), (x + a1, y + l1, z1)) if ax == 0 else ((x + l0, y + a0, z0), (x + l1, y + a1, z1))), 0) if draw else None
     if random.random() < 0.05: B_(bus, -1.25, 1.25, -5.8, 5.8, 0.4, 3.1); B_(glass, -1.28, 1.28, -5.5, 5.5, 1.5, 2.4); B_(busb, -1.29, 1.29, -5.82, 5.82, 0.8, 1.3); return 9
     m = random.choice(paints); B_(m, -0.92, 0.92, -2.3, 2.3, 0.35, 0.95); B_(glass, -0.8, 0.8, -1.25, 1.0, 0.95, 1.4); B_(m, -0.7, 0.7, -0.9, 0.7, 1.38, 1.48)
     for s_ in (-0.6, 0.6): B_(tails[back], s_ - 0.2, s_ + 0.2, -2.34, -2.28, 0.6, 0.78); B_(tails[1 - back], s_ - 0.2, s_ + 0.2, 2.28, 2.34, 0.6, 0.78)
@@ -145,7 +149,7 @@ for i in range(-2, 4):
     for k in (8.8, 9.2): box(yel, (x + k - 0.07, -240, 0), (x + k + 0.07, top_, 0.015), 0)
     for lane, k in enumerate((2.3, 6.7, 11.3, 15.7)):
         y = -230 + lane * 3
-        while y < top_: y += car(x + k + random.uniform(-0.2, 0.2), y, 0, int(lane > 1)) + random.uniform(5.6, 6.6 + 14 * random.random())
+        while y < top_: y += car(x + k + random.uniform(-0.2, 0.2), y, 0, int(lane > 1), not ('--plate' in sys.argv and lane in (1, 2))) + random.uniform(5.6, 6.6 + 14 * random.random())
 for j in range(-3, 9):
     y = BY(j) - 16
     for i in range(-2, 4):
@@ -172,7 +176,7 @@ for x, y, z, q in stamp['tree']: box(wood, (x - 0.12, y - 0.12, z), (x + 0.12, y
 o = cyl(wood, (0, 0, 0), 1.7, 3.4, v=16); bpy.ops.object.transform_apply(location=True); multiply(o, [((x, y, z + 1.7), 1) for x, y, z in stamp['tank']], wood); o = cyl(wood, (0, 0, 0), 1.95, 1.3, r2=0.05, v=16); multiply(o, [((x, y, z + 4.05), 1) for x, y, z in stamp['tank']], fdark)
 print('CITY', len(stamp['tree']), 'trees', sum(len(q) for k in W for q in W[k]), 'windows', sum(len(v[1]) // 8 for v in pile.values()), 'boxes')
 # life on our own wall: a lit window, an air conditioner, flower boxes
-z = H - 1.2; box(vent, (-2.1, -0.55, z - 3.5 + 0.02), (-1.4, -0.02, z - 3.5 + 0.5), 0.02); box(fdark, (-2.05, -0.56, z - 3.5 + 0.08), (-1.45, -0.55, z - 3.5 + 0.44), 0)
+z = -500 if BACK else H - 1.2; box(vent, (-2.1, -0.55, z - 3.5 + 0.02), (-1.4, -0.02, z - 3.5 + 0.5), 0.02); box(fdark, (-2.05, -0.56, z - 3.5 + 0.08), (-1.45, -0.55, z - 3.5 + 0.44), 0)
 for c, z_ in ((-1.75, z), (-4.05, z - 3.5), (-6.35, z + 3.5), (-1.75, z - 7)):
     box(wood, (c - 0.6, -0.34, z_), (c + 0.6, -0.14, z_ + 0.2), 0.01)
     for n in range(16): ball(random.choice((clothes[0], clothes[4], grass, grass, signs[3] if False else clothes[2])), (c - 0.55 + n * 0.073, -0.24 + random.uniform(-0.06, 0.06), z_ + 0.23 + random.uniform(0, 0.09)), random.uniform(0.04, 0.065))

@@ -9,7 +9,10 @@ export type V = [number, number, number];
 export type Plate = {mesh: THREE.Mesh; m: THREE.Matrix4; ty: number; spare: number};
 type Meta = {spare?: number; m: number[][]; tx: number; ty: number; w: number; h: number};
 const FAR = 900;
+/** views that also have a <view>_b plate: the same picture without our building */
+const BEHIND = ['far', 'down', 'cling'];
 export const loadPlate = async (n: string): Promise<Plate> => {
+  const hid = BEHIND.includes(n) ? await loadPlate(n + '_b') : null;
   const u = (e: string) => staticFile(`stick/plates/${n}.${e}`), [j, b, tex] = await Promise.all([fetch(u('json')).then((r) => r.json()) as Promise<Meta>, fetch(u('bin')).then((r) => r.arrayBuffer()), new THREE.TextureLoader().loadAsync(u('jpg'))]);
   const d = new Float32Array(b), {w, h, tx, ty} = j, N = w * h, JUMP = 1.12;
   // back layer: what is behind an edge, grown a little way under the thing in front, so a moving camera sees no hole
@@ -24,13 +27,14 @@ export const loadPlate = async (n: string): Promise<Plate> => {
     for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { const q = back ? src[k] : k, z = d[q], qx = q % w, qy = (q - qx) / w; pos[k * 3] = ((2 * x) / (w - 1) - 1) * tx * z; pos[k * 3 + 1] = (1 - (2 * y) / (h - 1)) * ty * z; pos[k * 3 + 2] = -z; uv[k * 2] = qx / (w - 1); uv[k * 2 + 1] = 1 - qy / (h - 1); dep[k] = z; }
     for (let y = 1; y < h; y++) for (let x = 1; x < w; x++) { const e = y * w + x, a = e - w - 1, b2 = e - w, c = e - 1; if (back && src[a] === a && src[b2] === b2 && src[c] === c && src[e] === e) continue; const lo = Math.min(dep[a], dep[b2], dep[c], dep[e]), hi = Math.max(dep[a], dep[b2], dep[c], dep[e]); if (hi > lo * JUMP) continue; ix[n++] = a; ix[n++] = c; ix[n++] = b2; ix[n++] = b2; ix[n++] = c; ix[n++] = e; }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); g.setAttribute('dep', new THREE.BufferAttribute(dep, 1)); g.setIndex(new THREE.BufferAttribute(ix.slice(0, n), 1)); return g; };
-  const m = new THREE.Matrix4().set(...(j.m.flat() as Parameters<THREE.Matrix4['set']>)), mesh = new THREE.Mesh(layer(false), mat), back = new THREE.Mesh(layer(true), mat); mesh.add(back); // last safety: the plain picture far behind everything, so a gap is never black
+  const m = new THREE.Matrix4().set(...(j.m.flat() as Parameters<THREE.Matrix4['set']>)), mesh = new THREE.Mesh(layer(false), mat), back = hid ? hid.mesh : new THREE.Mesh(layer(true), mat); mesh.add(back); // last safety: the plain picture far behind everything, so a gap is never black
   const G = 890, pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-tx * G, ty * G, -G, tx * G, ty * G, -G, -tx * G, -ty * G, -G, tx * G, -ty * G, -G]), 3)); pg.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([0, 1, 1, 1, 0, 0, 1, 0]), 2)); pg.setAttribute('dep', new THREE.BufferAttribute(new Float32Array([150, 150, 150, 150]), 1)); pg.setIndex([0, 2, 1, 1, 2, 3]);
   const safe = new THREE.Mesh(pg, mat.clone()); (safe.material as THREE.ShaderMaterial).uniforms = mat.uniforms; (safe.material as THREE.ShaderMaterial).depthWrite = false; safe.renderOrder = -1; safe.frustumCulled = false; mesh.add(safe); back.frustumCulled = false; mesh.matrixAutoUpdate = false; mesh.matrix.copy(m); mesh.frustumCulled = false;
+  if (hid) { mesh.remove(safe); hid.mesh.matrix.identity(); mat.uniforms.haze = (hid.mesh.material as THREE.ShaderMaterial).uniforms.haze; const hm = hid.mesh.material as THREE.ShaderMaterial; hm.polygonOffset = true; hm.polygonOffsetFactor = 2; hm.polygonOffsetUnits = 8; }
   return {mesh, m, ty, spare: j.spare ?? 0.84};
 };
 /** one drawn character on a flat card. p = the point where its feet are; n = way the card faces ('cam' or a fixed direction); wall: shadow offset */
-export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number};
+export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number; toLens?: number};
 export class Card {
   c = document.createElement('canvas'); s = document.createElement('canvas'); t = new THREE.CanvasTexture(this.c); st = new THREE.CanvasTexture(this.s); g = new THREE.Group(); a: THREE.Mesh; b: THREE.Mesh; last = '';
   constructor(public box: CardP['box'], px: number) {
@@ -47,7 +51,8 @@ export class Card {
     if (p.sh) { s.globalCompositeOperation = 'source-over'; s.clearRect(0, 0, this.s.width, this.s.height); s.filter = `blur(${p.sh.b}px)`; s.drawImage(this.c, 0, 0, this.s.width, this.s.height); s.filter = 'none'; s.globalCompositeOperation = 'source-in'; s.fillStyle = '#0a0814'; s.fillRect(0, 0, this.s.width, this.s.height); this.st.needsUpdate = true; }
   }
   place(p: CardP, cam: THREE.Camera) {
-    const at = new THREE.Vector3(...p.p), n = p.n ? new THREE.Vector3(...p.n) : new THREE.Vector3(cam.position.x - at.x, cam.position.y - at.y, 0); n.normalize();
+    const at = new THREE.Vector3(...p.p); if (p.toLens) { const f = new THREE.Vector3(0, 0, -1).applyQuaternion(cam.quaternion); at.lerp(cam.position.clone().addScaledVector(f, 0.075).add(new THREE.Vector3(0, 0, -p.h * 0.25)), p.toLens); }
+    const n = p.n ? new THREE.Vector3(...p.n) : new THREE.Vector3(cam.position.x - at.x, cam.position.y - at.y, 0); n.normalize();
     const up = new THREE.Vector3(0, 0, 1), r = new THREE.Vector3().crossVectors(up, n).normalize(), u = new THREE.Vector3().crossVectors(n, r), M = new THREE.Matrix4().makeBasis(r, u, n), roll = new THREE.Matrix4().makeRotationZ(p.roll ?? 0);
     for (const [m, o] of [[this.a, [0, 0, 0]], [this.b, p.sh?.o ?? [0, 0, 0]]] as [THREE.Mesh, V][]) { m.matrixAutoUpdate = false; m.matrix.makeTranslation(at.x + o[0], at.y + o[1], at.z + o[2]);
       if (m === this.b && p.sh?.flat) m.matrix.multiply(new THREE.Matrix4().makeBasis(r, new THREE.Vector3(0.35, 0.75, 0), new THREE.Vector3(0, 0, 1))); else m.matrix.multiply(M);

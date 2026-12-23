@@ -77,7 +77,7 @@ def plate(V, ev, out, spare=0.84):
     from mathutils.bvhtree import BVHTree
     vs, fs = [], []  # one search tree for the whole scene
     for i in dg.object_instances:
-        if i.object.type not in ('MESH', 'CURVE', 'FONT'): continue
+        if i.object.type not in ('MESH', 'CURVE', 'FONT') or not i.object.visible_camera: continue
         me = i.object.to_mesh(); n = len(vs); mw = i.matrix_world.copy(); vs.extend(mw @ q.co for q in me.vertices); fs.extend(tuple(n + k for k in f.vertices) for f in me.polygons); i.object.to_mesh_clear()
     tree = BVHTree.FromPolygons(vs, fs)
     for j in range(h):

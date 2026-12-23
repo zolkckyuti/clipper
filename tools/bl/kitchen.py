@@ -10,11 +10,10 @@ for lo, hi in (((-3, 0, 0), (wx0, 0.16, 2.9)), ((wx1, 0, 0), (4, 0.16, 2.9)), ((
 box(flat('ceil', (0.5, 0.47, 0.42), 0.9), (-3, -5.5, 2.75), (4, 0.1, 2.9), 0); box(trim, (-2.75, -0.018, 0), (3.6, 0, 0.13)); box(trim, (-2.75, -0.03, 2.66), (3.6, 0, 2.75), 0.012); box(splash, (-1.5, -0.012, 0.9), (1.62, 0, 1.2), 0); box(splash, (wx1 + 0.05, -0.012, 1.2), (1.62, 0, 1.5), 0)
 # window with a night street behind it
 for lo, hi in (((wx0 - 0.07, -0.03, wz0 - 0.05), (wx0, 0.1, wz1 + 0.07)), ((wx1, -0.03, wz0 - 0.05), (wx1 + 0.07, 0.1, wz1 + 0.07)), ((wx0 - 0.07, -0.034, wz1), (wx1 + 0.07, 0.104, wz1 + 0.07)), ((wx0 - 0.1, -0.12, wz0 - 0.04), (wx1 + 0.1, 0.1, wz0)), (((wx0 + wx1) / 2 - 0.018, 0.03, wz0), ((wx0 + wx1) / 2 + 0.018, 0.07, wz1)), ((wx0, 0.026, 1.68), (wx1, 0.074, 1.715))): box(trim, lo, hi, 0.005)
-bld = flat('bld', (0.03, 0.03, 0.075), 0.9); win = flat('win', (1, 0.58, 0.2), emit=4)
-for i in range(11):
-    x = -7 + i * 1.25; h = random.uniform(1.6, 4.4); y = 9 + (i % 3); box(bld, (x, y, -2), (x + 1.1, y + 1, h), 0)
-    for j in range(9):
-        if random.random() < 0.5: box(win, (x + 0.16 + (j % 3) * 0.3, y - 0.02, h - 0.4 - (j // 3) * 0.45), (x + 0.3 + (j % 3) * 0.3, y, h - 0.18 - (j // 3) * 0.45), 0)
+me = bpy.data.meshes.new('city'); me.from_pydata([(-5.5, 9, -1.6), (5.5, 9, -1.6), (5.5, 9, 7.4), (-5.5, 9, 7.4)], [], [(0, 1, 2, 3)]); u = me.uv_layers.new(); m, t, b = nodes('city')
+for i, q in enumerate(((0.55, 0.15), (1, 0.15), (1, 0.97), (0.55, 0.97))): u.data[i].uv = q
+im = t.nodes.new('ShaderNodeTexImage'); im.image = bpy.data.images.load(str(PH.parents[1] / 'public/stick/plates/far.jpg')); t.links.new(im.outputs[0], b.inputs['Emission Color']); b.inputs['Base Color'].default_value = (0, 0, 0, 1); b.inputs['Emission Strength'].default_value = 0.8  # the Manhattan of the street plates (render street:far first)
+me.materials.append(m); o = bpy.data.objects.new('city', me); o.visible_shadow = False; C.objects.link(o)
 # base cabinets, upper cabinets
 def door(x0, x1, z0, z1, y, left):
     f = 0.055; box(teal, (x0, y - 0.012, z0), (x1, y, z1), 0.002)

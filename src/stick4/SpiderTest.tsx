@@ -7,8 +7,9 @@ import {Een, type EenP} from '../stick/een';
 import {Spider} from '../stick/spider';
 import {T} from '../stick/HalfOpen';
 import {cl, ease, INK, lerp, pop, seg, walk} from '../stick/rig';
+import {Traffic} from './traffic';
 import {Card, type CardP, loadPlate, type Plate, type V} from './world';
-const S = Math.sin, H = 92, L = vo.lines, F = (i: number, k: number) => lerp(L[i].a, L[i].b, k); export const SPIDER_TEST_S = vo.dur;
+const S = Math.sin, H = 92, L = vo.lines, F = (i: number, k: number) => lerp(L[i].a, L[i].b, k); export const SPIDER_TEST_S = vo.dur + 0.5; const JUMP = (L[12].w[2] as [string, number, number])[1] - 0.08;
 /** camera move from the plate's own camera: o = metres right, up, forward; y, p, r = turn, tilt, roll (radians); z = zoom */
 type Mv = {o?: V; y?: number; p?: number; r?: number; z?: number};
 type Fr = {bg: string; mv: Mv; cards: CardP[]; haze?: number};
@@ -43,15 +44,16 @@ const SHOTS: [number, (c: C) => Fr, ('l' | 'r' | 'u' | 'd' | 'p' | 'c'), string?
   [F(9, 0.6), ({u, T}) => ({bg: 'bite', mv: {o: [0.02, 0, 0.04 + 0.04 * u]}, cards: [behind({t: T, head: -7, aR: [74, -262], face: {mouth: 'o', eye: 1.12, look: [-3, 5], lift: 6}}), spider(T, u < 0.5 ? T * 7 : 0, [1.79 + 0.05 * cl(u / 0.5), -1.76, TZ])]}), 'p', 'huh-cat'],
   [L[10].a - 0.05, ({u, T}) => { const e = ease(u / 0.6); return {bg: 'bite', mv: {o: [-0.01, 0.01, 0.06]}, cards: [behind({t: T, head: lerp(-7, -16, e), lean: -10 * e, aR: [74, -262], face: {mouth: 'o', eye: lerp(1.12, 1.3, e), look: [-5, 7], lift: 8}}, lerp(-0.8, -1.02, e), 1.38, 2.1), spider(T, 0, [1.8, -1.76, TZ])]}; }, 'c', 'jorho-swish'],
   [L[11].a - 0.05, ({u, T}) => { const e = ease(u / 0.6); return {bg: 'bite', mv: {o: [-0.14, -0.055, lerp(0.12, 0.16, e)], p: -0.05, r: -0.03}, cards: [spider(T, 0, [1.83, lerp(-1.76, -1.8, e), TZ], lerp(0.145, 0.155, e), -0.12 * e)]}; }, 'p', 'sus-dexter'],
-  [L[12].a - 0.05, ({u, T}) => { const j = cl((u - 0.38) / 0.24), sq = seg(u, 0, 0.3) * (1 - cl(j * 4)); return {bg: 'bite', mv: {o: [0, 0, 0.05], r: S(u * 60) * 0.004}, cards: [behind({t: T, head: 8 * j, aL: [-110, -300], aR: [110, -310], face: {...yell, eye: 1.35, look: [-4, 6]}}, -0.98, 1.38, 2.12), spider(T, 0, [lerp(1.83, 1.965, j), lerp(-1.72, -2.085, j), TZ + 0.13 * S(j * Math.PI * 0.62) - 0.0], 0.145 * (1 - sq * 0.12), 0)]}; }, 'c', 'cinematic-suspense-riser'],
+  [L[12].a - 0.05, ({u, T}) => { const j = cl((u - (JUMP - L[12].a + 0.05)) / 0.3), sq = seg(u, 0, 0.3) * (1 - cl(j * 4)); return {bg: 'bite', mv: {o: [0, 0, 0.05], r: S(u * 60) * 0.004}, cards: [behind({t: T, head: 8 * j, aL: [-110, -300], aR: [110, -310], face: {...yell, eye: 1.35, look: [-4, 6]}}, -0.98, 1.38, 2.12), {...spider(T, 0, [1.83, -1.72, TZ + 0.1 * S(j * Math.PI)], 0.145 * (1 - sq * 0.12)), toLens: j * j, sh: j > 0 ? undefined : {o: [0, 0.004, 0.002], a: 0.5, b: 5, flat: true}}]}; }, 'c', 'cinematic-suspense-riser'],
 ];
-const END = L[12].a - 0.05 + 0.63; // black when the spider reaches the lens
-const words = L.flatMap((l) => { const w = l.t.split(' '), n = w.reduce((a, x) => a + x.length + 2, 0); let a = l.a; return w.map((x) => { const b = a + ((x.length + 2) / n) * (l.b - l.a), r = {w: x.replace(/[.,]/g, '').toUpperCase(), a, b}; a = b; return r; }); });
-const Cap: React.FC<{t: number}> = ({t}) => { const i = words.findIndex((w, n) => t >= w.a - 0.03 && t < Math.min(w.b + 0.25, (words[n + 1]?.a ?? 1e9) - 0.03)); return i < 0 || t > END ? null : <T x={960} y={1015} size={104} k={lerp(0.82, 1, pop(t, words[i].a - 0.03, 0.12))}>{words[i].w}</T>; };
+const END = JUMP + 0.3; // black when the spider reaches the lens
+const words = L.flatMap((l) => (l.w as [string, number, number][]).map(([w, a, b]) => ({w: w.replace(/[.,]/g, '').toUpperCase(), a, b})));
+const Cap: React.FC<{t: number}> = ({t}) => { const i = words.findIndex((w, n) => t >= w.a - 0.03 && t < Math.min(w.b + 0.25, (words[n + 1]?.a ?? 1e9) - 0.03)); return i < 0 ? null : <T x={960} y={1015} size={104} k={lerp(0.82, 1, pop(t, words[i].a - 0.03, 0.12))}>{words[i].w}</T>; };
 class Stage {
-  R: THREE.WebGLRenderer; sc = new THREE.Scene(); cam = new THREE.PerspectiveCamera(40, 16 / 9, 0.02, 2000); plates: Record<string, Plate> = {}; cards = new Map<string, Card>();
-  constructor(c: HTMLCanvasElement) { this.R = new THREE.WebGLRenderer({canvas: c, antialias: true, preserveDrawingBuffer: true}); this.R.setSize(1920, 1080, false); this.R.outputColorSpace = THREE.LinearSRGBColorSpace; }
-  async draw(f: Fr, dir: string, u: number, first: boolean) {
+  R: THREE.WebGLRenderer; sc = new THREE.Scene(); cam = new THREE.PerspectiveCamera(40, 16 / 9, 0.02, 2000); plates: Record<string, Plate> = {}; cards = new Map<string, Card>(); cars = new Traffic();
+  constructor(c: HTMLCanvasElement) { this.R = new THREE.WebGLRenderer({canvas: c, antialias: true, preserveDrawingBuffer: true}); this.R.setSize(1920, 1080, false); this.R.outputColorSpace = THREE.LinearSRGBColorSpace; this.sc.add(this.cars.g); }
+  async draw(f: Fr, dir: string, u: number, first: boolean, t: number) {
+    this.cars.g.visible = !!f.haze; if (f.haze) this.cars.at(t, f.haze);
     if (!this.plates[f.bg]) { this.plates[f.bg] = await loadPlate(f.bg); this.sc.add(this.plates[f.bg].mesh); }
     const P = this.plates[f.bg]; for (const k in this.plates) this.plates[k].mesh.visible = k === f.bg; (P.mesh.material as THREE.ShaderMaterial).uniforms.haze.value = f.haze ?? 0;
     const {o = [0, 0, 0], y = 0, p = 0, r = 0, z = 1} = f.mv, w = first ? 0 : 1 - ease(u / 0.17), wy = dir === 'l' ? 0.22 * w : dir === 'r' ? -0.22 * w : 0, wp = dir === 'u' ? -0.16 * w : dir === 'd' ? 0.16 * w : 0;
@@ -63,7 +65,7 @@ class Stage {
   }
 }
 export const SpiderTest: React.FC = () => { const fr = useCurrentFrame(), {fps} = useVideoConfig(), t = fr / fps, ref = useRef<HTMLCanvasElement>(null), st = useRef<Stage | null>(null); let i = SHOTS.length - 1; while (i > 0 && t < SHOTS[i][0]) i--; const [a, R, dir] = SHOTS[i], b = SHOTS[i + 1]?.[0] ?? vo.dur, u = t - a;
-  useLayoutEffect(() => { const h = delayRender('plate ' + fr, {timeoutInMilliseconds: 110000}); (async () => { await document.fonts.ready; st.current ??= new Stage(ref.current!); await st.current.draw(R({t, u, k: cl(u / (b - a)), T: Math.floor(t * 15 + 0.01) / 15}), dir, u, i === 0); continueRender(h); })().catch((e) => cancelRender(e)); }, [fr]);
+  useLayoutEffect(() => { const h = delayRender('plate ' + fr, {timeoutInMilliseconds: 110000}); (async () => { await document.fonts.ready; st.current ??= new Stage(ref.current!); await st.current.draw(R({t, u, k: cl(u / (b - a)), T: Math.floor(t * 15 + 0.01) / 15}), dir, u, i === 0, t); continueRender(h); })().catch((e) => cancelRender(e)); }, [fr]);
   const w = i && dir !== 'c' ? 1 - ease(u / 0.17) : 0, dark = t > END ? 1 : 0; const sec = (x: number) => Math.max(0, Math.round(x * fps));
   return <AbsoluteFill style={{background: '#000'}}><canvas ref={ref} width={1920} height={1080} style={{width: 1920, height: 1080, filter: `${w > 0.06 ? `blur(${w * 8}px) ` : ''}contrast(1.07) saturate(1.08)`}} />
     <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute'}}><defs><radialGradient id="vg" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stopColor="#000" stopOpacity={0} /><stop offset="1" stopColor="#000" stopOpacity={0.45} /></radialGradient></defs><rect width={1920} height={1080} fill="url(#vg)" />{i === 10 && u < 0.14 && <rect width={1920} height={1080} fill="#fff" opacity={1 - u / 0.14} />}<rect width={1920} height={1080} fill="#000" opacity={dark} /><Cap t={t} /></svg>
