@@ -82,3 +82,15 @@ The pale face is our choice, so expressions read; the avatar has a black dog hea
 
 Marvel topics (user likes them, 2026-12-23): use the power and the science, never the suit, logo, film clips, film music or poster art. First one:
 `stick/002-spider/SCRIPT.md`. Sets: `tools/bl/kit.py` (helpers), `kitchen.py` (views wide, floor, ceiling, bite, eggs), `street.py` (skyscraper, not finished).
+
+## Channel format (user's plan, 2026-12-23)
+
+"8-10 minute long-form Marvel-themed sciency videos, and a Short with a cliffhanger to attract attention to the long-form video."
+
+- **Long video:** 16:9, 8-10 minutes, about 1,150-1,450 spoken words. One power per video, real science, a story with a cold open, clues and an ending.
+- **Short:** 9:16, about 40 seconds, rebuilt for vertical. Same story told fast, cut right before the answer, long video set as its "Related video".
+- **Marvel only by name and power:** no suits, logos, film clips, film music or poster art. Keep Marvel names out of the channel name and logo.
+- Each script needs its own story and structure, not the same template with a new power.
+
+Queue (ideas; view numbers and facts not checked yet): 002 spider bite (script done); Hulk's strength for 24 hours; Wolverine's healing;
+Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man's suit and g-forces; Ant-Man (script 001 can be reworked into it).
