@@ -132,7 +132,9 @@ for i in range(-6, 8):
                 for x in np.arange(bx0 + 7, bx1 - 5, 10): stamp['tree'].append((x + random.uniform(-1, 1), y, 0.16, random.uniform(0.7, 1.1))) if random.random() < 0.7 else None
 deco(74, 505, 330); deco(-60, 860, 280); tower(28, 62, 330, 366, 215, False, 'glass'); tower(-52, -18, 262, 292, 190, False, 'glass'); tower(120, 160, 200, 240, 170, False, 'deco')
 clothes = [flat('c%d' % i, c, 0.8) for i, c in enumerate(((0.6, 0.05, 0.05), (0.05, 0.1, 0.4), (0.7, 0.7, 0.68), (0.04, 0.04, 0.05), (0.75, 0.45, 0.05), (0.1, 0.35, 0.2)))]; skin = flat('skin', (0.55, 0.33, 0.22), 0.7)
-def person(x, y): m = random.choice(clothes); box(m, (x - 0.24, y - 0.16, 0.16), (x + 0.24, y + 0.16, 1.5), 0); box(skin, (x - 0.13, y - 0.13, 1.5), (x + 0.13, y + 0.13, 1.8), 0)
+def person(x, y):
+    if VIEW == 'curb' and math.hypot(x - 22, y + 14) < 22: return  # too near for simple figures
+    m = random.choice(clothes); box(m, (x - 0.24, y - 0.16, 0.16), (x + 0.24, y + 0.16, 1.5), 0); box(skin, (x - 0.13, y - 0.13, 1.5), (x + 0.13, y + 0.13, 1.8), 0)
 # lanes, crossings, traffic, people
 paints = [flat('car%d' % i, c, 0.25, coat=1) for i, c in enumerate(((0.9, 0.52, 0.01), (0.9, 0.52, 0.01), (0.9, 0.52, 0.01), (0.6, 0.6, 0.62), (0.05, 0.05, 0.06), (0.5, 0.03, 0.03), (0.05, 0.13, 0.35), (0.8, 0.8, 0.78)))]; tails = [flat('tail%d' % i, c, emit=5) for i, c in enumerate(((1, 0.9, 0.7), (1, 0.05, 0.02)))]; bus = flat('bus', (0.75, 0.78, 0.82), 0.3, coat=1); busb = flat('busb', (0.03, 0.15, 0.5), 0.3, coat=1)
 def car(x, y, ax, back, draw=True):
@@ -149,7 +151,7 @@ for i in range(-2, 4):
     for k in (8.8, 9.2): box(yel, (x + k - 0.07, -240, 0), (x + k + 0.07, top_, 0.015), 0)
     for lane, k in enumerate((2.3, 6.7, 11.3, 15.7)):
         y = -230 + lane * 3
-        while y < top_: y += car(x + k + random.uniform(-0.2, 0.2), y, 0, int(lane > 1), not ('--plate' in sys.argv and lane in (1, 2))) + random.uniform(5.6, 6.6 + 14 * random.random())
+        while y < top_: y += car(x + k + random.uniform(-0.2, 0.2), y, 0, int(lane > 1), not ('--plate' in sys.argv and (lane in (1, 2) or VIEW == 'curb' and lane == 3 and i == 0 and y < 60))) + random.uniform(5.6, 6.6 + 14 * random.random())
 for j in range(-3, 9):
     y = BY(j) - 16
     for i in range(-2, 4):
@@ -168,6 +170,7 @@ def mesh(name, vs, fs, m): me = bpy.data.meshes.new(name); me.from_pydata(vs, []
 for k, m in ((0, glass), (1, lit), (2, blind)): q = np.concatenate(W[k]); mesh('win%d' % k, q.reshape(-1, 3).tolist(), np.arange(len(q) * 4).reshape(-1, 4).tolist(), m)
 def multiply(o, items, m):
     v = np.array([p.co[:] for p in o.data.vertices]); f = [tuple(p.vertices) for p in o.data.polygons]; vs = np.concatenate([v * k + np.array(p) for p, k in items]); bpy.data.objects.remove(o); me = mesh('many', vs.tolist(), [tuple(n * len(v) + a for a in g) for n in range(len(items)) for g in f], m)
+if VIEW == 'curb': stamp['tree'] = [q for q in stamp['tree'] if math.hypot(q[0] - 26, q[1] + 33) > 26]
 for k_ in range(3):  # three leaf greens
     o = ball(green, (0, 0, 0), 1.0); bpy.data.objects.remove(o); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=1.0); o = bpy.context.object
     for p in o.data.vertices: p.co *= 1 + 0.32 * noise.noise(p.co * 2.3 + Vector((k_ * 9, 0, 0)))
@@ -191,6 +194,7 @@ V = {'cling': dict(p=(-0.75, -3.0, H + 1.75), a=(1.35, 0.6, H - 0.15), lens=20, 
      'down': dict(p=(0.9, -1.5, H + 3.0), a=(2.2, 1.6, H - 9), lens=16, f=11, sub=(0.35, -0.09, H - 1.0)),
      'up': dict(p=(0.9, -1.7, H - 3.2), a=(0.2, 0.3, H + 1.6), lens=18, f=11, sub=(0.35, -0.09, H - 1.0)),
      'face': dict(p=(0.02, -1.25, H + 0.62), a=(0.62, 0.3, H + 0.3), lens=24, f=6, sub=(0.35, -0.09, H - 1.0)),
+     'curb': dict(p=(26.0, -33.0, 1.5), a=(15.5, 6, 4.6), lens=22, f=16, sub=(26, -24, 0.16)),
      'far': dict(p=(14.5, -19, H + 4), a=(4.6, 3, H + 1.2), lens=26, f=16, sub=(0.35, -0.09, H - 1.0))}[VIEW or 'cling']
 flush()
 if '--plate' not in sys.argv: card('cling', PB, V['sub'], 1.72, None, emit=0.1)
