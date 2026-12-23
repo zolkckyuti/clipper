@@ -46,3 +46,15 @@ Rules for our videos:
 Example: `src/stick/HalfFast.tsx` (33 shots in 37 s), voice `stick/001-half/open2.txt`, places in `src/stick/sets2.tsx`
 (throat, street, bathroom, living room, garage). `src/stick/HalfOpen.tsx` is the old slow version (10 shots).
 Its music is "Monkeys Spinning Monkeys" by Kevin MacLeod: credit it in the description.
+
+## 3D sets with paper characters (user, 2026-12-23)
+
+The user asked: "make the background 3d? but the characters are 2d and paper-like". Look test: composition `Paper3` (first 14 s of the fast
+opening, same cuts, voice and sounds).
+
+- `src/stick3/paper.ts`: turns any SVG drawing (Pip, Nora, cat, ant) into a paper cut-out: white cut edge, grain, thickness, bend, real shadow.
+- `src/stick3/sets3.ts`: toy-like 3D sets (kitchen, living room, bathroom, street, throat, sunburst), toy car, capsule.
+- `src/stick3/Paper3.tsx`: shot list, camera, lights, depth of field. Characters pose at 15 fps, the camera moves at 30 fps.
+- Living things are paper, things and places are 3D. Height numbers stand in the scene as paper letters.
+- Stills: `stick/stills_gl.sh Paper3 <new folder> <frames>`. Render: `GL=--gl=swangle CONC=2 bash stick/render.sh Paper3 <name>`.
+- The pace rule above still applies: no static shots.

@@ -67,8 +67,8 @@ export const Cloche: React.FC<{x: number; y: number; t: number; s?: number}> = (
   <Capsule x={0} y={-52 + Math.sin(t * 2) * 3} s={0.62} r={-14} />
   <path d="M-64,-14V-76Q-64,-138 0,-138Q64,-138 64,-76V-14Z" fill="#d8fff8" opacity={0.2} /><path d="M-64,-14V-76Q-64,-138 0,-138Q64,-138 64,-76V-14Z" fill="none" {...O} strokeWidth={5} /><circle cy={-146} r={9} fill="#ffc865" {...O} strokeWidth={5} /><path d="M-46,-30V-78Q-44,-112 -18,-122" stroke="#fff" strokeWidth={8} fill="none" opacity={0.8} strokeLinecap="round" /></g>;
 /** worker ant facing left; origin under the thorax, about 900 wide at s=1 */
-export const Ant: React.FC<{x: number; y: number; s?: number; t: number; dip?: number}> = ({x, y, s = 1, t, dip = 0}) => <g transform={`translate(${x},${y}) scale(${s})`}>
-  <ellipse cx={60} cy={6} rx={480} ry={34} fill="#0b0618" opacity={0.45} />
+export const Ant: React.FC<{x: number; y: number; s?: number; t: number; dip?: number; cut?: boolean}> = ({x, y, s = 1, t, dip = 0, cut}) => <g transform={`translate(${x},${y}) scale(${s})`}>
+  {!cut && <ellipse cx={60} cy={6} rx={480} ry={34} fill="#0b0618" opacity={0.45} />}
   {[[-70, -330], [0, -190], [70, -40]].map(([a, f], i) => <path key={'b' + i} d={`M${a},-250Q${(a + f) / 2 - 40},${-430} ${f - 20},${-190}T${f - 60},-14`} fill="none" stroke="#2a0c20" strokeWidth={24} strokeLinecap="round" />)}
   <g stroke={INK} strokeWidth={8}><ellipse cx={330} cy={-300} rx={205} ry={140} fill="url(#ant)" transform="rotate(-10,330,-300)" /><path d="M210,-400Q190,-300 230,-190M290,-432Q264,-300 306,-164M380,-436Q362,-300 392,-168" fill="none" stroke="#2a0c20" strokeWidth={8} opacity={0.6} /><path d="M250,-392Q330,-440 420,-400" stroke="#ffb08a" strokeWidth={14} fill="none" strokeLinecap="round" opacity={0.75} />
     <ellipse cx={118} cy={-258} rx={38} ry={42} fill="url(#ant)" /><ellipse cx={0} cy={-280} rx={122} ry={82} fill="url(#ant)" /><path d="M-60,-326Q0,-354 60,-326" stroke="#ffb08a" strokeWidth={12} fill="none" strokeLinecap="round" opacity={0.75} /></g>

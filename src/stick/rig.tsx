@@ -20,12 +20,12 @@ const Limb: React.FC<{a: P; b: P; l: number; w: number; bend: number; c: string;
 };
 export type Face = {mouth?: 'smile' | 'flat' | 'o' | 'smirk' | 'yawn' | 'worry' | 'chew' | 'yell'; brow?: number; lift?: number; lid?: number; eye?: number; look?: P};
 export type PipP = {id: string; x: number; y: number; s?: number; flip?: boolean; turn?: number; lean?: number; bob?: number; head?: number;
-  aL?: P; aR?: P; fL?: P; fR?: P; face?: Face; pizza?: boolean; back?: boolean; t: number; squash?: number; who?: 'pip' | 'nora'; prop?: React.ReactNode};
+  aL?: P; aR?: P; fL?: P; fR?: P; face?: Face; pizza?: boolean; back?: boolean; t: number; squash?: number; who?: 'pip' | 'nora'; prop?: React.ReactNode; /** paper cut-out: no drawn ground shadow */ cut?: boolean};
 const LOOK = {pip: {c1: '#e39a12', c2: '#ffc825', c3: '#ffdb55', back: '#e0a018', backHi: '#f2bb34', arm: '#f5b81f', armHi: '#ffe27a', shade: '#b8690f', col: '#f0ae1b', hair: '#6b3a4a', hairHi: '#a7626b', boot: '#d93a35', bootHi: '#f4685a', pocket: '#edae1c'}, nora: {c1: '#b9cfd8', c2: '#eef7f5', c3: '#ffffff', back: '#c4d8dd', backHi: '#dcebec', arm: '#eaf5f3', armHi: '#ffffff', shade: '#6f8fa8', col: '#d93a35', hair: '#d9642c', hairHi: '#ffa25e', boot: '#2f6f5c', bootHi: '#57aa86', pocket: '#d5e6e6'}};
 export const Pizza: React.FC<{x: number; y: number; s?: number; r?: number}> = ({x, y, s = 1, r = 0}) => <g transform={`translate(${x},${y}) rotate(${r}) scale(${s})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
   <path d="M-42,-46 Q0,-70 42,-46 L4,48 Q0,54 -4,48Z" fill="#ffc648" /><path d="M-48,-42 Q0,-78 48,-42 Q50,-58 38,-66 Q0,-88 -38,-66 Q-50,-58 -48,-42Z" fill="#c9772f" />
   <circle cx={-10} cy={-30} r={11} fill="#d8402f" /><circle cx={14} cy={-14} r={10} fill="#d8402f" /><circle cx={-3} cy={12} r={8} fill="#d8402f" /></g>;
-export const Pip: React.FC<PipP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, bob = 0, head = 0, aL = [-66, -120], aR = [66, -120], fL = [-24, 0], fR = [24, 0], face = {}, pizza, back, t, squash = 0, who = 'pip', prop}) => {
+export const Pip: React.FC<PipP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, bob = 0, head = 0, aL = [-66, -120], aR = [66, -120], fL = [-24, 0], fR = [24, 0], face = {}, pizza, back, t, squash = 0, who = 'pip', prop, cut}) => {
   const K = LOOK[who];
   const {mouth = 'smile', brow = 0, lift = 0, lid = 0, eye = 1, look = [0, 0]} = face;
   const bendOf = (p: P, side: number) => (p[1] < -185 ? side : -side);
@@ -45,7 +45,7 @@ export const Pip: React.FC<PipP> = ({id, x, y, s = 1, flip, turn = 0, lean = 0, 
     <defs><radialGradient id={`${id}h`} cx="0.62" cy="0.32" r="0.8"><stop offset="0" stopColor="#fffaf0" /><stop offset="1" stopColor="#f3dfd2" /></radialGradient>
       <linearGradient id={`${id}j`} x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stopColor={K.c1} /><stop offset="0.45" stopColor={K.c2} /><stop offset="1" stopColor={K.c3} /></linearGradient>
       <clipPath id={`${id}hc`}><circle cx={0} cy={hy} r={78} /></clipPath><clipPath id={`${id}bc`}><path d={BODY} /></clipPath></defs>
-    <ellipse cx={0} cy={4} rx={82} ry={13} fill="#0b0618" opacity={0.42} />
+    {!cut && <ellipse cx={0} cy={4} rx={82} ry={13} fill="#0b0618" opacity={0.42} />}
     <Limb a={[-19, -112]} b={[fL[0], fL[1] - 26]} l={48} w={27} bend={-1} c="#2f3a68" hi="#4a5a94" /><Limb a={[19, -112]} b={[fR[0], fR[1] - 26]} l={48} w={27} bend={-1} c="#2f3a68" hi="#4a5a94" />
     {[fL, fR].map((f, i) => <g key={i} transform={`translate(${f[0]},${f[1]})`} stroke={INK} strokeWidth={5} strokeLinejoin="round"><path d="M-17,-42 L17,-42 L18,-22 Q36,-20 37,-2 L-18,-2Z" fill={K.boot} /><path d="M-17,-42 L17,-42 L17,-33 L-17,-33Z" fill={K.bootHi} /><path d="M-19,-3 L38,-3" stroke="#7d1c2e" strokeWidth={7} /></g>)}
     <g transform={`rotate(${lean},0,-110)`}>
