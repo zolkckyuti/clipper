@@ -94,3 +94,11 @@ Marvel topics (user likes them, 2026-12-23): use the power and the science, neve
 
 Queue (ideas; view numbers and facts not checked yet): 002 spider bite (script done); Hulk's strength for 24 hours; Wolverine's healing;
 Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man's suit and g-forces; Ant-Man (script 001 can be reworked into it).
+
+## Moving method: plates (2026-12-23)
+
+- `bash stick/plates.sh street:far kitchen:bite ...` renders each background once in Blender without characters, plus its camera and depth, into `public/stick/plates/` (not in git, re-render when missing). About 1 to 2 minutes each. `DEPTH=1` redoes only camera and depth.
+- `src/stick4/world.ts` lays the picture back over its depth, so the camera can really move through it, and stands the drawn characters inside as cards with shadows. Shots: `src/stick4/SpiderTest.tsx`.
+- Render: `GL=--gl=swangle CONC=2 bash stick/render.sh SpiderTest stick_002_test`. Measured: 445 s for 23.1 s of video, so about 3.2 hours for 10 minutes, plus backgrounds.
+- User on the first city: "looks really empty", "looks dead". The city must read as Manhattan: skyline, glass and setback towers, packed avenues, shops, trees, water tanks, clouds. The user called the new one "much better". Never ship an empty block-building background.
+- Known flaws in the test: traffic stands still, and the jumping spider leaves at the top left instead of hitting the lens.

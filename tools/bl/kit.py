@@ -84,7 +84,7 @@ def plate(V, ev, out, spare=0.84):
         v = (1 - 2 * j / (h - 1)) * ty
         for i in range(w):
             r_ = R @ Vector(((2 * i / (w - 1) - 1) * tx, v, -1)); L = r_.length; hit = tree.ray_cast(o, r_ / L)[3]
-            if hit is not None: d[j, i] = min(900.0, hit / L)
+            if hit is not None: d[j, i] = min(880.0, hit / L)
     print('DEPTH', round(time.time() - t0, 1), 's'); d.tofile(out + '.bin'); json.dump(dict(m=[list(q) for q in m], tx=tx, ty=ty, spare=spare, w=w, h=h), open(out + '.json', 'w')); sys.stdout.flush()
     if '--depth' in sys.argv: return  # picture is there already
     global OUT; OUT = out + '.png'; render(ev); im = bpy.data.images.load(out + '.png'); im.file_format = 'JPEG'; sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94; sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'; sc.view_settings.exposure = 0; im.save_render(out + '.jpg', scene=sc)
