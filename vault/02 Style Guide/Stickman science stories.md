@@ -75,6 +75,10 @@ Blender, then render the frames in three.js. Known flaws: black corners on the w
 
 ## Character: Een (user, 2026-12-23), replaces Pip
 
-The stickman is named "Een" and is drawn from the user's Roblox avatar (`src/stick/een.tsx`, same props as `Pip`; `gear` adds katana and parasol):
-spiky black hair over one eye, amber eye, white shirt with black vines, tie, white earbuds, black floral trousers.
+The stickman is named "Een" and is drawn from the user's Roblox avatar (`src/stick/een.tsx`, same props as `Pip`; `peek` turns the body away but keeps the face):
+spiky black hair over one eye, amber eye, white tee, black tie, one white earbud cable, one white flower, baggy black trousers.
+User: "keep it simple, like some japanese y2k style", no umbrella, no katana. Flat shapes, few details.
 The pale face is our choice, so expressions read; the avatar has a black dog head. The older `Half*` and `Paper3` shots still use Pip.
+
+Marvel topics (user likes them, 2026-12-23): use the power and the science, never the suit, logo, film clips, film music or poster art. First one:
+`stick/002-spider/SCRIPT.md`. Sets: `tools/bl/kit.py` (helpers), `kitchen.py` (views wide, floor, ceiling, bite, eggs), `street.py` (skyscraper, not finished).
