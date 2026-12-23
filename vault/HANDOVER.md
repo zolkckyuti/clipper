@@ -94,3 +94,8 @@ where they disagree. `CLAUDE.md` (repo root) is still the rulebook and is loaded
 See the end of the previous chat, or: "Read `vault/HANDOVER.md` on branch `ccr-9188a190-axwpyx` of
 zolkckyuti/clipper, then CLAUDE.md. Set up the container as it says, fix the 'Known problems' list where you can,
 and then wait for my next batch request."
+
+## Science stickman channel (started 2026-12-23)
+- Guide: `vault/02 Style Guide/Stickman science stories.md`. Script 001: `stick/001-half/SCRIPT.md`; opening (37 s look test) = composition `HalfOpen`.
+- Kokoro voice models are not in the repo: see the header of `inside-impossible/audio/tts.py` (files go in `~/kokoro`).
+- The older 3D "Inside the Impossible" look was judged too weak by the user.

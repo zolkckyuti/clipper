@@ -38,6 +38,7 @@ import {JawTest} from './dogs/JawTest';
 import {PoseTest} from './dogs/PoseTest';
 import {DogsShort, DogsStills, DOGS_MS} from './dogs/DogsShort';
 import {SpitShort, SpitStills, SPIT_MS} from './inside/SpitShort';
+import {HalfOpen, HALF_OPEN_S} from './stick/HalfOpen';
 import {Max2Test} from './inside/Max2Test';
 import {RoadsterShort, RoadsterStills, ROADSTER_MS} from './inside/RoadsterShort';
 import {GLASS_MEMORY_MS, GlassMemory} from './glass/memory';
@@ -124,6 +125,7 @@ export const RemotionRoot = () => (
   <Composition id="DogsStills" component={DogsStills} fps={30} width={1080} height={1920} durationInFrames={21} />
   <Composition id="SpitShort" component={SpitShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((SPIT_MS / 1000) * 30)} />
   <Composition id="SpitStills" component={SpitStills} fps={30} width={1080} height={1920} durationInFrames={14} />
+  <Composition id="HalfOpen" component={HalfOpen} fps={30} width={1920} height={1080} durationInFrames={Math.round(HALF_OPEN_S * 30)} />
   <Composition id="Max2Test" component={Max2Test} fps={30} width={1920} height={1080} durationInFrames={30} />
   <Composition id="RoadsterShort" component={RoadsterShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((ROADSTER_MS / 1000) * 30)} />
   <Composition id="RoadsterStills" component={RoadsterStills} fps={30} width={1080} height={1920} durationInFrames={18} />
