@@ -72,3 +72,9 @@ Method: `tools/bl/ph.py` fetches CC0 Poly Haven models and textures into `footag
 Blender (`pip install bpy` in a venv, here `/root/bl`) and renders views `wide` and `floor` with Cycles.
 A 1920x1080 frame takes about 2 minutes on this CPU, too slow for a whole video. Idea, not tested yet: bake the light of each room once in
 Blender, then render the frames in three.js. Known flaws: black corners on the window frame, an empty black picture, the pill dome looks messy.
+
+## Character: Een (user, 2026-12-23), replaces Pip
+
+The stickman is named "Een" and is drawn from the user's Roblox avatar (`src/stick/een.tsx`, same props as `Pip`; `gear` adds katana and parasol):
+spiky black hair over one eye, amber eye, white shirt with black vines, tie, white earbuds, black floral trousers.
+The pale face is our choice, so expressions read; the avatar has a black dog head. The older `Half*` and `Paper3` shots still use Pip.

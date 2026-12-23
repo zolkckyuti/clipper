@@ -8,7 +8,7 @@ export const ease = (k: number) => { k = cl(k); return k * k * (3 - 2 * k); };
 export const seg = (t: number, a: number, b: number) => ease((t - a) / (b - a));
 export const pop = (t: number, a: number, d = 0.35) => { const k = cl((t - a) / d); return k <= 0 ? 0 : k >= 1 ? 1 : 1 + 2.2 * Math.pow(k - 1, 3) + 1.2 * Math.pow(k - 1, 2); };
 type P = [number, number];
-const ik = (a: P, b: P, l1: number, l2: number, bend: number): P => {
+export const ik = (a: P, b: P, l1: number, l2: number, bend: number): P => {
   const dx = b[0] - a[0], dy = b[1] - a[1], d = cl(Math.hypot(dx, dy), 1, l1 + l2 - 0.5);
   const q = Math.atan2(dy, dx) + bend * Math.acos(cl((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
   return [a[0] + Math.cos(q) * l1, a[1] + Math.sin(q) * l1];
