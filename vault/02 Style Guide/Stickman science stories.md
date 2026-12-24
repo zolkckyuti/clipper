@@ -142,3 +142,10 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - A small mistake in a finished part: render only that stretch (`--frames=A-B --muted`) and put it in with `stick/patch.sh`.
 - Render time measured: 10 to 21 minutes per part, about 2.5 hours for 9 minutes of video.
 - Channel art is in `stick/brand/` (profile pictures, banner, thumbnail of 002), made by `src/stick/EenPfp.tsx`, `EenBanner.tsx` and `SpiderThumb.tsx`. Banner: 2560x1440, whole figures and text inside the middle 1546x423 with a margin (the user rejected a version where Een was cut off at the chin). Thumbnail: 1280x720, bottom right corner free for the length.
+
+## Series frame and script 003 (user, 2026-12-24)
+- The user's frame: the Doctor gives a hero's power, it is fun for a few days, the science makes it miserable, the antidote brings Een back to normal.
+  New regular: **"Your Crush"**, never named, sometimes saved, and she also helps him. Keep the problem, the antidote's catch and the ending new each time.
+- Script: `stick/003-speed/SCRIPT.md` (The Flash's speed). A hidden second story carries the ending (the watch and the 7:30 table).
+- Reference the user asked about: TOI, "Dans cette Ville, il est Interdit de MANGER.." (21 min, French). One absurd rule, "you" as the hero, cold open at
+  the arrest that the story only reaches again at 9:02, a new shot about every 1.9 s (first 4 minutes), every joke object returns, last 3 minutes are about the mother. Copy the structure, never the story or characters.
