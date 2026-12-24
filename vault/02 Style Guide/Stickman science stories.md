@@ -141,3 +141,4 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - `python3 stick/glitch.py <video>` finds blank or flashed frames. Run it on every render. Speed lines and silk that pass through the camera turn the whole frame white.
 - A small mistake in a finished part: render only that stretch (`--frames=A-B --muted`) and put it in with `stick/patch.sh`.
 - Render time measured: 10 to 21 minutes per part, about 2.5 hours for 9 minutes of video.
+- Channel art is in `stick/brand/` (profile pictures, banner, thumbnail of 002), made by `src/stick/EenPfp.tsx`, `EenBanner.tsx` and `SpiderThumb.tsx`. Banner: 2560x1440, everything important inside the middle 1546x423. Thumbnail: 1280x720, bottom right corner free for the length.
