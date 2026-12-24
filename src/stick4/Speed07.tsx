@@ -51,6 +51,6 @@ export const SHOTS: Shot[] = [
 /** small rings on the fountain water that travel outward */
 function splash0(T: number): CardP { return thing('rip', <g>{[0, 1, 2].map((i) => { const k = (T * 0.8 + i / 3) % 1; return <ellipse key={i} rx={40 + 380 * k} ry={8 + 60 * k} fill="none" stroke="#fff" strokeWidth={7} opacity={1 - k} />; })}</g>, [-440, -90, 880, 180], [0, -1.1, 0.54], 1.72); }
 
-export const ALL = tame(SHOTS);
+export const ALL = tame(SHOTS, {0: ['een+id', 0, 0.12, 1.75], 1: ['crush', 0, 0.2, 1.9], 2: ['crush', 0, 0.1, 1.3], 3: ['een', 0, 0.12, 1.35], 4: ['een', 0, 0.12, 1.2], 6: ['crush', -0.3, 0.2, 1.8], 8: ['crush', -0.25, 0.1, 1.35], 14: ['crush', 0, 0.12, 1.4], 15: ['een', 0, 0.08, 1.15], 16: ['een', 0, 0.12, 1.45], 17: ['een', -0.15, 0.1, 1.3], 21: ['een', 0, 0.2, 1.5], 23: ['een+why', 0, 0.02, 1.85], 24: ['een', 0, 0.05, 1.0], 25: ['een', 0, 0.12, 1.35], 26: ['crush', -0.2, 0.15, 1.6], 27: ['een', 0, 0.08, 1.15]});
 export const Speed07: React.FC = () => <Film vo={vo as never} wav="stick/speed_p07.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Stop t={t} at={GO} back /><Big t={t} a={W(4, 4)} b={L[5].a - 0.12} s="200 per second" size={110} /><Big t={t} a={W(5, 5)} b={L[6].a - 0.12} s="2 per second" size={110} /><Big t={t} a={W(7, 2)} b={L[8].a - 0.12} s="below 20 = silence" size={100} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, STOP - 0.4, 'blue-yung-kai', 0.12], [L[3].a - 0.1, L[5].b, 'Investigations', 0.1], [GO, vo.dur, 'Curb_Credits', 0.14]]} />;
