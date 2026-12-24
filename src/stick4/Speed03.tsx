@@ -48,6 +48,6 @@ export const SHOTS: Shot[] = [
   [L[12].a - 0.12, ({u, T}) => ({bg: 'walk', haze: HZ, ct: 28 + u, mv: {o: [-0.05, 0.05, 1.7 + 0.4 * u], z: 1.4}, cards: [me({t: T, lean: 4, aL: [-88, -150], aR: [104, -300 - 12 * S(T * 9)], face: {mouth: 'smirk', brow: -1, eye: 1.15, look: [0, 0]}}, [26.8, -55.7, Z0])]}), 'p', 'meme-tada', 0.2],
 ];
 
-const ALL = tame(SHOTS);
+const ALL = tame(SHOTS, {0: ['een', -0.1, 0.2, 2.5], 1: ['dog', 0, -0.05, 1.5], 2: ['een+dog', 0, 0.12, 2.4], 3: ['een', 0, 0.3, 1.5], 4: ['een', -0.2, 0.15, 2.9], 5: ['een+ice', 0, 0.2, 2.8], 6: ['een+dog', 0, 0.12, 2.0], 7: ['een+dog', 0, 0.05, 1.7], 8: ['pig+een', 0, 0.1, 2.0], 9: ['pig', 0, 0.2, 1.3], 10: ['ice', 0.1, 0.25, 2.0], 11: ['scoop+cone', 0, 0.1, 0.9], 12: ['een+ice', 0, 0.2, 2.1], 13: ['een+ice', 0, 0.2, 2.5], 14: ['een+ice', 0, 0.15, 1.8], 15: ['man+een', 0, 0, 2.0], 16: ['een+dog', 0, 0.12, 1.9], 19: ['een', -0.15, 0.3, 1.9], 20: ['een+ice', 0, 0.25, 2.9], 21: ['man', 0, 0.05, 1.5], 22: ['dog', 0, -0.05, 1.4], 23: ['dog', 0, -0.15, 0.95], 25: ['een', 0, 0.05, 1.4]});
 export const Speed03: React.FC = () => <Film vo={vo as never} wav="stick/speed_p03.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Stop t={t} at={GO} back /><Felt t={t} a={L[4].a} b={GO - 0.1} from={12} to={96} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, STOP, 'Fluffing_a_Duck', 0.11], [L[4].a, L[10].a, 'blue-yung-kai', 0.06], [GO, vo.dur, 'Fluffing_a_Duck', 0.12]]} />;

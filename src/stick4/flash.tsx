@@ -17,7 +17,12 @@ const tidy = <Q extends {aL?: readonly [number, number]; aR?: readonly [number, 
 const clean = <Q extends object>(p: Q): Q => Object.fromEntries(Object.entries(tidy(p as never)).filter(([, v]) => v !== undefined)) as Q;
 /** distance from each room's camera to where the people are: pushing into a flat picture tears its edges, so most of a push becomes zoom */
 const DIST: Record<string, [number, number]> = {rest: [2.8, 0.95], restc: [2.17, 0.9], resth: [2.17, 0.9], restd: [3.9, 1], restw: [5.2, 1], restt: [1.2, 1], restx: [5.4, 1], clinic: [2.6, 0.95], clinicw: [3.2, 1], wait: [3.5, 1], bed: [2.3, 0.95], bench: [3.2, 1], benchw: [7, 1], path: [5.2, 1], fount: [5, 1], bath: [2.7, 1]};
-export const tame = (shots: Shot[]): Shot[] => shots.map(([a, f, ...r]) => [a, (c: C) => { const q = f(c), d = DIST[q.bg]; if (!d) return q; const o = q.mv.o ?? [0, 0, 0], cut = o[2] * 0.72; return {...q, mv: {...q.mv, o: [o[0], o[1], o[2] - cut] as V, z: ((q.mv.z ?? 1) * d[1] * d[0]) / (d[0] - cut)}}; }, ...r] as Shot);
+const GAM: Record<string, number> = {walk: 0.6, kerbx: 0.6, lane: 0.74, curb: 0.8, ave: 0.8};
+/** where a card is looked at: the head of a person, the middle of a dog, the point itself of a prop */
+const spot = (q: CardP): V => [q.p[0], q.p[1], q.p[2] + ({een: 1.36, crush: 1.3, doc: 1.4, man: 1.38, ice: 1.38, dog: 0.4, cat: 0.35, par: 0.3, pig: 0.05} as Record<string, number>)[q.key] || q.p[2]];
+/** per shot: which cards to look at ('een+dog' = the middle of the two), x, y on the picture (-1..1), metres of height in view */
+export type Aims = Record<number, [string, number, number, number]>;
+export const tame = (shots: Shot[], aims: Aims = {}): Shot[] => shots.map(([a, f, ...r], n) => [a, (c: C) => { const q = {gam: GAM[f(c).bg], ...f(c)}, d = DIST[q.bg], A = aims[n]; if (A) { const s = A[0].split('+').map((k) => { const e = q.cards.find((v) => v.key === k); if (!e) throw new Error(`shot ${n}: no card ${k}, only ${q.cards.map((v) => v.key)}`); return spot(e); }), o = q.mv.o ?? [0, 0, 0]; return {...q, mv: {r: q.mv.r, o: [o[0] * 0.3, 0, Math.min(o[2] * 0.3, 1.2)] as V}, aim: {p: [0, 1, 2].map((i) => s.reduce((x, v) => x + v[i] / s.length, 0)) as V, x: A[1], y: A[2], m: A[3] * (1 - 0.045 * c.u)}}; } if (!d) return q; const o = q.mv.o ?? [0, 0, 0], cut = o[2] * 0.72; return {...q, mv: {...q.mv, o: [o[0], o[1], o[2] - cut] as V, z: ((q.mv.z ?? 1) * d[1] * d[0]) / (d[0] - cut)}}; }, ...r] as Shot);
 export const me = (p: EP, at: V, tint: V = SUN, more: Partial<CardP> = {}): CardP => een0(clean(p), {p: at, tint, sh: shadow(), ...more});
 export const CBOX: CardP['box'] = [-290, -490, 560, 510];
 /** Your Crush; ice = the frozen world */
