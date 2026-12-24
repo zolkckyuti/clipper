@@ -3,10 +3,11 @@ import React from 'react';
 import vo from '../stick/speed_p01.json';
 import {ease, lerp, seg} from '../stick/rig';
 import {Film, type Shot} from './film';
-import {bus, End, Felt, her, HZ, ICE, me, pr, Stop, watch, SUN} from './flash';
+import {bus, type CP, End, Felt, her, HZ, ICE, me, pr, Stop, watch, SUN} from './flash';
 import {thing} from './cast';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED01_S = vo.dur;
-const F = {haze: HZ, ct: 40.2}, ST = {...F, sat: ICE}, C = {hw: 1, lean: -6, aL: [-120, -214], aR: [96, -300], fL: [-30, -6], fR: [26, -16], face: {mouth: 'laugh', look: [5, 0]}} as const;
+const F = {haze: HZ, ct: 40.2}, ST = {...F, sat: ICE};
+const C: Omit<CP, 't'> = {hw: 1, lean: -6, aL: [-120, -214], aR: [96, -300], fL: [-30, -6], fR: [26, -16], face: {mouth: 'laugh', look: [5, 0]}};
 const K = L[2].a - 0.1, plate = (y: number) => thing('plate', <g><rect x={-120} y={-30} width={240} height={60} rx={8} fill="#ffd84a" stroke="#1b1230" strokeWidth={6} /><text y={17} textAnchor="middle" fontSize={48} fontWeight={800} fontFamily="Montserrat, Arial" fill="#1b1230">2 L8 4 U</text></g>, [-130, -40, 260, 80], [22.6, y - 0.15, 0.72], 0.85);
 export const SHOTS: Shot[] = [
   // moving: she steps back, the bus is right there

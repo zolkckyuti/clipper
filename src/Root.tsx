@@ -53,6 +53,18 @@ import {Spider11, SPIDER11_S} from './stick4/Spider11';
 import {Spider10, SPIDER10_S} from './stick4/Spider10';
 import {Spider06, SPIDER06_S} from './stick4/Spider06';
 import {Spider05, SPIDER05_S} from './stick4/Spider05';
+import {Speed01, SPEED01_S} from './stick4/Speed01';
+import {Speed02, SPEED02_S} from './stick4/Speed02';
+import {Speed03, SPEED03_S} from './stick4/Speed03';
+import {Speed04, SPEED04_S} from './stick4/Speed04';
+import {Speed05, SPEED05_S} from './stick4/Speed05';
+import {Speed06, SPEED06_S} from './stick4/Speed06';
+import {Speed07, SPEED07_S} from './stick4/Speed07';
+import {Speed08, SPEED08_S} from './stick4/Speed08';
+import {Speed09, SPEED09_S} from './stick4/Speed09';
+import {Speed10, SPEED10_S} from './stick4/Speed10';
+import {Speed11, SPEED11_S} from './stick4/Speed11';
+import {Speed12, SPEED12_S} from './stick4/Speed12';
 import {Spider12, SPIDER12_S} from './stick4/Spider12';
 import {Spider09, SPIDER09_S} from './stick4/Spider09';
 import {HalfFast, HALF_FAST_S} from './stick/HalfFast';
@@ -159,6 +171,18 @@ export const RemotionRoot = () => (
   <Composition id="Spider05" component={Spider05} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER05_S * 30)} />
   <Composition id="Spider12" component={Spider12} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER12_S * 30)} />
   <Composition id="Spider09" component={Spider09} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER09_S * 30)} />
+  <Composition id="Speed01" component={Speed01} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED01_S * 30)} />
+  <Composition id="Speed02" component={Speed02} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED02_S * 30)} />
+  <Composition id="Speed03" component={Speed03} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED03_S * 30)} />
+  <Composition id="Speed04" component={Speed04} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED04_S * 30)} />
+  <Composition id="Speed05" component={Speed05} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED05_S * 30)} />
+  <Composition id="Speed06" component={Speed06} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED06_S * 30)} />
+  <Composition id="Speed07" component={Speed07} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED07_S * 30)} />
+  <Composition id="Speed08" component={Speed08} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED08_S * 30)} />
+  <Composition id="Speed09" component={Speed09} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED09_S * 30)} />
+  <Composition id="Speed10" component={Speed10} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED10_S * 30)} />
+  <Composition id="Speed11" component={Speed11} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED11_S * 30)} />
+  <Composition id="Speed12" component={Speed12} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPEED12_S * 30)} />
   <Composition id="HalfFast" component={HalfFast} fps={30} width={1920} height={1080} durationInFrames={Math.round(HALF_FAST_S * 30)} />
   <Composition id="Max2Test" component={Max2Test} fps={30} width={1920} height={1080} durationInFrames={30} />
   <Composition id="RoadsterShort" component={RoadsterShort} fps={30} width={1080} height={1920} durationInFrames={Math.ceil((ROADSTER_MS / 1000) * 30)} />
