@@ -30,7 +30,7 @@ export class Stage {
   R: THREE.WebGLRenderer; sc = new THREE.Scene(); cam = new THREE.PerspectiveCamera(40, 16 / 9, 0.02, 2000); plates: Record<string, Plate> = {}; cards = new Map<string, Card>(); cars = new Traffic(); th = new Threads();
   constructor(c: HTMLCanvasElement) { this.R = new THREE.WebGLRenderer({canvas: c, antialias: true, preserveDrawingBuffer: true}); this.R.setSize(1920, 1080, false); this.R.outputColorSpace = THREE.LinearSRGBColorSpace; this.sc.add(this.cars.g, this.th.g); }
   async draw(f: Fr, dir: string, u: number, first: boolean, t: number) {
-    this.cars.g.visible = !!f.haze; if (f.haze) this.cars.at(f.ct ?? t, f.haze);
+    /* side-on kerb view: a lane runs between camera and pavement, so moving cars would cover him */ this.cars.g.visible = !!f.haze && !(f.bg === 'kerbx' && f.sat === undefined); if (this.cars.g.visible && f.haze) this.cars.at(f.ct ?? t, f.haze);
     if (!this.plates[f.bg]) { this.plates[f.bg] = await loadPlate(f.bg); this.sc.add(this.plates[f.bg].mesh); }
     const P = this.plates[f.bg]; for (const k in this.plates) this.plates[k].mesh.visible = k === f.bg; (P.mesh.material as THREE.ShaderMaterial).uniforms.haze.value = f.haze ?? 0; (P.mesh.material as THREE.ShaderMaterial).uniforms.sat.value = f.sat ?? 1; (P.mesh.material as THREE.ShaderMaterial).uniforms.gam.value = f.gam ?? 1;
     let {o = [0, 0, 0], y = 0, p = 0, z = 1} = f.mv; const r = f.mv.r ?? 0;
