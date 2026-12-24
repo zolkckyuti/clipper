@@ -22,7 +22,7 @@ One shot from a very bad doctor, and your whole body runs 100 times faster whene
 3:59 The heat
 4:41 The dinner
 5:20 The antidote
-6:10 The longest second
+6:11 The longest second
 7:08 Seven thirty
 
 Speeds and temperatures are our own maths for a 70 kg person, rounded.

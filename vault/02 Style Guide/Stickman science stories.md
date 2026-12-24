@@ -159,3 +159,4 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - Captions drop quote marks. `stick/patch.sh` splices by frame number and stops if the new pictures are not in (the earlier version once left a stretch out without saying so).
 - **Memory:** a large Blender set (4 GB) beside a video render (6 GB) is too much and damages both. Finish all sets first. `stick/plates.sh` now reports a killed render. The park from above was rendered at 1920 wide with 20 samples: `W=1920 SPP=20 bash stick/plates.sh park:pitch`.
 - Aerial views need filling too (trees with crowns, lake, road with cars, city round the edge); the first version was bare ground and looked dead.
+- Finished 2026-12-24: all 12 parts, the full video (8:17, `renders/stick_speed_full.mp4`) and the Short (19.8 s, `renders/stick_speed_short.mp4`) were made and sent.
