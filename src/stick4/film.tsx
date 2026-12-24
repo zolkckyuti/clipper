@@ -11,7 +11,7 @@ import {Traffic} from './traffic';
 import {Card, type CardP, loadPlate, type Plate, Threads, type ThreadP, type V} from './world';
 /** camera move from the plate's own camera: o = metres right, up, forward; y, p, r = turn, tilt, roll (radians); z = zoom */
 export type Mv = {o?: V; y?: number; p?: number; r?: number; z?: number};
-export type Fr = {bg: string; mv: Mv; cards: CardP[]; haze?: number; threads?: ThreadP[]; /** light on the whole picture: 1 = normal */ lit?: number; /** colour washed over the picture */ wash?: string};
+export type Fr = {bg: string; mv: Mv; cards: CardP[]; haze?: number; threads?: ThreadP[]; /** light on the whole picture: 1 = normal */ lit?: number; /** colour washed over the picture */ wash?: string; /** seconds for the passing cars, when their time is not the film's (a frozen street) */ ct?: number; /** colour left in the background, 0..1 */ sat?: number};
 export type C = {t: number; u: number; k: number; T: number};
 export type Dir = 'l' | 'r' | 'u' | 'd' | 'p' | 'c';
 /** [start, picture, entrance: whip left/right/up/down, punch, cut, sound, its volume] */
@@ -28,9 +28,9 @@ export class Stage {
   R: THREE.WebGLRenderer; sc = new THREE.Scene(); cam = new THREE.PerspectiveCamera(40, 16 / 9, 0.02, 2000); plates: Record<string, Plate> = {}; cards = new Map<string, Card>(); cars = new Traffic(); th = new Threads();
   constructor(c: HTMLCanvasElement) { this.R = new THREE.WebGLRenderer({canvas: c, antialias: true, preserveDrawingBuffer: true}); this.R.setSize(1920, 1080, false); this.R.outputColorSpace = THREE.LinearSRGBColorSpace; this.sc.add(this.cars.g, this.th.g); }
   async draw(f: Fr, dir: string, u: number, first: boolean, t: number) {
-    this.cars.g.visible = !!f.haze; if (f.haze) this.cars.at(t, f.haze);
+    this.cars.g.visible = !!f.haze; if (f.haze) this.cars.at(f.ct ?? t, f.haze);
     if (!this.plates[f.bg]) { this.plates[f.bg] = await loadPlate(f.bg); this.sc.add(this.plates[f.bg].mesh); }
-    const P = this.plates[f.bg]; for (const k in this.plates) this.plates[k].mesh.visible = k === f.bg; (P.mesh.material as THREE.ShaderMaterial).uniforms.haze.value = f.haze ?? 0;
+    const P = this.plates[f.bg]; for (const k in this.plates) this.plates[k].mesh.visible = k === f.bg; (P.mesh.material as THREE.ShaderMaterial).uniforms.haze.value = f.haze ?? 0; (P.mesh.material as THREE.ShaderMaterial).uniforms.sat.value = f.sat ?? 1;
     const {o = [0, 0, 0], y = 0, p = 0, r = 0, z = 1} = f.mv, w = first ? 0 : 1 - ease(u / 0.17), wy = dir === 'l' ? 0.22 * w : dir === 'r' ? -0.22 * w : 0, wp = dir === 'u' ? -0.16 * w : dir === 'd' ? 0.16 * w : 0;
     const M = P.m.clone().multiply(new THREE.Matrix4().makeTranslation(o[0], o[1], -o[2])).multiply(new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(p, y, r, 'YXZ')));
     M.decompose(this.cam.position, this.cam.quaternion, this.cam.scale); this.cam.rotateY(wy); this.cam.rotateX(wp); this.cam.fov = (2 * Math.atan((P.ty * P.spare) / (z * (dir === 'p' ? 1 + 0.22 * w : dir === 'c' ? 1 : 1 + 0.3 * w))) * 180) / Math.PI; this.cam.updateProjectionMatrix(); this.cam.updateMatrixWorld();

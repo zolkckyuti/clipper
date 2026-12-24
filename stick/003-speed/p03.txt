@@ -1,0 +1,13 @@
+0.22 | You walk home.
+0.22 | A dog barks at you.
+0.45 | Your heart jumps.
+0.45 | And the world stops.
+0.22 | The dog hangs in the air.
+0.22 | A pigeon is parked above your head.
+0.22 | Someone has dropped an ice cream, and it's going to take most of a minute to land.
+0.45 | You put it back in the cone.
+0.22 | You move a man's hat onto the dog.
+0.45 | You finish your homework between two ticks of a clock.
+0.45 | Then your heart slows down, and the noise comes back, and nobody knows why the dog is wearing a hat.
+0.22 | It's ten to seven.
+0.45 | You're going to make it.

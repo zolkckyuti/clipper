@@ -1,10 +1,10 @@
-"""Does a voice take say the script? python3 stick/check_take.py <part number> <take.mp3> ... (text: stick/002-spider/voice/full.txt)
+"""Does a voice take say the script? python3 stick/check_take.py <part number> <take.mp3> ... (text: full.txt next to the first take)
 Prints length and every difference; writes <take>.words.json with [word, start, end] for the script words (local speech recognition)."""
 import difflib, json, re, subprocess, sys
 import numpy as np
 from faster_whisper import WhisperModel
 M = WhisperModel('small.en', compute_type='int8', cpu_threads=2, local_files_only=True); norm = lambda w: re.sub(r"[^a-z0-9']", '', w.lower().replace('’', "'"))
-parts = {p.split('.')[0]: p.split('\n', 1)[1].split() for p in open('stick/002-spider/voice/full.txt').read().split('# ')[1:]}
+parts = {p.split('.')[0]: p.split('\n', 1)[1].split() for p in open(sys.argv[2].rsplit('/', 1)[0] + '/full.txt').read().split('# ')[1:]}
 for n, f in zip(sys.argv[1::2], sys.argv[2::2]):
     a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
     seg, _ = M.transcribe(a, word_timestamps=True, condition_on_previous_text=False); h = [(w.word.strip(), float(w.start), float(w.end)) for s in seg for w in s.words]

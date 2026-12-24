@@ -20,9 +20,9 @@ export const loadPlate = async (n: string): Promise<Plate> => {
   for (let it = 0; it < 36; it++) { const nx = src.slice(); for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { let q = src[k]; const z = d[q] * JUMP; let best = z;
     if (x && d[src[k - 1]] > best) { q = src[k - 1]; best = d[q]; } if (x < w - 1 && d[src[k + 1]] > best) { q = src[k + 1]; best = d[q]; } if (y && d[src[k - w]] > best) { q = src[k - w]; best = d[q]; } if (y < h - 1 && d[src[k + w]] > best) q = src[k + w]; nx[k] = q; } src = nx; }
   tex.colorSpace = THREE.NoColorSpace; tex.generateMipmaps = false; tex.minFilter = THREE.LinearFilter;
-  const mat = new THREE.ShaderMaterial({uniforms: {map: {value: tex}, haze: {value: 0}}, side: THREE.DoubleSide,
+  const mat = new THREE.ShaderMaterial({uniforms: {map: {value: tex}, haze: {value: 0}, sat: {value: 1}}, side: THREE.DoubleSide,
     vertexShader: 'attribute float dep; varying vec2 u; varying float d; void main(){ u = uv; d = dep; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform sampler2D map; uniform float haze; varying vec2 u; varying float d; void main(){ vec3 c = texture2D(map, u).rgb; bool sky = d > ${FAR - 6}.0; float k = 1.0 - exp(-d * haze); gl_FragColor = vec4(sky && haze > 0.0 ? min(c * vec3(1.12, 1.2, 1.3), 1.0) : mix(c, vec3(0.70, 0.80, 0.92), k), 1.0); }`});
+    fragmentShader: `uniform sampler2D map; uniform float haze; uniform float sat; varying vec2 u; varying float d; void main(){ vec3 c = texture2D(map, u).rgb; c = mix(vec3(dot(c, vec3(0.3, 0.59, 0.11))) * vec3(0.94, 0.99, 1.08), c, sat); bool sky = d > ${FAR - 6}.0; float k = 1.0 - exp(-d * haze); gl_FragColor = vec4(sky && haze > 0.0 ? min(c * vec3(1.12, 1.2, 1.3), 1.0) : mix(c, vec3(0.70, 0.80, 0.92), k), 1.0); }`});
   const layer = (back: boolean) => { const pos = new Float32Array(N * 3), uv = new Float32Array(N * 2), dep = new Float32Array(N), ix = new Uint32Array(N * 6); let n = 0;
     for (let y = 0, k = 0; y < h; y++) for (let x = 0; x < w; x++, k++) { const q = back ? src[k] : k, z = d[q], qx = q % w, qy = (q - qx) / w; pos[k * 3] = ((2 * x) / (w - 1) - 1) * tx * z; pos[k * 3 + 1] = (1 - (2 * y) / (h - 1)) * ty * z; pos[k * 3 + 2] = -z; uv[k * 2] = qx / (w - 1); uv[k * 2 + 1] = 1 - qy / (h - 1); dep[k] = z; }
     for (let y = 1; y < h; y++) for (let x = 1; x < w; x++) { const e = y * w + x, a = e - w - 1, b2 = e - w, c = e - 1; if (back && src[a] === a && src[b2] === b2 && src[c] === c && src[e] === e) continue; const lo = Math.min(dep[a], dep[b2], dep[c], dep[e]), hi = Math.max(dep[a], dep[b2], dep[c], dep[e]); if (hi > lo * JUMP) continue; ix[n++] = a; ix[n++] = c; ix[n++] = b2; ix[n++] = b2; ix[n++] = c; ix[n++] = e; }
@@ -34,7 +34,7 @@ export const loadPlate = async (n: string): Promise<Plate> => {
   return {mesh, m, ty, spare: j.spare ?? 0.84};
 };
 /** one drawn character on a flat card. p = the point where its feet are; n = way the card faces ('cam' or a fixed direction); wall: shadow offset */
-export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number; toLens?: number; /** a picture from public/ in place of a drawing (tools/bl/prop.py) */ pic?: string; /** part of the picture shown: x0, y0, x1, y1 (0..1) */ clip?: [number, number, number, number]; /** see-through */ op?: number};
+export type CardP = {key: string; el: ReactElement; box: [number, number, number, number]; px?: number; p: V; h: number; roll?: number; n?: V; sh?: {o: V; a: number; b: number; flat?: boolean}; tint?: V; blur?: number; toLens?: number; /** a picture from public/ in place of a drawing (tools/bl/prop.py) */ pic?: string; /** part of the picture shown: x0, y0, x1, y1 (0..1) */ clip?: [number, number, number, number]; /** see-through */ op?: number; /** colour left in it, 0..1 (the frozen world of script 003) */ sat?: number};
 export class Card {
   c = document.createElement('canvas'); s = document.createElement('canvas'); t = new THREE.CanvasTexture(this.c); st = new THREE.CanvasTexture(this.s); g = new THREE.Group(); a: THREE.Mesh; b: THREE.Mesh; last = '';
   constructor(public box: CardP['box'], px: number) {
@@ -45,9 +45,9 @@ export class Card {
     this.a = new THREE.Mesh(geo, mk(this.t)); this.b = new THREE.Mesh(geo, mk(this.st)); this.b.renderOrder = 1; this.a.renderOrder = 2; this.g.add(this.a, this.b);
   }
   async draw(p: CardP) {
-    const mk = p.pic ? p.pic + (p.clip ?? '') : renderToStaticMarkup(p.el); if (mk === this.last) return; this.last = mk; const [x, y, w, h] = this.box, im = new Image();
+    const mk = p.pic ? p.pic + (p.clip ?? '') : renderToStaticMarkup(p.el), sat = Math.round((p.sat ?? 1) * 20) / 20, id = mk + sat; if (id === this.last) return; this.last = id; const [x, y, w, h] = this.box, im = new Image();
     im.src = p.pic ? staticFile(p.pic) : 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${this.c.width}" height="${this.c.height}">${mk}</svg>`); await im.decode();
-    const g = this.c.getContext('2d')!, s = this.s.getContext('2d')!; g.clearRect(0, 0, this.c.width, this.c.height); g.filter = p.blur ? `blur(${p.blur}px)` : 'none'; const [ca, cb, cc, cd] = p.clip ?? [0, 0, 1, 1]; g.drawImage(im, ca * im.width, cb * im.height, (cc - ca) * im.width, (cd - cb) * im.height, ca * this.c.width, cb * this.c.height, (cc - ca) * this.c.width, (cd - cb) * this.c.height); this.t.needsUpdate = true;
+    const g = this.c.getContext('2d')!, s = this.s.getContext('2d')!; g.clearRect(0, 0, this.c.width, this.c.height); g.filter = p.blur || sat < 1 ? `${p.blur ? `blur(${p.blur}px) ` : ''}saturate(${sat})` : 'none'; const [ca, cb, cc, cd] = p.clip ?? [0, 0, 1, 1]; g.drawImage(im, ca * im.width, cb * im.height, (cc - ca) * im.width, (cd - cb) * im.height, ca * this.c.width, cb * this.c.height, (cc - ca) * this.c.width, (cd - cb) * this.c.height); this.t.needsUpdate = true;
     if (p.sh) { s.globalCompositeOperation = 'source-over'; s.clearRect(0, 0, this.s.width, this.s.height); s.filter = `blur(${p.sh.b}px)`; s.drawImage(this.c, 0, 0, this.s.width, this.s.height); s.filter = 'none'; s.globalCompositeOperation = 'source-in'; s.fillStyle = '#0a0814'; s.fillRect(0, 0, this.s.width, this.s.height); this.st.needsUpdate = true; }
   }
   place(p: CardP, cam: THREE.Camera) {

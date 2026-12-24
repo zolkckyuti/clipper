@@ -1,0 +1,26 @@
+0.45 | "I want to give it back," you tell the Doctor.
+0.22 | "Everybody does," he says.
+0.22 | He puts a small blue bottle on the table.
+0.45 | "Last one."
+0.45 | "What's the catch?"
+0.22 | "It takes one hour to work.
+0.22 | For that hour, your heart has to stay calm.
+0.45 | One jump, and it's wasted."
+0.22 | You look at your watch.
+0.22 | It's ten past six.
+0.22 | Dinner is at seven.
+0.45 | The restaurant is an hour's walk away.
+0.22 | You could run there in a few minutes.
+0.45 | Or you could walk, and be normal, and be late.
+0.22 | You drink it.
+0.45 | And for the first time in your life, you're late on purpose.
+0.22 | Ten minutes.
+0.22 | Twenty.
+0.22 | Fifty.
+0.22 | You can feel it working.
+0.45 | The birds sound like birds.
+0.22 | And then, across the road, you see her.
+0.45 | She came to meet you.
+0.22 | She waves.
+0.45 | She steps off the pavement backwards, laughing at something.
+0.45 | And you see the bus.
