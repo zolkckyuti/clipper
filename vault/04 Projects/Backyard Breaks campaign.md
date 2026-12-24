@@ -105,3 +105,9 @@ Follow @BackyardBreaks for more breaks.
 ## Batch 2026-12-22 (second)
 - **bar_tl_self** (`nt_box`, National Treasures box): "if we hit a Trevor here, we go electric" → Micah Parsons, Shaun Alexander → "Ew. Don't
   show that, man… put it away". The card he puts away is never shown to camera, so never name it. Unused: Rod Woodson redemption (87–95 s).
+
+## 2026-12-24: Mahomes Kaboom (`bar_mahomes`)
+- Tracker "historical big pulls": Patrick Mahomes Green Kaboom Auto 1/1, $60-100k, Drive 1WOjR8DTYLLSGU0sc9Xg0jh37eZhq15nM (36 s, 1080x1920, hosts on top, card camera below).
+- New helper `kreek/byb_stack.py`: squares phone clips for the bar panel (host strip over card strip, card close-up, host close-up). Shots in `kreek/clips/bar_mahomes.stack.json`.
+- Cut around the swear at about 24 s. The repeated shout is unclear ("Purdy"?), so it is never captioned.
+- Good unused pull: Shohei Ohtani 1/1 auto, $80,000 (Drive 191FNkcUMFqxBBVTyf0uZgKayWhkV-1VH, big reaction, burned-in text to crop out). Wemby, LeBron logoman and Knueppel hit the Drive quota that day.

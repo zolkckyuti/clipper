@@ -59,3 +59,8 @@ Back to [[START HERE]] · style: [[Bar style]]
   (Long Gameplay.mov, Punish Gameplay, Aztecross, MathChief 1/2). ffmpeg can cut windows straight from the `dl=1` file link with
   `-user_agent "Mozilla/5.0" -ss <start>`, so the 18.6 GB file never has to be downloaded.
 - Still unused: the lab fight and underwater tank (21:30–22:14), the forest drop-in (10:10–10:42).
+
+## 2026-12-24
+- **cg_veg** (Long Gameplay.mov 21:41–22:31): lab fight, boss bar, the giant plant boss, flooded room, lightning, he goes down. Shots in `kreek/clips/cg_veg.mix.json`;
+  window 22:06–22:40 is `footage/cube2/src2/c5.mp4`. Some of the later boss seconds were also in cg_ice. Direct file link pattern: `.../AP-HEnoBLSWT3mZbHSvcczc/Long%20Gameplay.mov?rlkey=...&dl=1`.
+- Still unused: forest drop-in (10:10–10:42) and the forest shots after 22:33.

@@ -1,0 +1,323 @@
+{
+ "name": "bar_mahomes",
+ "src": ".work/byb/mahomes_mix.mkv",
+ "words": [
+  ".work/byb/mahomes_mix.words.json"
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "fps": 30,
+ "cc_fallback": "poori_cc1",
+ "ae_cc": [
+  "PERFECT_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.7
+  ]
+ ],
+ "cut_ok": [
+  0,
+  16.7
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "music": "sigilo",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.4,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.2,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.2,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.5,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.5,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.6,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.3,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.3,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.2,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.11
+   ],
+   [
+    5.0,
+    1.05
+   ],
+   [
+    5.9,
+    1.1
+   ],
+   [
+    6.8,
+    1.04
+   ],
+   [
+    7.7,
+    1.13
+   ],
+   [
+    8.6,
+    1.06
+   ],
+   [
+    9.5,
+    1.11
+   ],
+   [
+    10.4,
+    1.05
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.11
+   ],
+   [
+    15.8,
+    1.05
+   ],
+   [
+    16.7,
+    1.1
+   ]
+  ],
+  "cuts": [
+   2.4,
+   3.2,
+   5.0,
+   6.2,
+   8.5,
+   9.5,
+   10.6,
+   12.3,
+   13.3,
+   15.2
+  ],
+  "hook": [
+   "“You may want to RECORD this, boys”",
+   "only 1 EXISTS… what is it worth?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "only 1 exists",
+  "accent": [
+   "RECORD"
+  ],
+  "emoji_words": {
+   "BOYS.": "1f440"
+  },
+  "flash": [
+   [
+    2.4,
+    "#ffffff"
+   ],
+   [
+    8.5,
+    "#3dff6e"
+   ]
+  ],
+  "wflash": [
+   10.6
+  ],
+  "bw": [
+   [
+    5.0,
+    6.2
+   ]
+  ],
+  "sfx": [
+   [
+    5.0,
+    "sfx/sus-dexter.mp3",
+    0.16,
+    2.4
+   ],
+   [
+    8.5,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ],
+   [
+    8.62,
+    "sfx/cha-ching.mp3",
+    0.3
+   ]
+  ],
+  "callouts": [
+   [
+    5.05,
+    6.15,
+    "*HE CAN'T EVEN LOOK*",
+    "pink_italic",
+    880
+   ],
+   [
+    6.3,
+    7.5,
+    "*WAIT FOR IT*",
+    "yellow_shine",
+    1230
+   ],
+   [
+    8.55,
+    10.5,
+    "*$60K TO $100K*",
+    "money_lime",
+    1230
+   ],
+   [
+    10.7,
+    12.2,
+    "*SIGNED MAHOMES 1/1*",
+    "money_lime",
+    880
+   ],
+   [
+    13.35,
+    15.1,
+    "*LOST THEIR MINDS*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "pops": [
+   [
+    8.6,
+    10.4,
+    "emoji-ios/1f4b0.png",
+    880,
+    470,
+    220
+   ]
+  ],
+  "silence_ok": [
+   [
+    0,
+    16.7
+   ]
+  ],
+  "endcard": {
+   "t": 15.75,
+   "words": [
+    [
+     "WE DID IT",
+     "green"
+    ]
+   ],
+   "text": "*WE DID IT!*",
+   "style": "ending_gold_sweep",
+   "y": 700
+  }
+ },
+ "post": {
+  "ig": "He told them to record it BEFORE he slid the card over… Patrick Mahomes signed Kaboom, 1 of 1, $60K to $100K 😳 Watch the next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot #PatrickMahomes #NFL",
+  "tt": "\"you may want to record this, boys\" and then a $60K+ Mahomes 1 of 1 comes out 😭 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #BBPulls #Whatnot #PatrickMahomes #NFL",
+  "yt_title": "“You May Want to RECORD This, Boys”… Then the Only One in the World Came Out 😳 #shorts",
+  "yt_desc": "The Backyard Rips hosts slide a signed Patrick Mahomes green Kaboom out from behind the cover card. It is a 1 of 1, valued at $60,000 to $100,000. Watch the next break live on Whatnot.\n\nFollow @BackyardBreaks for more breaks.\n\n#BackyardBreaks #PatrickMahomes #NFL #Whatnot #shorts #BBPulls"
+ }
+}
