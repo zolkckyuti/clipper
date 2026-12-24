@@ -1,0 +1,359 @@
+{
+ "name": "bar_tl_pen",
+ "src": ".work/tl/src/pen.mp4",
+ "words": [
+  ".work/tl/src/pen2.words.json"
+ ],
+ "scale": [
+  1920,
+  1080
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "fps": 30,
+ "cc_fallback": "poori_cc1",
+ "ae_cc": [
+  "PERFECT_CC",
+  0.5
+ ],
+ "pieces": [
+  [
+   "clip",
+   10.42,
+   12.0
+  ],
+  [
+   "clip",
+   3.0,
+   5.0
+  ],
+  [
+   "clip",
+   23.88,
+   27.45
+  ],
+  [
+   "clip",
+   27.93,
+   30.2
+  ],
+  [
+   "clip",
+   30.82,
+   32.38
+  ],
+  [
+   "clip",
+   32.76,
+   36.8
+  ],
+  [
+   "clip",
+   37.8,
+   39.8
+  ]
+ ],
+ "cut_ok": [
+  10.42,
+  12.0,
+  3.0,
+  5.0,
+  23.88,
+  27.45,
+  27.93,
+  30.2,
+  30.82,
+  32.38,
+  32.76,
+  36.8,
+  37.8,
+  39.8
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "music": "sigilo",
+  "music_gain": 0.07,
+  "cam": [
+   [
+    0,
+    450,
+    440,
+    1.8,
+    "cut"
+   ],
+   [
+    0.8,
+    980,
+    440,
+    1.9,
+    "cut"
+   ],
+   [
+    1.58,
+    960,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    2.58,
+    980,
+    440,
+    1.7,
+    "cut"
+   ],
+   [
+    3.58,
+    1570,
+    450,
+    1.7,
+    "cut"
+   ],
+   [
+    5.08,
+    980,
+    440,
+    1.8,
+    "cut"
+   ],
+   [
+    6.18,
+    1570,
+    450,
+    1.8,
+    "cut"
+   ],
+   [
+    7.15,
+    980,
+    440,
+    1.6,
+    "cut"
+   ],
+   [
+    8.4,
+    450,
+    440,
+    1.7,
+    "cut"
+   ],
+   [
+    9.42,
+    980,
+    440,
+    2.0,
+    "cut"
+   ],
+   [
+    10.42,
+    960,
+    520,
+    1.0,
+    "cut"
+   ],
+   [
+    10.98,
+    980,
+    440,
+    1.7,
+    "cut"
+   ],
+   [
+    12.68,
+    1570,
+    450,
+    1.7,
+    "cut"
+   ],
+   [
+    13.58,
+    980,
+    440,
+    1.9,
+    "cut"
+   ],
+   [
+    15.02,
+    980,
+    440,
+    1.6,
+    "cut"
+   ],
+   [
+    16.02,
+    960,
+    520,
+    1.05,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.1
+   ],
+   [
+    1.4,
+    1.04
+   ],
+   [
+    2.3,
+    1.13
+   ],
+   [
+    3.2,
+    1.06
+   ],
+   [
+    4.1,
+    1.1
+   ],
+   [
+    5.0,
+    1.04
+   ],
+   [
+    5.9,
+    1.13
+   ],
+   [
+    6.8,
+    1.06
+   ],
+   [
+    7.7,
+    1.1
+   ],
+   [
+    8.6,
+    1.04
+   ],
+   [
+    9.5,
+    1.13
+   ],
+   [
+    10.4,
+    1.06
+   ],
+   [
+    11.3,
+    1.1
+   ],
+   [
+    12.2,
+    1.04
+   ],
+   [
+    13.1,
+    1.13
+   ],
+   [
+    14.0,
+    1.06
+   ],
+   [
+    14.9,
+    1.1
+   ],
+   [
+    15.8,
+    1.04
+   ]
+  ],
+  "hook": [
+   "An NFL LEGEND called Trevor Lawrence…",
+   "and brought up his SIGNATURE?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "which legend called",
+  "accent": [
+   "RESPECT.",
+   "BEAUTIFUL",
+   "PEYTON",
+   "MANNING"
+  ],
+  "dz_words": {
+   "PEYTON": "money_lime",
+   "MANNING": "money_lime"
+  },
+  "emoji_words": {
+   "RESPECT.": "1f480",
+   "BEAUTIFUL": "270d",
+   "CALLED": "1f4de"
+  },
+  "flash": [
+   [
+    1.58,
+    "#ffffff"
+   ],
+   [
+    10.22,
+    "#3dff6e"
+   ]
+  ],
+  "wflash": [
+   9.42
+  ],
+  "bw": [
+   [
+    8.67,
+    9.42
+   ]
+  ],
+  "sfx": [
+   [
+    7.25,
+    "sfx/sus-dexter.mp3",
+    0.16,
+    2.1
+   ],
+   [
+    10.22,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.3
+   ]
+  ],
+  "pops": [
+   [
+    10.22,
+    11.72,
+    "cutouts/peyton.png",
+    800,
+    720,
+    430
+   ]
+  ],
+  "callouts": [
+   [
+    8.15,
+    9.37,
+    "*WHO??*",
+    "yellow_shine",
+    880
+   ]
+  ],
+  "silence_ok": [],
+  "endcard": {
+   "t": 16.12,
+   "words": [
+    [
+     "GOATED",
+     "green"
+    ]
+   ],
+   "text": "*GOATED PEN*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "They told Trevor Lawrence he has a goated pen… then he revealed which NFL legend told him the same thing 😳 Next break live on Whatnot 👇 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "tt": "trevor lawrence got a call from WHO about his signature?? 😭 @backyardbreaks #BackyardBreaks #TrevorLawrence #NFL #Whatnot #BBPulls",
+  "yt_title": "This NFL Legend Called Trevor Lawrence… and Brought Up His SIGNATURE 😳 #shorts",
+  "yt_desc": "The Backyard Breaks crew tells Trevor Lawrence he has a goated pen, and he reveals which NFL legend once told him the same thing. Watch the next break live on Whatnot.\n\nFollow @BackyardBreaks for more breaks.\n\n#BackyardBreaks #TrevorLawrence #NFL #Whatnot #shorts #BBPulls"
+ }
+}

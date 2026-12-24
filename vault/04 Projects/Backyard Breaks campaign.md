@@ -106,8 +106,15 @@ Follow @BackyardBreaks for more breaks.
 - **bar_tl_self** (`nt_box`, National Treasures box): "if we hit a Trevor here, we go electric" → Micah Parsons, Shaun Alexander → "Ew. Don't
   show that, man… put it away". The card he puts away is never shown to camera, so never name it. Unused: Rod Woodson redemption (87–95 s).
 
-## 2026-12-24: Mahomes Kaboom (`bar_mahomes`)
+## 2026-12-24: Mahomes Kaboom (`bar_mahomes`): NOT what the user wanted
+- **User: "BYB" always means BYB x Trevor Lawrence** (the 10.20.26 stream with Trevor on camera, tracker tab 1029565171), not other card pulls.
+- This Mahomes pull was already clipped in Batch 2, and the Trevor green Kaboom ($15,000, no Trevor on camera) in Batch 3.
 - Tracker "historical big pulls": Patrick Mahomes Green Kaboom Auto 1/1, $60-100k, Drive 1WOjR8DTYLLSGU0sc9Xg0jh37eZhq15nM (36 s, 1080x1920, hosts on top, card camera below).
 - New helper `kreek/byb_stack.py`: squares phone clips for the bar panel (host strip over card strip, card close-up, host close-up). Shots in `kreek/clips/bar_mahomes.stack.json`.
 - Cut around the swear at about 24 s. The repeated shout is unclear ("Purdy"?), so it is never captioned.
 - Good unused pull: Shohei Ohtani 1/1 auto, $80,000 (Drive 191FNkcUMFqxBBVTyf0uZgKayWhkV-1VH, big reaction, burned-in text to crop out). Wemby, LeBron logoman and Knueppel hit the Drive quota that day.
+
+## 2026-12-24: Trevor "goated pen" (`bar_tl_pen`)
+- pen.mp4: "some hobby players have no respect" → "you have a goated pen" → "you know who told me that once?" → Peyton Manning. First time in the bar style;
+  the moment was `tl_sig` in November. The Anthony Richardson joke is left out (12.3-20.6 s).
+- Trevor moments never used in the bar style: Rogers Realm (rogers.mp4), Rod Woodson redemption (nt_box 87-95 s), Trevor walks in.
