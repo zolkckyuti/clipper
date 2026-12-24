@@ -15,7 +15,7 @@ const X = (t: number) => lerp(23.4, 25.25, ease(PULL(t)));
 const hold = (t: number, T: number, p: object = {}, q: object = {}): CardP[] => { const x = X(t), k = PULL(t), z = 0.16 * cl((x - 24.7) / 0.3); return [
   me({t: T, turn: -0.5, lean: 9 - 5 * k, aL: [-150, -232], aR: [-128, -300], fL: [-10, 0], fR: [70, 0], face: {mouth: 'flat', brow: -0.5, eye: 1.05, look: [-7, 1]}, ...p}, [x + 0.62, -26.12, cl((x + 0.62 - 24.7) / 0.3) * 0.16], SUN),
   {...her({...C, t: 1, lean: lerp(-6, 8, k), ...q}, [x, -26, z], SUN, true)}]; };
-const sm = (t: number, T: number, n = 6): CardP[] => [smoke(T, [X(t) + 0.3, -26.2, 1.0], 0.8, n, 0.7, 's1'), smoke(T + 0.6, [X(t) + 0.62, -26.05, 1.25], 0.7, n, 0.7, 's2')];
+const sm = (t: number, T: number, n = 6): CardP[] => [smoke(T, [X(t) + 0.98, -26.0, 0.95], 0.8, n, 0.7, 's1'), smoke(T + 0.6, [X(t) + 0.3, -25.9, 1.4], 0.8, n, 0.7, 's2')];
 const mateye = (y: number, k: number): CardP => thing('beyes', <g>{[-1, 1].map((s) => <g key={s} transform={`translate(${s * 78},0)`}><rect x={-34} y={-58} width={68} height={116} rx={34} fill="#fff" stroke={INK} strokeWidth={9} /><rect x={-20} y={-34} width={40} height={76} rx={20} fill={INK} /><rect x={-12} y={4} width={24} height={34} rx={12} fill="#ff9d2e" /><path d={`M${-s * 34},-56 L${s * 34},-84`} stroke={INK} strokeWidth={14} strokeLinecap="round" /></g>)}</g>, [-140, -110, 280, 200], [22.6, y - 0.2, 2.25], 2.6 * k + 0.001);
 const T0 = (i: number) => L[i].a - 0.12;
 export const SHOTS: Shot[] = [

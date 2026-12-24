@@ -3,7 +3,10 @@ import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).pare
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = next(n for n in w.node_tree.nodes if n.type == 'BACKGROUND'); bg.inputs[0].default_value = (0.75, 0.82, 1, 1); bg.inputs[1].default_value = 0.35
 N = {'kettle': 'vintage_electric_kettle', 'pan': 'brass_pan_01', 'plant': 'potted_plant_04', 'apple': 'food_apple_01', 'clock': 'alarm_clock_01', 'bulb': 'lightbulb_01'}
 if VIEW in N: ph(N[VIEW], (0, 0, 0), 0.5)
-elif VIEW == 'board':
+if VIEW == 'clock':  # its front glass comes out black on a clear background, so make it fully see-through
+    for m in bpy.data.materials:
+        if 'Glass' in m.name: nt = m.node_tree; tr = nt.nodes.new('ShaderNodeBsdfTransparent'); nt.links.new(tr.outputs[0], next(n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL').inputs[0])
+if VIEW == 'board':
     box(pbr('oak_veneer_01', 0.9, (0.95, 0.66, 0.4), rough=0.7), (-0.5, -0.03, 0), (0.5, 0.03, 0.42), 0.012)
     c = bpy.data.curves.new('t', 'FONT'); c.body = 'RULE 1:\nNO MAGIC'; c.size = 0.165; c.align_x = 'CENTER'; c.space_line = 0.95; c.extrude = 0.004; c.font = bpy.data.fonts.load(next(str(f) for f in (PH.parents[1] / 'public/fonts').rglob('LuckiestGuy*.ttf'))); o = bpy.data.objects.new('t', c); C.objects.link(o); o.location = (0, -0.032, 0.235); o.rotation_euler = (math.pi / 2, 0, 0); c.materials.append(flat('ink', (0.06, 0.02, 0.01), 0.7))
 elif VIEW == 'scope':  # brass telescope looking at the camera, a little to the left
