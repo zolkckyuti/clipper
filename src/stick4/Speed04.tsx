@@ -4,7 +4,7 @@ import vo from '../stick/speed_p04.json';
 import {cl, ease, INK, lerp, pop, walk} from '../stick/rig';
 import {dust, gust, speed, thing} from './cast';
 import {Film, type Shot} from './film';
-import {arrow, Big, car, End, HZ, me, pal, smoke, splash, wheel, word} from './flash';
+import {arrow, Big, car, End, HZ, me, pal, smoke, splash, wheel, word, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED04_S = vo.dur;
 type P = [number, number];
@@ -48,5 +48,6 @@ export const SHOTS: Shot[] = [
   [L[18].a - 0.12, ({u, T}) => ({bg: 'fount', mv: {o: [-0.2, 0, 1.2 + 0.2 * u], z: 1.2, r: 0.015 * Math.exp(-u * 4) * S(u * 40)}, cards: [me({t: T, wet: true, aL: [-90, -150], aR: [90, -150], face: {mouth: 'flat', eye: 1, look: [0, 0]}}, [-0.55, -1.35, -0.28 + 0.4 * Math.exp(-u * 7)], undefined, {sh: undefined}), splash(u + 0.06, [-0.55, -1.42, 0.52], 1.9)]}), 'c', 'meme-impact', 0.35],
 ];
 
-export const Speed04: React.FC = () => <Film vo={vo as never} wav="stick/speed_p04.wav" shots={SHOTS} over={(t) => <><Big t={t} a={W(7, 5) - 0.2} b={L[8].b + 0.2} s="≈ 170 km/h" sub="our maths, not a lab test" /><Big t={t} a={W(12, 5)} b={L[13].a - 0.15} s="235 m" sub="tightest corner (our maths)" /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed04: React.FC = () => <Film vo={vo as never} wav="stick/speed_p04.wav" shots={ALL} over={(t) => <><Big t={t} a={W(7, 5) - 0.2} b={L[8].b + 0.2} s="≈ 170 km/h" sub="our maths, not a lab test" /><Big t={t} a={W(12, 5)} b={L[13].a - 0.15} s="235 m" sub="tightest corner (our maths)" /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, L[8].a - 0.1, 'Sneaky_Snitch', 0.12], [L[9].a, vo.dur, 'Monkeys_Spinning_Monkeys', 0.1]]} />;

@@ -4,7 +4,7 @@ import vo from '../stick/speed_p08.json';
 import {cl, ease, INK, lerp, pop} from '../stick/rig';
 import {cat, KT, thing} from './cast';
 import {Film, type Shot} from './film';
-import {Big, End, heart, me, pr, smoke, splash, SUN} from './flash';
+import {Big, End, heart, me, pr, smoke, splash, SUN, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED08_S = vo.dur;
 type EE = Parameters<typeof me>[0];
@@ -25,7 +25,7 @@ export const SHOTS: Shot[] = [
   [L[5].a - 0.12, ({u, T}) => ({bg: 'counter', lit: 1.15, mv: {o: [0, 0, 0.05 * u], r: 0.008 * S(T * 50)}, cards: [thing('gl3', <circle r={200} fill="#fff0b0" opacity={0.75} />, [-210, -210, 420, 420], [0.85, -0.4, 1.2], 1.5), pr('bulb', [0.85, -0.45, 1.2], 0.62 + 0.03 * S(T * 60), 0.05 * S(T * 50))]}), 'p', 'bass-boosted-vine-boom', 0.35],
   // four kettles
   [L[6].a - 0.12, ({u, T}) => ({bg: 'wide', mv: {o: [0, 0.02, 0.5 + 0.15 * u], z: 1.15}, cards: [0, 1, 2, 3].flatMap((i) => { const k = pop(u, 0.12 + i * 0.2, 0.25); return k <= 0 ? [] : [pr('kettle', [-0.95 + i * 0.68, -1.6, 1.1 + 0.02 * S(T * 40 + i)], 0.78 * k, 0.04 * S(T * 44 + i), {key: 'k' + i})]; })}), 'l', 'jorho-pop', 0.4],
-  [W(6, 6) - 0.15, ({u, T}) => ({bg: 'wide', mv: {o: [0, 0.05, 0.8 + 0.2 * u], z: 1.25, r: 0.008 * S(T * 50)}, cards: [0, 1, 2, 3].flatMap((i) => [pr('kettle', [-0.95 + i * 0.68, -1.6, 1.0 + 0.03 * S(T * 50 + i)], 0.78, 0.07 * S(T * 48 + i), {key: 'k' + i}), smoke(T * 1.6 + i * 0.3, [-0.78 + i * 0.68, -1.65, 1.22], 0.9, 6, 0, 'v' + i)])}), 'p', 'jorho-ring', 0.25],
+  [W(6, 4) - 0.1, ({u, T}) => ({bg: 'wide', mv: {o: [0, 0.05, 0.8 + 0.2 * u], z: 1.25, r: 0.008 * S(T * 50)}, cards: [0, 1, 2, 3].flatMap((i) => [pr('kettle', [-0.95 + i * 0.68, -1.6, 1.0 + 0.03 * S(T * 50 + i)], 0.78, 0.07 * S(T * 48 + i), {key: 'k' + i}), smoke(T * 1.6 + i * 0.3, [-0.78 + i * 0.68, -1.65, 1.22], 0.9, 6, 0, 'v' + i)])}), 'p', 'jorho-ring', 0.25],
   [L[7].a - 0.12, ({u, T}) => ({bg: 'wide', mv: {o: [-0.05, 0.05, 0.9 + 0.25 * u], z: 1.45}, cards: [...hot(T * 1.6, [0.2, -1.6, 0], {aL: [-120, -270], aR: [120, -270], face: {mouth: 'yell', eye: 1.3, brow: 1, look: [0, 5]}}, 10, 1.3), pr('kettle', [0.2, -1.75, 0.66 + 0.02 * S(T * 50)], 0.5, 0.08 * S(T * 44))]}), 'p', 'meme-impact', 0.3],
   // the fever
   [L[8].a - 0.12, ({u, T}) => ({bg: 'bed', wash: 'rgba(255,90,30,0.07)', mv: {o: [0, 0.02, 0.5 + 0.2 * u], z: 1.2}, cards: [...hot(T, [-0.35, -1.45, 0], {turn: 0.4, aL: [-70, -128], aR: [80, -190], face: {mouth: 'worry', eye: 1.15, look: [8, 0]}}, 7), therm(37 + Math.floor(cl(u / 2.6) * 3), [0.65, -1.5, 1.1], 1.3)]}), 'c', 'clock-tick', 0.5],
@@ -48,5 +48,6 @@ export const SHOTS: Shot[] = [
   [L[17].a - 0.12, ({u, T}) => ({bg: 'bath', lit: 1.2, mv: {o: [0.75, -0.35, 1.0 + 0.25 * u], z: 1.55}, cards: [cat({t: T, lid: 1, head: 4 * S(T * 2), look: [0, 0]}, [1.0, -0.62, 0], 0.72), smoke(T, [0.4, 0.0, 0.5], 1.1, 7, 0, 's2')]}), 'p', 'mg-shimmer', 0.25],
 ];
 
-export const Speed08: React.FC = () => <Film vo={vo as never} wav="stick/speed_p08.wav" shots={SHOTS} over={(t) => <><Big t={t} a={L[3].a - 0.1} b={L[4].a - 0.12} s="100 W" /><Big t={t} a={L[5].a - 0.1} b={L[6].a - 0.12} s="10,000 W" /><Big t={t} a={L[8].a + 0.1} b={W(8, 5) - 0.05} s="+1° / 20 s" size={110} sub="our maths" /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed08: React.FC = () => <Film vo={vo as never} wav="stick/speed_p08.wav" shots={ALL} over={(t) => <><Big t={t} a={L[3].a - 0.1} b={L[4].a - 0.12} s="100 W" /><Big t={t} a={L[5].a - 0.1} b={L[6].a - 0.12} s="10,000 W" /><Big t={t} a={L[8].a + 0.1} b={W(8, 5) - 0.05} s="+1° / 20 s" size={110} sub="our maths" /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, L[10].a - 0.1, 'Sneaky_Snitch', 0.12], [L[11].a, vo.dur, 'Fluffing_a_Duck', 0.11]]} />;

@@ -5,7 +5,7 @@ import vo from '../stick/speed_p11.json';
 import {cl, ease, INK, lerp, pop} from '../stick/rig';
 import {over, thing} from './cast';
 import {Film, type Shot} from './film';
-import {arrow, Big, bus, type CP, Dummy, End, Felt, heart, her, HZ, ICE, me, note, pr, smoke, Snail, Stop, SUN, word} from './flash';
+import {arrow, Big, bus, type CP, Dummy, End, Felt, heart, her, HZ, ICE, me, note, pr, smoke, Snail, Stop, SUN, word, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED11_S = vo.dur;
 const STOP = L[1].a - 0.12, ST = {haze: HZ, ct: 40.2, sat: ICE}, C: Omit<CP, 't'> = {hw: 1, lean: -6, aL: [-120, -214], aR: [96, -300], fL: [-30, -6], fR: [26, -16], face: {mouth: 'laugh', look: [5, 0]}};
@@ -60,5 +60,6 @@ export const SHOTS: Shot[] = [
   [T0(28), ({t, u, T}) => ({bg: 'curb', ...ST, lit: 1.05, mv: {o: [0.25, 0.2, 6.3 + 0.2 * u], z: 2.0}, cards: [...hold(t, T, {lean: 0, face: {mouth: 'flat', lid: 1, look: [0, 0]}}), ...sm(t, T, 8)]}), 'p'],
   [T0(29) + 0.1, ({t, u, T}) => ({bg: 'curb', ...ST, sat: lerp(ICE, 0.9, ease((u - 0.9) / 0.7)), lit: 1.05, mv: {o: [0.1, 0.02, 3.3 + 0.25 * u], z: 1.3}, cards: [...(u < 1.45 ? [bus(BY(t))] : [bus(lerp(-25, -30, (u - 1.45) / 0.3), 'busf', false)]), ...hold(t, T, {lean: 0, face: {mouth: 'flat', lid: 1, look: [0, 0]}}), ...sm(t, T, 8)]}), 'c', 'heartbeat-loud', 0.8],
 ];
-export const Speed11: React.FC = () => <Film vo={vo as never} wav="stick/speed_p11.wav" shots={SHOTS} over={(t) => <><Stop t={t} at={STOP} /><Big t={t} a={W(8, 15)} b={L[9].a - 0.12} s="54 km/h" sub="1.5 m in 0.1 s (our maths)" /><Felt t={t} a={L[14].a} b={vo.dur - 0.5} from={3} to={100} /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed11: React.FC = () => <Film vo={vo as never} wav="stick/speed_p11.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Big t={t} a={W(8, 15)} b={L[9].a - 0.12} s="54 km/h" sub="1.5 m in 0.1 s (our maths)" /><Felt t={t} a={L[14].a} b={vo.dur - 0.5} from={3} to={100} /><End t={t} dur={vo.dur} /></>}
   sounds={[[vo.dur - 3.2, 'cinematic-suspense-riser', 0.28, 3.1]]} music={[[L[4].a, L[8].a - 0.2, 'interstellar-piano', 0.1], [L[12].a, vo.dur - 0.3, 'experience-einaudi', 0.22]]} />;

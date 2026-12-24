@@ -4,7 +4,7 @@ import vo from '../stick/speed_p03.json';
 import {cl, ease, lerp, walk} from '../stick/rig';
 import {CT} from './cast';
 import {Film, type Shot} from './film';
-import {dog, End, Felt, heart, HZ, ICE, me, note, pal, pigeon, pr, Stop, watch, word} from './flash';
+import {dog, End, Felt, heart, HZ, ICE, me, note, pal, pigeon, pr, Stop, watch, word, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED03_S = vo.dur;
 const F = {haze: HZ, ct: 22}, ST = {...F, sat: ICE}, Z0 = 0.16, STOP = L[3].a - 0.14, GO = W(10, 5) - 0.1, C0 = {sat: ICE};
@@ -48,5 +48,6 @@ export const SHOTS: Shot[] = [
   [L[12].a - 0.12, ({u, T}) => ({bg: 'walk', haze: HZ, ct: 28 + u, mv: {o: [-0.05, 0.05, 1.7 + 0.4 * u], z: 1.4}, cards: [me({t: T, lean: 4, aL: [-88, -150], aR: [104, -300 - 12 * S(T * 9)], face: {mouth: 'smirk', brow: -1, eye: 1.15, look: [0, 0]}}, [26.8, -55.7, Z0])]}), 'p', 'meme-tada', 0.2],
 ];
 
-export const Speed03: React.FC = () => <Film vo={vo as never} wav="stick/speed_p03.wav" shots={SHOTS} over={(t) => <><Stop t={t} at={STOP} /><Stop t={t} at={GO} back /><Felt t={t} a={L[4].a} b={GO - 0.1} from={12} to={96} /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed03: React.FC = () => <Film vo={vo as never} wav="stick/speed_p03.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Stop t={t} at={GO} back /><Felt t={t} a={L[4].a} b={GO - 0.1} from={12} to={96} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, STOP, 'Fluffing_a_Duck', 0.11], [L[4].a, L[10].a, 'blue-yung-kai', 0.06], [GO, vo.dur, 'Fluffing_a_Duck', 0.12]]} />;

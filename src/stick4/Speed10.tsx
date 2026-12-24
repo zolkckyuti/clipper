@@ -4,7 +4,7 @@ import vo from '../stick/speed_p10.json';
 import {ease, lerp, pop, walk} from '../stick/rig';
 import {rings} from './cast';
 import {Film, type Shot} from './film';
-import {Big, bus, CLIN, type CP, doc, dog, End, her, HZ, me, note, pal, parrot, pigeon, pr, speech, watch, word} from './flash';
+import {Big, bus, CLIN, type CP, doc, dog, End, her, HZ, me, note, pal, parrot, pigeon, pr, speech, watch, word, tame} from './flash';
 import type {V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED10_S = vo.dur;
 const D = (p: object, x = 0.12) => doc(p as never, [x, 0.74, 0]), E0: V = [-1.0, -0.75, 0], BL: V = [0.42, 0.1, 0.98];
@@ -51,5 +51,6 @@ export const SHOTS: Shot[] = [
   [W(25, 4) + 0.05, ({u, T}) => ({bg: 'curb', haze: HZ, lit: 1.05, mv: {o: [0.35, 0.1, 5.0 + 0.4 * u], z: 1.75}, cards: [me({t: T, aL: [-90, -180], aR: [90, -180], face: {mouth: 'yell', eye: 1.45, lift: 8, brow: 1, look: [-8, 0]}}, [25.5, -26.4, 0.16])]}), 'p', 'bass-boosted-vine-boom', 0.4],
 ];
 
-export const Speed10: React.FC = () => <Film vo={vo as never} wav="stick/speed_p10.wav" shots={SHOTS} over={(t) => <><Big t={t} a={L[16].a} b={L[17].a - 0.1} s="10 min" /><Big t={t} a={L[17].a} b={L[18].a - 0.1} s="20 min" /><Big t={t} a={L[18].a} b={L[19].a - 0.12} s="50 min" /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed10: React.FC = () => <Film vo={vo as never} wav="stick/speed_p10.wav" shots={ALL} over={(t) => <><Big t={t} a={L[16].a} b={L[17].a - 0.1} s="10 min" /><Big t={t} a={L[17].a} b={L[18].a - 0.1} s="20 min" /><Big t={t} a={L[18].a} b={L[19].a - 0.12} s="50 min" /><End t={t} dur={vo.dur} /></>}
   sounds={[[L[24].a, 'cinematic-suspense-riser', 0.2, 4]]} music={[[0, L[14].a - 0.2, 'Investigations', 0.1], [L[14].a, L[24].b, 'experience-einaudi', 0.18]]} />;

@@ -3,7 +3,7 @@ import React from 'react';
 import vo from '../stick/speed_p01.json';
 import {ease, lerp, seg} from '../stick/rig';
 import {Film, type Shot} from './film';
-import {bus, type CP, End, Felt, her, HZ, ICE, me, pr, Stop, watch, SUN} from './flash';
+import {bus, type CP, End, Felt, her, HZ, ICE, me, pr, Stop, watch, SUN, tame} from './flash';
 import {thing} from './cast';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED01_S = vo.dur;
 const F = {haze: HZ, ct: 40.2}, ST = {...F, sat: ICE};
@@ -27,5 +27,6 @@ export const SHOTS: Shot[] = [
   [L[9].a - 0.15, ({u, T}) => ({bg: 'bed', mv: {o: [0, 0, 0.2 + 0.2 * u], z: 1.1}, cards: [pr('clock', [0.05, -1.6, 1.05], 1.25, S(T * 40) * 0.03)]}), 'c', 'jorho-ring', 0.4],
   [W(9, 7) - 0.05, ({u, T}) => { const p = lerp(-2.6, 2.4, u / 1.5), b = Math.abs(S(T * 13)); return {bg: 'restx', mv: {o: [lerp(-0.7, 0.7, u / 1.5), 0, 0.8], z: 1.15}, cards: [me({t: T, lean: 14, turn: 0.8, aL: [-70, -190], aR: [96, -170], fL: [-50 * S(T * 13), -30 * b], fR: [50 * S(T * 13), -30 * (1 - b)], face: {mouth: 'yell', eye: 1.2, brow: 1, look: [6, 0]}}, [p, -1.7, 0.06 * b])]}; }, 'r', 'fast-whoosh', 0.3],
 ];
-export const Speed01: React.FC = () => <Film vo={vo as never} wav="stick/speed_p01.wav" shots={SHOTS} over={(t) => <><Stop t={t} at={L[1].a - 0.12} /><Felt t={t} a={L[4].a} b={L[9].a - 0.15} from={4} to={86} /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed01: React.FC = () => <Film vo={vo as never} wav="stick/speed_p01.wav" shots={ALL} over={(t) => <><Stop t={t} at={L[1].a - 0.12} /><Felt t={t} a={L[4].a} b={L[9].a - 0.15} from={4} to={86} /><End t={t} dur={vo.dur} /></>}
   sounds={[[L[1].a + 0.2, 'heartbeat-loud', 0.4, 2.4], [seg(0, 0, 1), 'cinematic-suspense-riser', 0.16, 2.9]]} music={[[L[9].a - 0.1, vo.dur, 'Sneaky_Snitch', 0.14]]} />;

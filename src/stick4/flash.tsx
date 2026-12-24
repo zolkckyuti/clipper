@@ -5,18 +5,24 @@ import {Crush, type CrushP, Doc, Dog, Parrot, Pigeon} from '../stick/crew';
 import {T as Txt} from '../stick/HalfOpen';
 import {cl, ease, INK, lerp, Pip, type PipP, pop} from '../stick/rig';
 import {CT, flat, KT, thing} from './cast';
-import {BOX, een as een0, prop} from './film';
+import {BOX, type C, een as een0, prop, type Shot} from './film';
 import type {CardP, ThreadP, V} from './world';
 const S = Math.sin;
 export type EP = Parameters<typeof een0>[0]; export type CP = Partial<CrushP> & {t: number}; export type DP = Partial<Parameters<typeof Doc>[0]> & {t: number};
 export const ICE = 0.22, CUT = -0.08;
 export const REST: V = [1, 0.9, 0.78], SUN: V = [1, 0.95, 0.86], CLIN: V = [0.96, 0.98, 0.95];
 const shadow = (z = 0): CardP['sh'] => ({o: [0, 0.02, 0.012 - z], a: 0.42 * cl(1 - z / 2), b: 9 + z * 6, flat: true});
-export const me = (p: EP, at: V, tint: V = SUN, more: Partial<CardP> = {}): CardP => een0(p, {p: at, tint, sh: shadow(), ...more});
+/** a hand right in front of its own shoulder folds the sleeve badly: put it down a little */
+const tidy = <Q extends {aL?: readonly [number, number]; aR?: readonly [number, number]}>(p: Q): Q => { const f = (q: readonly [number, number] | undefined, s: number) => q && q[0] * s < 62 && q[0] * s > -40 && q[1] < -150 && q[1] > -229 ? [s * 66, -158] as [number, number] : q; return {...p, aL: f(p.aL, -1), aR: f(p.aR, 1)}; };
+const clean = <Q extends object>(p: Q): Q => Object.fromEntries(Object.entries(tidy(p as never)).filter(([, v]) => v !== undefined)) as Q;
+/** distance from each room's camera to where the people are: pushing into a flat picture tears its edges, so most of a push becomes zoom */
+const DIST: Record<string, [number, number]> = {rest: [2.8, 0.95], restc: [2.17, 0.9], resth: [2.17, 0.9], restd: [3.9, 1], restw: [5.2, 1], restt: [1.2, 1], restx: [5.4, 1], clinic: [2.6, 0.95], clinicw: [3.2, 1], bed: [2.3, 0.95], bench: [3.2, 1], benchw: [7, 1], path: [5.2, 1], fount: [5, 1], bath: [2.7, 1]};
+export const tame = (shots: Shot[]): Shot[] => shots.map(([a, f, ...r]) => [a, (c: C) => { const q = f(c), d = DIST[q.bg]; if (!d) return q; const o = q.mv.o ?? [0, 0, 0], cut = o[2] * 0.72; return {...q, mv: {...q.mv, o: [o[0], o[1], o[2] - cut] as V, z: ((q.mv.z ?? 1) * d[1] * d[0]) / (d[0] - cut)}}; }, ...r] as Shot);
+export const me = (p: EP, at: V, tint: V = SUN, more: Partial<CardP> = {}): CardP => een0(clean(p), {p: at, tint, sh: shadow(), ...more});
 export const CBOX: CardP['box'] = [-290, -490, 560, 510];
 /** Your Crush; ice = the frozen world */
-export const her = (p: CP, at: V, tint: V = SUN, ice = false, more: Partial<CardP> = {}): CardP => ({key: 'crush', box: CBOX, px: 3, h: 1.64, p: at, tint, sh: shadow(), sat: ice ? ICE + 0.2 : 1, el: <Crush id="c" x={0} y={0} {...p} still={ice || p.still} />, ...more});
-export const doc = (p: DP, at: V, tint: V = CLIN, more: Partial<CardP> = {}): CardP => ({key: 'doc', box: CBOX, px: 3, h: 1.76, p: at, tint, sh: shadow(), el: <Doc id="d" x={0} y={0} {...p} />, ...more});
+export const her = (p: CP, at: V, tint: V = SUN, ice = false, more: Partial<CardP> = {}): CardP => ({key: 'crush', box: CBOX, px: 3, h: 1.64, p: at, tint, sh: shadow(), sat: ice ? ICE + 0.2 : 1, el: <Crush id="c" x={0} y={0} {...clean(p)} still={ice || p.still} />, ...more});
+export const doc = (p: DP, at: V, tint: V = CLIN, more: Partial<CardP> = {}): CardP => ({key: 'doc', box: CBOX, px: 3, h: 1.76, p: at, tint, sh: shadow(), el: <Doc id="d" x={0} y={0} {...clean(p)} />, ...more});
 export const dog = (p: Parameters<typeof Dog>[0], at: V, h = 0.95, tint = CT, more: Partial<CardP> = {}): CardP => ({key: 'dog', box: [-200, -330, 380, 340], px: 3, h, p: at, tint, sh: flat(0.42), el: <Dog {...p} />, ...more});
 export const pigeon = (flap: number, at: V, h = 0.8, more: Partial<CardP> = {}): CardP => ({key: 'pig', box: [-120, -190, 250, 240], px: 3, h, p: at, tint: CT, el: <Pigeon flap={flap} />, ...more});
 export const parrot = (t: number, look: number, at: V, h = 0.9, more: Partial<CardP> = {}): CardP => ({key: 'par', box: [-120, -260, 240, 340], px: 3, h, p: at, tint: CLIN, el: <Parrot t={t} look={look} />, ...more});
@@ -32,7 +38,7 @@ export const speech = (key: string, s: string, p: V, h = 1): CardP => thing(key,
 /** big label drawn over the picture (not part of the scene): numbers and "our maths" */
 export const Big: React.FC<{t: number; a: number; b: number; s: string; sub?: string; x?: number; y?: number; size?: number}> = ({t, a, b, s, sub, x = 960, y = 200, size = 130}) => t < a || t > b ? null : <><Txt x={x} y={y} size={size} k={lerp(0.7, 1, pop(t, a, 0.18))}>{s}</Txt>{sub && <Txt x={x} y={y + size * 0.62} size={size * 0.36} k={lerp(0.7, 1, pop(t, a + 0.1, 0.18))}>{sub}</Txt>}</>;
 /** the clock that shows felt time against real time while the world stands still */
-export const Felt: React.FC<{t: number; a: number; b: number; from: number; to: number}> = ({t, a, b, from, to}) => { if (t < a || t > b) return null; const v = lerp(from, to, (t - a) / (b - a)); return <g opacity={cl((t - a) / 0.2)}><rect x={1390} y={60} width={470} height={150} rx={24} fill="#120e22" opacity={0.72} /><text x={1625} y={120} textAnchor="middle" fontSize={38} fontWeight={800} fontFamily="Montserrat, Arial" fill="#fff">REAL TIME {(v / 100).toFixed(2)} s</text><text x={1625} y={182} textAnchor="middle" fontSize={48} fontWeight={800} fontFamily="Montserrat, Arial" fill="#ffd84a">YOU {Math.floor(v / 60)}:{String(Math.floor(v % 60)).padStart(2, '0')}</text></g>; };
+export const Felt: React.FC<{t: number; a: number; b: number; from: number; to: number}> = ({t, a, b, from, to}) => { if (t < a || t > b) return null; const v = lerp(from, to, (t - a) / (b - a)); return <g opacity={cl((t - a) / 0.2)}><rect x={36} y={770} width={470} height={150} rx={24} fill="#120e22" opacity={0.72} /><text x={271} y={830} textAnchor="middle" fontSize={38} fontWeight={800} fontFamily="Montserrat, Arial" fill="#fff">REAL TIME {(v / 100).toFixed(2)} s</text><text x={271} y={892} textAnchor="middle" fontSize={48} fontWeight={800} fontFamily="Montserrat, Arial" fill="#ffd84a">YOU {Math.floor(v / 60)}:{String(Math.floor(v % 60)).padStart(2, '0')}</text></g>; };
 export const End: React.FC<{t: number; dur: number}> = ({t, dur}) => t > dur - 0.1 ? <rect width={1920} height={1080} fill="#000" /> : null;
 /** white flash plus ring when the world stops or starts */
 export const Stop: React.FC<{t: number; at: number; back?: boolean}> = ({t, at, back}) => { const u = t - at; if (u < 0 || u > 0.5) return null; const k = ease(u / 0.5); return <><rect width={1920} height={1080} fill={back ? '#fff3d6' : '#dff0ff'} opacity={0.7 * (1 - cl(u / 0.22))} /><circle cx={960} cy={540} r={(back ? 1 - k : k) * 1200} fill="none" stroke="#fff" strokeWidth={26 * (1 - k)} opacity={0.8} /></>; };
@@ -66,7 +72,7 @@ export const wheel = (T: number, at: V, h = 1.72): CardP => ({key: 'wheel', box:
 /** fat comic arrow from a to b in the picture plane: len in svg units along +x, turned by rot */
 export const arrow = (key: string, p: V, len: number, rot: number, col: string, h = 1.72, label?: string): CardP => thing(key, <><g transform={`rotate(${rot})`}><path d={`M0,-20 L${len - 50},-20 L${len - 50},-48 L${len},0 L${len - 50},48 L${len - 50},20 L0,20Z`} fill={col} stroke={INK} strokeWidth={8} strokeLinejoin="round" /></g>{label && <text x={Math.cos(rot * Math.PI / 180) * len * 0.45} y={S(rot * Math.PI / 180) * len * 0.45 - 40} textAnchor="middle" fontSize={44} fontWeight={800} fontFamily="Montserrat, Arial" fill="#fff" stroke={INK} strokeWidth={9} paintOrder="stroke">{label}</text>}</>, [-380, -380, 760, 760], p, h, {px: 2});
 /** the red car from the side, a driver behind the window */
-export const car = (x: number, y: number, T: number, look = 6, flip = 1): CardP[] => [pal('drv', 'pip', {t: T, flip: flip < 0, turn: 0.4, aL: [-40, -200], aR: [60, -210], face: {mouth: 'smirk', lid: 0.2, look: [look, 0]}}, [x, y + 0.35, -0.42], CT, false, {sh: undefined}), pr('car', [x, y, 0.62], 4.6)];
+export const car = (x: number, y: number, T: number, look = 6, flip = 1): CardP[] => [pal('drv', 'pip', {t: T, flip: flip < 0, turn: 0.4, aL: [-40, -200], aR: [60, -210], face: {mouth: 'smirk', lid: 0.2, look: [look, 0]}}, [x, y + 0.35, -0.42], CT, false, {sh: undefined}), pr('carr', [x, y, 0.62], 4.9)];
 export {thing as thing2} from './cast';
 export const Snail: React.FC<{t: number}> = ({t}) => { const k = 1 + 0.06 * S(t * 3); return <g stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round"><path d={`M-90,0 L${70 * k},0 Q${104 * k},-10 ${96 * k},-50 Q${90 * k},-76 ${70 * k},-66 Q${62 * k},-30 30,-24 L-60,-20Z`} fill="#f2c79a" /><path d={`M${80 * k},-68 l-6,-30 M${92 * k},-64 l12,-28`} fill="none" /><circle cx={74 * k} cy={-102} r={8} fill="#fff" strokeWidth={5} /><circle cx={106 * k} cy={-96} r={8} fill="#fff" strokeWidth={5} /><circle cx={-16} cy={-56} r={50} fill="#c9774a" /><path d="M-16,-56 q12,-14 20,0 q4,22 -20,24 q-34,-2 -32,-34 q6,-30 40,-30" fill="none" /></g>; };
 /** crash-test dummy, no face, no harm: only shows what speed would do */

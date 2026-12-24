@@ -4,7 +4,7 @@ import vo from '../stick/speed_p12.json';
 import {cl, ease, lerp, pop, walk} from '../stick/rig';
 import {gust, rings, speed} from './cast';
 import {Film, type Shot} from './film';
-import {Big, bus, CLIN, type CP, doc, End, flame, guests, heart, her, HZ, me, note, pr, REST, seatC, smoke, Stop, SUN, watch, word} from './flash';
+import {Big, bus, CLIN, type CP, doc, End, flame, guests, heart, her, HZ, me, note, pr, REST, seatC, smoke, Stop, SUN, watch, word, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED12_S = vo.dur;
 type EE = Parameters<typeof me>[0];
@@ -71,5 +71,6 @@ export const SHOTS: Shot[] = [
   [T0(34), ({u, T}) => ({bg: 'shelf', lit: 0.85, mv: {o: [0.27, -0.03, 0.22 + 0.08 * u], z: 1.9}, cards: [pr('bgreen', G, 0.26), note('nm', <>{word('EEN', 20, 60)}</>, 170, 84, [G[0], G[1] - 0.06, G[2] - 0.035], 0.14 * pop(u, 0.15, 0.25) + 0.001, -0.04)]}), 'p', 'bass-boosted-vine-boom', 0.4],
 ];
 
-export const Speed12: React.FC = () => <Film vo={vo as never} wav="stick/speed_p12.wav" shots={SHOTS} over={(t) => <><Stop t={t} at={0} back /><Big t={t} a={T0(25)} b={T0(27)} s="7:29" /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed12: React.FC = () => <Film vo={vo as never} wav="stick/speed_p12.wav" shots={ALL} over={(t) => <><Stop t={t} at={0} back /><Big t={t} a={T0(25)} b={T0(27)} s="7:29" /><End t={t} dur={vo.dur} /></>}
   sounds={[[0, 'meme-impact', 0.35, 1.5]]} music={[[L[1].a, L[12].a - 0.2, 'blue-yung-kai', 0.12], [L[14].a, L[31].b + 0.2, 'experience-einaudi', 0.17], [L[32].a, vo.dur, 'Investigations', 0.14]]} />;

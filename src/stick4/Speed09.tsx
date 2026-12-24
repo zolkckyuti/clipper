@@ -3,7 +3,7 @@ import React from 'react';
 import vo from '../stick/speed_p09.json';
 import {cl, ease, lerp, pop, walk} from '../stick/rig';
 import {Film, type Shot} from './film';
-import {End, Felt, flame, guests, her, ICE, me, mote, note, REST, seatC, seatE, smoke, Stop, thing2, word} from './flash';
+import {End, Felt, flame, guests, her, ICE, me, mote, note, REST, seatC, seatE, smoke, Stop, thing2, word, tame} from './flash';
 import type {CardP, V} from './world';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED09_S = vo.dur;
 const R = {lit: 1.4}, STOP = L[6].a - 0.55, ST = {lit: 1.2, sat: ICE - 0.08}, FL: V = [0, 0.015, 0.955];
@@ -47,6 +47,7 @@ export const SHOTS: Shot[] = [
   [L[17].a - 0.12, ({u, T}) => ({bg: 'restt', ...ST, sat: 0.35, mv: {o: [0, 0, 0.05 + 0.1 * u], z: 1.05}, cards: [thing2('hand', <g stroke="#1b1230" strokeWidth={8}><path d="M210,-10 L30,0" stroke="#1b1230" strokeWidth={48} strokeLinecap="round" /><path d="M210,-10 L30,0" stroke="#f5786b" strokeWidth={32} strokeLinecap="round" /><circle cx={6} cy={2} r={30} fill="#fdfbf8" /></g>, [-40, -60, 270, 130], [0.02, -0.1, 0.83], 0.6, {n: [0, 0, 1], sat: 0.4})]}), 'c'],
   [L[18].a - 0.12, ({u, T}) => ({bg: 'restx', sat: 0.55, mv: {o: [-0.1, 0, 1.1 - 0.4 * u], z: 1.2}, cards: [me({t: T, ...walk(T * 2.6, 26), turn: -0.2, head: 6, aL: [-70, -122], aR: [70, -122], face: {mouth: 'worry', lid: 0.35, look: [0, 6]}}, [lerp(0.4, -0.6, u / 1.3), -1.9, 0]), smoke(T, [lerp(0.4, -0.6, u / 1.3), -1.85, 1.0], 0.8, 5, 0.6)]}), 'c', 'jorho-swish'],
 ];
-export const Speed09: React.FC = () => <Film vo={vo as never} wav="stick/speed_p09.wav" shots={SHOTS} over={(t) => <><Stop t={t} at={STOP} /><Felt t={t} a={L[11].a} b={L[15].a - 0.12} from={60} to={840} /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed09: React.FC = () => <Film vo={vo as never} wav="stick/speed_p09.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Felt t={t} a={L[11].a} b={L[15].a - 0.12} from={60} to={840} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, STOP - 0.1, 'blue-yung-kai', 0.13], [L[11].a - 0.1, vo.dur, 'interstellar-piano', 0.16]]} />;
 

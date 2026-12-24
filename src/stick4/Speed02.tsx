@@ -4,7 +4,7 @@ import vo from '../stick/speed_p02.json';
 import {cl, ease, INK, lerp, pop, seg, walk} from '../stick/rig';
 import {cat, dust, rings, speed, thing} from './cast';
 import {Film, type Shot} from './film';
-import {Big, bus, Cake, CLIN, doc, End, flame, guests, heart, her, HZ, me, note, pal, parrot, pr, REST, seatC, speech, SUN, watch, word} from './flash';
+import {Big, bus, Cake, CLIN, doc, End, flame, guests, heart, her, HZ, me, note, pal, parrot, pr, REST, seatC, speech, SUN, watch, word, tame} from './flash';
 const S = Math.sin, L = vo.lines, W = (i: number, j: number) => L[i].w[j][1] as number; export const SPEED02_S = vo.dur;
 const run = (T: number, hz = 9) => ({...walk(T * hz, 62), lean: 13, aL: [-100 + 30 * S(T * 20), -190] as [number, number], aR: [104 - 30 * S(T * 20), -186] as [number, number]});
 const D = (p: object, x = 0.12) => doc(p as never, [x, 0.74, 0]), hat = (key: string, p: [number, number, number]) => thing(key, <path d="M-38,0 L0,-92 L38,0Z" fill="#ff5b6e" stroke={INK} strokeWidth={7} strokeLinejoin="round" />, [-50, -100, 100, 110], p, 1.74);
@@ -50,5 +50,6 @@ export const SHOTS: Shot[] = [
   [L[26].a - 0.12, ({u, T}) => ({bg: 'wait', lit: 1.15, mv: {o: [0.0, -0.4, 1.9 + 0.35 * u], z: 1.4}, cards: [cat({t: T, wide: 1.3, look: [0, 0], head: 6 * seg(u, 0.5, 0.9)}, [0.05, -0.1, 0.5], 0.7, CLIN)]}), 'p', 'huh-cat', 0.15],
 ];
 
-export const Speed02: React.FC = () => <Film vo={vo as never} wav="stick/speed_p02.wav" shots={SHOTS} over={(t) => <><Big t={t} a={W(20, 7)} b={L[21].a - 0.12} s="x100" x={1500} y={300} size={210} /><End t={t} dur={vo.dur} /></>}
+const ALL = tame(SHOTS);
+export const Speed02: React.FC = () => <Film vo={vo as never} wav="stick/speed_p02.wav" shots={ALL} over={(t) => <><Big t={t} a={W(20, 7)} b={L[21].a - 0.12} s="x100" x={1500} y={300} size={210} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, L[12].a - 0.2, 'Monkeys_Spinning_Monkeys', 0.1], [L[12].a - 0.1, L[18].a - 0.1, 'Investigations', 0.12], [L[19].a, vo.dur, 'Sneaky_Snitch', 0.11]]} />;
