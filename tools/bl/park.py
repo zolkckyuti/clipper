@@ -105,6 +105,7 @@ else:
         blades(-8, 8, 0.6, 9, 110000); bench(0, 0.0); random.seed(8); tree(-3.4, 2.6, 1.25, 1, 5200); tree(3.9, 4.6, 1.15, 2, 4200)
         for x, y, k in ((-9, 7, 0), (0.5, 12, 1), (9, 9, 3), (-5, 17, 2), (6, 19, 0), (13, 15, 1), (-14, 13, 3), (-1, 25, 0), (18, 22, 2), (-20, 24, 1)): tree(x, y, 1.3, k)
         lamppost(1.95, 0.75); ph('shrub_02', (-2.2, 1.4, 0), 0, 0.6); skyline(80, 26, -130, 130); light('SUN', (-15, -10, 7.5), 5.2, (1, 0.7, 0.42), 0.02, (0, 0, 0)); V = dict(bench=dict(p=(0, -3.5, 1.2), a=(0, 0, 0.98), lens=28), benchw=dict(p=(1.6, -7.2, 1.7), a=(0, 0.6, 1.5), lens=26))[VIEW]; EV = 0.5
+if VIEW == 'pitch': sc.render.use_simplify = True; sc.cycles.texture_limit_render = '1024'; sc.cycles.use_auto_tile = True; sc.cycles.tile_size = 512; sc.cycles.denoising_prefilter = 'NONE'; sc.cycles.denoising_input_passes = 'RGB'
 wd = bpy.data.worlds.new('w'); sc.world = wd; wd.use_nodes = True; t = wd.node_tree; bg = next(n for n in t.nodes if n.type == 'BACKGROUND'); g = t.nodes.new('ShaderNodeTexCoord'); sp = t.nodes.new('ShaderNodeSeparateXYZ'); rp = t.nodes.new('ShaderNodeValToRGB'); t.links.new(g.outputs['Generated'], sp.inputs[0]); t.links.new(sp.outputs[2], rp.inputs[0]); t.links.new(rp.outputs[0], bg.inputs[0])
 e = rp.color_ramp.elements; e[0].color = (1, 0.72, 0.45, 1); e[0].position = 0.0; e[1].position = 0.6; e[1].color = (0.13, 0.28, 0.68, 1); q_ = e.new(0.16); q_.color = (0.72, 0.72, 0.85, 1); bg.inputs[1].default_value = 0.95
 plate(dict(V, f=9, sub=(0, 0, 1)), 0.75 if VIEW == 'pitch' else EV, OUT)
