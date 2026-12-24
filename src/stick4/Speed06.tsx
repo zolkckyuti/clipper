@@ -34,6 +34,6 @@ export const SHOTS: Shot[] = [
   [W(8, 4) - 0.05, ({u, T}) => ({bg: 'restc', ...ST, mv: {o: [0.0, 0.09, 0.6 + 0.12 * u], z: 1.65}, cards: [fl(T), C(1)], threads: M(T, [0.6, -0.1, 1.35])}), 'l'],
   [L[9].a - 0.12, ({u, T}) => ({bg: 'resth', ...ST, mv: {o: [-0.08, 0.08, 0.5 + 0.15 * u], z: 1.55}, cards: [fl(T), E(T, {face: {mouth: 'smile', eye: 1.15, lid: 0.25, look: [7, 0]}, bob: 3 * S(T * 2)}), heart(T, 2.4, [-0.3, 0.0, 1.62], 0.32)], threads: M(T, [-0.5, -0.1, 1.35])}), 'p', 'heartbeat-loud', 0.5],
 ];
-const ALL = tame(SHOTS);
+export const ALL = tame(SHOTS);
 export const Speed06: React.FC = () => <Film vo={vo as never} wav="stick/speed_p06.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Felt t={t} a={L[4].a} b={vo.dur - 0.1} from={30} to={296} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, vo.dur, 'blue-yung-kai', 0.2]]} />;

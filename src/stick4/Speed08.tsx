@@ -48,6 +48,6 @@ export const SHOTS: Shot[] = [
   [L[17].a - 0.12, ({u, T}) => ({bg: 'bath', lit: 1.2, mv: {o: [0.3, -0.35, 0.05 + 0.15 * u], z: 1.7}, cards: [cat({t: T, lid: 1, head: 4 * S(T * 2), look: [0, 0]}, [0.62, -0.62, 0], 0.8), smoke(T, [0.4, 0.0, 0.5], 1.1, 7, 0, 's2')]}), 'p', 'mg-shimmer', 0.25],
 ];
 
-const ALL = tame(SHOTS);
+export const ALL = tame(SHOTS);
 export const Speed08: React.FC = () => <Film vo={vo as never} wav="stick/speed_p08.wav" shots={ALL} over={(t) => <><Big t={t} a={L[3].a - 0.1} b={L[4].a - 0.12} s="100 W" x={520} /><Big t={t} a={L[5].a - 0.1} b={L[6].a - 0.12} s="10,000 W" x={480} y={260} /><Big t={t} a={L[8].a + 0.1} b={W(8, 5) - 0.05} s="+1° / 20 s" size={88} x={1130} y={250} sub="our maths" /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, L[10].a - 0.1, 'Sneaky_Snitch', 0.12], [L[11].a, vo.dur, 'Fluffing_a_Duck', 0.11]]} />;

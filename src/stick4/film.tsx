@@ -18,7 +18,7 @@ export type C = {t: number; u: number; k: number; T: number};
 export type Dir = 'l' | 'r' | 'u' | 'd' | 'p' | 'c';
 /** [start, picture, entrance: whip left/right/up/down, punch, cut, sound, its volume] */
 export type Shot = [number, (c: C) => Fr, Dir, string?, number?];
-export const BOX: CardP['box'] = [-190, -490, 380, 510], SP: CardP['box'] = [-200, -240, 400, 260];
+export const BOX: CardP['box'] = [-225, -490, 450, 510], SP: CardP['box'] = [-200, -240, 400, 260];
 export const een = (p: Partial<EenP> & {t: number}, at: Partial<CardP> & {p: V}): CardP => ({key: 'een', box: BOX, px: 3, h: 1.72, el: <Een id="e" x={0} y={0} cut {...p} />, ...at});
 export const KT: V = [0.95, 0.88, 0.8];
 export const onFloor = (p: Partial<EenP> & {t: number}, x: number, y: number, z = 0): CardP => een(p, {p: [x, y, z], sh: {o: [0, 0.02, 0.012 - z], a: 0.42 * (1 - z), b: 9, flat: true}, tint: KT});

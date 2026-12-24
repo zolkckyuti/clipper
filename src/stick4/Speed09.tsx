@@ -47,7 +47,7 @@ export const SHOTS: Shot[] = [
   [L[17].a - 0.12, ({u, T}) => ({bg: 'rest', ...ST, sat: 0.35, mv: {o: [0.05, -0.1, 0.9 + 0.12 * u], z: 1.6}, cards: [fl(T), C(0.25)]}), 'c'],
   [L[18].a - 0.12, ({u, T}) => ({bg: 'restx', sat: 0.55, mv: {o: [-0.1, 0, 1.1 - 0.4 * u], z: 1.2}, cards: [me({t: T, ...walk(T * 2.6, 26), turn: -0.2, head: 6, aL: [-70, -122], aR: [70, -122], face: {mouth: 'worry', lid: 0.35, look: [0, 6]}}, [lerp(0.4, -0.6, u / 1.3), -1.9, 0]), smoke(T, [lerp(0.4, -0.6, u / 1.3), -1.8, 1.45], 0.8, 5, 0.6)]}), 'c', 'jorho-swish'],
 ];
-const ALL = tame(SHOTS);
+export const ALL = tame(SHOTS);
 export const Speed09: React.FC = () => <Film vo={vo as never} wav="stick/speed_p09.wav" shots={ALL} over={(t) => <><Stop t={t} at={STOP} /><Felt t={t} a={L[11].a} b={L[15].a - 0.12} from={60} to={840} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, STOP - 0.1, 'blue-yung-kai', 0.13], [L[11].a - 0.1, vo.dur, 'interstellar-piano', 0.16]]} />;
 
