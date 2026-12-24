@@ -40,6 +40,7 @@ import {DogsShort, DogsStills, DOGS_MS} from './dogs/DogsShort';
 import {SpitShort, SpitStills, SPIT_MS} from './inside/SpitShort';
 import {HalfOpen, HALF_OPEN_S} from './stick/HalfOpen';
 import {Paper3, PAPER3_S} from './stick3/Paper3';
+import {SpiderThumb} from './stick/SpiderThumb';
 import {EenPfp, PFP_LOOKS} from './stick/EenPfp';
 import {SpiderTest, SPIDER_TEST_S} from './stick4/SpiderTest';
 import {Spider02, SPIDER02_S} from './stick4/Spider02';
@@ -142,6 +143,7 @@ export const RemotionRoot = () => (
   <Composition id="SpitStills" component={SpitStills} fps={30} width={1080} height={1920} durationInFrames={14} />
   <Composition id="HalfOpen" component={HalfOpen} fps={30} width={1920} height={1080} durationInFrames={Math.round(HALF_OPEN_S * 30)} />
   <Composition id="Paper3" component={Paper3} fps={30} width={1920} height={1080} durationInFrames={Math.round(PAPER3_S * 30)} />
+  <Composition id="SpiderThumb" component={SpiderThumb} fps={30} width={1280} height={720} durationInFrames={2} />
   <Composition id="EenPfp" component={EenPfp} fps={30} width={1024} height={1024} durationInFrames={PFP_LOOKS} />
   <Composition id="SpiderTest" component={SpiderTest} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER_TEST_S * 30)} />
   <Composition id="Spider02" component={Spider02} fps={30} width={1920} height={1080} durationInFrames={Math.round(SPIDER02_S * 30)} />
