@@ -26,7 +26,7 @@
  ],
  "bar": {
   "text": "dz",
-  "dz_y": 1180,
+  "dz_y": 905,
   "build_up": true,
   "music": "sigilo",
   "music_gain": 0.06,
@@ -208,9 +208,6 @@
   "accent": [
    "RECORD"
   ],
-  "emoji_words": {
-   "BOYS.": "1f440"
-  },
   "flash": [
    [
     2.4,
@@ -288,7 +285,7 @@
   "pops": [
    [
     8.6,
-    10.4,
+    9.5,
     "emoji-ios/1f4b0.png",
     880,
     470,
