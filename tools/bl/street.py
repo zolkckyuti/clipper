@@ -183,7 +183,7 @@ z = -500 if BACK else H - 1.2; box(vent, (-2.1, -0.55, z - 3.5 + 0.02), (-1.4, -
 for c, z_ in ((-1.75, z), (-4.05, z - 3.5), (-6.35, z + 3.5), (-1.75, z - 7)):
     box(wood, (c - 0.6, -0.34, z_), (c + 0.6, -0.14, z_ + 0.2), 0.01)
     for n in range(16): ball(random.choice((clothes[0], clothes[4], grass, grass, signs[3] if False else clothes[2])), (c - 0.55 + n * 0.073, -0.24 + random.uniform(-0.06, 0.06), z_ + 0.23 + random.uniform(0, 0.09)), random.uniform(0.04, 0.065))
-if VIEW in ('roof', 'roofl', 'ledge'):  # the roof of our building, dressed
+if VIEW in ('roof', 'roofl', 'ledge', 'banner'):  # the roof of our building, dressed
     R = H + 12; tar = pbr('asphalt_02', 3, (0.85, 0.8, 0.78)); box(tar, (-14, 0, R), (EDGE, 14, R + 0.03), 0)
     for lo, hi in (((-14.3, 13.7, R), (EDGE + 0.3, 14.1, R + 0.75)), ((EDGE - 0.1, -0.2, R), (EDGE + 0.3, 14.1, R + 0.75)), ((-14.3, -0.2, R), (-13.9, 14.1, R + 0.75))): box(brick, lo, hi, 0.01); box(stone, (lo[0] - 0.08, lo[1] - 0.08, R + 0.75), (hi[0] + 0.08, hi[1] + 0.08, R + 0.87), 0.02)
     box(brick, (-13.5, 7.5, R), (-9.5, 13, R + 2.9), 0.02); box(stone, (-13.7, 7.3, R + 2.9), (-9.3, 13.2, R + 3.1), 0.02); box(green, (-12.2, 7.44, R + 0.03), (-11.1, 7.52, R + 2.15), 0.01); ball(lit, (-11.65, 7.38, R + 2.45), 0.09)
@@ -193,6 +193,27 @@ if VIEW in ('roof', 'roofl', 'ledge'):  # the roof of our building, dressed
     for i in range(9): box(wood, (-0.2 + 0.0 * i, 11.2 + i * 0.16, R + 0.42), (1.2, 11.33 + i * 0.16, R + 0.46), 0.004) if i < 4 else None
     [box(wood, (x, y, R), (x + 0.08, y + 0.08, R + 0.42), 0) for x in (-0.15, 1.05) for y in (11.25, 11.72)]
     for x, y in ((-0.6, 13.1), (0.6, 13.15), (1.2, 7.0)): box(wood, (x - 0.35, y - 0.25, R), (x + 0.35, y + 0.25, R + 0.4), 0.02); [ball(random.choice((grass, clothes[0], clothes[4], grass)), (x + random.uniform(-0.3, 0.3), y + random.uniform(-0.2, 0.2), R + 0.42 + random.uniform(0, 0.16)), random.uniform(0.07, 0.13)) for _ in range(22)]
+if VIEW == 'banner':  # the same roof with a picnic, a tea table, string lights and a water tank: the parts of the channel banner only a TV shows
+    def put(n, x, y, z=0.03, rz=0.0, size=None):  # size: height in metres, standing on z
+        a = set(bpy.data.objects); e = ph(n, (0, 0, 0), rz); bpy.context.view_layer.update(); vs = [o.matrix_world @ Vector(q) for o in bpy.data.objects if o not in a and o.type == 'MESH' for q in o.bound_box]
+        lo = [min(v[k] for v in vs) for k in range(3)]; hi = [max(v[k] for v in vs) for k in range(3)]; k = size / (hi[2] - lo[2]) if size else 1; e.scale = (k,) * 3; e.location = (x - k * (lo[0] + hi[0]) / 2, y - k * (lo[1] + hi[1]) / 2, R + z - k * lo[2]); print('PUT', n, [round(k * (hi[q] - lo[q]), 2) for q in range(3)]); return R + z + k * (hi[2] - lo[2])
+    red, cream = flat('blred', (0.55, 0.05, 0.05), 0.9), flat('blcream', (0.85, 0.78, 0.66), 0.9)
+    for i in range(10):  # picnic blanket
+        for j in range(7): box(red if (i + j) % 2 else cream, (-7.9 + i * 0.2, 4.55 + j * 0.2, R + 0.03), (-7.9 + i * 0.2 + 0.2, 4.55 + j * 0.2 + 0.2, R + 0.045), 0)
+    put('wicker_basket_01', -7.4, 5.55, 0.045, 0.4, 0.3); put('throw_pillows_01', -6.35, 5.5, 0.045, 0.5); b = put('wooden_bowl_01', -6.75, 5.0, 0.045, 0, 0.11)
+    for x, y in ((-6.82, 5.0), (-6.7, 5.06), (-6.71, 4.93)): put('lemon', x, y, 0.1, x * 9)
+    put('food_apple_01', -7.05, 4.8, 0.045)
+    t = put('dining_table', -2.3, 4.75, 0.03, 0.15, 0.75) - R; put('tea_set_01', -2.4, 4.75, t); put('potted_plant_04', -1.85, 4.95, t)
+    put('painted_wooden_chair_01', -2.2, 5.9, 0.03, 3.3); put('painted_wooden_chair_01', -1.15, 6.0, 0.03, 2.9); put('wooden_stool_01', -4.0, 3.75)
+    put('potted_plant_02', -8.6, 5.3, size=1.0); put('fern_02', -9.0, 6.3, size=0.7); put('potted_plant_02', 0.6, 8.3, size=1.1); put('fern_02', 0.9, 9.6, size=0.7); put('periwinkle_plant', -8.2, 4.4, size=0.35)
+    put('cardboard_box_01', -1.5, 12.6, size=0.4)
+    cx, cy = -10.5, 11.3; [box(fdark, (cx + a * 0.55 - 0.05, cy + b * 0.55 - 0.05, R + 3.1), (cx + a * 0.55 + 0.05, cy + b * 0.55 + 0.05, R + 3.6), 0) for a in (-1, 1) for b in (-1, 1)]
+    cyl(wood, (cx, cy, R + 4.15), 0.8, 1.1); cyl(fdark, (cx, cy, R + 5.0), 0.9, 0.6, r2=0.05); [cyl(fdark, (cx, cy, R + 3.75 + q * 0.38), 0.815, 0.03) for q in range(3)]
+    bulbs = [flat('bulb%d' % i, c, 0.3, emit=2.2) for i, c in enumerate(((1, 0.72, 0.25), (1, 0.25, 0.2), (0.25, 0.8, 0.6), (1, 0.5, 0.1), (0.4, 0.65, 1)))]
+    for x, y in ((1.5, 6.6), (1.5, 12.2)): cyl(fdark, (x, y, R + 2.0), 0.035, 3.7)
+    for n, (a, b, sag) in enumerate((((-9.5, 7.6, 3.3), (1.5, 6.6, 3.8), 0.75), ((-9.5, 9.5, 3.3), (1.5, 12.2, 3.8), 0.7))):
+        pts = [(a[0] + (b[0] - a[0]) * k / 30, a[1] + (b[1] - a[1]) * k / 30, R + a[2] + (b[2] - a[2]) * k / 30 - sag * 4 * (k / 30) * (1 - k / 30)) for k in range(31)]; pipe(fdark, pts, 0.012)
+        for k in range(1, 30): q = pts[k]; cyl(fdark, (q[0], q[1], q[2] - 0.05), 0.022, 0.07); ball(bulbs[(k + n * 2) % 5], (q[0], q[1], q[2] - 0.13), 0.06)
 light('SUN', (-46, -66, 60), 6.2, (1, 0.8, 0.58), 0.009, (0, 0, 0))
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; t = w.node_tree; bg = next(n for n in t.nodes if n.type == 'BACKGROUND'); N_ = t.nodes.new; g = N_('ShaderNodeTexCoord'); sp = N_('ShaderNodeSeparateXYZ'); rp = N_('ShaderNodeValToRGB'); t.links.new(g.outputs['Generated'], sp.inputs[0]); t.links.new(sp.outputs[2], rp.inputs[0])
 e = rp.color_ramp.elements; e[0].color = (0.95, 0.86, 0.76, 1); e[0].position = 0.0; e[1].position = 0.55; e[1].color = (0.07, 0.24, 0.7, 1); q_ = e.new(0.1); q_.color = (0.5, 0.68, 0.95, 1)
@@ -207,11 +228,12 @@ V = {'cling': dict(p=(-0.75, -3.0, H + 1.75), a=(1.35, 0.6, H - 0.15), lens=20, 
      'brickm': dict(p=(0.62, -0.62, H - 0.02), a=(0.4, 0.0, H + 0.02), lens=24, f=11, sub=(0.4, -0.02, H)),
      'curb': dict(p=(26.0, -33.0, 1.5), a=(15.5, 6, 4.6), lens=22, f=16, sub=(26, -24, 0.16)),
      'roof': dict(p=(-6.2, 1.4, H + 13.75), a=(-2.2, 22, H + 12.3), lens=24, f=16, sub=(0, 6, H + 12)),
+     'banner': dict(p=(-6.2, 1.4, H + 13.75), a=(-2.2, 22, H + 12.3), lens=24 * 0.72, f=60, sub=(0, 6, H + 12)),
      'roofl': dict(p=(-4.6, 2.6, H + 12.3), a=(-2.6, 13, H + 13.2), lens=22, f=16, sub=(0, 6, H + 12)),
      'swing': dict(p=(16, -46, 60), a=(16, 60, 54), lens=22, f=16, sub=(16, -30, 60)),
      'canyon': dict(p=(20.5, -10, 1.3), a=(14, 16, 26), lens=17, f=16, sub=(16, -5, 0)),
      'far': dict(p=(14.5, -19, H + 4), a=(4.6, 3, H + 1.2), lens=26, f=16, sub=(0.35, -0.09, H - 1.0))}[VIEW or 'cling']
 flush()
-if '--plate' not in sys.argv: card('cling', PB, V['sub'], 1.72, None, emit=0.1)
+if '--plate' not in sys.argv and VIEW != 'banner': card('cling', PB, V['sub'], 1.72, None, emit=0.1)
 if '--plate' in sys.argv: plate(V, 0.5, OUT, 0.72)
 else: shoot(V); render(0.5)
