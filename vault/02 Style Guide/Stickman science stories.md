@@ -149,3 +149,13 @@ Captain America's 70 years in ice; Magneto and the iron in your blood; Iron Man'
 - Script: `stick/003-speed/SCRIPT.md` (The Flash's speed). A hidden second story carries the ending (the watch and the 7:30 table).
 - Reference the user asked about: TOI, "Dans cette Ville, il est Interdit de MANGER.." (21 min, French). One absurd rule, "you" as the hero, cold open at
   the arrest that the story only reaches again at 9:02, a new shot about every 1.9 s (first 4 minutes), every joke object returns, last 3 minutes are about the mother. Copy the structure, never the story or characters.
+
+### Script 003 built, 2026-12-24
+- Parts are `src/stick4/Speed01.tsx` to `Speed12.tsx`, renders `renders/stick_speed_pNN.mp4`, posting text `stick/003-speed/POST.md`. Shared helpers: `src/stick4/flash.tsx`.
+- **Auto-aim:** `export const ALL = tame(SHOTS, {shotIndex: ['een+crush', x, y, m]})` puts those characters at x, y of the picture with m metres in view. Face about 1.2, waist-up 1.5, two people 2 to 2.5. Rooms slide the camera, outdoors it turns.
+- **Order of checks before a full render:** `bash stick/shot_check.sh 04` (runs every shot without a browser), `bash stick/sheets.sh <folder> Speed04` (one still per shot), `bash stick/pics.sh <folder> Speed04:910` (chosen frames). After it: `python3 stick/glitch.py` and `bash stick/look.sh <video> <sheet.jpg>`.
+- One still per shot does not show passing traffic. In the side-on kerb view cars drove between camera and character; `film.tsx` now hides moving cars there. "odd" frames in the glitch check are worth opening.
+- Close-ups outdoors in `curb` or `lane` show jagged pale edges round trees. Use `kerbx` (dark shopfront) for faces.
+- Captions drop quote marks. `stick/patch.sh` splices by frame number and stops if the new pictures are not in (the earlier version once left a stretch out without saying so).
+- **Memory:** a large Blender set (4 GB) beside a video render (6 GB) is too much and damages both. Finish all sets first. `stick/plates.sh` now reports a killed render. The park from above was rendered at 1920 wide with 20 samples: `W=1920 SPP=20 bash stick/plates.sh park:pitch`.
+- Aerial views need filling too (trees with crowns, lake, road with cars, city round the edge); the first version was bare ground and looked dead.
