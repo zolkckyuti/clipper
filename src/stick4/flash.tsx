@@ -13,7 +13,7 @@ export const ICE = 0.22, CUT = -0.08;
 export const REST: V = [1, 0.9, 0.78], SUN: V = [1, 0.95, 0.86], CLIN: V = [0.96, 0.98, 0.95];
 const shadow = (z = 0): CardP['sh'] => ({o: [0, 0.02, 0.012 - z], a: 0.42 * cl(1 - z / 2), b: 9 + z * 6, flat: true});
 /** a hand right in front of its own shoulder folds the sleeve badly: put it down a little */
-const tidy = <Q extends {aL?: readonly [number, number]; aR?: readonly [number, number]}>(p: Q): Q => { const f = (q: readonly [number, number] | undefined, s: number) => q && q[0] * s < 62 && q[0] * s > -40 && q[1] < -150 && q[1] > -229 ? [s * 66, -158] as [number, number] : q; return {...p, aL: f(p.aL, -1), aR: f(p.aR, 1)}; };
+const tidy = <Q extends {aL?: readonly [number, number]; aR?: readonly [number, number]}>(p: Q): Q => { const f = (q: readonly [number, number] | undefined, s: number) => q && q[0] * s < 62 && q[0] * s > -40 && q[1] < -150 && q[1] > -262 ? [s * 66, -158] as [number, number] : q; return {...p, aL: f(p.aL, -1), aR: f(p.aR, 1)}; };
 const clean = <Q extends object>(p: Q): Q => Object.fromEntries(Object.entries(tidy(p as never)).filter(([, v]) => v !== undefined)) as Q;
 /** distance from each room's camera to where the people are: pushing into a flat picture tears its edges, so most of a push becomes zoom */
 const DIST: Record<string, [number, number]> = {rest: [2.8, 0.95], restc: [2.17, 0.9], resth: [2.17, 0.9], restd: [3.9, 1], restw: [5.2, 1], restt: [1.2, 1], restx: [5.4, 1], clinic: [2.6, 0.95], clinicw: [3.2, 1], wait: [3.5, 1], bed: [2.3, 0.95], bench: [3.2, 1], benchw: [7, 1], path: [5.2, 1], fount: [5, 1], bath: [2.7, 1]};
@@ -53,7 +53,7 @@ export const flame = (t: number, p: V = [0, 0.015, 0.955], h = 0.16, still = fal
 export const HZ = 0.0015;
 /** bus with its front at y: view f = seen from the pavement ahead of it, n = straight on, r = from the road side */
 export const bus = (y: number, v: 'busf' | 'busn' | 'busr' = 'busf', ice = true): CardP => ({...pr(v, [22.6, y + (v === 'busn' ? 0.6 : v === 'busr' ? 5.9 : 2.6), 1.72], v === 'busn' ? 12.73 : 12.73), key: 'bus', px: 2.7, sat: ice ? ICE + 0.25 : 1, sh: undefined});
-export const mote = (n: number, c: V, s: V, t: number, a = 0.5): ThreadP[] => Array.from({length: n}, (_, i) => { const q: V = [c[0] + S(i * 12.9) * s[0], c[1] + S(i * 78.2) * s[1], c[2] + S(i * 37.7 + t * 0.05) * s[2]]; return {pts: [q, [q[0] + 0.006, q[1], q[2] + 0.006]] as V[], w: 2.6, a: a * (0.5 + 0.5 * S(i * 5.1)), col: [1, 0.86, 0.6]}; });
+export const mote = (n: number, c: V, s: V, t: number, a = 0.5): ThreadP[] => Array.from({length: n}, (_, i) => { const q: V = [c[0] + S(i * 2.4) * s[0], c[1] + S(i * 4.13) * s[1], c[2] + S(i * 1.73 + t * 0.05) * s[2]]; return {pts: [q, [q[0] + 0.006, q[1], q[2] + 0.006]] as V[], w: 2.6, a: a * (0.5 + 0.5 * S(i * 5.1)), col: [1, 0.86, 0.6]}; });
 /** a sound wave between a and b: n waves, height amp, moving at v */
 export const wave = (t: number, a: V, b: V, n: number, amp: number, v = 1, w = 5, col: V = [1, 0.85, 0.3]): ThreadP => ({pts: Array.from({length: 120}, (_, i) => { const k = i / 119; return [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k) + amp * S((k * n - t * v) * Math.PI * 2) * S(k * Math.PI)] as V; }), w, a: 1, col});
 export {BOX, CT, KT};
