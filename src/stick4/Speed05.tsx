@@ -37,5 +37,5 @@ export const SHOTS: Shot[] = [
 ];
 
 const ALL = tame(SHOTS);
-export const Speed05: React.FC = () => <Film vo={vo as never} wav="stick/speed_p05.wav" shots={ALL} over={(t) => <><Big t={t} a={L[9].a} b={L[9].a + 0.36} s="7:10" x={1560} /><Big t={t} a={L[9].a + 0.36} b={L[9].a + 0.82} s="7:20" x={1560} /><Big t={t} a={L[9].a + 0.82} b={L[10].a - 0.14} s="7:29" x={1560} /><End t={t} dur={vo.dur} /></>}
+export const Speed05: React.FC = () => <Film vo={vo as never} wav="stick/speed_p05.wav" shots={ALL} over={(t) => <><Big t={t} a={L[9].a} b={L[9].a + 0.36} s="7:10" x={1210} y={150} /><Big t={t} a={L[9].a + 0.36} b={L[9].a + 0.82} s="7:20" x={1210} y={150} /><Big t={t} a={L[9].a + 0.82} b={L[10].a - 0.14} s="7:29" x={1210} y={150} /><End t={t} dur={vo.dur} /></>}
   sounds={[]} music={[[0, L[3].a - 0.12, 'Fluffing_a_Duck', 0.1], [L[5].a, L[10].a - 0.14, 'Jeopardy_Think', 0.09], [L[10].a, vo.dur, 'blue-yung-kai', 0.13]]} />;
