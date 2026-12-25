@@ -9,7 +9,7 @@
 "shots": [
 [
 "footage/cube2/src2/w1235.mp4",
-37.0,
+32.9,
 1.2,
 "1920:1080:0:0"
 ],
@@ -108,5 +108,5 @@
 null,
 null
 ],
-"eq": "gamma=1.3:contrast=1.25:brightness=-0.035"
+"eq": "gamma=1.55:contrast=1.12:brightness=-0.01"
 }
