@@ -1,0 +1,288 @@
+{
+ "name": "cg_zone",
+ "src": "footage/cube2/cg_zone_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.56
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "footage/cube2/cg_zone_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.28,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.8,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.96,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.88,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.66,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    18.36,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.1
+   ],
+   [
+    1.62,
+    1.14
+   ],
+   [
+    3.02,
+    1.08
+   ],
+   [
+    4.4,
+    1.1
+   ],
+   [
+    5.92,
+    1.14
+   ],
+   [
+    7.42,
+    1.08
+   ],
+   [
+    9.08,
+    1.1
+   ],
+   [
+    10.12,
+    1.14
+   ],
+   [
+    11.0,
+    1.08
+   ],
+   [
+    12.78,
+    1.1
+   ],
+   [
+    13.92,
+    1.14
+   ],
+   [
+    15.02,
+    1.08
+   ],
+   [
+    16.52,
+    1.1
+   ],
+   [
+    17.62,
+    1.14
+   ],
+   [
+    18.48,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.5,
+   2.9,
+   4.28,
+   5.8,
+   7.3,
+   8.96,
+   10.0,
+   10.88,
+   12.66,
+   13.8,
+   14.9,
+   16.4,
+   17.5,
+   18.36
+  ],
+  "silence_ok": [
+   [
+    15.959999999999999,
+    19.56
+   ]
+  ],
+  "hook": [
+   "You only get 5 MINUTES in this zone…",
+   "so why did they never make it OUT?"
+  ],
+  "emoji": "1f480",
+  "flash": [
+   [
+    4.28,
+    "#ffffff"
+   ],
+   [
+    14.9,
+    "#ff2020"
+   ]
+  ],
+  "wflash": [
+   10.88
+  ],
+  "glitch": [
+   2.9,
+   16.4
+  ],
+  "dz_words": {
+   "FIVE": "money_lime",
+   "MINUTES": "money_lime",
+   "TOUGHER": "aura_crimson_bevel",
+   "VALUABLE": "yellow_shine",
+   "RESOURCES": "yellow_shine",
+   "DIED": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "MINUTES": "1f633",
+   "VALUABLE": "1f48e",
+   "DIED": "1f480"
+  },
+  "callouts": [
+   [
+    5.8,
+    7.25,
+    "*BAD IDEA*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    11.0,
+    12.5,
+    "*WORTH IT??*",
+    "money_lime",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 18.4,
+   "words": [
+    [
+     "ESCAPE",
+     "red"
+    ]
+   ],
+   "text": "*THEY DID NOT ESCAPE*",
+   "style": "aura_crimson_bevel",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "5 minutes, tougher enemies, better loot… and they still went in under leveled 💀 #TheCube",
+  "tt": "going in under leveled was a choice 💀 #TheCube",
+  "yt_title": "You Only Get 5 MINUTES in This Zone… They Went In Under Leveled 💀 #shorts",
+  "yt_desc": "When the cube turns, its cross sections open up for about five minutes: tougher enemies, valuable loot, and a very bad time if you're under leveled. Gameplay from Atomic Heart: The CUBE.\n\n#TheCube #shorts"
+ }
+}

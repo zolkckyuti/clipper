@@ -1,0 +1,237 @@
+{
+ "name": "cg_train",
+ "src": "footage/cube2/cg_train_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.28
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "footage/cube2/cg_train_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.48,
+    1250,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.2,
+    800,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.9,
+    620,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.5,
+    1250,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.97,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.3,
+    1050,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.66,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.28,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.1
+   ],
+   [
+    1.6,
+    1.14
+   ],
+   [
+    3.32,
+    1.08
+   ],
+   [
+    5.02,
+    1.1
+   ],
+   [
+    6.62,
+    1.14
+   ],
+   [
+    8.09,
+    1.08
+   ],
+   [
+    9.42,
+    1.1
+   ],
+   [
+    10.78,
+    1.14
+   ],
+   [
+    12.32,
+    1.08
+   ],
+   [
+    13.32,
+    1.1
+   ],
+   [
+    14.4,
+    1.14
+   ]
+  ],
+  "cuts": [
+   1.48,
+   3.2,
+   4.9,
+   6.5,
+   7.97,
+   9.3,
+   10.66,
+   12.2,
+   13.2,
+   14.28
+  ],
+  "silence_ok": [
+   [
+    12.680000000000001,
+    16.28
+   ]
+  ],
+  "hook": [
+   "They put a TRAIN on a map",
+   "that never stops ROTATING"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a train on a rotating map",
+  "flash": [
+   [
+    1.48,
+    "#ffffff"
+   ],
+   [
+    9.3,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   7.97
+  ],
+  "glitch": [
+   10.66
+  ],
+  "dz_words": {
+   "CRAZY": "aura_crimson_bevel",
+   "TRAIN": "money_lime",
+   "ROTATION": "aura_crimson_bevel",
+   "CHANGE": "yellow_shine"
+  },
+  "emoji_words": {
+   "CRAZY": "1f633",
+   "ROTATION": "1f92f"
+  },
+  "callouts": [
+   [
+    5.0,
+    6.45,
+    "*WHERE ARE THE TRACKS*",
+    "cyan_italic",
+    880
+   ],
+   [
+    9.35,
+    10.6,
+    "*THE MAP IS MOVING*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 15.1,
+   "words": [
+    [
+     "TRAIN",
+     "red"
+    ]
+   ],
+   "text": "*RIP THE TRAIN*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "a train that rides around the cube… while the whole map rotates 😳 #TheCube",
+  "tt": "how is this train even staying up 😳 #TheCube",
+  "yt_title": "They Put a TRAIN on a Map That Never Stops Rotating 🤯 #shorts",
+  "yt_desc": "A train travels around the world of the cube, and the map it rides on keeps turning. The devs think it's going to be a fan favorite. Gameplay from Atomic Heart: The CUBE.\n\n#TheCube #shorts"
+ }
+}

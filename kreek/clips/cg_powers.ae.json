@@ -1,0 +1,258 @@
+{
+ "name": "cg_powers",
+ "src": "footage/cube2/cg_powers_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.74
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "footage/cube2/cg_powers_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.4,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.48,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.16,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.38,
+    820,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.3,
+    760,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.8,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.74,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.1
+   ],
+   [
+    1.52,
+    1.14
+   ],
+   [
+    3.52,
+    1.08
+   ],
+   [
+    5.6,
+    1.1
+   ],
+   [
+    7.42,
+    1.14
+   ],
+   [
+    9.28,
+    1.08
+   ],
+   [
+    10.82,
+    1.1
+   ],
+   [
+    12.5,
+    1.14
+   ],
+   [
+    14.42,
+    1.08
+   ],
+   [
+    15.92,
+    1.1
+   ],
+   [
+    17.86,
+    1.14
+   ]
+  ],
+  "cuts": [
+   1.4,
+   3.4,
+   5.48,
+   7.3,
+   9.16,
+   10.7,
+   12.38,
+   14.3,
+   15.8,
+   17.74
+  ],
+  "silence_ok": [
+   [
+    15.139999999999999,
+    18.74
+   ]
+  ],
+  "hook": [
+   "This shooter gives you 4 POWERS…",
+   "and the last one feels like CHEATING"
+  ],
+  "emoji": "1f633",
+  "flash": [
+   [
+    5.48,
+    "#ffd400"
+   ],
+   [
+    9.16,
+    "#60d0ff"
+   ],
+   [
+    12.38,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   3.4
+  ],
+  "glitch": [
+   14.3
+  ],
+  "dz_words": {
+   "ELECTRIC": "cyan_italic",
+   "BLOCKS": "yellow_shine",
+   "FROZE": "cyan_italic",
+   "THROUGH": "aura_crimson_bevel",
+   "WALLS": "aura_crimson_bevel",
+   "RECON": "money_lime"
+  },
+  "emoji_words": {
+   "ELECTRIC": "26a1",
+   "BLOCKS": "1f6e1",
+   "FROZE": "1f631",
+   "WALLS": "1f440"
+  },
+  "callouts": [
+   [
+    0.3,
+    1.35,
+    "*POWER 1*",
+    "money_lime",
+    880
+   ],
+   [
+    5.6,
+    7.2,
+    "*POWER 2*",
+    "money_lime",
+    880
+   ],
+   [
+    9.25,
+    10.65,
+    "*POWER 3*",
+    "money_lime",
+    880
+   ],
+   [
+    12.5,
+    14.2,
+    "*POWER 4*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 17.78,
+   "words": [
+    [
+     "CHEATING",
+     "red"
+    ]
+   ],
+   "text": "*THAT IS CHEATING*",
+   "style": "aura_crimson_bevel",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "electric balls, walls out of the ground, freezing people… and then you can see through cover 😳 #TheCube",
+  "tt": "power 4 should not be allowed 😳 #TheCube",
+  "yt_title": "This Shooter Gives You 4 POWERS… The Last One Feels Like CHEATING 😳 #shorts",
+  "yt_desc": "An electric ball, walls you raise from the ground, a freeze, and a pulse that shows enemies through walls. Which one are you picking? Gameplay from Atomic Heart: The CUBE.\n\n#TheCube #shorts"
+ }
+}

@@ -394,3 +394,4 @@
 - Batch 2026-12-22 (Nana Hats): He Put HATS on Bananas… and Asked the Sharks for $150,000 😳 · Kevin Wanted It Cheaper… This Answer Broke the Whole Shark Tank 😂 · He Sells Hats for BANANAS… Then the Sharks Heard His Numbers 🤯
 - 2026-12-23 (Een, spider): What If You Got Bitten by Spider-Man's Spider? (long) · You Got Spider Powers. Now You're Stuck. (Short)
 - Batch 2026-12-24: This Boss Is a Giant VEGETABLE… So How Did He LOSE to It? 😭 (CUBE W2) · “You May Want to RECORD This, Boys”… Then the Only One in the World Came Out 😳 (BYB Mahomes) · This NFL Legend Called Trevor Lawrence… and Brought Up His SIGNATURE 😳 (BYB x TL)
+- Batch 2026-12-25: They Put a TRAIN on a Map That Never Stops Rotating 🤯 (CUBE W2) · You Only Get 5 MINUTES in This Zone… They Went In Under Leveled 💀 (CUBE W2) · This Boss Won't Fight You Until You Do THIS Ritual 😱 (CUBE W2) · This Shooter Gives You 4 POWERS… The Last One Feels Like CHEATING 😳 (CUBE W2)

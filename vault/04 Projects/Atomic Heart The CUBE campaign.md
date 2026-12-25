@@ -66,3 +66,15 @@ Back to [[START HERE]] · style: [[Bar style]]
 - Still unused: forest drop-in (10:10–10:42) and the forest shots after 22:33.
 - 2026-12-24, user asked for an AI voice, sound effects and phonk "if allowed". Not baked in: the rule is clip sound or app sounds only. The notes say nothing
   about AI voice by name. Route given: TikTok's own text-to-speech and sound library, added in the app when posting.
+
+## Batch 2026-12-25 (four clips, creator voice over clean gameplay)
+- **How:** the creators (Aztecross = `azte`, MathChief 2 = `math2`) talk over the same shots as `Long Gameplay.mov`, so the voice comes from their file and the
+  picture from the clean 4K original. `kreek/mix_build.py` now has `"bed"` (the shots' own gunshots and explosions under the voice; it is clip sound, so
+  allowed) and `"eq"` (lift dark footage). Specs: `kreek/clips/cg_{train,zone,ritual,powers}.mix.json`.
+- **cg_train** (train that rides the rotating cube, math2 0:24 and 1:01-1:15; long 24:55-25:32), **cg_zone** (five minutes in the cross section, azte 6:06-6:39;
+  long 13:15-13:58), **cg_ritual** (pillars, statue, monument, forest giant, azte 10:05-10:22; long 19:35-21:20), **cg_powers** (electric ball, blocks, freeze,
+  pulse, azte 16:39-17:02; long 17:16-17:45, 21:30, 22:40-23:40).
+- **Still unused voice:** no ammo, no melee "pretty much just die" (azte 14:15-14:31), lose your backpack when you die (7:57-8:10), editor AFK for 30 minutes and still
+  alive (11:26-11:38), raids "definitely yes" (12:43-12:50), "Is the cube itself the enemy?" (math2 2:31-2:50). punish and math1 have only game voices.
+- Grade one clip at a time (about 5 GB of memory each); renders fail with "disk space is low" under about 10 GB free: delete old Remotion bundles in the scratch folder.
+- Reminder: the brief closes Dec 31.

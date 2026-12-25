@@ -1,0 +1,253 @@
+{
+ "name": "cg_ritual",
+ "src": "footage/cube2/cg_ritual_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.28
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "footage/cube2/cg_ritual_mix.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.02,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.2,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.98,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.58,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.1
+   ],
+   [
+    1.32,
+    1.14
+   ],
+   [
+    3.14,
+    1.08
+   ],
+   [
+    4.32,
+    1.1
+   ],
+   [
+    6.12,
+    1.14
+   ],
+   [
+    7.82,
+    1.08
+   ],
+   [
+    8.82,
+    1.1
+   ],
+   [
+    10.42,
+    1.14
+   ],
+   [
+    11.42,
+    1.08
+   ],
+   [
+    12.32,
+    1.1
+   ],
+   [
+    13.1,
+    1.14
+   ],
+   [
+    14.7,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.2,
+   3.02,
+   4.2,
+   6.0,
+   7.7,
+   8.7,
+   10.3,
+   11.3,
+   12.2,
+   12.98,
+   14.58
+  ],
+  "silence_ok": [
+   [
+    12.680000000000001,
+    16.28
+   ]
+  ],
+  "hook": [
+   "This boss won't even FIGHT you",
+   "until you do THIS"
+  ],
+  "emoji": "1f631",
+  "hook_stake": "a boss that refuses to fight",
+  "flash": [
+   [
+    3.02,
+    "#ffffff"
+   ],
+   [
+    12.98,
+    "#ff6a00"
+   ]
+  ],
+  "wflash": [
+   11.3
+  ],
+  "glitch": [
+   7.7
+  ],
+  "dz_words": {
+   "FIGHT.": "aura_crimson_bevel",
+   "PILLARS": "yellow_shine",
+   "SYMBOLS": "yellow_shine",
+   "STATUE": "cyan_italic",
+   "FOREST": "money_lime",
+   "GIANT": "aura_crimson_bevel",
+   "BOSS": "aura_crimson_bevel"
+  },
+  "emoji_words": {
+   "SYMBOLS": "1f440",
+   "STATUE": "1f633",
+   "GIANT": "1f631"
+  },
+  "callouts": [
+   [
+    8.75,
+    10.2,
+    "*TOTALLY SAFE IDEA*",
+    "cyan_italic",
+    880
+   ],
+   [
+    13.0,
+    14.5,
+    "*IT WOKE UP*",
+    "aura_crimson_bevel",
+    880
+   ]
+  ],
+  "endcard": {
+   "t": 14.95,
+   "words": [
+    [
+     "FOREST",
+     "green"
+    ]
+   ],
+   "text": "*FOREST: 0  SHOTGUN: 1*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "you have to do a whole ritual just to fight this boss 😱 #TheCube",
+  "tt": "who looks at this and thinks yeah let's put the statue there 😱 #TheCube",
+  "yt_title": "This Boss Won't Fight You Until You Do THIS Ritual 😱 #shorts",
+  "yt_desc": "Turn the pillars, get the statue, place it on the monument… and the path to the forest giant opens. Gameplay from Atomic Heart: The CUBE.\n\n#TheCube #shorts"
+ }
+}
