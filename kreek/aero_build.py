@@ -52,7 +52,7 @@ CL['ae_how']=dict(m=('eclipser',21.04),mv=.5,drop=None,kills=[],
  say=[(10,7.02,99,'*YES THIS IS ROBLOX*','ending_gold_sweep')],emo=[],flash_cuts=[0,4,9],
  hook=['how is this a ROBLOX game'],emoji='1f633',stake='how good it looks: maps, lobby, guns')
 CL['ae_move']=dict(m=('vem-pere-reka',21.3),mv=.5,drop=None,kills=[],
- seg=[bt('44d7',2.95,M2,1,863,'m'),bt('91bb',7.95,M2,1.2,960,'l',3),bt('16fd',4.5,M2,1,960,'l',3),bt('e4a1',10.4,M2,1.1,960,'l',3),bt('f3d2',1.6,M2,1.1,960,'l',3),bt('e4a1',7.8,M2,1,960,'l',3),bt('6f46',3.25,M2,1,863,'m'),bt('0812',4.2,M2,1.3,960,'l',6),sh('a3ad',3.4,5.5,.9,863,'m',5)],
+ seg=[bt('16fd',4.5,M2,1,960,'l',3),bt('91bb',7.95,M2,1.2,960,'l',3),bt('44d7',2.95,M2,1,863,'m'),bt('e4a1',10.4,M2,1.1,960,'l',3),bt('f3d2',1.6,M2,1.1,960,'l',3),bt('e4a1',7.8,M2,1,960,'l',3),bt('6f46',3.25,M2,1,863,'m'),bt('0812',4.2,M2,1.3,960,'l',6),sh('a3ad',3.4,5.5,.9,863,'m',5)],
  say=[(8,4.35,99,'*MOVEMENT IS THE WEAPON*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,7],end_y=850,
  hook=['the movement in this game','is actually crazy'],emoji='1f92f',stake='rails, launch pads and mid-air kills')
 TAG='#aero #roblox #robloxfps #fps'
@@ -66,7 +66,7 @@ POST['ae_br_vo']=POST['ae_br']
 POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','What IS This New Roblox Game?? 😭 Aero','A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.')
 POST['ae_peak']=('this game is so peak 🔥','nah this game is so peak 🔥','This Roblox Game Is SO PEAK 🔥 Aero','Snipers, knives, launch pads, skins and ranked. This is Aero.')
 POST['ae_how']=('how is this a ROBLOX game 😳','bro how is this a ROBLOX game 😳','How Is This a ROBLOX Game?? 😳 Aero','Space maps, a sci-fi lobby, a battle royale jet and clean gunfights. This is Aero.')
-POST['ae_move']=('the movement in this game is actually crazy 🤯','nobody touches the ground in this game 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
+POST['ae_move']=('the movement in this game is actually crazy 🤯','bro the movement in this game is actually crazy 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]; ex=0   # ex: exact running time, so frame rounding never drifts off the beat
     for s in S: ex+=(s['b']-s['a'])/s['s']; s['d']=round(round(ex*30)/30-st[-1],4); st.append(round(st[-1]+s['d'],4))
