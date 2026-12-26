@@ -159,20 +159,44 @@
   ],
   "punch": [
    [
+    0.82,
+    1.02
+   ],
+   [
+    1.49,
+    1.02
+   ],
+   [
     2.85,
-    1.12
+    1.02
    ],
    [
     4.22,
-    1.08
+    1.02
+   ],
+   [
+    5.59,
+    1.02
    ],
    [
     6.95,
-    1.12
+    1.02
+   ],
+   [
+    8.35,
+    1.02
+   ],
+   [
+    9.72,
+    1.02
+   ],
+   [
+    11.09,
+    1.02
    ],
    [
     12.45,
-    1.06
+    1.02
    ],
    [
     13.82,
@@ -219,72 +243,58 @@
   "callouts": [
    [
     0.0,
-    1.32,
+    0.66,
     "*RIDE A LASER*",
     "yellow_shine",
     1215
    ],
    [
-    1.37,
-    2.68,
+    2.07,
+    2.73,
     "*LAUNCH YOURSELF*",
     "aura_crimson_bevel",
     1215
    ],
    [
-    2.73,
-    4.05,
+    3.43,
+    4.09,
     "*TURN INTO A BALL*",
     "money_lime",
     1215
    ],
    [
-    4.1,
-    5.42,
+    4.8,
+    5.46,
     "*REWIND 6 SECONDS*",
     "cyan_italic",
     1215
    ],
    [
-    5.47,
-    6.78,
+    6.17,
+    6.83,
     "*MAKE PORTALS*",
     "cyan_italic",
     1215
    ],
    [
-    6.83,
-    8.16,
-    "*SEND THEM FLYING*",
-    "aura_crimson_bevel",
-    1215
-   ],
-   [
-    8.23,
-    9.55,
+    8.9,
+    9.56,
     "*SWING AROUND*",
     "money_lime",
     1215
    ],
    [
-    9.6,
-    10.92,
+    10.27,
+    10.93,
     "*BLOCK BULLETS*",
     "cyan_italic",
     1215
    ],
    [
-    10.97,
-    12.28,
+    11.63,
+    12.29,
     "*RUN 50% FASTER*",
     "yellow_shine",
-    1215
-   ],
-   [
-    12.33,
-    13.66,
-    "*TELEPORT*",
-    "cyan_italic",
     1215
    ],
    [
@@ -305,8 +315,8 @@
   "hook_stake": "what the 10 abilities are"
  },
  "post": {
-  "ig": "10 abilities and you only get to bring one 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
-  "tt": "laser rails, portals, teleport… which one are you picking 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "ig": "this Roblox FPS has portals, lasers AND teleport 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "portals, lasers, teleport… this FPS has 10 abilities 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
   "yt_title": "This Roblox FPS Has 10 ABILITIES 😳 Aero",
   "yt_desc": "Rails, Launch, Core, Echo, Portal, Concussion, Tether, Bulwark, Amp Field and Rift. You start with Rails and unlock the rest as you level up.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
  }
