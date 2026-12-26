@@ -30,6 +30,10 @@ CL={
  emo=[(6,1.3,'1f631'),(8,1.8,'1f525')],
  hook=['What happens when a Roblox FPS','adds a BATTLE ROYALE?'],emoji='1f633',stake='a jet drop into battle royale'),
 }
+import copy
+V=copy.deepcopy(CL['ae_br']); V['seg'][-1]['s']=.9; V['mv']=.2; V['gv']=.4; V['say']=[]; V['vo']='kreek/clips/ae_br_vo.vo'   # voiceover version
+V['emo']=[(6,1.6,'1f631'),(8,2.9,'1f525')]; V['dz_words']={'ROBLOX':'yellow_shine','NEVER':'aura_crimson_bevel','BATTLE':'aura_crimson_bevel','ROYALE':'aura_crimson_bevel','JET':'money_lime','FREE':'money_lime'}
+CL['ae_br_vo']=V
 TAG='#aero #roblox #robloxfps #fps'
 POST={
 'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
@@ -37,6 +41,7 @@ POST={
 'ae_parkour':('it was just parkour until he did THAT 😱','someone tell him to touch the ground 😭','This Roblox FPS Is Just PARKOUR… Until THIS 😱 Aero','Launch pads, rail grinding and mid-air snipes. In Aero, movement is the weapon.'),
 'ae_br':('this Roblox FPS just added a battle royale and you jump out of a JET 😳','they put a whole battle royale in it 😳','This Roblox FPS Added a BATTLE ROYALE 😳 Aero','Aero now has a battle royale: jump from the dropship, land and fight.'),
 }
+POST['ae_br_vo']=POST['ae_br']
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]
     for s in S: s['d']=round((s['b']-s['a'])/s['s']*30)/30; st.append(round(st[-1]+s['d'],4))
@@ -55,7 +60,8 @@ def build(n):
     j=N+1; tags=''
     for k in kt+([dt] if not kt and dt else []):
         inp+=['-i','public/sfx/808-boom.mp3']; fc+=f"[{j}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration=1.2,volume=0.35,adelay={int(max(0,k-.02)*1000)}:all=1[k{j}];"; tags+=f'[k{j}]'; j+=1
-    q=j-N-1; fc+=f"[g]volume=1.0[gg];[gg][m]{tags}amix=inputs={2+q}:duration=first:normalize=0,alimiter=limit=0.9:level=disabled[a]"
+    if c.get('vo'): inp+=['-i',c['vo']+'.mp3']; fc+=f"[{j}:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=80,loudnorm=I=-15:TP=-1.5,aresample=48000[k{j}];"; tags+=f'[k{j}]'; j+=1
+    q=j-N-1; fc+=f"[g]volume={c.get('gv',1.0)}[gg];[gg][m]{tags}amix=inputs={2+q}:duration=first:normalize=0,alimiter=limit=0.9:level=disabled[a]"
     subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map','[v]','-map','[a]','-t',f'{dur:.3f}','-c:v','libx264','-crf','14','-preset','fast','-c:a','pcm_s16le',f'{A}{n}_mix.mkv'],check=True)
     cuts=[round(x,3) for x in st[1:-1]]
     cam=[[round(st[i],3),s['cx'],540,1.0,'cut'] for i,s in enumerate(S)]
@@ -72,8 +78,9 @@ def build(n):
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot='Play AERO free on Roblox',
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
     if c.get('stake'): bar['hook_stake']=c['stake']
+    if c.get('dz_words'): bar['dz_words']=c['dz_words']
     p=POST[n]; G='Game name: Aero'
     post=dict(ig=f'{p[0]}\n\n{G}\nPlay it free on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} {G}, play it free on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\n{G}\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n{TAG}')
-    json.dump(dict(name=n,src=f'{A}{n}_mix.mkv',pieces=[['clip',0,round(dur,3)]],fix={},merge=[],sharpen=True,ae_cc=[CC,0.4],cc_fallback='poori_cc1',fps=30,words=[],bar=bar,post=post),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
+    json.dump(dict(name=n,src=f'{A}{n}_mix.mkv',pieces=[['clip',0,round(dur,3)]],fix={},merge=[],sharpen=True,ae_cc=[CC,0.4],cc_fallback='poori_cc1',fps=30,words=[c['vo']+'.words.json'] if c.get('vo') else [],bar=bar,post=post),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
     print(n,round(dur,2),'cuts',cuts,'kills',[round(k,2) for k in kt])
 for n in sys.argv[1:] or CL: build(n)

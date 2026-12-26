@@ -21,4 +21,5 @@ numbers were read off the game HUD frame by frame, so every hook is true.
 - **ae_five**: one uncut sniper take, 5 bullets and 5 kills (`3328`). funk-do-balkan.
 - **ae_clutch**: rounds won on 20, 8 and 5 HP (`b716`, `8281`, `cfbb`). spooky-phonk.
 - **ae_parkour**: launch pad and rail grind, then a mid-air snipe on the drop (`69a2`, `0812`, `1e39`, `fb34`, `32fd`). montagem-alquimia.
-- **ae_br**: battle royale showcase (`f6a1`, `d4ba`, `ae94`, `cb1d`, `429d`). acido-iii. No voiceover yet.
+- **ae_br**: battle royale showcase (`f6a1`, `d4ba`, `ae94`, `cb1d`, `429d`). acido-iii.
+  **ae_br_vo** is the voiceover version (ElevenLabs voice E, 79 credits; `kreek/clips/ae_br_vo.vo.mp3`) and replaces it: post only one of the two.
