@@ -1,0 +1,79 @@
+"""Aero FPS (BloxClips) montages: speed-ramped gameplay segments, music drop on a kill, bass hit per kill; writes footage/aero/<name>_mix.mkv
+and kreek/clips/<name>.ae.json. Usage: python3 kreek/aero_build.py [name ...], then prep_ae.py, bar_build.py, rend.sh."""
+import json,subprocess,sys
+A='footage/aero/'; C={'l':'2304:1296:0:120','h':'1920:1080:0:0','m':'1726:970:0:80','j':'1528:860:196:110','p':'1570:884:175:98'}
+def sh(x,a,b,s=1.0,cx=960,k='l',g=0,eq=None): return dict(x=x,a=a,b=b,s=s,cx=cx,k=k,g=g,eq=eq)
+CC='QUALITY_CC'
+CL={
+'ae_five':dict(m=('funk-do-balkan',12.0),mv=.55,
+ seg=[sh('3328',.35,2.0,1,k='h',g=11),sh('3328',2.0,4.3,2,1380,'h',11),sh('3328',4.3,5.9,1,960,'h',11),sh('3328',5.9,7.3,1.6,1100,'h',11),sh('3328',7.3,8.5,1,960,'h',11),sh('3328',8.5,9.7,1.6,960,'h',11),sh('3328',9.7,11.5,1,960,'h',11),sh('3328',11.5,12.1,.6,960,'h',11),sh('3328',12.1,12.9,1,960,'h',11),sh('3328',12.9,13.55,.7,1380,'h',11)],
+ kills=[(0,1.17),(2,5.17),(4,7.87),(6,10.27),(7,11.87)],drop=0,
+ say=[(0,1.17,1.0,'*4 LEFT*','money_lime'),(2,5.17,1.0,'*3 LEFT*','money_lime'),(4,7.87,1.0,'*2 LEFT*','yellow_shine'),(6,10.27,1.0,'*1 LEFT*','aura_crimson_bevel'),(7,11.9,99,'*5 BULLETS. 5 KILLS.*','ending_gold_sweep')],
+ emo=[(7,11.9,'1f480')],
+ hook=['He only had 5 BULLETS…','so how many did he KILL?'],emoji='1f633'),
+'ae_clutch':dict(m=('spooky-phonk-fennecxx',0.1),mv=.5,
+ seg=[sh('b716',11.55,13.3,1,550),sh('b716',13.3,14.1,1.2,760),sh('8281',8.0,9.5,1.4,960),sh('8281',9.5,11.1,1,550),sh('8281',11.1,11.7,1,550),sh('cfbb',10.62,11.5,1,960),sh('cfbb',11.5,12.3,1,550),sh('cfbb',12.3,12.9,.6,550),sh('cfbb',12.9,14.4,1,550)],
+ kills=[(0,13.2),(3,10.95),(6,12.28)],drop=None,
+ say=[(0,12.3,1.4,'*20 HP LEFT*','money_lime'),(3,10.3,1.3,'*8 HP LEFT*','yellow_shine'),(7,12.55,1.3,'*5 HP LEFT*','aura_crimson_bevel'),(8,13.25,99,'*HOW IS HE ALIVE*','ending_gold_sweep')],
+ emo=[(3,10.4,'1f633'),(8,13.25,'1f62d')],eq='gamma=1.25:contrast=1.05',
+ hook=['20 HP… then 8 HP… then 5 HP','how does he keep WINNING?'],emoji='1f62d'),
+'ae_parkour':dict(m=('montagem-alquimia',3.92),mv=.5,
+ seg=[sh('69a2',1.2,2.3,1,900),sh('0812',2.2,3.6,1.7,960),sh('1e39',3.35,5.4,1,863,'m',5),sh('1e39',5.4,6.3,.75,863,'m',5),sh('fb34',.75,3.1,1,960,'h',9),sh('32fd',5.6,6.9,1.2,960),sh('32fd',6.9,9.4,1,960)],
+ kills=[(3,5.45),(4,1.3),(4,2.05),(4,2.72),(6,7.75)],drop=0,
+ say=[(0,1.3,1.5,'*NORMAL PARKOUR*','cyan_italic'),(3,5.45,1.2,'*EXCUSE ME??*','aura_crimson_bevel'),(4,1.95,1.2,'*HE IS NOT STOPPING*','money_lime'),(6,8.0,99,'*TOUCH THE GROUND BRO*','ending_gold_sweep')],
+ emo=[(3,5.5,'1f631'),(6,8.1,'1f62d')],
+ hook=['This Roblox FPS is just PARKOUR…','until someone does THIS'],emoji='1f631',stake='a mid-air snipe'),
+'ae_br':dict(m=('acido-iii',21.4),mv=.6,
+ seg=[sh('f6a1',1.2,2.2,1,960,'h'),sh('d4ba',0,.5,1,540),sh('d4ba',.5,1.0,1,1380),sh('ae94',6.2,7.9,1.2,960),sh('cb1d',.3,2.1,1,880,'p',4),sh('429d',0,1.15,1,960,'j'),sh('429d',1.15,2.58,.75,960,'j'),sh('f6a1',0,1.6,1,960,'h'),sh('f6a1',1.6,3.28,1,960,'h')],
+ kills=[],drop=(6,1.15),
+ say=[(1,.05,2.0,'*NORMAL 1v1s*','cyan_italic'),(4,.4,1.4,'*THEN THIS SHOWED UP*','yellow_shine'),(6,1.25,1.6,'*YOU JUMP OUT OF A JET*','aura_crimson_bevel'),(8,1.7,99,'*THEY REALLY DID IT*','ending_gold_sweep')],
+ emo=[(6,1.3,'1f631'),(8,1.8,'1f525')],
+ hook=['What happens when a Roblox FPS','adds a BATTLE ROYALE?'],emoji='1f633',stake='a jet drop into battle royale'),
+}
+TAG='#aero #roblox #robloxfps #fps'
+POST={
+'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
+'ae_clutch':('20 HP, then 8 HP, then 5 HP… and he won all of them 😭','5 HP and he STILL won 😭','He Won With 5 HP LEFT… How?! 😭 Aero Roblox','Three rounds won on 20, 8 and 5 HP.'),
+'ae_parkour':('it was just parkour until he did THAT 😱','someone tell him to touch the ground 😭','This Roblox FPS Is Just PARKOUR… Until THIS 😱 Aero','Launch pads, rail grinding and mid-air snipes. In Aero, movement is the weapon.'),
+'ae_br':('this Roblox FPS just added a battle royale and you jump out of a JET 😳','they put a whole battle royale in it 😳','This Roblox FPS Added a BATTLE ROYALE 😳 Aero','Aero now has a battle royale: jump from the dropship, land and fight.'),
+}
+def build(n):
+    c=CL[n]; S=c['seg']; st=[0]
+    for s in S: s['d']=round((s['b']-s['a'])/s['s']*30)/30; st.append(round(st[-1]+s['d'],4))
+    dur=st[-1]; T=lambda i,t: st[i]+(t-S[i]['a'])/S[i]['s']
+    kt=[T(i,t) for i,t in c['kills']]
+    inp,fc=[],''
+    for i,s in enumerate(S):
+        inp+=['-ss',f"{s['a']}",'-t',f"{s['b']-s['a']+.15:.3f}",'-i',f"{A}{s['x']}.mp4"]; eq=f"eq={c['eq']}," if c.get('eq') else ''
+        fc+=f"[{i}:v:0]setpts=(PTS-STARTPTS)/{s['s']},fps=30,crop={C[s['k']]},scale=1920:1080:flags=lanczos,setsar=1,{eq}format=yuv420p,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame={round(s['d']*30)},setpts=PTS-STARTPTS[v{i}];"
+        fc+=f"[{i}:a:0]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={s['s']},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
+    N=len(S); fc+=''.join(f'[v{i}][a{i}]' for i in range(N))+f'concat=n={N}:v=1:a=1[v][g];'
+    dt=0 if c['drop'] is None else kt[c['drop']] if isinstance(c['drop'],int) else T(*c['drop'])
+    ms=c['m'][1]-dt; pre=max(0,-ms); ms=max(0,ms); print(n,'music from',round(ms,2),'delay',round(pre,2),'drop at',round(dt,2))
+    inp+=['-stream_loop','3','-i',f"public/music/{c['m'][0]}.mp3"]
+    fc+=f"[{N}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=start={ms:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,loudnorm=I=-14:TP=-1.5,aresample=48000,volume={c['mv']},adelay={int(pre*1000)}:all=1,afade=t=out:st={dur-.35:.2f}:d=0.35[m];"
+    j=N+1; tags=''
+    for k in kt+([dt] if not kt and dt else []):
+        inp+=['-i','public/sfx/808-boom.mp3']; fc+=f"[{j}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration=1.2,volume=0.35,adelay={int(max(0,k-.02)*1000)}:all=1[k{j}];"; tags+=f'[k{j}]'; j+=1
+    q=j-N-1; fc+=f"[g]volume=1.0[gg];[gg][m]{tags}amix=inputs={2+q}:duration=first:normalize=0,alimiter=limit=0.9:level=disabled[a]"
+    subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map','[v]','-map','[a]','-t',f'{dur:.3f}','-c:v','libx264','-crf','14','-preset','fast','-c:a','pcm_s16le',f'{A}{n}_mix.mkv'],check=True)
+    cuts=[round(x,3) for x in st[1:-1]]
+    cam=[[round(st[i],3),s['cx'],540,1.0,'cut'] for i,s in enumerate(S)]
+    pu=[]
+    for i,(a,b) in enumerate(zip(st,st[1:])):
+        ks=[k for k in kt if a<=k<b]
+        if S[i]['cx']==550: continue   # HP number at the left edge must stay in frame, no punch-in
+        if ks: pu+=[[round(k,2),1.16] for k in ks]
+        elif b-a>.7: pu.append([round(a+.12,2),[1.08,1.12,1.06][i%3]])
+    call=[]; say=[(round(T(i,t),2),d,x,y) for i,t,d,x,y in c['say']]
+    for i,(t,d,x,y) in enumerate(say):
+        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,880 if i+1<len(say) else 700])
+    cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
+    bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot='Play AERO free on Roblox',
+      pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
+    if c.get('stake'): bar['hook_stake']=c['stake']
+    p=POST[n]; G='Game name: Aero'
+    post=dict(ig=f'{p[0]}\n\n{G}\nPlay it free on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} {G}, play it free on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\n{G}\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n{TAG}')
+    json.dump(dict(name=n,src=f'{A}{n}_mix.mkv',pieces=[['clip',0,round(dur,3)]],fix={},merge=[],sharpen=True,ae_cc=[CC,0.4],cc_fallback='poori_cc1',fps=30,words=[],bar=bar,post=post),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
+    print(n,round(dur,2),'cuts',cuts,'kills',[round(k,2) for k in kt])
+for n in sys.argv[1:] or CL: build(n)

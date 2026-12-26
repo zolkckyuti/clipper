@@ -1,0 +1,235 @@
+{
+ "name": "ae_five",
+ "src": "footage/aero/ae_five_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   11.733
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.667,
+    1380,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.4,
+    1100,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.8,
+    1380,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.82,
+    1.16
+   ],
+   [
+    1.79,
+    1.12
+   ],
+   [
+    3.67,
+    1.16
+   ],
+   [
+    4.52,
+    1.08
+   ],
+   [
+    5.84,
+    1.16
+   ],
+   [
+    6.59,
+    1.06
+   ],
+   [
+    7.77,
+    1.16
+   ],
+   [
+    9.62,
+    1.16
+   ],
+   [
+    10.12,
+    1.06
+   ],
+   [
+    10.92,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.667,
+   2.8,
+   4.4,
+   5.267,
+   6.467,
+   7.2,
+   9.0,
+   10.0,
+   10.8
+  ],
+  "flash": [
+   [
+    0.82,
+    "#ffffff"
+   ],
+   [
+    3.67,
+    "#ff2a2a"
+   ],
+   [
+    5.84,
+    "#ffd400"
+   ],
+   [
+    7.77,
+    "#ffffff"
+   ],
+   [
+    9.62,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   6.467
+  ],
+  "callouts": [
+   [
+    0.82,
+    1.82,
+    "*4 LEFT*",
+    "money_lime",
+    880
+   ],
+   [
+    3.67,
+    4.67,
+    "*3 LEFT*",
+    "money_lime",
+    880
+   ],
+   [
+    5.84,
+    6.84,
+    "*2 LEFT*",
+    "yellow_shine",
+    880
+   ],
+   [
+    7.77,
+    8.77,
+    "*1 LEFT*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    9.67,
+    11.73,
+    "*5 BULLETS. 5 KILLS.*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "He only had 5 BULLETS…",
+   "so how many did he KILL?"
+  ],
+  "emoji": "1f633",
+  "foot": "Play AERO free on Roblox",
+  "pops": [
+   [
+    9.67,
+    10.77,
+    "emoji-ios/1f480.png",
+    860,
+    470,
+    250
+   ]
+  ]
+ },
+ "post": {
+  "ig": "5 bullets, 5 kills, zero misses 💀\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "bro did not waste a single bullet 💀 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox",
+  "yt_desc": "One sniper, five bullets, five kills, no reload.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

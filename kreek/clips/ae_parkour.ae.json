@@ -1,0 +1,209 @@
+{
+ "name": "ae_parkour",
+ "src": "footage/aero/ae_parkour_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   11.133
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.933,
+    863,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.0,
+    863,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.22,
+    1.12
+   ],
+   [
+    2.05,
+    1.06
+   ],
+   [
+    4.07,
+    1.16
+   ],
+   [
+    5.75,
+    1.16
+   ],
+   [
+    6.5,
+    1.16
+   ],
+   [
+    7.17,
+    1.16
+   ],
+   [
+    7.65,
+    1.06
+   ],
+   [
+    9.48,
+    1.16
+   ]
+  ],
+  "cuts": [
+   1.1,
+   1.933,
+   4.0,
+   5.2,
+   7.533,
+   8.633
+  ],
+  "flash": [
+   [
+    4.07,
+    "#ffffff"
+   ],
+   [
+    5.75,
+    "#ff2a2a"
+   ],
+   [
+    6.5,
+    "#ffd400"
+   ],
+   [
+    7.17,
+    "#ffffff"
+   ],
+   [
+    9.48,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   5.2
+  ],
+  "callouts": [
+   [
+    0.1,
+    1.6,
+    "*NORMAL PARKOUR*",
+    "cyan_italic",
+    880
+   ],
+   [
+    4.07,
+    5.27,
+    "*EXCUSE ME??*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    6.4,
+    7.6,
+    "*HE IS NOT STOPPING*",
+    "money_lime",
+    880
+   ],
+   [
+    9.73,
+    11.13,
+    "*TOUCH THE GROUND BRO*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "This Roblox FPS is just PARKOUR…",
+   "until someone does THIS"
+  ],
+  "emoji": "1f631",
+  "foot": "Play AERO free on Roblox",
+  "pops": [
+   [
+    4.13,
+    5.23,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ],
+   [
+    9.83,
+    10.93,
+    "emoji-ios/1f62d.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "hook_stake": "a mid-air snipe"
+ },
+ "post": {
+  "ig": "it was just parkour until he did THAT 😱\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "someone tell him to touch the ground 😭 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Is Just PARKOUR… Until THIS 😱 Aero",
+  "yt_desc": "Launch pads, rail grinding and mid-air snipes. In Aero, movement is the weapon.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

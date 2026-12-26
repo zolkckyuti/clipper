@@ -1,0 +1,188 @@
+{
+ "name": "ae_clutch",
+ "src": "footage/aero/ae_clutch_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   9.833
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    550,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.733,
+    760,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.467,
+    550,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.067,
+    550,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.667,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.533,
+    550,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.333,
+    550,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.333,
+    550,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.52,
+    1.06
+   ],
+   [
+    5.79,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.733,
+   2.4,
+   3.467,
+   5.067,
+   5.667,
+   6.533,
+   7.333,
+   8.333
+  ],
+  "flash": [
+   [
+    1.65,
+    "#ffffff"
+   ],
+   [
+    4.92,
+    "#ff2a2a"
+   ],
+   [
+    7.31,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   5.667
+  ],
+  "callouts": [
+   [
+    0.75,
+    2.15,
+    "*20 HP LEFT*",
+    "money_lime",
+    880
+   ],
+   [
+    4.27,
+    5.57,
+    "*8 HP LEFT*",
+    "yellow_shine",
+    880
+   ],
+   [
+    7.75,
+    8.63,
+    "*5 HP LEFT*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    8.68,
+    9.83,
+    "*HOW IS HE ALIVE*",
+    "ending_gold_sweep",
+    1010
+   ]
+  ],
+  "hook": [
+   "20 HP… then 8 HP… then 5 HP",
+   "how does he keep WINNING?"
+  ],
+  "emoji": "1f62d",
+  "foot": "Play AERO free on Roblox",
+  "pops": [
+   [
+    4.37,
+    5.47,
+    "emoji-ios/1f633.png",
+    860,
+    470,
+    250
+   ],
+   [
+    8.68,
+    9.78,
+    "emoji-ios/1f62d.png",
+    860,
+    470,
+    250
+   ]
+  ]
+ },
+ "post": {
+  "ig": "20 HP, then 8 HP, then 5 HP… and he won all of them 😭\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "5 HP and he STILL won 😭 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "He Won With 5 HP LEFT… How?! 😭 Aero Roblox",
+  "yt_desc": "Three rounds won on 20, 8 and 5 HP.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "name": "ae_br",
+ "src": "footage/aero/ae_br_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   11.533
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.5,
+    1380,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.433,
+    880,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.233,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    2.12,
+    1.08
+   ],
+   [
+    3.55,
+    1.12
+   ],
+   [
+    5.35,
+    1.06
+   ],
+   [
+    6.49,
+    1.08
+   ],
+   [
+    8.39,
+    1.12
+   ],
+   [
+    9.99,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.0,
+   1.5,
+   2.0,
+   3.433,
+   5.233,
+   6.367,
+   8.267,
+   9.867
+  ],
+  "flash": [
+   [
+    6.37,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   5.233
+  ],
+  "callouts": [
+   [
+    1.05,
+    3.05,
+    "*NORMAL 1v1s*",
+    "cyan_italic",
+    880
+   ],
+   [
+    3.53,
+    4.93,
+    "*THEN THIS SHOWED UP*",
+    "yellow_shine",
+    880
+   ],
+   [
+    6.5,
+    8.1,
+    "*YOU JUMP OUT OF A JET*",
+    "aura_crimson_bevel",
+    880
+   ],
+   [
+    9.97,
+    11.53,
+    "*THEY REALLY DID IT*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "What happens when a Roblox FPS",
+   "adds a BATTLE ROYALE?"
+  ],
+  "emoji": "1f633",
+  "foot": "Play AERO free on Roblox",
+  "pops": [
+   [
+    6.57,
+    7.67,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ],
+   [
+    10.07,
+    11.17,
+    "emoji-ios/1f525.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "hook_stake": "a jet drop into battle royale"
+ },
+ "post": {
+  "ig": "this Roblox FPS just added a battle royale and you jump out of a JET 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "they put a whole battle royale in it 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Added a BATTLE ROYALE 😳 Aero",
+  "yt_desc": "Aero now has a battle royale: jump from the dropship, land and fight.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}
