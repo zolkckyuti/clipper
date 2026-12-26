@@ -22,7 +22,7 @@ numbers were read off the game HUD frame by frame, so every hook is true.
 - **ae_clutch**: rounds won on 20, 8 and 5 HP (`b716`, `8281`, `cfbb`). spooky-phonk.
 - **ae_parkour**: launch pad and rail grind, then a mid-air snipe on the drop (`69a2`, `0812`, `1e39`, `fb34`, `32fd`). montagem-alquimia.
 - Showcase style (user 2026-12-26): one casual reaction caption on top ("what is this new game", "this game is so peak"), cuts on every
-  second beat, no narrator lines, one end line. **ae_new** (montagem-uranium; the name Aero is held back to the end) and **ae_peak**
+  second beat, no narrator lines, one end line. **ae_new** (montagem-uranium; "Play AERO free on Roblox" stays on screen from the first frame: holding the name back risks the "baits viewers into watching longer" rejection) and **ae_peak**
   (montagem-pegadora). User liked the first four clips and asked for this style next.
 - **ae_br**: battle royale showcase (`f6a1`, `d4ba`, `ae94`, `cb1d`, `429d`). acido-iii.
   **ae_br_vo** is the voiceover version (ElevenLabs voice E, 79 credits; `kreek/clips/ae_br_vo.vo.mp3`) and replaces it: post only one of the two.

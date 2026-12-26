@@ -34,14 +34,14 @@ import copy
 V=copy.deepcopy(CL['ae_br']); V['seg'][-1]['s']=.9; V['mv']=.2; V['gv']=.4; V['say']=[]; V['vo']='kreek/clips/ae_br_vo.vo'   # voiceover version
 V['emo']=[(6,1.6,'1f631'),(8,2.9,'1f525')]; V['dz_words']={'ROBLOX':'yellow_shine','NEVER':'aura_crimson_bevel','BATTLE':'aura_crimson_bevel','ROYALE':'aura_crimson_bevel','JET':'money_lime','FREE':'money_lime'}
 CL['ae_br_vo']=V
-# showcase style (user 2026-12-26): a casual reaction caption, cuts on every second beat, almost no text in the video, the game's name at the end
+# showcase style (user 2026-12-26): a casual reaction caption, cuts on every second beat, almost no text in the video, the game's name on screen from the first frame (brief: no withheld reveals)
 def bt(x,a,beat,s=1.0,cx=960,k='l',g=0): return sh(x,a,a+beat*s,s,cx,k,g)
 C['7']='1280:720:0:0'; C['w']='1316:720:0:0'
 U,P2=1.1605,1.3699   # two beats of montagem-uranium (103.4 BPM) and montagem-pegadora (87.6 BPM)
 CL['ae_new']=dict(m=('montagem-uranium',9.06),mv=.5,drop=None,kills=[],
  seg=[bt('429d',1.3,U,1,960,'j'),bt('0e9a',4.4,U,1,960,'h'),bt('70df',.45,U,1,960,'w',4),bt('ca41',2.35,U,1.15,960,'7',4),bt('8e51',3.55,U,1.1),bt('7a3f',7.0,U),bt('5168',0,U,1,960,'h',11),bt('089a',8.0,U,1.1),bt('f5b8',4.3,U,1,960,'7',4),sh('1e39',4.62,6.47,.75,863,'m',5)],
- say=[(9,5.5,99,'*IT IS CALLED AERO*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,8],foot_last=True,end_y=850,
- hook=['what is this new game'],emoji='1f62d',stake='the name of the game, shown at the end')
+ say=[(9,5.5,99,'*IT IS CALLED AERO*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,8],end_y=850,
+ hook=['what is this new game'],emoji='1f62d',stake='what the game is: shown all the way through')
 CL['ae_peak']=dict(m=('montagem-pegadora',17.1),mv=.5,drop=None,kills=[],
  seg=[bt('8f21',.95,P2),bt('69a2',1.2,P2,1,900),bt('759e',4.4,P2,1.7,1300),bt('4ea1',5.9,P2,1,960,'h'),bt('9168',3.0,P2),bt('ba86',4.95,P2,1.1),bt('98dc',.45,P2,1,960,'h',9),bt('fc5f',5.75,P2),sh('a298',4.85,7.6,1.1)],
  say=[(8,6.4,99,'*AND IT IS FREE*','ending_gold_sweep')],emo=[],flash_cuts=[0,3,7],
@@ -54,7 +54,7 @@ POST={
 'ae_br':('this Roblox FPS just added a battle royale and you jump out of a JET 😳','they put a whole battle royale in it 😳','This Roblox FPS Added a BATTLE ROYALE 😳 Aero','Aero now has a battle royale: jump from the dropship, land and fight.'),
 }
 POST['ae_br_vo']=POST['ae_br']
-POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','What IS This New Roblox Game?? 😭','A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.')
+POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','What IS This New Roblox Game?? 😭 Aero','A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.')
 POST['ae_peak']=('this game is so peak 🔥','nah this game is so peak 🔥','This Roblox Game Is SO PEAK 🔥 Aero','Snipers, knives, launch pads, skins and ranked. This is Aero.')
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]
