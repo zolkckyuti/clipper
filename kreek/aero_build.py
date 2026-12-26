@@ -46,6 +46,15 @@ CL['ae_peak']=dict(m=('montagem-pegadora',17.1),mv=.5,drop=None,kills=[],
  seg=[bt('8f21',.95,P2),bt('69a2',1.2,P2,1,900),bt('759e',4.4,P2,1.7,1300),bt('4ea1',5.9,P2,1,960,'h'),bt('9168',3.0,P2),bt('ba86',4.95,P2,1.1),bt('98dc',.45,P2,1,960,'h',9),bt('fc5f',5.75,P2),sh('a298',4.85,7.6,1.1)],
  say=[(8,6.4,99,'*AND IT IS FREE*','ending_gold_sweep')],emo=[],flash_cuts=[0,3,7],
  hook=['this game is so peak'],emoji='1f525',stake='why it is peak: guns, knives, movement')
+E2,M2=1.0493,1.3135   # two beats of eclipser (114.4 BPM) and vem-pere-reka (91.4 BPM)
+CL['ae_how']=dict(m=('eclipser',21.04),mv=.5,drop=None,kills=[],
+ seg=[bt('f6a1',2.2,E2,1,960,'h'),bt('cb1d',2.74,E2,1,960,'p',4),bt('ea9f',.55,E2,1.2),bt('ca41',.1,E2,1,1050,'7',4),bt('5cbb',1.6,E2,1.4),bt('1553',4.1,E2,1,960,'h',-5),bt('7ed3',7.0,E2,1.6),bt('e4a2',7.7,E2,1,960,'h'),bt('693d',3.9,E2,1.2),bt('8e51',7.5,E2),sh('1553',6.5,7.75,.58,960,'h',-5)],
+ say=[(10,7.02,99,'*YES THIS IS ROBLOX*','ending_gold_sweep')],emo=[],flash_cuts=[0,4,9],
+ hook=['how is this a ROBLOX game'],emoji='1f633',stake='how good it looks: maps, lobby, guns')
+CL['ae_move']=dict(m=('vem-pere-reka',21.3),mv=.5,drop=None,kills=[],
+ seg=[bt('44d7',2.95,M2,1,863,'m'),bt('91bb',7.95,M2,1.2,960,'l',3),bt('16fd',4.5,M2,1,960,'l',3),bt('e4a1',10.4,M2,1.1,960,'l',3),bt('f3d2',1.6,M2,1.1,960,'l',3),bt('e4a1',7.8,M2,1,960,'l',3),bt('6f46',3.25,M2,1,863,'m'),bt('0812',4.2,M2,1.3,960,'l',6),sh('a3ad',3.4,5.5,.9,863,'m',5)],
+ say=[(8,4.35,99,'*MOVEMENT IS THE WEAPON*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,7],end_y=850,
+ hook=['the movement in this game','is actually crazy'],emoji='1f92f',stake='rails, launch pads and mid-air kills')
 TAG='#aero #roblox #robloxfps #fps'
 POST={
 'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
@@ -56,9 +65,11 @@ POST={
 POST['ae_br_vo']=POST['ae_br']
 POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','What IS This New Roblox Game?? 😭 Aero','A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.')
 POST['ae_peak']=('this game is so peak 🔥','nah this game is so peak 🔥','This Roblox Game Is SO PEAK 🔥 Aero','Snipers, knives, launch pads, skins and ranked. This is Aero.')
+POST['ae_how']=('how is this a ROBLOX game 😳','bro how is this a ROBLOX game 😳','How Is This a ROBLOX Game?? 😳 Aero','Space maps, a sci-fi lobby, a battle royale jet and clean gunfights. This is Aero.')
+POST['ae_move']=('the movement in this game is actually crazy 🤯','nobody touches the ground in this game 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
 def build(n):
-    c=CL[n]; S=c['seg']; st=[0]
-    for s in S: s['d']=round((s['b']-s['a'])/s['s']*30)/30; st.append(round(st[-1]+s['d'],4))
+    c=CL[n]; S=c['seg']; st=[0]; ex=0   # ex: exact running time, so frame rounding never drifts off the beat
+    for s in S: ex+=(s['b']-s['a'])/s['s']; s['d']=round(round(ex*30)/30-st[-1],4); st.append(round(st[-1]+s['d'],4))
     dur=st[-1]; T=lambda i,t: st[i]+(t-S[i]['a'])/S[i]['s']
     kt=[T(i,t) for i,t in c['kills']]
     inp,fc=[],''

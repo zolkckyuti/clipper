@@ -1,0 +1,202 @@
+{
+ "name": "ae_how",
+ "src": "footage/aero/ae_how_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   12.633
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.133,
+    1050,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.233,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.433,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.15,
+    1.12
+   ],
+   [
+    2.22,
+    1.06
+   ],
+   [
+    3.25,
+    1.08
+   ],
+   [
+    4.32,
+    1.12
+   ],
+   [
+    5.35,
+    1.06
+   ],
+   [
+    6.42,
+    1.08
+   ],
+   [
+    7.45,
+    1.12
+   ],
+   [
+    8.52,
+    1.06
+   ],
+   [
+    9.55,
+    1.08
+   ],
+   [
+    10.62,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.033,
+   2.1,
+   3.133,
+   4.2,
+   5.233,
+   6.3,
+   7.333,
+   8.4,
+   9.433,
+   10.5
+  ],
+  "flash": [
+   [
+    1.033,
+    "#ffffff"
+   ],
+   [
+    5.233,
+    "#ff2a2a"
+   ],
+   [
+    10.5,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   6.3
+  ],
+  "callouts": [
+   [
+    11.4,
+    12.63,
+    "*YES THIS IS ROBLOX*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "how is this a ROBLOX game"
+  ],
+  "emoji": "1f633",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "hook_stake": "how good it looks: maps, lobby, guns"
+ },
+ "post": {
+  "ig": "how is this a ROBLOX game 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "bro how is this a ROBLOX game 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "How Is This a ROBLOX Game?? 😳 Aero",
+  "yt_desc": "Space maps, a sci-fi lobby, a battle royale jet and clean gunfights. This is Aero.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

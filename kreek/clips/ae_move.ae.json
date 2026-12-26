@@ -1,0 +1,179 @@
+{
+ "name": "ae_move",
+ "src": "footage/aero/ae_move_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   12.833
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    863,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.567,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.867,
+    863,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.5,
+    863,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.42,
+    1.12
+   ],
+   [
+    2.75,
+    1.06
+   ],
+   [
+    4.05,
+    1.08
+   ],
+   [
+    5.39,
+    1.12
+   ],
+   [
+    6.69,
+    1.06
+   ],
+   [
+    7.99,
+    1.08
+   ],
+   [
+    9.32,
+    1.12
+   ],
+   [
+    10.62,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.3,
+   2.633,
+   3.933,
+   5.267,
+   6.567,
+   7.867,
+   9.2,
+   10.5
+  ],
+  "flash": [
+   [
+    2.633,
+    "#ffffff"
+   ],
+   [
+    6.567,
+    "#ff2a2a"
+   ],
+   [
+    10.5,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   6.567
+  ],
+  "callouts": [
+   [
+    11.56,
+    12.83,
+    "*MOVEMENT IS THE WEAPON*",
+    "ending_gold_sweep",
+    850
+   ]
+  ],
+  "hook": [
+   "the movement in this game",
+   "is actually crazy"
+  ],
+  "emoji": "1f92f",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "hook_stake": "rails, launch pads and mid-air kills"
+ },
+ "post": {
+  "ig": "the movement in this game is actually crazy 🤯\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "nobody touches the ground in this game 🤯 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero",
+  "yt_desc": "Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}
