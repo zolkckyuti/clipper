@@ -1,0 +1,191 @@
+{
+ "name": "ae_new",
+ "src": "footage/aero/ae_new_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   12.967
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.167,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.667,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.167,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.334,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.5,
+    863,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.29,
+    1.12
+   ],
+   [
+    2.45,
+    1.06
+   ],
+   [
+    3.62,
+    1.08
+   ],
+   [
+    4.79,
+    1.12
+   ],
+   [
+    5.95,
+    1.06
+   ],
+   [
+    7.12,
+    1.08
+   ],
+   [
+    8.29,
+    1.12
+   ],
+   [
+    9.45,
+    1.06
+   ],
+   [
+    10.62,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.167,
+   2.333,
+   3.5,
+   4.667,
+   5.833,
+   7.0,
+   8.167,
+   9.334,
+   10.5
+  ],
+  "flash": [
+   [
+    2.333,
+    "#ffffff"
+   ],
+   [
+    5.833,
+    "#ff2a2a"
+   ],
+   [
+    10.5,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   5.833
+  ],
+  "callouts": [
+   [
+    11.67,
+    12.97,
+    "*IT IS CALLED AERO*",
+    "ending_gold_sweep",
+    850
+   ]
+  ],
+  "hook": [
+   "what is this new game"
+  ],
+  "emoji": "1f62d",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "hook_stake": "the name of the game, shown at the end",
+  "foot_t": 11.67
+ },
+ "post": {
+  "ig": "what is this new game 😭\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "what is this new game bro 😭 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "What IS This New Roblox Game?? 😭",
+  "yt_desc": "A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

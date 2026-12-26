@@ -34,6 +34,18 @@ import copy
 V=copy.deepcopy(CL['ae_br']); V['seg'][-1]['s']=.9; V['mv']=.2; V['gv']=.4; V['say']=[]; V['vo']='kreek/clips/ae_br_vo.vo'   # voiceover version
 V['emo']=[(6,1.6,'1f631'),(8,2.9,'1f525')]; V['dz_words']={'ROBLOX':'yellow_shine','NEVER':'aura_crimson_bevel','BATTLE':'aura_crimson_bevel','ROYALE':'aura_crimson_bevel','JET':'money_lime','FREE':'money_lime'}
 CL['ae_br_vo']=V
+# showcase style (user 2026-12-26): a casual reaction caption, cuts on every second beat, almost no text in the video, the game's name at the end
+def bt(x,a,beat,s=1.0,cx=960,k='l',g=0): return sh(x,a,a+beat*s,s,cx,k,g)
+C['7']='1280:720:0:0'; C['w']='1316:720:0:0'
+U,P2=1.1605,1.3699   # two beats of montagem-uranium (103.4 BPM) and montagem-pegadora (87.6 BPM)
+CL['ae_new']=dict(m=('montagem-uranium',9.06),mv=.5,drop=None,kills=[],
+ seg=[bt('429d',1.3,U,1,960,'j'),bt('0e9a',4.4,U,1,960,'h'),bt('70df',.45,U,1,960,'w',4),bt('ca41',2.35,U,1.15,960,'7',4),bt('8e51',3.55,U,1.1),bt('7a3f',7.0,U),bt('5168',0,U,1,960,'h',11),bt('089a',8.0,U,1.1),bt('f5b8',4.3,U,1,960,'7',4),sh('1e39',4.62,6.47,.75,863,'m',5)],
+ say=[(9,5.5,99,'*IT IS CALLED AERO*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,8],foot_last=True,end_y=850,
+ hook=['what is this new game'],emoji='1f62d',stake='the name of the game, shown at the end')
+CL['ae_peak']=dict(m=('montagem-pegadora',17.1),mv=.5,drop=None,kills=[],
+ seg=[bt('8f21',.95,P2),bt('69a2',1.2,P2,1,900),bt('759e',4.4,P2,1.7,1300),bt('4ea1',5.9,P2,1,960,'h'),bt('9168',3.0,P2),bt('ba86',4.95,P2,1.1),bt('98dc',.45,P2,1,960,'h',9),bt('fc5f',5.75,P2),sh('a298',4.85,7.6,1.1)],
+ say=[(8,6.4,99,'*AND IT IS FREE*','ending_gold_sweep')],emo=[],flash_cuts=[0,3,7],
+ hook=['this game is so peak'],emoji='1f525',stake='why it is peak: guns, knives, movement')
 TAG='#aero #roblox #robloxfps #fps'
 POST={
 'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
@@ -42,6 +54,8 @@ POST={
 'ae_br':('this Roblox FPS just added a battle royale and you jump out of a JET 😳','they put a whole battle royale in it 😳','This Roblox FPS Added a BATTLE ROYALE 😳 Aero','Aero now has a battle royale: jump from the dropship, land and fight.'),
 }
 POST['ae_br_vo']=POST['ae_br']
+POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','What IS This New Roblox Game?? 😭','A fast movement FPS: slides, rail grinding, launch pads, knives and a battle royale.')
+POST['ae_peak']=('this game is so peak 🔥','nah this game is so peak 🔥','This Roblox Game Is SO PEAK 🔥 Aero','Snipers, knives, launch pads, skins and ranked. This is Aero.')
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]
     for s in S: s['d']=round((s['b']-s['a'])/s['s']*30)/30; st.append(round(st[-1]+s['d'],4))
@@ -51,7 +65,8 @@ def build(n):
     for i,s in enumerate(S):
         inp+=['-ss',f"{s['a']}",'-t',f"{s['b']-s['a']+.15:.3f}",'-i',f"{A}{s['x']}.mp4"]; eq=f"eq={c['eq']}," if c.get('eq') else ''
         fc+=f"[{i}:v:0]setpts=(PTS-STARTPTS)/{s['s']},fps=30,crop={C[s['k']]},scale=1920:1080:flags=lanczos,setsar=1,{eq}format=yuv420p,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame={round(s['d']*30)},setpts=PTS-STARTPTS[v{i}];"
-        fc+=f"[{i}:a:0]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={s['s']},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
+        snd=subprocess.run(['ffprobe','-v','error','-select_streams','a','-show_entries','stream=index','-of','csv=p=0',f"{A}{s['x']}.mp4"],capture_output=True,text=True).stdout.strip()
+        fc+=(f"[{i}:a:0]" if snd else "anullsrc=r=48000:cl=stereo,atrim=duration=3,")+f"aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={s['s']},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
     N=len(S); fc+=''.join(f'[v{i}][a{i}]' for i in range(N))+f'concat=n={N}:v=1:a=1[v][g];'
     dt=0 if c['drop'] is None else kt[c['drop']] if isinstance(c['drop'],int) else T(*c['drop'])
     ms=c['m'][1]-dt; pre=max(0,-ms); ms=max(0,ms); print(n,'music from',round(ms,2),'delay',round(pre,2),'drop at',round(dt,2))
@@ -73,11 +88,13 @@ def build(n):
         elif b-a>.7: pu.append([round(a+.12,2),[1.08,1.12,1.06][i%3]])
     call=[]; say=[(round(T(i,t),2),d,x,y) for i,t,d,x,y in c['say']]
     for i,(t,d,x,y) in enumerate(say):
-        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,880 if i+1<len(say) else 700])
+        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,880 if i+1<len(say) else c.get('end_y',700)])
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot='Play AERO free on Roblox',
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
     if c.get('stake'): bar['hook_stake']=c['stake']
+    if c.get('flash_cuts'): bar['flash']=[[cuts[i],['#ffffff','#ff2a2a','#ffd400'][j%3]] for j,i in enumerate(c['flash_cuts'])]
+    if c.get('foot_last'): bar['foot_t']=say[-1][0]
     if c.get('dz_words'): bar['dz_words']=c['dz_words']
     p=POST[n]; G='Game name: Aero'
     post=dict(ig=f'{p[0]}\n\n{G}\nPlay it free on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} {G}, play it free on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\n{G}\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n{TAG}')

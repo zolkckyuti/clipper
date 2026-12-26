@@ -1,0 +1,178 @@
+{
+ "name": "ae_peak",
+ "src": "footage/aero/ae_peak_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   13.434
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.367,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.733,
+    1300,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.567,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.934,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.49,
+    1.12
+   ],
+   [
+    2.85,
+    1.06
+   ],
+   [
+    4.22,
+    1.08
+   ],
+   [
+    5.59,
+    1.12
+   ],
+   [
+    6.95,
+    1.06
+   ],
+   [
+    8.32,
+    1.08
+   ],
+   [
+    9.69,
+    1.12
+   ],
+   [
+    11.05,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.367,
+   2.733,
+   4.1,
+   5.467,
+   6.833,
+   8.2,
+   9.567,
+   10.934
+  ],
+  "flash": [
+   [
+    1.367,
+    "#ffffff"
+   ],
+   [
+    5.467,
+    "#ff2a2a"
+   ],
+   [
+    10.934,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   6.833
+  ],
+  "callouts": [
+   [
+    12.34,
+    13.43,
+    "*AND IT IS FREE*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "this game is so peak"
+  ],
+  "emoji": "1f525",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "hook_stake": "why it is peak: guns, knives, movement"
+ },
+ "post": {
+  "ig": "this game is so peak 🔥\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "nah this game is so peak 🔥 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "This Roblox Game Is SO PEAK 🔥 Aero",
+  "yt_desc": "Snipers, knives, launch pads, skins and ranked. This is Aero.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}
