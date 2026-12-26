@@ -1,0 +1,313 @@
+{
+ "name": "ae_power",
+ "src": "footage/aero/ae_power_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.4
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    986,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.067,
+    863,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.733,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.433,
+    690,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.8,
+    760,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.167,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.233,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.9,
+    1160,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.633,
+    900,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.85,
+    1.12
+   ],
+   [
+    4.22,
+    1.08
+   ],
+   [
+    6.95,
+    1.12
+   ],
+   [
+    12.45,
+    1.06
+   ],
+   [
+    13.82,
+    1.08
+   ]
+  ],
+  "cuts": [
+   0.7,
+   1.367,
+   2.067,
+   2.733,
+   3.433,
+   4.1,
+   4.8,
+   5.467,
+   6.167,
+   6.833,
+   8.233,
+   8.9,
+   9.6,
+   10.267,
+   10.967,
+   11.633,
+   12.333,
+   13.7
+  ],
+  "flash": [
+   [
+    1.367,
+    "#ffffff"
+   ],
+   [
+    6.833,
+    "#ff2a2a"
+   ],
+   [
+    13.7,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   6.833
+  ],
+  "callouts": [
+   [
+    0.0,
+    1.32,
+    "*RIDE A LASER*",
+    "yellow_shine",
+    1215
+   ],
+   [
+    1.37,
+    2.68,
+    "*LAUNCH YOURSELF*",
+    "aura_crimson_bevel",
+    1215
+   ],
+   [
+    2.73,
+    4.05,
+    "*TURN INTO A BALL*",
+    "money_lime",
+    1215
+   ],
+   [
+    4.1,
+    5.42,
+    "*REWIND 6 SECONDS*",
+    "cyan_italic",
+    1215
+   ],
+   [
+    5.47,
+    6.78,
+    "*MAKE PORTALS*",
+    "cyan_italic",
+    1215
+   ],
+   [
+    6.83,
+    8.16,
+    "*SEND THEM FLYING*",
+    "aura_crimson_bevel",
+    1215
+   ],
+   [
+    8.23,
+    9.55,
+    "*SWING AROUND*",
+    "money_lime",
+    1215
+   ],
+   [
+    9.6,
+    10.92,
+    "*BLOCK BULLETS*",
+    "cyan_italic",
+    1215
+   ],
+   [
+    10.97,
+    12.28,
+    "*RUN 50% FASTER*",
+    "yellow_shine",
+    1215
+   ],
+   [
+    12.33,
+    13.66,
+    "*TELEPORT*",
+    "cyan_italic",
+    1215
+   ],
+   [
+    14.28,
+    15.4,
+    "*PICK YOUR POWER*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "this Roblox FPS lets you",
+   "pick from 10 ABILITIES"
+  ],
+  "emoji": "1f633",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "hook_stake": "what the 10 abilities are"
+ },
+ "post": {
+  "ig": "10 abilities and you only get to bring one 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "laser rails, portals, teleport… which one are you picking 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Has 10 ABILITIES 😳 Aero",
+  "yt_desc": "Rails, Launch, Core, Echo, Portal, Concussion, Tether, Bulwark, Amp Field and Rift. You start with Rails and unlock the rest as you level up.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

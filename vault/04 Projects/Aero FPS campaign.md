@@ -26,5 +26,8 @@ numbers were read off the game HUD frame by frame, so every hook is true.
   (montagem-pegadora). User liked the first four clips and asked for this style next.
   Second pair (user asked for 2 more): **ae_how** ("how is this a ROBLOX game", looks: maps, lobby, guns; eclipser) and **ae_move**
   ("the movement in this game is actually crazy", rails, launch pads, air kills; vem-pere-reka).
+- Unique formats (user: the videos do great, "make the 2 videos unique"): **ae_power** (all 10 classes from the in-game menu, card then demo
+  video, one short line each; funk-abnormal) and **ae_speed** (1v1 wins timed FIGHT frame to kill frame: 2.7, 2.5, 1.6 s, then a slow-mo
+  replay; midnight-club). `f5b8` and `a3ad` have more than two players: never call them 1v1s.
 - **ae_br**: battle royale showcase (`f6a1`, `d4ba`, `ae94`, `cb1d`, `429d`). acido-iii.
   **ae_br_vo** is the voiceover version (ElevenLabs voice E, 79 credits; `kreek/clips/ae_br_vo.vo.mp3`) and replaces it: post only one of the two.

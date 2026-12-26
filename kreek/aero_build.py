@@ -55,6 +55,27 @@ CL['ae_move']=dict(m=('vem-pere-reka',21.3),mv=.5,drop=None,kills=[],
  seg=[bt('16fd',4.5,M2,1,960,'l',3),bt('91bb',7.95,M2,1.2,960,'l',3),bt('44d7',2.95,M2,1,863,'m'),bt('e4a1',10.4,M2,1.1,960,'l',3),bt('f3d2',1.6,M2,1.1,960,'l',3),bt('e4a1',7.8,M2,1,960,'l',3),bt('6f46',3.25,M2,1,863,'m'),bt('0812',4.2,M2,1.3,960,'l',6),sh('a3ad',3.4,5.5,.9,863,'m',5)],
  say=[(8,4.35,99,'*MOVEMENT IS THE WEAPON*','ending_gold_sweep')],emo=[],flash_cuts=[1,4,7],end_y=850,
  hook=['the movement in this game','is actually crazy'],emoji='1f92f',stake='rails, launch pads and mid-air kills')
+# unique formats (user 2026-12-26: "make the 2 videos unique"): a class tour from the in-game menu, and a speedrun of real 1v1 wins
+C['q']='1404:790:494:238'; C['v']='728:410:1576:284'   # the class card and its demo video in the menu (907e, aacc)
+F=.6849   # one beat of funk-abnormal (87.6 BPM)
+def card(x,a,s=.7,n=1): return sh(x,a,a+F*n*s,s,960,'q')
+def demo(x,a,cx=960,s=1.0): return sh(x,a,a+F*s,s,cx,'v')
+_ab=[('*RIDE A LASER*','yellow_shine',[demo('907e',1.65,986),card('907e',2.6)]),('*LAUNCH YOURSELF*','aura_crimson_bevel',[card('907e',4.88),bt('6f46',2.62,F,1,863,'m')]),
+ ('*TURN INTO A BALL*','money_lime',[card('907e',5.95,.6),demo('907e',6.7,690,.6)]),('*REWIND 6 SECONDS*','cyan_italic',[card('907e',7.95,.5),demo('907e',8.53,760,.5)]),
+ ('*MAKE PORTALS*','cyan_italic',[card('907e',10.35),demo('907e',11.2,900,.95)]),('*SEND THEM FLYING*','aura_crimson_bevel',[card('907e',12.6,.6,2)]),
+ ('*SWING AROUND*','money_lime',[card('aacc',6.9),demo('aacc',8.1,1160)]),('*BLOCK BULLETS*','cyan_italic',[card('aacc',3.45),demo('aacc',4.85,960,1.6)]),
+ ('*RUN 50% FASTER*','yellow_shine',[card('aacc',.7),demo('aacc',1.6,900)]),('*TELEPORT*','cyan_italic',[card('aacc',9.7,.5,2)])]
+_sg=[];_sy=[]
+for t,st_,ss in _ab: _sy.append((len(_sg),ss[0]['a'],1.33,t,st_)); _sg+=ss
+_sy.append((len(_sg),3.24,99,'*PICK YOUR POWER*','ending_gold_sweep')); _sg.append(sh('98dc',2.75,4.2,.85,960,'h',9))
+CL['ae_power']=dict(m=('funk-abnormal',18.42),mv=.6,drop=None,kills=[],seg=_sg,say=_sy,say_y=1215,emo=[],flash_cuts=[1,9,17],
+ hook=['this Roblox FPS lets you','pick from 10 ABILITIES'],emoji='1f633',stake='what the 10 abilities are')
+CL['ae_speed']=dict(m=('midnight-club',2.5),mv=.45,drop=None,   # only rounds the game confirms as 1v1 (ROUND WON on the first kill, two names on the board); FIGHT frame to kill frame at 30 fps
+ seg=[sh('32fd',4.93,6.6,1,960,'l',3),sh('32fd',6.6,8.4,1,960,'l',3),sh('44d7',1.32,2.9,1,863,'m'),sh('44d7',2.9,4.6,1,863,'m'),sh('0e9a',1.4,2.6,1,960,'h'),sh('0e9a',2.6,4.0,1,960,'h'),sh('0e9a',2.68,3.48,.5,960,'h')],
+ kills=[(1,7.767),(3,3.917),(5,3.117),(6,3.117)],
+ say=[(1,7.77,1.0,'*2.7 SECONDS*','money_lime'),(3,3.92,1.0,'*2.5 SECONDS*','yellow_shine'),(5,3.13,1.0,'*1.6 SECONDS*','aura_crimson_bevel'),(6,2.8,99,'*ONE MORE TIME*','ending_gold_sweep')],say_y=860,end_y=860,
+ emo=[],flash_cuts=[1,3,5],
+ hook=['how FAST can you win','a 1v1 in this Roblox FPS?'],emoji='1f480',stake='real 1v1 times, FIGHT to kill, slowest to fastest')
 TAG='#aero #roblox #robloxfps #fps'
 POST={
 'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
@@ -67,6 +88,8 @@ POST['ae_new']=('what is this new game 😭','what is this new game bro 😭','W
 POST['ae_peak']=('this game is so peak 🔥','nah this game is so peak 🔥','This Roblox Game Is SO PEAK 🔥 Aero','Snipers, knives, launch pads, skins and ranked. This is Aero.')
 POST['ae_how']=('how is this a ROBLOX game 😳','bro how is this a ROBLOX game 😳','How Is This a ROBLOX Game?? 😳 Aero','Space maps, a sci-fi lobby, a battle royale jet and clean gunfights. This is Aero.')
 POST['ae_move']=('the movement in this game is actually crazy 🤯','bro the movement in this game is actually crazy 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
+POST['ae_power']=('10 abilities and you only get to bring one 😳','laser rails, portals, teleport… which one are you picking 😳','This Roblox FPS Has 10 ABILITIES 😳 Aero','Rails, Launch, Core, Echo, Portal, Concussion, Tether, Bulwark, Amp Field and Rift. You start with Rails and unlock the rest as you level up.')
+POST['ae_speed']=('this 1v1 was over in 1.6 SECONDS 💀','1.6 seconds and it was over 💀','This 1v1 Lasted 1.6 SECONDS 💀 Aero Roblox','Three real 1v1 rounds, timed from FIGHT to the kill: 2.7, 2.5 and 1.6 seconds.')
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]; ex=0   # ex: exact running time, so frame rounding never drifts off the beat
     for s in S: ex+=(s['b']-s['a'])/s['s']; s['d']=round(round(ex*30)/30-st[-1],4); st.append(round(st[-1]+s['d'],4))
@@ -99,7 +122,7 @@ def build(n):
         elif b-a>.7: pu.append([round(a+.12,2),[1.08,1.12,1.06][i%3]])
     call=[]; say=[(round(T(i,t),2),d,x,y) for i,t,d,x,y in c['say']]
     for i,(t,d,x,y) in enumerate(say):
-        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,880 if i+1<len(say) else c.get('end_y',700)])
+        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,c.get('say_y',880) if i+1<len(say) else c.get('end_y',700)])
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot='Play AERO free on Roblox',
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
