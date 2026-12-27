@@ -1,0 +1,203 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_beams",
+ "src": "footage/boxabl/bx_beams_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_beams_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.0666
+  ]
+ ],
+ "cut_ok": [
+  0,
+  19.0666
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "versatile",
+  "music_gain": 0.07,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.55,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.2,
+   2.933,
+   4.933,
+   6.833,
+   8.533,
+   10.267,
+   11.267,
+   13.567,
+   14.833,
+   15.933,
+   17.333
+  ],
+  "hook": [
+   "Why does a TINY home need",
+   "6 giant STEEL BEAMS??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "6 steel beams",
+  "foot": "The BOXABL Casita",
+  "accent": [
+   "SIX",
+   "STEEL",
+   "FOLDING",
+   "HUNDREDS"
+  ],
+  "emoji_words": {
+   "OVERKILL.": "1f92f",
+   "HUNDREDS": "1f631"
+  },
+  "flash": [
+   [
+    10.27,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   17.33
+  ],
+  "sfx": [
+   [
+    13.62,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    13.62,
+    14.62,
+    "*THEY ARE HINGES*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 18.21,
+   "words": [
+    [
+     "YOU",
+     "green"
+    ]
+   ],
+   "text": "*YOUR HOUSE MOVES WITH YOU*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "why would a tiny home need 6 giant steel beams?? 😳 because the BOXABL Casita FOLDS @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "a tiny home with 6 giant steel beams… here’s why 😳 BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "Why Does This Tiny Home Need 6 STEEL BEAMS?? 😳 #shorts",
+  "yt_desc": "Every BOXABL Casita hides six steel beams that work as hinges, so the whole house can fold up, ship and unfold again. From Enes Yilmazer’s BOXABL factory tour. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

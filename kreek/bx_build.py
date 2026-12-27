@@ -1,0 +1,94 @@
+"""BOXABL (ClipFarm) clips from the approved videos: real speech lines, own picture or b-roll on top. Usage: python3 kreek/bx_build.py [name ...],
+then prep_ae.py, bar_build.py, rend.sh. A line = (video, start of first word, start of last word, [shots]); a shot = (seconds or None for the rest,
+video or None for the line's own picture, start, speed, x centre)."""
+import json,subprocess,sys,glob
+F='footage/boxabl/'
+WD={}
+for p in glob.glob('.work/bx/w_*.json')+glob.glob(F+'w_*.json'):
+    WD.setdefault(p.split('/')[-1].split('_')[1],[]).extend(json.load(open(p)))
+FIX={'boxable':'BOXABL','Boxable':'BOXABL','I':'I'}
+O=lambda d=None,cx=960:(d,None,0,1,cx)
+CL={
+'bx_night':dict(music='blue-yung-kai',gain=.05,hook=['He slept in the same tiny house','ELON MUSK owns… is it that small??'],emoji='1f633',stake='Elon Musk tiny house',lines=[
+  ('hotel',0.0,1.96,[(.8,None,0,1,960),O()]),
+  ('hotel',58.54,58.8,[O()]),
+  ('hotel',60.02,63.68,[(2.0,'hotel',59.65,1,960),O()]),
+  ('hotel',72.04,72.38,[O()]),
+  ('hotel',73.44,73.8,[O()]),
+  ('hotel',85.68,86.28,[O()]),
+  ('hotel',97.06,100.24,[(1.4,None,0,1,960),(None,'hotel',54.2,1,960)]),
+  ('hotel',567.12,569.7,[(1.3,'hotel',5.0,.8,960),(None,'hotel',5.9,.75,960)]),
+  ('hotel',572.54,574.0,[(None,'hotel',572.62,1,960)])],
+ say=[(7,0.05,1.2,'*THE WHOLE HOUSE*','yellow_shine')],emo={'FIREPLACE.':'1f525','SPACIOUS.':'1f92f'},acc=['ELON','MUSK','SPACIOUS.'],end='*IT ONLY LOOKS SMALL*'),
+'bx_beams':dict(music='versatile',gain=.07,hook=['Why does a TINY home need','6 giant STEEL BEAMS??'],emoji='1f633',stake='6 steel beams',lines=[
+  ('inside',307.9,310.1,[(1.2,'inside',291.8,1,960),O(None,1100)]),
+  ('inside',297.74,304.28,[(2.0,None,0,1,900),(1.9,'inside',335.6,.9,960),(1.7,'inside',776.25,1,1200),(None,'inside',790.56,1,1200)]),
+  ('inside',330.84,333.36,[(1.0,None,0,1,960),(None,'top/07',0.05,.9,540)]),
+  ('inside',335.7,336.58,[(None,'inside',633.25,1.4,960)]),
+  ('inside',371.12,373.12,[(1.1,'top/07',1.7,.9,540),(None,'top/07',2.95,.9,540)]),
+  ('inside',377.3,378.12,[(None,'inside',605.75,1,1000)])],
+ say=[(3,0.05,1.0,'*THEY ARE HINGES*','money_lime')],emo={'OVERKILL.':'1f92f','HUNDREDS':'1f631'},acc=['SIX','STEEL','FOLDING','HUNDREDS'],end='*YOUR HOUSE MOVES WITH YOU*'),
+'bx_kitchen':dict(music='amor-na-praia',gain=.06,hook=['There is a FULL kitchen','inside this BOX… how??'],emoji='1f633',stake='a full house in one box',lines=[
+  ('inside',605.78,609.8,[(1.7,'inside',634.7,1,960),O(None,1000)]),
+  ('inside',630.74,631.04,[O()]),
+  ('inside',645.3,647.04,[(1.3,'top/07',.05,.85,540),(None,'top/07',1.7,1.3,540)]),
+  ('inside',811.66,814.14,[(1.0,None,0,1,960),(None,'inside',811.6,1,960)]),
+  ('inside',823.8,826.48,[(1.4,'inside',824.2,1,960),(None,'inside',831.6,1,900)]),
+  ('inside',898.06,898.74,[(None,'inside',896.5,1,960)]),
+  ('inside',764.3,766.78,[(1.1,None,0,1,800),(None,'inside',763.2,1,960)])],
+ say=[(1,0.05,1.0,'*UNBOXING A HOUSE*','money_lime')],emo={'KITCHEN':'1f92f'},acc=['KITCHEN','BATHROOM.','UNFOLDS.','SMALL'],end='*ALL FROM ONE BOX*'),
+}
+POST={
+'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
+  'is the tiny house Elon Musk owns really that small?? 😳 BOXABL Casita @boxabl #Boxabl #TinyHome #FoldableHome','He Slept in the Same Tiny House ELON MUSK Owns… 😳 #shorts',
+  'Airrack stayed the night in a BOXABL Casita, the same foldable tiny home model Elon Musk confirmed he owns: queen-size bed, full-size kitchen and a surprisingly spacious bathroom. @boxabl'),
+'bx_beams':('why would a tiny home need 6 giant steel beams?? 😳 because the BOXABL Casita FOLDS @boxabl #Boxabl #FoldableHome #TinyHome',
+  'a tiny home with 6 giant steel beams… here’s why 😳 BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome','Why Does This Tiny Home Need 6 STEEL BEAMS?? 😳 #shorts',
+  'Every BOXABL Casita hides six steel beams that work as hinges, so the whole house can fold up, ship and unfold again. From Enes Yilmazer’s BOXABL factory tour. @boxabl'),
+'bx_kitchen':('there’s a full kitchen AND bathroom packed inside this box 😳 watch the BOXABL Casita unfold into a whole home @boxabl #Boxabl #FoldableHome #TinyHome',
+  'this box has a whole kitchen inside 😳 BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome','There’s a FULL Kitchen Inside This Box… How?? 😳 #shorts',
+  'The BOXABL Casita ships folded up, then unfolds into a home with a full-size kitchen, bathroom and queen bed. From Enes Yilmazer’s BOXABL tour. @boxabl'),
+}
+def build(n):
+    c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
+    for s,a,z,shots in c['lines']:
+        W=sorted({(x[0],x[1],x[2]) for x in WD[s] if a-.015<=x[0]<=z+.015}); assert W,(s,a)
+        W=[x for i,x in enumerate(W) if i==0 or not (x[2]==W[i-1][2] and x[0]-W[i-1][0]<.3)]   # overlapping transcripts
+        w2=[]
+        for x in W:   # whisper splits I-beams and full-size at the hyphen
+            if x[2].startswith('-') and w2: w2[-1]=(w2[-1][0],x[1],w2[-1][2]+x[2])
+            else: w2.append(x)
+        W=w2; last=(s,a,z,shots)==c['lines'][-1]
+        if last: W[-1]=(*W[-1][:2],W[-1][2].rstrip(',.')+'.')
+        a0=round(max(a-.06,0),3); e=round(W[-1][1]+.14,3); sp0=round(e-a0,3); d=round(round((sp0+(.4 if last else 0))*30)/30,4); st.append(T)
+        if W[-1][2][-1].isalnum() and W[-1][2]!='article': W[-1]=(*W[-1][:2],W[-1][2]+'.')   # a line end closes its caption
+        for x in W: words.append([round(T+x[0]-a0,3),round(T+x[1]-a0,3),FIX.get(x[2],x[2])])
+        inp+=['-ss',str(a0),'-t',str(sp0),'-i',F+s+'.mp4']; af.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2,aresample=48000,afade=t=in:d=0.02,afade=t=out:st={sp0-.06:.3f}:d=0.06,apad,atrim=0:{d}[a{len(st)}]"); k+=1
+        p=0.
+        for i,(sd,v,t,sp,cx) in enumerate(shots):
+            q=round(d-p,4) if sd is None or i==len(shots)-1 else round(round(min(sd,d-p)*30)/30,4)
+            v,t,sp=(v,t,sp) if v else (s,a0+p,1)
+            inp+=['-ss',f'{t:.3f}','-t',f'{q*sp+.3:.3f}','-i',F+v+'.mp4']
+            crop='crop=1080:1080:0:450' if v.startswith('top/') else f'scale=1920:1080,crop=1080:1080:{min(840,max(0,cx-540))}:0'
+            vf.append(f"[{k}:v]{crop},setsar=1,setpts=(PTS-STARTPTS)/{sp},fps=30,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={round(q*30)},setpts=PTS-STARTPTS[v{len(vf)+1}]"); k+=1
+            if T+p>0: cuts.append(round(T+p,3))
+            p=round(p+q,4)
+        T=round(T+d,4)
+    fc=';'.join(vf+af)+';'+''.join(f'[v{i+1}]' for i in range(len(vf)))+f'concat=n={len(vf)}:v=1:a=0[v];'+''.join(f'[a{i+1}]' for i in range(len(af)))+f'concat=n={len(af)}:v=0:a=1[a]'
+    out=f'{F}{n}_mix.mkv'
+    subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map','[v]','-map','[a]','-c:v','libx264','-crf','12','-preset','veryfast','-pix_fmt','yuv420p','-c:a','pcm_s16le',out],check=True)
+    json.dump(words,open(f'{F}{n}_mix.words.json','w'))
+    pu=[]; m=[1.05,1.13,1.04,1.1]; t=.5; i=0
+    while t<T-.3: pu.append([round(t,2),m[i%4]]); t+=.95; i+=1
+    L=c['lines']; ec=words[-1][0]
+    bar=dict(text='dz',dz_y=1180,build_up=True,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'],music=c['music'],music_gain=c['gain'],cam=[[0,540,540,1.0,'cut']],punch=pu,cuts=cuts,
+        hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot='The BOXABL Casita',accent=c['acc'],emoji_words=c['emo'],flash=[[round(x,2),'#ffffff'] for x in st[2:-1:3]],wflash=[round(st[-1],2)],
+        sfx=[[round(st[c['say'][0][0]]+c['say'][0][1],2),'sfx/bass-boosted-vine-boom.mp3',.2]],
+        callouts=[[round(st[i]+o,2),round(st[i]+o+d,2),x,y,560] for i,o,d,x,y in c['say']],
+        endcard=dict(t=round(ec,2),words=[[c['end'].strip('*').split()[-1],'green']],text=c['end'],style='ending_gold_sweep',y=640))
+    p=POST[n]; tag='\n\n#Boxabl #FoldableHome #TinyHome #shorts'
+    json.dump(dict(fix={},merge=[],sharpen=True,cc_fallback='poori_cc1',fps=30,name=n,src=out,words=[f'{F}{n}_mix.words.json'],ae_cc=['PERFECT_CC',.45],pieces=[['clip',0,T]],cut_ok=[0,T],bar=bar,
+        post=dict(ig=p[0],tt=p[1],yt_title=p[2],yt_desc=p[3]+tag)),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
+    print(n,T,'cuts',cuts,' '.join(w[2] for w in words))
+if __name__=='__main__':
+    for n in sys.argv[1:] or CL: build(n)

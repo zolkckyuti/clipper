@@ -24,3 +24,17 @@ Back to [[START HERE]]
 - Short clips: https://drive.google.com/drive/folders/1XrfBdpDgkQb_Dq6ZVZaPeOuLa6ZElwK7 · long-form:
   https://drive.google.com/drive/folders/1sxVPLeJR9vuaR3H2mEtJNXzs7T0fEV2y
 - Unused: "This is a really small house. Less is more." (air2), "15,000 pounds" (rug12).
+
+## Batch 2026-12-27 (three clips, `kreek/bx_build.py`)
+- Campaign page now says $1.00 per 1K, $3 minimum, $500 max per clip (the brief doc shows both $1.00 and $0.50).
+- `bx_build.py` cuts a mix from speech lines (snapped to word times) with b-roll on top and writes the cfg; re-run it, then prep_ae, bar_build, rend.
+- **bx_night** (Airrack, `hotel.mp4`): slept in the same tiny house model Elon Musk owns. All shop, hoodie and giveaway parts are cut.
+  Do not say he slept in Musk's own house: it is the same model. "Less is more" text sits at 7.6 s of the source.
+- **bx_beams** (Enes Yilmazer, `inside.mp4`): six steel I-beams, because they are the hinges the house folds on.
+- **bx_kitchen** (Enes Yilmazer): a full kitchen, bathroom and queen bed inside one shipping box, then the unfold and the tour.
+- Footage folders (brand's approved Drive): long tours 1sxVPLeJR9vuaR3H2mEtJNXzs7T0fEV2y, most viewed shorts
+  1ajmV9v5Q-3Sql3mXb3Vt6qM3IHJIOn1I, whole drive 14hsa8iKW0kFY9yAZBTsTUvxr_lgoGelk. curl gets "Quota exceeded"; yt-dlp on the Drive view URL works.
+  Clean unfold time-lapse without text: `top/07.mp4`.
+- Unused: Casitas at the EDC festival (`top/edc.mp4`), "a house every 90 minutes" and "from a tiny home to a mansion, like Legos" (ep6 430-449 s).
+- Before rendering: a new `music` name needs its `public/tl/music/<name>.wav` (convert from `public/music/*.mp3`), and every emoji code must exist in
+  `public/emoji-ios/`; either one missing makes the render fail. Keep clips at 20 s or less (retention lint).

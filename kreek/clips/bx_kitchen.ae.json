@@ -1,0 +1,210 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_kitchen",
+ "src": "footage/boxabl/bx_kitchen_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_kitchen_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.9
+  ]
+ ],
+ "cut_ok": [
+  0,
+  19.9
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "amor-na-praia",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.55,
+    1.1
+   ],
+   [
+    19.5,
+    1.05
+   ]
+  ],
+  "cuts": [
+   1.7,
+   4.6,
+   5.567,
+   6.867,
+   8.167,
+   9.167,
+   11.167,
+   12.567,
+   14.6,
+   16.567,
+   17.667
+  ],
+  "hook": [
+   "There is a FULL kitchen",
+   "inside this BOX… how??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a full house in one box",
+  "foot": "The BOXABL Casita",
+  "accent": [
+   "KITCHEN",
+   "BATHROOM.",
+   "UNFOLDS.",
+   "SMALL"
+  ],
+  "emoji_words": {
+   "KITCHEN": "1f92f"
+  },
+  "flash": [
+   [
+    5.57,
+    "#ffffff"
+   ],
+   [
+    14.6,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   16.57
+  ],
+  "sfx": [
+   [
+    4.65,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    4.65,
+    5.65,
+    "*UNBOXING A HOUSE*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 19.11,
+   "words": [
+    [
+     "BOX",
+     "green"
+    ]
+   ],
+   "text": "*ALL FROM ONE BOX*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "there’s a full kitchen AND bathroom packed inside this box 😳 watch the BOXABL Casita unfold into a whole home @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "this box has a whole kitchen inside 😳 BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "There’s a FULL Kitchen Inside This Box… How?? 😳 #shorts",
+  "yt_desc": "The BOXABL Casita ships folded up, then unfolds into a home with a full-size kitchen, bathroom and queen bed. From Enes Yilmazer’s BOXABL tour. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

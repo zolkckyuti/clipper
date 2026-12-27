@@ -1,0 +1,211 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_night",
+ "src": "footage/boxabl/bx_night_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_night_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.9666
+  ]
+ ],
+ "cut_ok": [
+  0,
+  19.9666
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "blue-yung-kai",
+  "music_gain": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.55,
+    1.1
+   ],
+   [
+    19.5,
+    1.05
+   ]
+  ],
+  "cuts": [
+   0.8,
+   2.533,
+   3.233,
+   5.233,
+   7.367,
+   8.233,
+   9.267,
+   10.367,
+   11.767,
+   14.233,
+   15.533,
+   17.567
+  ],
+  "hook": [
+   "He slept in the same tiny house",
+   "ELON MUSK owns… is it that small??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Elon Musk tiny house",
+  "foot": "The BOXABL Casita",
+  "accent": [
+   "ELON",
+   "MUSK",
+   "SPACIOUS."
+  ],
+  "emoji_words": {
+   "FIREPLACE.": "1f525",
+   "SPACIOUS.": "1f92f"
+  },
+  "flash": [
+   [
+    3.23,
+    "#ffffff"
+   ],
+   [
+    9.27,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   17.57
+  ],
+  "sfx": [
+   [
+    14.28,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    14.28,
+    15.48,
+    "*THE WHOLE HOUSE*",
+    "yellow_shine",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 19.09,
+   "words": [
+    [
+     "SMALL",
+     "green"
+    ]
+   ],
+   "text": "*IT ONLY LOOKS SMALL*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome",
+  "tt": "is the tiny house Elon Musk owns really that small?? 😳 BOXABL Casita @boxabl #Boxabl #TinyHome #FoldableHome",
+  "yt_title": "He Slept in the Same Tiny House ELON MUSK Owns… 😳 #shorts",
+  "yt_desc": "Airrack stayed the night in a BOXABL Casita, the same foldable tiny home model Elon Musk confirmed he owns: queen-size bed, full-size kitchen and a surprisingly spacious bathroom. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
