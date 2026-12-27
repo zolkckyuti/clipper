@@ -22,7 +22,7 @@
  ],
  "bar": {
   "text": "dz",
-  "dz_y": 1180,
+  "dz_y": 1065,
   "cut_sfx": 0.05,
   "cam": [
    [
@@ -246,7 +246,12 @@
   "emoji": "1f525",
   "foot": "Search KNIFE RIVALS on Roblox",
   "pops": [],
-  "hook_stake": "1v1 to 4v4 knife fights"
+  "hook_stake": "1v1 to 4v4 knife fights",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ]
  },
  "post": {
   "ig": "Roblox games to play with the boys 🔥\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",

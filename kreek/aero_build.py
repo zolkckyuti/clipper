@@ -135,6 +135,7 @@ def build(n):
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot=FOOT,
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
     if c.get('stake'): bar['hook_stake']=c['stake']
+    bar.update(c.get('bar',{}))
     if c.get('flash_cuts'): bar['flash']=[[cuts[i],['#ffffff','#ff2a2a','#ffd400'][j%3]] for j,i in enumerate(c['flash_cuts'])]
     if c.get('foot_last'): bar['foot_t']=say[-1][0]
     if c.get('dz_words'): bar['dz_words']=c['dz_words']

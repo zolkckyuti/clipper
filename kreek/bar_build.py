@@ -117,7 +117,7 @@ if B.get('endcard'):   # {"t": 17.5, "words": [["$20", "green"], ["PAYCHECK", "g
 # *ASTERISK* action lines (money_lime pop / checking_orange_type typed in, with keyboard SFX) a bit above centre, and the
 # end card becomes an ending style (ending_gold_sweep or aura_crimson_bevel) slammed in over the snow.
 if B.get('text') == 'dz':
-    DZ_CYCLE = ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']
+    DZ_CYCLE = B.get('dz_cycle') or ['yellow_shine', 'pink_italic', 'cyan_italic', 'white_yellow_accent']   # drop pink on dark footage
     pin = {k.upper().strip(',.?!'): v for k, v in B.get('dz_words', {}).items()}
     cy = B.get('dz_y', 1130)
     dz = []
