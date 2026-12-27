@@ -1,0 +1,281 @@
+{
+ "name": "ae_sweep",
+ "src": "footage/aero/ae_sweep_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/ae_sweep.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    0.933,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.567,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.1,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    18.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.05,
+    1.12
+   ],
+   [
+    2.55,
+    1.06
+   ],
+   [
+    3.82,
+    1.08
+   ],
+   [
+    6.2,
+    1.16
+   ],
+   [
+    6.32,
+    1.06
+   ],
+   [
+    7.32,
+    1.08
+   ],
+   [
+    8.2,
+    1.16
+   ],
+   [
+    9.49,
+    1.06
+   ],
+   [
+    10.37,
+    1.16
+   ],
+   [
+    11.55,
+    1.12
+   ],
+   [
+    12.5,
+    1.16
+   ],
+   [
+    15.1,
+    1.16
+   ],
+   [
+    15.22,
+    1.12
+   ],
+   [
+    16.62,
+    1.06
+   ],
+   [
+    18.12,
+    1.08
+   ]
+  ],
+  "cuts": [
+   0.933,
+   2.433,
+   3.7,
+   5.2,
+   6.2,
+   7.2,
+   8.2,
+   9.367,
+   10.367,
+   11.433,
+   12.5,
+   13.567,
+   15.1,
+   16.5,
+   18.0
+  ],
+  "flash": [
+   [
+    6.2,
+    "#ffffff"
+   ],
+   [
+    8.2,
+    "#ff2a2a"
+   ],
+   [
+    10.367,
+    "#ffd400"
+   ],
+   [
+    12.5,
+    "#ffffff"
+   ],
+   [
+    15.1,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   9.367
+  ],
+  "callouts": [],
+  "hook": [
+   "can you win a 1v1",
+   "without losing A ROUND?"
+  ],
+  "emoji": "1f633",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "a 5-0 with one sniper",
+  "dz_words": {
+   "ONE": "yellow_shine",
+   "TWO": "yellow_shine",
+   "THREE": "yellow_shine",
+   "AERO": "money_lime",
+   "FREE": "money_lime",
+   "FOUR": "yellow_shine",
+   "HEADSHOT": "aura_crimson_bevel",
+   "SCOPE": "aura_crimson_bevel",
+   "POINT": "aura_crimson_bevel",
+   "ZERO": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "5-0 with one sniper… he never lost a single round 😳\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "5-0 and not a single round lost 😳 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "He Won This 1v1 5-0 With ONE SNIPER 😳 Aero Roblox",
+  "yt_desc": "A full first to 5 in Aero: five rounds, one sniper, zero rounds lost.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

@@ -21,3 +21,10 @@ Kill feed icons: horizontal knife = thrown, slanted knife = slash, target = head
 - **kr_crate** (unique): four crates, the 1.64 % knife drops on the last one (music drop), then the real match played with it (39 kills). du-bist-full.
 
 Every clip must **end** on a call to play (user, 2026-12-28): kr_boys and kr_good end on the spoken "search it on Roblox", kr_throw and kr_crate on *PLAY KNIFE RIVALS* over the in-game logo. The bottom bar alone is not enough.
+
+## Full-screen voiceover batch 2026-12-27
+kr_good ("this game is SO GOOD") reached 1.5K views, so the user asked for gameplay that hooks people, no black bars and a voiceover (look: see the Aero note).
+Whole Deathmatches were mapped by reading the clock, kill counter and kill feed of all clips, so both stories are one real match.
+- **kr_revenge**: `tylerk_2009` kills him at 4:53, he gets them back at 2:47, 2:08 and 1:56, they get him again at 0:27, he still finishes #1 with 31 kills
+  (`081d`, `6096`, `4c18`, `52d5`, `5d8c`, `6d19`, `088a`). lose-you-adturnup. 135 credits.
+- **kr_39**: one 5 minute match with one knife, kill 10, 20+, 30+ and 39, #1 (`6eff`, `6678`, `5e23`, `5b8b`, `764e`, `0441`). tipo-insta-buzeira. 118 credits.

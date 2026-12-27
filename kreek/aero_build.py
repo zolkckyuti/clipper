@@ -2,8 +2,13 @@
 and kreek/clips/<name>.ae.json. Usage: python3 kreek/aero_build.py [name ...], then prep_ae.py, bar_build.py, rend.sh."""
 import json,subprocess,sys
 A='footage/aero/'; C={'l':'2304:1296:0:120','h':'1920:1080:0:0','m':'1726:970:0:80','j':'1528:860:196:110','p':'1570:884:175:98'}
-def sh(x,a,b,s=1.0,cx=960,k='l',g=0,eq=None): return dict(x=x,a=a,b=b,s=s,cx=cx,k=k,g=g,eq=eq)
+def sh(x,a,b,s=1.0,cx=960,k='l',g=0,eq=None,px=None): return dict(x=x,a=a,b=b,s=s,cx=cx,k=k,g=g,eq=eq,px=px)
 CC='QUALITY_CC'
+def tall(s):
+    # full 9:16 clips ("full": no black bars, user 2026-12-27): a full-height crop of the native frame; px = [(source second, crop centre 0..1 of the width)] pans it
+    P=s['px'] or [(0,.5)]; e=str(P[-1][1])
+    for (t0,x0),(t1,x1) in reversed(list(zip(P,P[1:]))): e=f"if(lt(t,{t1-s['a']:.3f}),{x0}+({x1-x0:.4f})*clip((t-{t0-s['a']:.3f})/{t1-t0:.3f},0,1),{e})"
+    return f"crop=floor(ih*9/32)*2:ih:x='clip(iw*({e})-ow/2,0,iw-ow)':y=0,"
 CL={
 'ae_five':dict(m=('funk-do-balkan',12.0),mv=.55,
  seg=[sh('3328',.35,2.0,1,k='h',g=11),sh('3328',2.0,4.3,2,1380,'h',11),sh('3328',4.3,5.9,1,960,'h',11),sh('3328',5.9,7.3,1.6,1100,'h',11),sh('3328',7.3,8.5,1,960,'h',11),sh('3328',8.5,9.7,1.6,960,'h',11),sh('3328',9.7,11.5,1,960,'h',11),sh('3328',11.5,12.1,.6,960,'h',11),sh('3328',12.1,12.9,1,960,'h',11),sh('3328',12.9,13.55,.7,1380,'h',11)],
@@ -79,6 +84,25 @@ CL['ae_speed']=dict(m=('midnight-club',2.5),mv=.45,drop=None,   # only rounds th
  say=[(1,7.77,.95,'*2.7 SECONDS*','money_lime'),(3,3.92,.95,'*2.5 SECONDS*','cyan_italic'),(5,3.13,.83,'*1.6 SECONDS*','yellow_shine'),(6,2.8,99,'*ONE MORE TIME*','ending_gold_sweep')],say_y=860,end_y=860,
  emo=[],flash_cuts=[1,3,5],
  hook=['how FAST can you win','a 1v1 in this Roblox FPS?'],emoji='1f480',stake='real 1v1 times, FIGHT to kill, slowest to fastest')
+# full-screen gameplay stories with a voiceover (user 2026-12-27: "take off the blackbars and add voice overs"); segments are cut to the word times in <name>.vo.words.json
+VP={'ONE':'aura_crimson_bevel','TWO':'aura_crimson_bevel','THREE':'aura_crimson_bevel','AERO':'money_lime','FREE':'money_lime'}
+FULL=dict(full=True,mv=.2,gv=.4,drop=None,say=[],emo=[])
+def fs(x,a,b,d,px=None,g=0): return sh(x,a,b,round((b-a)/d,4),g=g,px=px)   # source a..b stretched to d seconds
+# one whole 1v1 (first to 5): every round read off the scoreboard, 0-0 to 5-0 with the sniper
+CL['ae_sweep']=dict(FULL,m=('acido',20.0),vo='kreek/clips/ae_sweep.vo',
+ seg=[fs('932a',11.15,11.8,.93,[(11.15,.36),(11.5,.4),(11.8,.5)]),fs('1404',4.75,6.25,1.5),fs('bd76',8.65,9.7,1.27),fs('665d',6.8,8.1,1.51),
+  fs('932a',12.4,13.7,1.0),fs('932a',13.7,14.7,1.0),fs('ae94',9.1,10.24,1.0),fs('ae94',10.24,11.39,1.15),fs('1404',8.3,9.42,1.0),fs('1404',9.42,10.49,1.07),
+  fs('621c',11.5,12.41,1.07),fs('621c',12.41,13.48,1.07),fs('665d',12.3,13.76,1.53,[(13.2,.42),(13.6,.45),(13.75,.5)]),fs('665d',13.76,15.1,1.4),fs('1404',8.95,9.75,1.5),fs('5168',0,1.4,1.5,g=11)],
+ kills=[(4,13.7),(6,10.24),(8,9.42),(10,12.41),(12,13.76)],flash_cuts=[4,6,8,10,12],
+ dz_words=dict(VP,ONE='yellow_shine',TWO='yellow_shine',THREE='yellow_shine',FOUR='yellow_shine',HEADSHOT='aura_crimson_bevel',SCOPE='aura_crimson_bevel',POINT='aura_crimson_bevel',ZERO='money_lime'),
+ hook=['can you win a 1v1','without losing A ROUND?'],emoji='1f633',stake='a 5-0 with one sniper')
+# three knife kills from one free-for-all, the rifle put away on camera (ab35 1.7); 443c is the same match 7 s later
+CL['ae_knife']=dict(FULL,m=('tak-tak',10.0),vo='kreek/clips/ae_knife.vo',
+ seg=[fs('443c',2.62,3.0,.9),fs('ab35',8.7,9.3,1.1,[(8.7,.55),(8.95,.6)]),fs('ab35',1.0,2.0,1.0),fs('ab35',2.9,4.7,1.77),fs('ab35',4.7,6.4,1.7),fs('ab35',6.4,7.05,1.45,[(6.4,.4),(6.75,.42),(7.0,.5)]),fs('ab35',7.05,7.85,.78),
+  fs('ab35',9.4,10.4,1.0),fs('ab35',10.4,11.0,.99),fs('ab35',11.0,11.75,.69),fs('443c',.9,3.05,2.16),fs('443c',3.05,3.9,.84),fs('443c',2.65,3.2,1.38),fs('ca41',0,1.1,1.1,g=4),fs('0e9a',1.45,2.5,1.05),fs('6f46',2.4,3.35,1.1)],
+ kills=[(5,7.05),(8,11.0),(10,3.05)],flash_cuts=[5,8,10],
+ dz_words=dict(VP,KNIFE='aura_crimson_bevel',GUN='yellow_shine',ZERO='money_lime',BULLETS='money_lime'),
+ hook=['can you win a GUNFIGHT','with only a KNIFE?'],emoji='1f480',stake='a knife against guns')
 TAG='#aero #roblox #robloxfps #fps'
 POST={
 'ae_five':('5 bullets, 5 kills, zero misses 💀','bro did not waste a single bullet 💀','He Had 5 BULLETS… So He Got 5 KILLS 💀 Aero Roblox','One sniper, five bullets, five kills, no reload.'),
@@ -93,6 +117,8 @@ POST['ae_how']=('how is this a ROBLOX game 😳','bro how is this a ROBLOX game 
 POST['ae_move']=('the movement in this game is actually crazy 🤯','bro the movement in this game is actually crazy 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
 POST['ae_power']=('this Roblox FPS has portals, lasers AND teleport 😳','portals, lasers, teleport… this FPS has 10 abilities 😳','This Roblox FPS Has 10 ABILITIES 😳 Aero','Rails, Launch, Core, Echo, Portal, Concussion, Tether, Bulwark, Amp Field and Rift. You start with Rails and unlock the rest as you level up.')
 POST['ae_speed']=('this 1v1 was over in 1.6 SECONDS 💀','1.6 seconds and it was over 💀','This 1v1 Lasted 1.6 SECONDS 💀 Aero Roblox','Three real 1v1 rounds, timed from FIGHT to the kill: 2.7, 2.5 and 1.6 seconds.')
+POST['ae_sweep']=('5-0 with one sniper… he never lost a single round 😳','5-0 and not a single round lost 😳','He Won This 1v1 5-0 With ONE SNIPER 😳 Aero Roblox','A full first to 5 in Aero: five rounds, one sniper, zero rounds lost.')
+POST['ae_knife']=('everyone had a gun… he only used a knife 💀','bro brought a KNIFE to a gunfight 💀','He Brought a KNIFE To a GUNFIGHT 💀 Aero Roblox','One free-for-all, three knife kills, zero bullets.')
 FOOT='Play AERO free on Roblox'
 def postf(p):
     G='Game name: Aero'
@@ -105,9 +131,9 @@ def build(n):
     inp,fc=[],''
     for i,s in enumerate(S):
         inp+=['-ss',f"{s['a']}",'-t',f"{s['b']-s['a']+.15:.3f}",'-i',f"{A}{s['x']}.mp4"]; eq=f"eq={s['eq'] or c['eq']}," if s['eq'] or c.get('eq') else ''
-        fc+=f"[{i}:v:0]setpts=(PTS-STARTPTS)/{s['s']},fps=30,crop={C[s['k']]},scale=1920:1080:flags=lanczos,setsar=1,{eq}format=yuv420p,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame={round(s['d']*30)},setpts=PTS-STARTPTS[v{i}];"
+        fc+=f"[{i}:v:0]{tall(s) if c.get('full') else ''}setpts=(PTS-STARTPTS)/{s['s']},fps=30,{'scale=1080:1920' if c.get('full') else 'crop='+C[s['k']]+',scale=1920:1080'}:flags=lanczos,setsar=1,{eq}format=yuv420p,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame={round(s['d']*30)},setpts=PTS-STARTPTS[v{i}];"
         snd=subprocess.run(['ffprobe','-v','error','-select_streams','a','-show_entries','stream=index','-of','csv=p=0',f"{A}{s['x']}.mp4"],capture_output=True,text=True).stdout.strip()
-        fc+=(f"[{i}:a:0]" if snd else "anullsrc=r=48000:cl=stereo,atrim=duration=3,")+f"aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={s['s']},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
+        fc+=(f"[{i}:a:0]" if snd else "anullsrc=r=48000:cl=stereo,atrim=duration=3,")+f"aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={max(.5,s['s'])},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
     N=len(S); fc+=''.join(f'[v{i}][a{i}]' for i in range(N))+f'concat=n={N}:v=1:a=1[v][g];'
     dt=0 if c['drop'] is None else kt[c['drop']] if isinstance(c['drop'],int) else T(*c['drop'])
     ms=c['m'][1]-dt; pre=max(0,-ms); ms=max(0,ms); print(n,'music from',round(ms,2),'delay',round(pre,2),'drop at',round(dt,2))
@@ -120,7 +146,7 @@ def build(n):
     q=j-N-1; fc+=f"[g]volume={c.get('gv',1.0)}[gg];[gg][m]{tags}amix=inputs={2+q}:duration=first:normalize=0,alimiter=limit=0.9:level=disabled[a]"
     subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map','[v]','-map','[a]','-t',f'{dur:.3f}','-c:v','libx264','-crf','14','-preset','fast','-c:a','pcm_s16le',f'{A}{n}_mix.mkv'],check=True)
     cuts=[round(x,3) for x in st[1:-1]]
-    cam=[[round(st[i],3),s['cx'],540,1.0,'cut'] for i,s in enumerate(S)]
+    cam=[[round(st[i],3),540,960,1.0,'cut'] if c.get('full') else [round(st[i],3),s['cx'],540,1.0,'cut'] for i,s in enumerate(S)]
     pu=[]
     for i,(a,b) in enumerate(zip(st,st[1:])):
         ks=[k for k in kt if a<=k<b]
@@ -134,6 +160,7 @@ def build(n):
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot=FOOT,
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
+    if c.get('full'): bar.update(full=True,hook_y=400,foot_y=1545,dz_y=1050,build_up=False)
     if c.get('stake'): bar['hook_stake']=c['stake']
     bar.update(c.get('bar',{}))
     if c.get('flash_cuts'): bar['flash']=[[cuts[i],['#ffffff','#ff2a2a','#ffd400'][j%3]] for j,i in enumerate(c['flash_cuts'])]

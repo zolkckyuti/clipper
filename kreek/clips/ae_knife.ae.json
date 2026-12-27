@@ -1,0 +1,268 @@
+{
+ "name": "ae_knife",
+ "src": "footage/aero/ae_knife_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.0
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/ae_knife.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    0.9,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.467,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.933,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.533,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.867,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    17.9,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.02,
+    1.12
+   ],
+   [
+    2.12,
+    1.06
+   ],
+   [
+    3.12,
+    1.08
+   ],
+   [
+    4.89,
+    1.12
+   ],
+   [
+    7.92,
+    1.16
+   ],
+   [
+    8.05,
+    1.08
+   ],
+   [
+    8.82,
+    1.12
+   ],
+   [
+    10.69,
+    1.16
+   ],
+   [
+    13.53,
+    1.16
+   ],
+   [
+    13.65,
+    1.06
+   ],
+   [
+    14.49,
+    1.08
+   ],
+   [
+    15.89,
+    1.12
+   ],
+   [
+    16.99,
+    1.06
+   ],
+   [
+    18.02,
+    1.08
+   ]
+  ],
+  "cuts": [
+   0.9,
+   2.0,
+   3.0,
+   4.767,
+   6.467,
+   7.933,
+   8.7,
+   9.7,
+   10.7,
+   11.367,
+   13.533,
+   14.367,
+   15.767,
+   16.867,
+   17.9
+  ],
+  "flash": [
+   [
+    7.933,
+    "#ffffff"
+   ],
+   [
+    10.7,
+    "#ff2a2a"
+   ],
+   [
+    13.533,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   9.7
+  ],
+  "callouts": [],
+  "hook": [
+   "can you win a GUNFIGHT",
+   "with only a KNIFE?"
+  ],
+  "emoji": "1f480",
+  "foot": "Play AERO free on Roblox",
+  "pops": [],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "a knife against guns",
+  "dz_words": {
+   "ONE": "aura_crimson_bevel",
+   "TWO": "aura_crimson_bevel",
+   "THREE": "aura_crimson_bevel",
+   "AERO": "money_lime",
+   "FREE": "money_lime",
+   "KNIFE": "aura_crimson_bevel",
+   "GUN": "yellow_shine",
+   "ZERO": "money_lime",
+   "BULLETS": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "everyone had a gun… he only used a knife 💀\n\nGame name: Aero\nPlay it free on Roblox 🎮\n\n#aero #roblox #robloxfps #fps",
+  "tt": "bro brought a KNIFE to a gunfight 💀 Game name: Aero, play it free on Roblox 🎮 #aero #roblox #robloxfps #fps",
+  "yt_title": "He Brought a KNIFE To a GUNFIGHT 💀 Aero Roblox",
+  "yt_desc": "One free-for-all, three knife kills, zero bullets.\n\nGame name: Aero\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n#aero #roblox #robloxfps #fps"
+ }
+}

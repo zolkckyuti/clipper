@@ -56,3 +56,5 @@
 - **Reference 4 (user training 2026-12-13): `vault/02 Style Guide/Reference 4 - Jynxzi Jonesy bar.md`.** Jynxzi clips now use a hook bar:
   split cfg `"layout": "stackbar"`, `"hook_style": "caps"` (italic uppercase hook + emoji pair), `"build_up": true` (captions and
   callouts build up word by word), big gameplay emojis, full-frame face ending with the punchline callout + 😭💀.
+- **Aero and Knife Rivals clips (user 2026-12-27): no black bars, with a voiceover.** Full 9:16 (`"full": True` in `kreek/aero_build.py` / `kreek/kr_build.py`),
+  ElevenLabs voice E, one true gameplay story per clip that opens a question. Details in `vault/04 Projects/Aero FPS campaign.md`.

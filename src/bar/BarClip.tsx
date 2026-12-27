@@ -28,6 +28,8 @@ export type Bar = {
   pops?: ([number, number, string, number, number, number] | [number, number, string, number, number, number, number])[];   // image pop-ups [t0, t1, public path, centre x, top y, width, rotation deg?]
   dz?: ([number, number, string, DzStyleId, number[] | null, number] | [number, number, string, DzStyleId, number[] | null, number, number, number])[];   // deagzzz-style captions [t0, t1, text, style, accent words, centre y, (build-up: phrase start, phrase end)] (src/dz)
   bw?: [number, number][];                       // deagzzz black-and-white beats [t0, t1] on the key reaction (user reference 2026-12-21)
+  text_off?: [number, number][];                 // hide the hook and the foot text here (a results screen has to stay readable)
+  hook_y?: number;                               // full 9:16: bottom px of the hook (below the game's own clock and score)
   full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
   // TJR reference (user 2026-12-12): a small third hook line ("Wait for it..."), a hook swap at the payoff, RGB-split glitch cuts, white fades
@@ -94,6 +96,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const wt = (P.wflash ?? []).find((t) => s >= t - 0.2 && s < t + 0.25);
   const wA = wt === undefined ? 0 : 0.92 * (s < wt ? c01((s - (wt - 0.2)) / 0.2) : 1 - c01((s - wt) / 0.25));
   const sw = P.hook2 && s >= P.hook2[0];
+  const tOn = !(P.text_off ?? []).some(([a, b]) => s >= a && s < b);
   const hookL = sw ? P.hook2![1] : P.hook;
   const hA = P.hook2 ? c01(Math.abs(s - P.hook2[0]) / 0.12) : 1;
   const d: FData = {name: P.name, fps: FPS, frames: Math.round(P.dur * FPS), src: '', audio: '', clips: [], ev: [], ...P.cap};
@@ -116,7 +119,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
-    {ok && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - 330 : 1920 - 396, textAlign: 'center', color: '#fff',
+    {ok && tOn && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - (P.hook_y ?? 330) : 1920 - 396, textAlign: 'center', color: '#fff',
       textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,   // full 9:16: a hard black outline so the white hook reads on bright footage
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
@@ -142,7 +145,7 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
     {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={P.logo_pos ? {position: 'absolute', left: P.logo_pos[0], top: P.logo_pos[1], width: P.logo_pos[2], opacity: 0.9} : {position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
-    {ok && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.foot_y ?? (P.logo ? 1700 : 1560), textAlign: 'center', color: '#fff', whiteSpace: 'pre-line',
+    {ok && tOn && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.foot_y ?? (P.logo ? 1700 : 1560), textAlign: 'center', color: '#fff', whiteSpace: 'pre-line',
       textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,
       opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}

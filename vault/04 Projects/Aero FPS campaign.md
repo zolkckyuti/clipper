@@ -31,3 +31,10 @@ numbers were read off the game HUD frame by frame, so every hook is true.
   replay; midnight-club). `f5b8` and `a3ad` have more than two players: never call them 1v1s.
 - **ae_br**: battle royale showcase (`f6a1`, `d4ba`, `ae94`, `cb1d`, `429d`). acido-iii.
   **ae_br_vo** is the voiceover version (ElevenLabs voice E, 79 credits; `kreek/clips/ae_br_vo.vo.mp3`) and replaces it: post only one of the two.
+
+## Full-screen voiceover batch 2026-12-27 (user: "take off the blackbars and add voice overs", "make it unique")
+Standing look for Aero and Knife Rivals from now on: full 9:16 (`"full": True`), a full-height crop of the native 1440p frame, the hook just under the
+game's own clock and score, ElevenLabs voice E, each voice line landing on the kill it names. The gameplay tells one true story instead of a montage.
+Segments are `fs(clip, a, b, seconds, px)`: source a..b stretched to the voice timing, `px` pans the crop so the enemy stays in frame.
+- **ae_sweep**: one whole first-to-5 1v1, 0-0 to 5-0 with the sniper (`932a`, `ae94`, `1404`, `621c`, `bd76`, `665d`). acido. 118 credits.
+- **ae_knife**: a knife against guns, three knife kills from one free-for-all (`ab35`, `443c`). tak-tak. 127 credits.

@@ -1,0 +1,258 @@
+{
+ "name": "kr_39",
+ "src": "footage/kr/kr_39_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.333
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_39.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.333,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.567,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.6,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.867,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.533,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.133,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.333,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.533,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.133,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.39,
+    1.12
+   ],
+   [
+    2.45,
+    1.06
+   ],
+   [
+    4.01,
+    1.16
+   ],
+   [
+    5.02,
+    1.16
+   ],
+   [
+    5.72,
+    1.06
+   ],
+   [
+    6.88,
+    1.16
+   ],
+   [
+    7.65,
+    1.12
+   ],
+   [
+    8.85,
+    1.06
+   ],
+   [
+    10.13,
+    1.16
+   ],
+   [
+    11.45,
+    1.12
+   ],
+   [
+    12.65,
+    1.06
+   ],
+   [
+    14.25,
+    1.08
+   ],
+   [
+    15.85,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.267,
+   2.333,
+   4.0,
+   4.567,
+   5.6,
+   6.867,
+   7.533,
+   8.733,
+   10.133,
+   11.333,
+   12.533,
+   14.133,
+   15.733
+  ],
+  "flash": [
+   [
+    4.0,
+    "#ffffff"
+   ],
+   [
+    5.6,
+    "#ff2a2a"
+   ],
+   [
+    6.867,
+    "#ffd400"
+   ],
+   [
+    10.133,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   7.533
+  ],
+  "callouts": [],
+  "hook": [
+   "5 minutes, 1 KNIFE…",
+   "how many KILLS?"
+  ],
+  "emoji": "1f480",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "a whole 5 minute match",
+  "dz_words": {
+   "TEN": "yellow_shine",
+   "TWENTY": "yellow_shine",
+   "THIRTY": "aura_crimson_bevel",
+   "NINE": "aura_crimson_bevel",
+   "FIRST": "money_lime",
+   "PLACE": "money_lime",
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime"
+  },
+  "text_off": [
+   [
+    11.33,
+    12.53
+   ]
+  ]
+ },
+ "post": {
+  "ig": "5 minutes, 1 knife, and he got HOW many?? 💀\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "5 minutes and 1 knife… he got HOW many 💀 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "5 Minutes, 1 Knife… How Many KILLS? 💀 Knife Rivals",
+  "yt_desc": "One full Deathmatch from the first kill to first place: 39 kills with a knife.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

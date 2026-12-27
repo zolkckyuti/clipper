@@ -1,0 +1,278 @@
+{
+ "name": "kr_revenge",
+ "src": "footage/kr/kr_revenge_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.7
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_revenge.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.033,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.833,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.233,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.833,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.333,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.667,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    17.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    2.18,
+    1.16
+   ],
+   [
+    2.32,
+    1.12
+   ],
+   [
+    3.12,
+    1.06
+   ],
+   [
+    4.82,
+    1.08
+   ],
+   [
+    6.04,
+    1.16
+   ],
+   [
+    6.83,
+    1.16
+   ],
+   [
+    7.81,
+    1.16
+   ],
+   [
+    8.55,
+    1.08
+   ],
+   [
+    9.89,
+    1.12
+   ],
+   [
+    12.33,
+    1.16
+   ],
+   [
+    12.45,
+    1.08
+   ],
+   [
+    13.89,
+    1.12
+   ],
+   [
+    15.79,
+    1.06
+   ],
+   [
+    17.89,
+    1.08
+   ]
+  ],
+  "cuts": [
+   2.2,
+   3.0,
+   4.7,
+   6.033,
+   6.433,
+   6.833,
+   7.233,
+   7.833,
+   8.433,
+   9.767,
+   11.0,
+   12.333,
+   13.767,
+   15.667,
+   17.767
+  ],
+  "flash": [
+   [
+    2.2,
+    "#ffffff"
+   ],
+   [
+    6.033,
+    "#ff2a2a"
+   ],
+   [
+    6.833,
+    "#ffd400"
+   ],
+   [
+    7.833,
+    "#ffffff"
+   ],
+   [
+    12.333,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   7.833
+  ],
+  "callouts": [],
+  "hook": [
+   "he got KILLED first…",
+   "can he get his REVENGE?"
+  ],
+  "emoji": "1f62d",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "killed in the first 7 seconds",
+  "dz_words": {
+   "YOU": "yellow_shine",
+   "ONE": "aura_crimson_bevel",
+   "TWO": "aura_crimson_bevel",
+   "THREE": "aura_crimson_bevel",
+   "FIRST": "money_lime",
+   "REVENGE": "aura_crimson_bevel",
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime"
+  },
+  "text_off": [
+   [
+    14.1,
+    15.66
+   ]
+  ]
+ },
+ "post": {
+  "ig": "they killed him in 7 seconds… so he came back for them 😡\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "7 seconds in and it was already PERSONAL 😡 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "He Got KILLED In 7 Seconds… Then This 😡 Knife Rivals",
+  "yt_desc": "One Deathmatch, one rival, three kills back, and first place.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}
