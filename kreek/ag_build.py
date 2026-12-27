@@ -5,14 +5,14 @@ import sys,json,subprocess; sys.path.insert(0,'kreek')
 import aero_build as ab
 from aero_build import sh
 ab.A='footage/ag/'; ab.FOOT='Play ANIME GENESIS free on Roblox'
-ab.C.update(ck='1440:810:300:220',fl='1440:810:390:200',cy='1440:810:480:130',md='1280:720:500:330',card='960:540:130:400',msg='1280:720:320:200',sg='1280:720:320:240')
+ab.C.update(ck='1440:810:300:220',fl='1440:810:390:200',cy='1440:810:480:130',md='1280:720:500:330',bm='1280:720:300:210',card='960:540:130:400',msg='1280:720:320:200',sg='1280:720:320:240')
 def g(x,a,b,d,cx=960,k='h',vol=0): return sh(x,a,b,round((b-a)/d,4),cx,k,vol)
 MUTE=-60   # the sneak peeks carry their own trailer music
 CL={}
 # every ultimate is the game's own sneak-peek or gameplay footage, names as the game shows them
 CL['ag_ult']=dict(m=('funk-do-balkan',12.0),mv=.42,gv=.4,vo='kreek/clips/ag_ult.vo',tempo=1.1,
  lines=[(0,4.98,0),(5.15,6.3,11.6),(6.5,11.9,14.75)],
- seg=[g('e1d93',25.1,26.3,1.2,960,'h',MUTE),g('35fcd',4.1,5.15,1.1,800,'md',MUTE),g('42ef1',4.5,5.8,1.1,760,'md',MUTE),g('c168e',4.85,6.1,1.1,960,'h',MUTE),
+ seg=[g('e1d93',25.1,26.3,1.2,960,'h',MUTE),g('35fcd',4.1,5.15,1.1,800,'md',MUTE),g('42ef1',4.5,5.8,1.1,960,'bm',MUTE),g('c168e',4.85,6.1,1.1,960,'h',MUTE),
   g('a969f',3.9,6.6,1.7,1050,'ck',MUTE),g('3e6aa',4.2,6.15,1.4,960,'fl',MUTE),g('8275b',9.3,11.2,1.3,960,'cy',MUTE),g('549dc',3.9,5.8,1.3),g('549dc',5.8,8.3,1.4),
   g('e1d93',21.9,23.8,1.6,960,'h',MUTE),g('e1d93',24.3,27.0,1.6,960,'h',MUTE),g('enda1',0,2.0,2.0,540),g('e9298',2.6,4.2,1.3),g('enda1',1.0,2.4,1.4,540)],
  kills=[(9,22.9),(10,25.3)],drop=(9,22.0),
@@ -33,7 +33,7 @@ CL['ag_titan']=dict(m=('spooky-phonk-fennecxx-spooky',0),mv=.42,gv=.45,vo='kreek
  dz_words={'TITAN':'aura_crimson_bevel','COMMON':'white_yellow_accent','SECRET':'aura_crimson_bevel','ANIME':'money_lime','GENESIS':'money_lime','FREE':'money_lime'},
  bar=dict(silence_ok=[[2.9,4.7],[5.7,8.3],[9.4,15.2]]),
  hook=['He pulled a COMMON fighter…','so how did he beat a TITAN?'],emoji='1f480',stake='a level 4 account against a titan')
-for c in CL.values(): c['bar'].update(dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'])
+for c in CL.values(): c['bar'].update(dz_y=1060,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'])
 TAG='#animegenesis #roblox #anime #robloxanime'; URL='https://www.roblox.com/games/103850268574618/Anime-Genesis'
 POST={
 'ag_ult':('every fighter has their own ultimate… Red Hair King is INSANE 😱','Red Hair King ultimate is actually INSANE 😱','Every Fighter Has An ULTIMATE… Which Is Craziest? 😱 Anime Genesis','Cook Fighter, Flame Swordsman, Cyborg Shipwright, Sun God and Red Hair King: five fighters, five ultimates.'),
