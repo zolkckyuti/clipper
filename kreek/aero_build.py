@@ -160,7 +160,7 @@ def build(n):
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot=FOOT,
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
-    if c.get('full'): bar.update(full=True,hook_y=400,foot_y=1545,dz_y=1050,build_up=False)
+    if c.get('full'): bar.update(dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'],full=True,hook_y=400,foot_y=1545,dz_y=1050,build_up=False)
     if c.get('stake'): bar['hook_stake']=c['stake']
     bar.update(c.get('bar',{}))
     if c.get('flash_cuts'): bar['flash']=[[cuts[i],['#ffffff','#ff2a2a','#ffd400'][j%3]] for j,i in enumerate(c['flash_cuts'])]
