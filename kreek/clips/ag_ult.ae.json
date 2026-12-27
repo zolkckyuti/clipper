@@ -55,7 +55,7 @@
    ],
    [
     4.5,
-    1050,
+    800,
     540,
     1.0,
     "cut"
@@ -224,21 +224,21 @@
     6.13,
     "*COOK FIGHTER*",
     "yellow_shine",
-    560
+    1250
    ],
    [
     6.31,
     7.56,
     "*FLAME SWORDSMAN*",
-    "aura_crimson_bevel",
-    560
+    "cyan_italic",
+    1330
    ],
    [
     7.7,
     8.85,
     "*CYBORG SHIPWRIGHT*",
-    "cyan_italic",
-    560
+    "money_lime",
+    1330
    ],
    [
     8.97,
