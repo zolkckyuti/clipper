@@ -93,6 +93,10 @@ POST['ae_how']=('how is this a ROBLOX game 😳','bro how is this a ROBLOX game 
 POST['ae_move']=('the movement in this game is actually crazy 🤯','bro the movement in this game is actually crazy 🤯','The MOVEMENT in This Roblox Game Is Crazy 🤯 Aero','Rail grinding, launch pads, slides and mid-air snipes. In Aero, movement is the weapon.')
 POST['ae_power']=('this Roblox FPS has portals, lasers AND teleport 😳','portals, lasers, teleport… this FPS has 10 abilities 😳','This Roblox FPS Has 10 ABILITIES 😳 Aero','Rails, Launch, Core, Echo, Portal, Concussion, Tether, Bulwark, Amp Field and Rift. You start with Rails and unlock the rest as you level up.')
 POST['ae_speed']=('this 1v1 was over in 1.6 SECONDS 💀','1.6 seconds and it was over 💀','This 1v1 Lasted 1.6 SECONDS 💀 Aero Roblox','Three real 1v1 rounds, timed from FIGHT to the kill: 2.7, 2.5 and 1.6 seconds.')
+FOOT='Play AERO free on Roblox'
+def postf(p):
+    G='Game name: Aero'
+    return dict(ig=f'{p[0]}\n\n{G}\nPlay it free on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} {G}, play it free on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\n{G}\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n{TAG}')
 def build(n):
     c=CL[n]; S=c['seg']; st=[0]; ex=0   # ex: exact running time, so frame rounding never drifts off the beat
     for s in S: ex+=(s['b']-s['a'])/s['s']; s['d']=round(round(ex*30)/30-st[-1],4); st.append(round(st[-1]+s['d'],4))
@@ -100,7 +104,7 @@ def build(n):
     kt=[T(i,t) for i,t in c['kills']]
     inp,fc=[],''
     for i,s in enumerate(S):
-        inp+=['-ss',f"{s['a']}",'-t',f"{s['b']-s['a']+.15:.3f}",'-i',f"{A}{s['x']}.mp4"]; eq=f"eq={c['eq']}," if c.get('eq') else ''
+        inp+=['-ss',f"{s['a']}",'-t',f"{s['b']-s['a']+.15:.3f}",'-i',f"{A}{s['x']}.mp4"]; eq=f"eq={s['eq'] or c['eq']}," if s['eq'] or c.get('eq') else ''
         fc+=f"[{i}:v:0]setpts=(PTS-STARTPTS)/{s['s']},fps=30,crop={C[s['k']]},scale=1920:1080:flags=lanczos,setsar=1,{eq}format=yuv420p,tpad=stop_mode=clone:stop_duration=0.3,trim=end_frame={round(s['d']*30)},setpts=PTS-STARTPTS[v{i}];"
         snd=subprocess.run(['ffprobe','-v','error','-select_streams','a','-show_entries','stream=index','-of','csv=p=0',f"{A}{s['x']}.mp4"],capture_output=True,text=True).stdout.strip()
         fc+=(f"[{i}:a:0]" if snd else "anullsrc=r=48000:cl=stereo,atrim=duration=3,")+f"aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,atempo={s['s']},volume={s['g']}dB,apad,atrim=duration={s['d']:.4f},afade=t=in:d=0.015,afade=t=out:st={s['d']-.03:.3f}:d=0.03[a{i}];"
@@ -128,14 +132,14 @@ def build(n):
     for i,(t,d,x,y) in enumerate(say):
         call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,c.get('say_y',880) if i+1<len(say) else c.get('end_y',700)])
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
-    bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot='Play AERO free on Roblox',
+    bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot=FOOT,
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
     if c.get('stake'): bar['hook_stake']=c['stake']
     if c.get('flash_cuts'): bar['flash']=[[cuts[i],['#ffffff','#ff2a2a','#ffd400'][j%3]] for j,i in enumerate(c['flash_cuts'])]
     if c.get('foot_last'): bar['foot_t']=say[-1][0]
     if c.get('dz_words'): bar['dz_words']=c['dz_words']
-    p=POST[n]; G='Game name: Aero'
-    post=dict(ig=f'{p[0]}\n\n{G}\nPlay it free on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} {G}, play it free on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\n{G}\nPlay it free on Roblox: https://www.roblox.com/games/75205943460003/Aero\n\n{TAG}')
+    post=postf(POST[n])
     json.dump(dict(name=n,src=f'{A}{n}_mix.mkv',pieces=[['clip',0,round(dur,3)]],fix={},merge=[],sharpen=True,ae_cc=[CC,0.4],cc_fallback='poori_cc1',fps=30,words=[c['vo']+'.words.json'] if c.get('vo') else [],bar=bar,post=post),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
     print(n,round(dur,2),'cuts',cuts,'kills',[round(k,2) for k in kt])
-for n in sys.argv[1:] or CL: build(n)
+if __name__=='__main__':
+    for n in sys.argv[1:] or CL: build(n)

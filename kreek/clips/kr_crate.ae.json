@@ -1,0 +1,258 @@
+{
+ "name": "kr_crate",
+ "src": "footage/kr/kr_crate_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.7
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.3,
+    760,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.12,
+    1.12
+   ],
+   [
+    2.62,
+    1.06
+   ],
+   [
+    4.12,
+    1.08
+   ],
+   [
+    5.72,
+    1.12
+   ],
+   [
+    6.45,
+    1.06
+   ],
+   [
+    8.05,
+    1.08
+   ],
+   [
+    10.39,
+    1.12
+   ],
+   [
+    11.32,
+    1.06
+   ],
+   [
+    12.42,
+    1.08
+   ],
+   [
+    13.42,
+    1.12
+   ],
+   [
+    14.32,
+    1.06
+   ],
+   [
+    15.42,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.0,
+   2.5,
+   4.0,
+   5.6,
+   6.333,
+   7.933,
+   10.267,
+   11.2,
+   12.3,
+   13.3,
+   14.2,
+   15.3
+  ],
+  "flash": [
+   [
+    1.0,
+    "#ffffff"
+   ],
+   [
+    10.267,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   10.267
+  ],
+  "callouts": [
+   [
+    1.05,
+    2.35,
+    "*CRATE 1*",
+    "cyan_italic",
+    560
+   ],
+   [
+    2.55,
+    3.85,
+    "*CRATE 2*",
+    "cyan_italic",
+    560
+   ],
+   [
+    4.05,
+    5.45,
+    "*CRATE 3*",
+    "cyan_italic",
+    560
+   ],
+   [
+    5.65,
+    7.25,
+    "*LAST CRATE*",
+    "yellow_shine",
+    560
+   ],
+   [
+    9.35,
+    10.35,
+    "*NO WAY*",
+    "ending_gold_sweep",
+    560
+   ],
+   [
+    15.4,
+    16.7,
+    "*39 KILLS LATER*",
+    "ending_gold_sweep",
+    1000
+   ]
+  ],
+  "hook": [
+   "4 crates, one 1.64% KNIFE",
+   "does it actually DROP?"
+  ],
+  "emoji": "1f633",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "a 1.64 % legendary"
+ },
+ "post": {
+  "ig": "a 1.64% drop… and it actually dropped 😳\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "1.64% chance and it DROPPED 😳 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This 1.64% Knife ACTUALLY Dropped 😳 Knife Rivals",
+  "yt_desc": "Four crates, one Pearl Current (a 1.64% drop in the Advanced Crate), and the match played with it: 39 kills.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

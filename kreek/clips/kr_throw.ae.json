@@ -1,0 +1,264 @@
+{
+ "name": "kr_throw",
+ "src": "footage/kr/kr_throw_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   13.233
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.667,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.233,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    1.23,
+    1.16
+   ],
+   [
+    3.19,
+    1.16
+   ],
+   [
+    5.19,
+    1.16
+   ],
+   [
+    7.19,
+    1.16
+   ],
+   [
+    9.16,
+    1.16
+   ],
+   [
+    10.36,
+    1.16
+   ],
+   [
+    10.97,
+    1.16
+   ],
+   [
+    11.58,
+    1.16
+   ],
+   [
+    12.47,
+    1.16
+   ]
+  ],
+  "cuts": [
+   0.667,
+   2.0,
+   2.633,
+   3.967,
+   4.633,
+   5.967,
+   6.633,
+   7.933,
+   8.6,
+   9.933,
+   10.6,
+   11.233,
+   11.9
+  ],
+  "flash": [
+   [
+    1.23,
+    "#ffffff"
+   ],
+   [
+    3.19,
+    "#ff2a2a"
+   ],
+   [
+    5.19,
+    "#ffd400"
+   ],
+   [
+    7.19,
+    "#ffffff"
+   ],
+   [
+    9.16,
+    "#ff2a2a"
+   ],
+   [
+    10.36,
+    "#ffffff"
+   ],
+   [
+    10.97,
+    "#ff2a2a"
+   ],
+   [
+    11.58,
+    "#ffd400"
+   ],
+   [
+    12.47,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   6.633
+  ],
+  "callouts": [
+   [
+    1.27,
+    2.27,
+    "*HEADSHOT*",
+    "money_lime",
+    530
+   ],
+   [
+    5.23,
+    6.23,
+    "*ACROSS THE WAREHOUSE*",
+    "cyan_italic",
+    530
+   ],
+   [
+    9.2,
+    10.2,
+    "*ACROSS THE CANYON*",
+    "yellow_shine",
+    530
+   ],
+   [
+    12.5,
+    13.23,
+    "*ONLY THROWS*",
+    "ending_gold_sweep",
+    530
+   ]
+  ],
+  "hook": [
+   "you can THROW your knife",
+   "across the MAP in this game"
+  ],
+  "emoji": "1f633",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "thrown-knife headshots across whole maps"
+ },
+ "post": {
+  "ig": "you can throw your knife across the whole map 😳\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "bro got them from across the MAP 😳 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "You Can THROW Your Knife Across The Map 😳 Knife Rivals",
+  "yt_desc": "Every kill in this video is a thrown knife.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

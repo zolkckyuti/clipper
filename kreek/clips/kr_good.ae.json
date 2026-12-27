@@ -1,0 +1,245 @@
+{
+ "name": "kr_good",
+ "src": "footage/kr/kr_good_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.067
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_good.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.167,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.467,
+    560,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.09,
+    1.12
+   ],
+   [
+    2.02,
+    1.06
+   ],
+   [
+    3.42,
+    1.08
+   ],
+   [
+    4.92,
+    1.12
+   ],
+   [
+    6.19,
+    1.06
+   ],
+   [
+    7.19,
+    1.08
+   ],
+   [
+    8.29,
+    1.12
+   ],
+   [
+    9.39,
+    1.06
+   ],
+   [
+    10.49,
+    1.08
+   ],
+   [
+    11.52,
+    1.12
+   ],
+   [
+    13.59,
+    1.06
+   ],
+   [
+    14.82,
+    1.08
+   ],
+   [
+    15.92,
+    1.12
+   ],
+   [
+    17.09,
+    1.06
+   ]
+  ],
+  "cuts": [
+   0.967,
+   1.9,
+   3.3,
+   4.8,
+   6.067,
+   7.067,
+   8.167,
+   9.267,
+   10.367,
+   11.4,
+   13.467,
+   14.7,
+   15.8,
+   16.967
+  ],
+  "flash": [
+   [
+    1.9,
+    "#ffffff"
+   ],
+   [
+    8.167,
+    "#ff2a2a"
+   ],
+   [
+    11.4,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   9.267
+  ],
+  "callouts": [],
+  "hook": [
+   "this game is",
+   "SO GOOD"
+  ],
+  "emoji": "1f525",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "throwing knives across the map"
+ },
+ "post": {
+  "ig": "this game is so good 🔥\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "nah this game is so good 🔥 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This New Roblox Game Is SO GOOD 🔥 Knife Rivals",
+  "yt_desc": "It plays like an FPS with only knives: slash up close, throw from range, and a headshot is an instant kill.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}
