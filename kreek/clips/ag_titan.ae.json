@@ -1,0 +1,307 @@
+{
+ "name": "ag_titan",
+ "src": "footage/ag/ag_titan_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.8
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/ag_titan.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.9,
+    1000,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.0,
+    880,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    18.4,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.49,
+    1.12
+   ],
+   [
+    3.22,
+    1.06
+   ],
+   [
+    4.62,
+    1.08
+   ],
+   [
+    6.27,
+    1.16
+   ],
+   [
+    7.02,
+    1.06
+   ],
+   [
+    8.22,
+    1.08
+   ],
+   [
+    9.62,
+    1.12
+   ],
+   [
+    11.02,
+    1.06
+   ],
+   [
+    12.51,
+    1.16
+   ],
+   [
+    13.58,
+    1.16
+   ],
+   [
+    14.12,
+    1.06
+   ],
+   [
+    15.32,
+    1.08
+   ],
+   [
+    17.32,
+    1.12
+   ],
+   [
+    18.52,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.367,
+   3.1,
+   4.5,
+   5.8,
+   6.9,
+   8.1,
+   9.5,
+   10.9,
+   12.1,
+   13.1,
+   14.0,
+   15.2,
+   17.2,
+   18.4
+  ],
+  "flash": [
+   [
+    1.367,
+    "#ffffff"
+   ],
+   [
+    5.8,
+    "#ff2a2a"
+   ],
+   [
+    9.5,
+    "#ffd400"
+   ],
+   [
+    13.1,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   10.9
+  ],
+  "callouts": [
+   [
+    3.62,
+    4.62,
+    "*A LITTLE BETTER*",
+    "cyan_italic",
+    560
+   ],
+   [
+    6.99,
+    8.19,
+    "*BOSS DOWN*",
+    "yellow_shine",
+    560
+   ],
+   [
+    14.17,
+    15.27,
+    "*TITAN DOWN*",
+    "ending_gold_sweep",
+    560
+   ]
+  ],
+  "hook": [
+   "He pulled a COMMON fighter…",
+   "so how did he beat a TITAN?"
+  ],
+  "emoji": "1f480",
+  "foot": "Play ANIME GENESIS free on Roblox",
+  "pops": [
+   [
+    11.17,
+    12.27,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "hook_stake": "a level 4 account against a titan",
+  "silence_ok": [
+   [
+    2.9,
+    4.7
+   ],
+   [
+    5.7,
+    8.3
+   ],
+   [
+    9.4,
+    15.2
+   ]
+  ],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "dz_words": {
+   "TITAN": "aura_crimson_bevel",
+   "COMMON": "white_yellow_accent",
+   "SECRET": "aura_crimson_bevel",
+   "ANIME": "money_lime",
+   "GENESIS": "money_lime",
+   "FREE": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "from a COMMON fighter to beating a TITAN 💀\n\nAnime Genesis is out now on Roblox and free to play 🎮\nPlay it here: https://www.roblox.com/games/103850268574618/Anime-Genesis\n\n#animegenesis #roblox #anime #robloxanime",
+  "tt": "he pulled a COMMON and still beat a TITAN 💀 Anime Genesis is out now on Roblox, free to play 🎮 https://www.roblox.com/games/103850268574618/Anime-Genesis #animegenesis #roblox #anime #robloxanime",
+  "yt_title": "He Pulled A COMMON… Then Beat A TITAN 💀 Anime Genesis",
+  "yt_desc": "Level 4 with a Common fighter, then the Dragon Emperor, a Secret fighter and the Steam Titan.\n\nAnime Genesis is out now on Roblox and free to play:\nhttps://www.roblox.com/games/103850268574618/Anime-Genesis\n\n#animegenesis #roblox #anime #robloxanime"
+ }
+}

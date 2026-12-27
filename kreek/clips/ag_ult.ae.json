@@ -1,0 +1,307 @@
+{
+ "name": "ag_ult",
+ "src": "footage/ag/ag_ult_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.5
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/ag_ult.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.2,
+    800,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.3,
+    760,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.5,
+    1050,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.8,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    18.1,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.32,
+    1.12
+   ],
+   [
+    2.42,
+    1.06
+   ],
+   [
+    3.52,
+    1.08
+   ],
+   [
+    4.62,
+    1.12
+   ],
+   [
+    6.32,
+    1.06
+   ],
+   [
+    7.72,
+    1.08
+   ],
+   [
+    9.02,
+    1.12
+   ],
+   [
+    10.32,
+    1.06
+   ],
+   [
+    12.44,
+    1.16
+   ],
+   [
+    13.79,
+    1.16
+   ],
+   [
+    14.92,
+    1.06
+   ],
+   [
+    16.92,
+    1.08
+   ],
+   [
+    18.22,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.2,
+   2.3,
+   3.4,
+   4.5,
+   6.2,
+   7.6,
+   8.9,
+   10.2,
+   11.6,
+   13.2,
+   14.8,
+   16.8,
+   18.1
+  ],
+  "flash": [
+   [
+    4.5,
+    "#ffffff"
+   ],
+   [
+    8.9,
+    "#ff2a2a"
+   ],
+   [
+    11.6,
+    "#ffd400"
+   ],
+   [
+    14.8,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   8.9
+  ],
+  "callouts": [
+   [
+    4.63,
+    6.13,
+    "*COOK FIGHTER*",
+    "yellow_shine",
+    560
+   ],
+   [
+    6.31,
+    7.56,
+    "*FLAME SWORDSMAN*",
+    "aura_crimson_bevel",
+    560
+   ],
+   [
+    7.7,
+    8.85,
+    "*CYBORG SHIPWRIGHT*",
+    "cyan_italic",
+    560
+   ],
+   [
+    8.97,
+    11.47,
+    "*SUN GOD*",
+    "yellow_shine",
+    560
+   ],
+   [
+    13.32,
+    14.62,
+    "*THIS ONE IS INSANE*",
+    "ending_gold_sweep",
+    560
+   ]
+  ],
+  "hook": [
+   "Every fighter has an ULTIMATE…",
+   "which one is the CRAZIEST?"
+  ],
+  "emoji": "1f631",
+  "foot": "Play ANIME GENESIS free on Roblox",
+  "pops": [
+   [
+    13.85,
+    14.95,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "hook_stake": "the craziest ultimate",
+  "silence_ok": [
+   [
+    4.3,
+    11.7
+   ],
+   [
+    12.2,
+    14.9
+   ]
+  ],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "dz_words": {
+   "ULTIMATE": "aura_crimson_bevel",
+   "CRAZIEST": "yellow_shine",
+   "RED": "aura_crimson_bevel",
+   "HAIR": "aura_crimson_bevel",
+   "KING": "aura_crimson_bevel",
+   "ANIME": "money_lime",
+   "GENESIS": "money_lime",
+   "FREE": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "every fighter has their own ultimate… Red Hair King is INSANE 😱\n\nAnime Genesis is out now on Roblox and free to play 🎮\nPlay it here: https://www.roblox.com/games/103850268574618/Anime-Genesis\n\n#animegenesis #roblox #anime #robloxanime",
+  "tt": "Red Hair King ultimate is actually INSANE 😱 Anime Genesis is out now on Roblox, free to play 🎮 https://www.roblox.com/games/103850268574618/Anime-Genesis #animegenesis #roblox #anime #robloxanime",
+  "yt_title": "Every Fighter Has An ULTIMATE… Which Is Craziest? 😱 Anime Genesis",
+  "yt_desc": "Cook Fighter, Flame Swordsman, Cyborg Shipwright, Sun God and Red Hair King: five fighters, five ultimates.\n\nAnime Genesis is out now on Roblox and free to play:\nhttps://www.roblox.com/games/103850268574618/Anime-Genesis\n\n#animegenesis #roblox #anime #robloxanime"
+ }
+}
