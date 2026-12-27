@@ -19,3 +19,5 @@ Kill feed icons: horizontal knife = thrown, slanted knife = slash, target = head
 - **kr_good**: "this game is SO GOOD", voiceover (150 credits). versatile.
 - **kr_throw** (unique): only thrown-knife headshots, throw at full speed, then flight and hit in zoomed slow motion. funk-sigilo.
 - **kr_crate** (unique): four crates, the 1.64 % knife drops on the last one (music drop), then the real match played with it (39 kills). du-bist-full.
+
+Every clip must **end** on a call to play (user, 2026-12-28): kr_boys and kr_good end on the spoken "search it on Roblox", kr_throw and kr_crate on *PLAY KNIFE RIVALS* over the in-game logo. The bottom bar alone is not enough.

@@ -130,7 +130,7 @@ def build(n):
         elif b-a>.7: pu.append([round(a+.12,2),[1.08,1.12,1.06][i%3]])
     call=[]; say=[(round(T(i,t),2),d,x,y) for i,t,d,x,y in c['say']]
     for i,(t,d,x,y) in enumerate(say):
-        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,c.get('say_y',880) if i+1<len(say) else c.get('end_y',700)])
+        call.append([t,round(min(dur,t+d,say[i+1][0]-.05 if i+1<len(say) else dur),2),x,y,c.get('ys',{}).get(i,c.get('say_y',880)) if i+1<len(say) else c.get('end_y',700)])
     cols=['#ffffff','#ff2a2a','#ffd400','#ffffff','#ff2a2a']; fl=[[round(k,2),cols[i%5]] for i,k in enumerate(kt)] or [[round(dt,2),'#ffffff']]
     bar=dict(text='dz',dz_y=1180,cut_sfx=0.05,cam=cam,punch=pu,cuts=cuts,flash=fl,glitch=[cuts[len(cuts)//2]],callouts=call,hook=c['hook'],emoji=c['emoji'],foot=FOOT,
       pops=[[round(T(i,t),2),round(min(dur,T(i,t)+1.1),2),f'emoji-ios/{e}.png',860,470,250] for i,t,e in c['emo']])
