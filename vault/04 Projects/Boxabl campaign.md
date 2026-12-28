@@ -38,3 +38,12 @@ Back to [[START HERE]]
 - Unused: Casitas at the EDC festival (`top/edc.mp4`), "a house every 90 minutes" and "from a tiny home to a mansion, like Legos" (ep6 430-449 s).
 - Before rendering: a new `music` name needs its `public/tl/music/<name>.wav` (convert from `public/music/*.mp3`), and every emoji code must exist in
   `public/emoji-ios/`; either one missing makes the render fail. Keep clips at 20 s or less (retention lint).
+
+## Batch 2026-12-28 (one clip)
+- **bx_three** (BOXABL's own factory update, `ep6.mp4` 404-450 s, plus their Casita tour `tour24.mp4`): three 20 by 20 room modules stuck
+  together into one home with a kitchen, two extra bedrooms and a patio, ending on "from a tiny home to a mansion". Song: joyful-chess.
+- Watch the TVs in `ep6.mp4`: a movie scene plays in the living room (78-81 s) and a basketball broadcast on the patio (68-71 s, left side).
+  Neither is Kanye, but frame them out.
+- Good clean shots: joined home outside 73.5 s, living room 75 s, bedroom 81.6 s, bunk room 83.25 s, patio 68.4 s (right side), three different
+  unfolds at 9.0, 10.0 and 11.0 s, building render 447.9 s.
+- Still unused: Casitas at the EDC festival, "a house every 90 minutes".

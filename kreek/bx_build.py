@@ -6,7 +6,7 @@ F='footage/boxabl/'
 WD={}
 for p in glob.glob('.work/bx/w_*.json')+glob.glob(F+'w_*.json'):
     WD.setdefault(p.split('/')[-1].split('_')[1],[]).extend(json.load(open(p)))
-FIX={'boxable':'BOXABL','Boxable':'BOXABL','I':'I'}
+FIX={'boxable':'BOXABL','Boxable':'BOXABL','I':'I','120':'20','Boxabl':'BOXABL'}
 O=lambda d=None,cx=960:(d,None,0,1,cx)
 CL={
 'bx_night':dict(music='blue-yung-kai',gain=.05,hook=['He slept in the same tiny house','ELON MUSK owns… is it that small??'],emoji='1f633',stake='Elon Musk tiny house',lines=[
@@ -37,6 +37,14 @@ CL={
   ('inside',898.06,898.74,[(None,'inside',896.5,1,960)]),
   ('inside',764.3,766.78,[(1.1,None,0,1,800),(None,'inside',763.2,1,960)])],
  say=[(1,0.05,1.0,'*UNBOXING A HOUSE*','money_lime')],emo={'KITCHEN':'1f92f'},acc=['KITCHEN','BATHROOM.','UNFOLDS.','SMALL'],end='*ALL FROM ONE BOX*'),
+'bx_three':dict(music='joyful-chess',gain=.07,hook=['What happens if you stick','3 TINY homes together??'],emoji='1f633',stake='3 tiny homes together',foot='BOXABL foldable homes',lines=[
+  ('ep6',405.26,409.66,[(1.03,'ep6',73.5,.8,900),(.7,'ep6',9.0,1,1150),(.7,'ep6',10.0,1,1000),(.7,'ep6',11.0,.7,1000),(None,'ep6',71.2,.9,960)]),
+  ('ep6',413.02,414.42,[(.95,'tour24',188.4,1,1280),(None,'tour24',116.75,.8,1050)]),
+  ('ep6',419.48,424.18,[(1.7,None,0,1,1000),(1.7,'ep6',75.0,1,1000),(.7,'ep6',81.6,1,1250),(None,'ep6',83.25,.6,800)]),
+  ('ep6',427.76,430.2,[(1.2,None,0,1,1330),(None,'ep6',68.4,1,1380)]),
+  ('ep6',441.44,442.96,[(1.4,None,0,1,1080),(None,'ep6',445.95,.8,960)]),
+  ('ep6',444.08,445.02,[(None,'ep6',447.9,1.35,960)])],
+ say=[(2,3.5,1.5,'*ONE BOX, TWO ROOMS*','money_lime')],emo={'MODULES':'1f633','MANSION,':'1f92f'},acc=['THREE','TOGETHER.','KITCHEN','BEDROOMS.','MANSION,','MANSION.'],end='*NOT SO TINY ANYMORE*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -48,6 +56,9 @@ POST={
 'bx_kitchen':('there’s a full kitchen AND bathroom packed inside this box 😳 watch the BOXABL Casita unfold into a whole home @boxabl #Boxabl #FoldableHome #TinyHome',
   'this box has a whole kitchen inside 😳 BOXABL Casita @boxabl #Boxabl #FoldableHome #TinyHome','There’s a FULL Kitchen Inside This Box… How?? 😳 #shorts',
   'The BOXABL Casita ships folded up, then unfolds into a home with a full-size kitchen, bathroom and queen bed. From Enes Yilmazer’s BOXABL tour. @boxabl'),
+'bx_three':('they stuck 3 tiny homes together… and it stopped being tiny 😳 the BOXABL Casita clicks together like building blocks @boxabl #Boxabl #FoldableHome #TinyHome',
+  'what happens if you stick 3 tiny homes together?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','They Stuck 3 TINY Homes Together… 😳 #shorts',
+  'BOXABL took three of its 20 by 20 foldable room modules and joined them into one bigger home: living room, kitchen, two extra bedrooms and a patio. From BOXABL’s own factory update. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
@@ -82,7 +93,7 @@ def build(n):
     while t<T-.3: pu.append([round(t,2),m[i%4]]); t+=.95; i+=1
     L=c['lines']; ec=words[-1][0]
     bar=dict(text='dz',dz_y=1180,build_up=True,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'],music=c['music'],music_gain=c['gain'],cam=[[0,540,540,1.0,'cut']],punch=pu,cuts=cuts,
-        hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot='The BOXABL Casita',accent=c['acc'],emoji_words=c['emo'],flash=[[round(x,2),'#ffffff'] for x in st[2:-1:3]],wflash=[round(st[-1],2)],
+        hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot=c.get('foot','The BOXABL Casita'),accent=c['acc'],emoji_words=c['emo'],flash=[[round(x,2),'#ffffff'] for x in st[2:-1:3]],wflash=[round(st[-1],2)],
         sfx=[[round(st[c['say'][0][0]]+c['say'][0][1],2),'sfx/bass-boosted-vine-boom.mp3',.2]],
         callouts=[[round(st[i]+o,2),round(st[i]+o+d,2),x,y,560] for i,o,d,x,y in c['say']],
         endcard=dict(t=round(ec,2),words=[[c['end'].strip('*').split()[-1],'green']],text=c['end'],style='ending_gold_sweep',y=640))

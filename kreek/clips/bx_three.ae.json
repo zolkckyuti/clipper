@@ -1,0 +1,209 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_three",
+ "src": "footage/boxabl/bx_three_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_three_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.4001
+  ]
+ ],
+ "cut_ok": [
+  0,
+  19.4001
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "joyful-chess",
+  "music_gain": 0.07,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.55,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.033,
+   1.733,
+   2.433,
+   3.133,
+   4.933,
+   5.867,
+   6.8,
+   8.5,
+   10.2,
+   10.9,
+   12.0,
+   13.2,
+   15.267,
+   16.667,
+   17.433
+  ],
+  "hook": [
+   "What happens if you stick",
+   "3 TINY homes together??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "3 tiny homes together",
+  "foot": "BOXABL foldable homes",
+  "accent": [
+   "THREE",
+   "TOGETHER.",
+   "KITCHEN",
+   "BEDROOMS.",
+   "MANSION,",
+   "MANSION."
+  ],
+  "emoji_words": {
+   "MODULES": "1f633",
+   "MANSION,": "1f92f"
+  },
+  "flash": [
+   [
+    6.8,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   17.43
+  ],
+  "sfx": [
+   [
+    10.3,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    10.3,
+    11.8,
+    "*ONE BOX, TWO ROOMS*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 18.43,
+   "words": [
+    [
+     "ANYMORE",
+     "green"
+    ]
+   ],
+   "text": "*NOT SO TINY ANYMORE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "they stuck 3 tiny homes together… and it stopped being tiny 😳 the BOXABL Casita clicks together like building blocks @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "what happens if you stick 3 tiny homes together?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "They Stuck 3 TINY Homes Together… 😳 #shorts",
+  "yt_desc": "BOXABL took three of its 20 by 20 foldable room modules and joined them into one bigger home: living room, kitchen, two extra bedrooms and a patio. From BOXABL’s own factory update. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
