@@ -1,0 +1,231 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "mr_theater",
+ "src": "footage/modo/mr_theater_mix.mkv",
+ "words": [
+  "footage/modo/mr_theater_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.3334
+  ]
+ ],
+ "cut_ok": [
+  0,
+  15.3334
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "acido-iii",
+  "music_gain": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.12
+   ],
+   [
+    2.4,
+    1.03
+   ],
+   [
+    3.35,
+    1.09
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.12
+   ],
+   [
+    6.2,
+    1.03
+   ],
+   [
+    7.15,
+    1.09
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.12
+   ],
+   [
+    10.0,
+    1.03
+   ],
+   [
+    10.95,
+    1.09
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.12
+   ],
+   [
+    13.8,
+    1.03
+   ],
+   [
+    14.75,
+    1.09
+   ]
+  ],
+  "cuts": [
+   0.967,
+   2.067,
+   3.1,
+   4.367,
+   5.467,
+   6.167,
+   6.9,
+   8.333,
+   9.633,
+   10.333,
+   11.0,
+   12.267,
+   13.333,
+   14.2
+  ],
+  "silence_ok": [
+   [
+    0,
+    3.19
+   ],
+   [
+    8.11,
+    15.3334
+   ]
+  ],
+  "retention_ok": true,
+  "hook": [
+   "This whole theater went CRAZY",
+   "over ONE card… what was it??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a whole theater goes crazy over one card",
+  "foot": "Ripping cards on Modo Rips",
+  "accent": [],
+  "emoji_words": {},
+  "pops": [
+   [
+    12.367,
+    13.467,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "flash": [
+   [
+    9.633,
+    "#ffffff"
+   ],
+   [
+    11.0,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   0.967
+  ],
+  "sfx": [
+   [
+    6.95,
+    "sfx/cinematic-suspense-riser.mp3",
+    0.25
+   ],
+   [
+    9.633,
+    "sfx/808-boom.mp3",
+    0.35
+   ],
+   [
+    11.0,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "callouts": [
+   [
+    1.117,
+    2.067,
+    "*HERE COMES THE RIP*",
+    "yellow_shine",
+    1330
+   ],
+   [
+    8.383,
+    9.583,
+    "*IT IS SLOWING DOWN…*",
+    "cyan_italic",
+    560
+   ],
+   [
+    12.317,
+    13.267,
+    "*NO WAY*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 14.3,
+   "words": [
+    [
+     "IT",
+     "green"
+    ]
+   ],
+   "text": "*THE WHOLE ROOM LOST IT*",
+   "style": "ending_gold_sweep",
+   "y": 1330
+  }
+ },
+ "post": {
+  "ig": "opened cards on Modo Rips and the whole theater went CRAZY… wait for the pull 😳 @modorips\n\n#modorips #cards #cardpulls #packopening",
+  "tt": "ripping cards on Modo Rips… wait for the pull 😳 #modorips #cards #cardpulls #packopening",
+  "yt_title": "This Whole Theater Went CRAZY Over ONE Card 😳 Modo Rips #shorts",
+  "yt_desc": "Ripping cards on Modo Rips in a packed movie theater: one pack, one pull, and the whole room jumps up.\n\n#modorips #cards #cardpulls #packopening #shorts"
+ }
+}
