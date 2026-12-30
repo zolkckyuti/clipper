@@ -43,3 +43,6 @@ Back to [[START HERE]]
 - **cg_note** (2026-12-30, user's hook "The directors gave her one instruction and she NAILED it"): recording 4 again, 916x1100 page panel with director and Faith in one
   frame while his real note is on screen, then her take. Third clip from the same take (cg_hands, cg_pov, cg_note): space them out or post one per
   account, and make no fourth. When b3 downloads, remake this hook with his real voice.
+- **User (2026-12-30, after cg_note): next clip must use new footage ("new clip selection").** At 13:25 UTC every other Drive video was still "quota exceeded",
+  also the 9:16 files trailer9 `1BL40gPD6fk-syAbEoEQZBAaBsYmDOZyl` and meet9 `1WdqXw6xfCSPe9ELNp2gg1OW0vrUnE8dk`. Order of preference: b3 (director talks),
+  b2 / b1 (close-ups, "I'M FLYING!"), then the song recordings s3 and s1. Do not cut recording 4 again.
