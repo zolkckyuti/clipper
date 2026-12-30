@@ -1,0 +1,258 @@
+{
+ "name": "lo_good",
+ "src": "footage/lo/lo_good_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.533
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/lo_good.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1390,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.433,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.733,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.5,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.433,
+    720,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.633,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.16
+   ],
+   [
+    2.17,
+    1.16
+   ],
+   [
+    2.95,
+    1.06
+   ],
+   [
+    5.03,
+    1.16
+   ],
+   [
+    5.85,
+    1.06
+   ],
+   [
+    7.17,
+    1.16
+   ],
+   [
+    9.47,
+    1.16
+   ],
+   [
+    10.62,
+    1.02
+   ],
+   [
+    12.55,
+    1.06
+   ],
+   [
+    14.13,
+    1.16
+   ],
+   [
+    14.65,
+    1.12
+   ],
+   [
+    15.65,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.467,
+   2.833,
+   3.8,
+   4.433,
+   5.733,
+   6.6,
+   7.533,
+   8.067,
+   9.8,
+   10.5,
+   12.433,
+   13.633,
+   14.533,
+   15.533
+  ],
+  "flash": [
+   [
+    1.467,
+    "#ffffff"
+   ],
+   [
+    4.433,
+    "#ff2a2a"
+   ],
+   [
+    6.6,
+    "#ffd400"
+   ],
+   [
+    8.067,
+    "#ffffff"
+   ],
+   [
+    13.633,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   8.067
+  ],
+  "callouts": [],
+  "hook": [
+   "this Roblox FPS game",
+   "is SO GOOD"
+  ],
+  "emoji": "1f525",
+  "foot": "LOADOUT is out now! Join the Discord:\ndiscord.gg/xEZvqu5sxR",
+  "pops": [],
+  "hook_stake": "why it is good: guns, knives, first to 40, duels",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "foot_y": 1545,
+  "build_up": false,
+  "dz_words": {
+   "LOADOUT": "money_lime",
+   "DISCORD": "cyan_italic",
+   "GOOD": "yellow_shine",
+   "FORTY": "aura_crimson_bevel",
+   "KILLS": "aura_crimson_bevel",
+   "SNIPE": "cyan_italic",
+   "SPRAY": "yellow_shine",
+   "KNIFE": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "this Roblox FPS game is so good 🔥\n\nLOADOUT is out now on Roblox 🎮 Join the Discord: discord.gg/xEZvqu5sxR\n\n#loadout #roblox #robloxfps #fps",
+  "tt": "nah this roblox fps game is so good 🔥 LOADOUT is out now on Roblox, join the Discord: discord.gg/xEZvqu5sxR #loadout #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Game Is SO GOOD 🔥 LOADOUT",
+  "yt_desc": "Pick your guns, race to 40 kills, or duel from 1v1 up to 4v4.\n\nLOADOUT is out now on Roblox. Join the Discord: https://discord.gg/xEZvqu5sxR\nPlay: https://www.roblox.com/games/133631737605854/LOADOUT\n\n#loadout #roblox #robloxfps #fps"
+ }
+}

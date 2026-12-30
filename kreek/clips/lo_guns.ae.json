@@ -1,0 +1,289 @@
+{
+ "name": "lo_guns",
+ "src": "footage/lo/lo_guns_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.933
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/lo_guns.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1390,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.133,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.033,
+    1380,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.45,
+    1.12
+   ],
+   [
+    3.3,
+    1.16
+   ],
+   [
+    6.03,
+    1.16
+   ],
+   [
+    7.15,
+    1.16
+   ],
+   [
+    8.45,
+    1.16
+   ],
+   [
+    8.72,
+    1.08
+   ],
+   [
+    9.72,
+    1.12
+   ],
+   [
+    10.72,
+    1.06
+   ],
+   [
+    11.65,
+    1.08
+   ],
+   [
+    12.82,
+    1.12
+   ],
+   [
+    14.83,
+    1.16
+   ],
+   [
+    15.15,
+    1.08
+   ],
+   [
+    16.05,
+    1.12
+   ],
+   [
+    17.05,
+    1.06
+   ],
+   [
+    18.05,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.333,
+   2.7,
+   4.533,
+   6.4,
+   7.7,
+   8.6,
+   9.6,
+   10.6,
+   11.533,
+   12.7,
+   14.133,
+   15.033,
+   15.933,
+   16.933,
+   17.933
+  ],
+  "flash": [
+   [
+    2.7,
+    "#ffffff"
+   ],
+   [
+    4.533,
+    "#ff2a2a"
+   ],
+   [
+    6.4,
+    "#ffd400"
+   ],
+   [
+    8.6,
+    "#ffffff"
+   ],
+   [
+    10.6,
+    "#ff2a2a"
+   ],
+   [
+    14.133,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   10.6
+  ],
+  "callouts": [],
+  "hook": [
+   "this Roblox FPS game",
+   "is so UNDERRATED"
+  ],
+  "emoji": "1f633",
+  "foot": "LOADOUT is out now! Join the Discord:\ndiscord.gg/xEZvqu5sxR",
+  "pops": [],
+  "hook_stake": "every weapon in one video",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "foot_y": 1545,
+  "build_up": false,
+  "dz_words": {
+   "LOADOUT": "money_lime",
+   "DISCORD": "cyan_italic",
+   "UNDERRATED": "yellow_shine",
+   "AK": "aura_crimson_bevel",
+   "SCOUT": "cyan_italic",
+   "HEADSHOTS": "aura_crimson_bevel",
+   "SHOTGUN": "yellow_shine",
+   "UZI": "cyan_italic",
+   "GOLD": "yellow_shine",
+   "PISTOL": "yellow_shine",
+   "KNIFE": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "this Roblox FPS game is so underrated 😳 which gun are you picking?\n\nLOADOUT is out now on Roblox 🎮 Join the Discord: discord.gg/xEZvqu5sxR\n\n#loadout #roblox #robloxfps #fps",
+  "tt": "this roblox fps game is so underrated 😳 which gun are you picking? LOADOUT is out now on Roblox, join the Discord: discord.gg/xEZvqu5sxR #loadout #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Game Is So UNDERRATED 😳 LOADOUT",
+  "yt_desc": "AK47, Scout, shotgun, UZI, Colt 45 and a knife, all in one video.\n\nLOADOUT is out now on Roblox. Join the Discord: https://discord.gg/xEZvqu5sxR\nPlay: https://www.roblox.com/games/133631737605854/LOADOUT\n\n#loadout #roblox #robloxfps #fps"
+ }
+}

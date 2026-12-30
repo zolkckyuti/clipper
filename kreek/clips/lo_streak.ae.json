@@ -1,0 +1,230 @@
+{
+ "name": "lo_streak",
+ "src": "footage/lo/lo_streak_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.333
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/lo_streak.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1390,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.233,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.433,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.433,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.433,
+    840,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.55,
+    1.16
+   ],
+   [
+    1.35,
+    1.12
+   ],
+   [
+    2.68,
+    1.16
+   ],
+   [
+    5.05,
+    1.16
+   ],
+   [
+    7.13,
+    1.16
+   ],
+   [
+    8.93,
+    1.16
+   ],
+   [
+    10.75,
+    1.16
+   ],
+   [
+    13.13,
+    1.16
+   ],
+   [
+    14.55,
+    1.06
+   ],
+   [
+    15.45,
+    1.08
+   ],
+   [
+    16.49,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.233,
+   2.433,
+   3.9,
+   6.533,
+   8.433,
+   10.0,
+   12.333,
+   14.433,
+   15.333,
+   16.367
+  ],
+  "flash": [
+   [
+    2.433,
+    "#ffffff"
+   ],
+   [
+    3.9,
+    "#ff2a2a"
+   ],
+   [
+    6.533,
+    "#ffd400"
+   ],
+   [
+    8.433,
+    "#ffffff"
+   ],
+   [
+    10.0,
+    "#ff2a2a"
+   ],
+   [
+    12.333,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   10.0
+  ],
+  "callouts": [],
+  "hook": [
+   "this FPS game is so good",
+   "it calls you a CHEATER"
+  ],
+  "emoji": "1f480",
+  "foot": "LOADOUT is out now! Join the Discord:\ndiscord.gg/xEZvqu5sxR",
+  "pops": [],
+  "hook_stake": "what the game calls you at 3, 5, 10, 15 and 20 kills",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "foot_y": 1545,
+  "build_up": false,
+  "dz_words": {
+   "LOADOUT": "money_lime",
+   "DISCORD": "cyan_italic",
+   "CHEATER": "aura_crimson_bevel",
+   "CHEATING": "aura_crimson_bevel",
+   "ROLL": "yellow_shine",
+   "UNSTOPPABLE": "yellow_shine",
+   "GOD": "aura_crimson_bevel",
+   "FIVE": "money_lime",
+   "TEN": "money_lime",
+   "FIFTEEN": "money_lime",
+   "TWENTY": "money_lime",
+   "THREE": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "this Roblox FPS game called him a CHEATER at 15 kills 💀\n\nLOADOUT is out now on Roblox 🎮 Join the Discord: discord.gg/xEZvqu5sxR\n\n#loadout #roblox #robloxfps #fps",
+  "tt": "this roblox fps game calls you a CHEATER at 15 kills 💀 wait for 20 LOADOUT is out now on Roblox, join the Discord: discord.gg/xEZvqu5sxR #loadout #roblox #robloxfps #fps",
+  "yt_title": "This Roblox FPS Game Calls You a CHEATER 💀 LOADOUT",
+  "yt_desc": "On a roll, unstoppable, god-like, cheating… and at 20 kills, still a god.\n\nLOADOUT is out now on Roblox. Join the Discord: https://discord.gg/xEZvqu5sxR\nPlay: https://www.roblox.com/games/133631737605854/LOADOUT\n\n#loadout #roblox #robloxfps #fps"
+ }
+}
