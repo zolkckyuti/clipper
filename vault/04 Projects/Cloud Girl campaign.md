@@ -1,0 +1,24 @@
+---
+tags: [project, campaign, cloud-girl, eclipse]
+date: 2026-12-30
+---
+# Cloud Girl x Eclipse (Whop / Content Rewards)
+
+Back to [[START HERE]]
+
+- **Brief:** Google Doc "Cloud Girl x Eclipse - Clipping Brief" (id `1g4dVTK642yE5da_zkGSiMIaQ8ZfOWN7-lqOtDktAHOo`, its "what's working" part is updated every morning).
+  $5 per 1K, max $750 per clip, min payout $5. **TikTok and Instagram only.** Movie in US theaters January 8, 2027.
+- **Rules:** footage only from their Drive; `#CloudGirl` in every caption (@vivakidsfilms optional); 40 %+ US views; at least 10 s, English; 0.20 %+
+  engagement; post up 30 days with likes visible; no ads or bots; join the Eclipse Whop first. **No music, sound effects or voiceover** unless it came
+  in the Drive; **no AI edits** of characters or footage; never crop logos, titles or dates; trailer trims keep the end card; no other films or brands.
+- **Winning formats:** 1 booth reaction (8.5M), 2 split screen voice + movie (3.7M), 3 guess who she plays (never give the answer), 4 control room with
+  labelled moments, 5 movie scene with a white title bar. Do not reuse their hooks word for word.
+- **Look:** white bars like the user's sample edit (`"white": true` in the bar cfg), black hook, one-word captions, *ASTERISK* labels, foot line
+  "Cloud Girl, in theaters January 8". Builder: `kreek/cg_build.py` (silent cuts, no music, no overlays).
+- **Footage (`footage/cg/`, not committed), list `name id`:**
+  b4 `1eVlwPVo0HYrefusp4IEeB6KsGiwEUQJ0` and meme `1Q_cS9R45U9-E1-_ot9Y2Eyr3vz86NxYV` are downloaded (via the Drive connector, 10 MB limit).
+  Still missing, Google "quota exceeded" on 2026-12-30: b1 `1LpfRdPjJ3Zz5nb_HKBtTH_eBdkbj-Kue`, b2 `1PpccMv-eBpsxbXGBvi6ek8Asvxq-gs3K`,
+  b3 `1xlP_LahPXU0ALtmb-SaWXivouosAm9Nm`, s1 `1Vlr0DysvYVB2ggLgC6tove6ia4OmkpiX`, s2 `1QxMK5vk13203mKRiIXnbgcZREPgjjDBe`,
+  s3 `1LM91rClLKP0jowTAXymwgIeAXv1n7hfl`, sing `1ts9e0KmW51HEnN1MI3BX53wlXF-L__Cz`, fly `1cE8n9-JAIh8kKApT2VCz69PHQ28OcFfQ`,
+  trailer `1y1bOZUI1guCgwZxoGyqlQd3OngRReGg-`, meet `1s6aIlyX26aQ-0IV2egFspNCMBQ1NnDDc`, making-of `1kXusu7vmTL-0N5bwhRe9Au6sLAa0LHom`.
+- **Clips:** cg_hands (2026-12-30, booth recording 4: her hands copy the character's).

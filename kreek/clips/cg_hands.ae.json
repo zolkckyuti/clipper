@@ -1,0 +1,154 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_hands",
+ "src": "footage/cg/cg_hands_mix.mkv",
+ "words": [
+  "footage/cg/cg_hands_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   10.8
+  ]
+ ],
+ "cut_ok": [
+  0,
+  10.8
+ ],
+ "bar": {
+  "white": true,
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": false,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cut_sfx": 0,
+  "sfx": [],
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.433,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.1,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.633,
+    540,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.233,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.8,
+    1.04
+   ],
+   [
+    1.9,
+    1.09
+   ],
+   [
+    3.0,
+    1.04
+   ],
+   [
+    4.1,
+    1.09
+   ],
+   [
+    6.3,
+    1.04
+   ],
+   [
+    7.4,
+    1.09
+   ],
+   [
+    8.5,
+    1.04
+   ],
+   [
+    9.6,
+    1.09
+   ]
+  ],
+  "cuts": [
+   3.433,
+   5.1,
+   6.633,
+   9.233
+  ],
+  "hook": [
+   "Watch what her HANDS do",
+   "when she voices this character"
+  ],
+  "emoji": "1f92f",
+  "hook_stake": "her hands copy the character",
+  "foot": "Cloud Girl, in theaters January 8",
+  "retention_ok": true,
+  "callouts": [
+   [
+    3.5,
+    5.0,
+    "*WATCH AGAIN*",
+    "money_lime",
+    620
+   ],
+   [
+    8.3,
+    9.2,
+    "*SAME MOVE*",
+    "money_lime",
+    1180
+   ],
+   [
+    9.5,
+    10.75,
+    "*NAILED IT*",
+    "money_lime",
+    1300
+   ]
+  ]
+ },
+ "post": {
+  "ig": "her hands do exactly what the character does 😭 Faith Delaney is Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",
+  "tt": "she’s not just doing the voice, she’s doing the MOVES 😭 Cloud Girl, in theaters January 8! #CloudGirl",
+  "yt_title": "Watch Her HANDS When She Voices This Character 🤯 Cloud Girl #shorts",
+  "yt_desc": "Faith Delaney records Providence in the booth and acts out every move. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts"
+ }
+}
