@@ -54,3 +54,10 @@ Back to [[START HERE]]
   top that the square crop leaves out. Do not claim that visitors could rent them: no source says so.
 - `bx_build.py` now always writes BOXABL in capitals and stops a line before the next word starts.
 - Still unused: "a house every 90 minutes" (`inside.mp4` 467-477 s; close to bx_hour, so give it a factory angle).
+
+## Batch 2026-12-30 (second clip)
+- **bx_minute** (`ep6.mp4` 30-35 s + `inside.mp4` 458-483 s, factory b-roll): a car every minute, so why not a house? First house three weeks, then
+  every 90 minutes at full production, then around 15 minutes with factory two. Song: eclipser. The 90 and 15 minute figures are plans spoken in the
+  tour, so the clip keeps the conditions in the speech and the end card says THE GOAL; never state them as today's speed.
+- With this, "a house every 90 minutes" is used. Still unused: "250,000 pounds of pressure" panels (`inside.mp4` 218-234 s, thermos and igloo line),
+  "stack them up to five stories" (560-575 s), the giant window and back yard door (`tour24.mp4` 207-291 s).

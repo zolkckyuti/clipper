@@ -1,0 +1,214 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_minute",
+ "src": "footage/boxabl/bx_minute_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_minute_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.9335
+  ]
+ ],
+ "cut_ok": [
+  0,
+  18.9335
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "eclipser",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ],
+   [
+    18.55,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.1,
+   2.1,
+   3.467,
+   4.367,
+   5.333,
+   6.533,
+   8.0,
+   9.667,
+   10.467,
+   11.967,
+   12.9,
+   14.0,
+   15.1,
+   16.167,
+   17.467
+  ],
+  "hook": [
+   "A CAR gets built every MINUTE…",
+   "so why not a HOUSE??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "a house built as fast as a car",
+  "foot": "Inside the BOXABL factory",
+  "accent": [
+   "CAR",
+   "MINUTE",
+   "HOUSING?",
+   "WEEKS",
+   "90",
+   "15"
+  ],
+  "emoji_words": {
+   "HOUSING?": "1f633",
+   "WEEKS": "1f62d",
+   "90": "1f92f"
+  },
+  "flash": [
+   [
+    5.33,
+    "#ffffff"
+   ],
+   [
+    12.9,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   16.17
+  ],
+  "sfx": [
+   [
+    6.93,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    6.93,
+    7.93,
+    "*THE FIRST HOUSE*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 17.89,
+   "words": [
+    [
+     "MINUTES",
+     "green"
+    ]
+   ],
+   "text": "*THE GOAL: 15 MINUTES*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "a car gets built every minute… so why not a house?? 😳 BOXABL builds the foldable Casita in a factory, and the goal is one home every 15 minutes @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "the first house took 3 weeks… the goal is 15 MINUTES 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "A Car Gets Built Every MINUTE… So Why Not a HOUSE?? 😳 #shorts",
+  "yt_desc": "Inside the BOXABL factory: the first Casita took about three weeks to make. At full production the plan is a foldable home every 90 minutes, and one day every 15. From BOXABL’s factory update and Enes Yilmazer’s factory tour (the numbers are the ones spoken in the tour). @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

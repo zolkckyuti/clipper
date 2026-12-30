@@ -56,6 +56,15 @@ CL={
   ('ep6',265.0,266.08,[(None,'top/edc',9.45,1.3,540)]),
   ('tour24',52.06,52.72,[(None,'top/edc',20.5,1,540)])],
  say=[(7,0.1,1.3,'*IT UNFOLDS*','money_lime')],emo={'SHOWER,':'1f92f','THIS.':'1f631'},acc=['BED.','SHOWER,','FRIDGE.','PACKS'],end='*CAMPING IN A HOUSE*'),
+'bx_minute':dict(music='eclipser',gain=.06,hook=['A CAR gets built every MINUTE…','so why not a HOUSE??'],emoji='1f633',stake='a house built as fast as a car',foot='Inside the BOXABL factory',lines=[
+  ('ep6',30.14,33.02,[(1.1,'ep6',35.7,.9,760),(1.0,None,0,1,960),(None,'inside',470.0,1,1150)]),
+  ('ep6',33.88,35.26,[(.9,None,0,1,1060),(None,'ep6',37.0,.9,1100)]),
+  ('inside',457.98,460.08,[(1.2,None,0,1,1250),(None,'inside',175.5,1,1000)]),
+  ('inside',469.92,470.86,[(None,'inside',465.6,1,960)]),
+  ('inside',471.84,474.4,[(.8,'inside',170.2,1,800),(1.5,'top/07',.05,1.1,540),(None,'ep6',47.2,1,1050)]),
+  ('inside',477.62,480.24,[(1.1,'ep6',24.0,1,520),(1.1,'inside',159.4,1,900),(None,'ep6',10.0,1,1000)]),
+  ('inside',481.04,482.7,[(1.3,None,0,1,1200),(None,'ep6',57.8,.6,1000)])],
+ say=[(2,1.6,1.0,'*THE FIRST HOUSE*','money_lime')],emo={'HOUSING?':'1f633','WEEKS':'1f62d','90':'1f92f'},acc=['CAR','MINUTE','HOUSING?','WEEKS','90','15'],end='*THE GOAL: 15 MINUTES*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -73,6 +82,9 @@ POST={
 'bx_edc':('how did they get REAL HOUSES into a music festival?? 😳 the BOXABL Casita shows up folded, then opens into a whole home @boxabl #Boxabl #FoldableHome #TinyHome',
   'real houses at a music festival?? 😳 BOXABL Casitas show up folded in a box @boxabl #Boxabl #FoldableHome #TinyHome','How Did They Get REAL HOUSES Into a Music Festival?? 😳 #shorts',
   'BOXABL Casitas at Camp EDC: queen-size bed, eight foot tall shower, washer dryer and a full-size fridge, in a home that arrives folded and opens up on site. @boxabl'),
+'bx_minute':('a car gets built every minute… so why not a house?? 😳 BOXABL builds the foldable Casita in a factory, and the goal is one home every 15 minutes @boxabl #Boxabl #FoldableHome #TinyHome',
+  'the first house took 3 weeks… the goal is 15 MINUTES 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','A Car Gets Built Every MINUTE… So Why Not a HOUSE?? 😳 #shorts',
+  'Inside the BOXABL factory: the first Casita took about three weeks to make. At full production the plan is a foldable home every 90 minutes, and one day every 15. From BOXABL’s factory update and Enes Yilmazer’s factory tour (the numbers are the ones spoken in the tour). @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
