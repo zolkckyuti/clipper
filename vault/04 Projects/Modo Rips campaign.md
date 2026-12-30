@@ -17,3 +17,8 @@ Back to [[START HERE]]
   `retention_ok` is set in `kreek/modo_build.py`.
 - **Clips:** mr_theater (2026-12-29, third rip, song acido-iii).
 - **Unused:** the other four rips; best next one is the Haunter PSA 10 (biggest value).
+- **mr_between** (2026-12-30, second rip, 26.8-42.5 s, song sigilo): the wheel rolls past the Haunter PSA 10 ($2,337), stops on the line next to a $230 card,
+  then rolls back at 34.0 s. Hook: "It stopped BETWEEN 2 cards… $230 or $2,337??". The crowd at 32.4-34.2 s may be swearing, so that stretch is muffled
+  under a riser (`muf`). The man at 40.3 s quotes the Pokémon theme song: left without a caption. `modo_build.py` shots now take `sp` (speed), `a` (other
+  audio start) and `muf`; callouts and sounds can point at (shot number, offset).
+- **Still unused:** rips one (Pikachu ex, 18.5 s), four (Mega Gengar ex, 84 s) and five (Mew ex, 114.5 s).

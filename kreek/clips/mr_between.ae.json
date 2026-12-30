@@ -1,0 +1,240 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "mr_between",
+ "src": "footage/modo/mr_between_mix.mkv",
+ "words": [
+  "footage/modo/mr_between_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.6332
+  ]
+ ],
+ "cut_ok": [
+  0,
+  15.6332
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "sigilo",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.12
+   ],
+   [
+    2.4,
+    1.03
+   ],
+   [
+    3.35,
+    1.09
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.12
+   ],
+   [
+    6.2,
+    1.03
+   ],
+   [
+    7.15,
+    1.09
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.12
+   ],
+   [
+    10.0,
+    1.03
+   ],
+   [
+    10.95,
+    1.09
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.12
+   ],
+   [
+    13.8,
+    1.03
+   ],
+   [
+    14.75,
+    1.09
+   ]
+  ],
+  "cuts": [
+   0.9,
+   1.733,
+   2.467,
+   3.267,
+   4.1,
+   5.367,
+   6.767,
+   7.667,
+   9.067,
+   9.7,
+   10.433,
+   11.633,
+   12.2,
+   12.733,
+   13.533,
+   14.466
+  ],
+  "silence_ok": [
+   [
+    0,
+    3.267
+   ],
+   [
+    4.067,
+    15.6332
+   ]
+  ],
+  "retention_ok": true,
+  "hook": [
+   "It stopped BETWEEN 2 cards…",
+   "$230 or $2,337??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "$230 or $2,337",
+  "foot": "Ripping cards on Modo Rips",
+  "accent": [],
+  "emoji_words": {},
+  "pops": [
+   [
+    11.733,
+    12.833,
+    "emoji-ios/1f631.png",
+    860,
+    470,
+    250
+   ]
+  ],
+  "flash": [
+   [
+    9.187,
+    "#ffffff"
+   ],
+   [
+    10.433,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   0.9
+  ],
+  "sfx": [
+   [
+    6.767,
+    "sfx/cinematic-suspense-riser.mp3",
+    0.3
+   ],
+   [
+    9.187,
+    "sfx/808-boom.mp3",
+    0.4
+   ],
+   [
+    10.433,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.25
+   ]
+  ],
+  "callouts": [
+   [
+    1.783,
+    2.483,
+    "*THE RIP*",
+    "yellow_shine",
+    1330
+   ],
+   [
+    5.567,
+    6.767,
+    "*IT IS CRAWLING…*",
+    "cyan_italic",
+    1330
+   ],
+   [
+    7.767,
+    9.017,
+    "*WHICH ONE IS IT??*",
+    "cyan_italic",
+    1330
+   ],
+   [
+    9.72,
+    10.43,
+    "*IT ROLLED BACK!!*",
+    "money_lime",
+    1330
+   ]
+  ],
+  "endcard": {
+   "t": 14.57,
+   "words": [
+    [
+     "$2,337",
+     "green"
+    ]
+   ],
+   "text": "*$2,337 BY AN INCH*",
+   "style": "ending_gold_sweep",
+   "y": 1330
+  }
+ },
+ "post": {
+  "ig": "the wheel stopped RIGHT between a $230 card and a $2,337 card… then it rolled BACK 😳 ripping cards on Modo Rips @modorips\n\n#modorips #cards #cardpulls #packopening",
+  "tt": "opened cards on Modo Rips and it stopped BETWEEN two cards… $230 or $2,337?? 😳 #modorips #cards #cardpulls #packopening",
+  "yt_title": "It Stopped BETWEEN a $230 Card and a $2,337 Card… 😳 Modo Rips #shorts",
+  "yt_desc": "Ripping cards on Modo Rips in a packed movie theater: the wheel stops right between two cards, then rolls back. One pull shown, results vary.\n\n#modorips #cards #cardpulls #packopening #shorts"
+ }
+}
