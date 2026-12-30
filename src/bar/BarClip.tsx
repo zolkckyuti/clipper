@@ -32,6 +32,7 @@ export type Bar = {
   hook_y?: number;                               // full 9:16: bottom px of the hook (below the game's own clock and score)
   full?: boolean;                                 // full 9:16: the footage fills the frame, the hook sits on the video at the top
   white?: boolean;                                // white bars with black text (user's Cloud Girl sample edit, 2026-12-30)
+  panel?: [number, number, number, number];       // page layout (user's POV reference, 2026-12-30): video box [left, top, width, height], left-aligned regular-weight hook above it
   snow?: number;                                  // vipfx snow overlay (public/xs/vipfx/snow.mp4, screen blend) from this time on (reference 2 end card)
   // TJR reference (user 2026-12-12): a small third hook line ("Wait for it..."), a hook swap at the payoff, RGB-split glitch cuts, white fades
   hook_sub?: string;                              // small line under the hook, shown until the swap
@@ -42,7 +43,7 @@ export type Bar = {
 
 const FPS = 60, WD = 1080;
 // panel: the 1080x1080 square in the bars, or the whole 1080x1920 frame when the clip sets "full" (user 2026-12-11: full 9:16 version)
-let PT = 420, PH = 1080;
+let PT = 420, PH = 1080, PX = 0, PW = 1080;
 const c01 = (x: number) => Math.max(0, Math.min(1, x));
 const quintOut = (x: number) => 1 - Math.pow(1 - x, 5);
 const cubicOut = (x: number) => 1 - Math.pow(1 - c01(x), 3);
@@ -69,15 +70,16 @@ const camAt = (P: Bar, s: number) => {
 };
 const xf = (P: Bar, c: {cx: number; cy: number; z: number}) => {
   // zoom 1 = cover the square; below 1 the frame shrinks toward 'contain' (whole 16:9 title cards on black)
-  const [SW, SH] = P.src_wh; const sc = Math.max(WD / SW, PH / SH) * Math.max(Math.min(WD / SW, PH / SH) / Math.max(WD / SW, PH / SH), c.z);
-  const hw = WD / 2 / sc, hh = PH / 2 / sc;
+  const [SW, SH] = P.src_wh; const sc = Math.max(PW / SW, PH / SH) * Math.max(Math.min(PW / SW, PH / SH) / Math.max(PW / SW, PH / SH), c.z);
+  const hw = PW / 2 / sc, hh = PH / 2 / sc;
   const cx = hw * 2 >= SW ? SW / 2 : Math.min(Math.max(c.cx, hw), SW - hw), cy = hh * 2 >= SH ? SH / 2 : Math.min(Math.max(c.cy, hh), SH - hh);
-  return {sc, tx: WD / 2 - cx * sc, ty: PH / 2 - cy * sc};
+  return {sc, tx: PW / 2 - cx * sc, ty: PH / 2 - cy * sc};
 };
 
 export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const P = BARS[clip];
-  PT = P.full ? 0 : 420; PH = P.full ? 1920 : 1080;
+  PT = P.panel ? P.panel[1] : P.full ? 0 : 420; PH = P.panel ? P.panel[3] : P.full ? 1920 : 1080;
+  PX = P.panel ? P.panel[0] : 0; PW = P.panel ? P.panel[2] : WD;
   const ok = useFonts();
   const f = useCurrentFrame(), s = f / FPS;
   const src = staticFile(`byb3/${P.name}_src.mp4`);
@@ -101,8 +103,8 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
   const hookL = sw ? P.hook2![1] : P.hook;
   const hA = P.hook2 ? c01(Math.abs(s - P.hook2[0]) / 0.12) : 1;
   const d: FData = {name: P.name, fps: FPS, frames: Math.round(P.dur * FPS), src: '', audio: '', clips: [], ev: [], ...P.cap};
-  return <AbsoluteFill style={{background: P.white ? '#fff' : '#000', overflow: 'hidden'}}>
-    <div style={{position: 'absolute', left: 0, top: PT, width: WD, height: PH, overflow: 'hidden', filter: (P.bw ?? []).some(([a, b]) => s >= a && s < b) ? 'grayscale(1) contrast(1.15)' : undefined}}>
+  return <AbsoluteFill style={{background: P.panel ? '#f7f7f7' : P.white ? '#fff' : '#000', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: PX, top: PT, width: PW, height: PH, overflow: 'hidden', filter: (P.bw ?? []).some(([a, b]) => s >= a && s < b) ? 'grayscale(1) contrast(1.15)' : undefined}}>
       <AbsoluteFill style={{transform: `scale(${trS})`, filter: trB > 0.5 ? `blur(${trB.toFixed(1)}px)` : undefined}}>
         {gk > 0
           ? <AbsoluteFill style={{background: '#000'}}>
@@ -120,7 +122,11 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
       {flA > 0 && fl && <AbsoluteFill style={{background: fl[1], mixBlendMode: 'multiply', opacity: flA}} />}
     </div>
     {/* hook: static, two centred white lines just above the video, Apple emoji at the end */}
-    {ok && tOn && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - (P.hook_y ?? 330) : 1920 - 396, textAlign: 'center', color: P.white ? '#000' : '#fff',
+    {ok && tOn && P.panel && <div style={{position: 'absolute', left: PX + 6, bottom: 1920 - PT + 22, color: '#000', fontFamily: 'Montserrat', fontWeight: 500, fontSize: 46, lineHeight: 1.14, letterSpacing: '-0.02em', whiteSpace: 'nowrap'}}>
+      {P.hook.map((l, i) => <div key={i}>{l}{i === P.hook.length - 1 && P.emoji ? <Img src={staticFile(`emoji-ios/${P.emoji}.png`)} style={{height: '1em', marginLeft: 12, verticalAlign: '-0.14em'}} /> : null}</div>)}
+    </div>}
+    {ok && tOn && P.panel && P.foot && <div style={{position: 'absolute', left: PX + 6, top: PT + PH + 22, color: '#000', fontFamily: 'Montserrat', fontWeight: 500, fontSize: 38, letterSpacing: '-0.02em'}}>{P.foot}</div>}
+    {ok && tOn && !P.panel && <div style={{position: 'absolute', left: 30, right: 30, bottom: P.full ? 1920 - (P.hook_y ?? 330) : 1920 - 396, textAlign: 'center', color: P.white ? '#000' : '#fff',
       textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,   // full 9:16: a hard black outline so the white hook reads on bright footage
       fontFamily: 'Montserrat', fontWeight: 800, lineHeight: 1.12, whiteSpace: 'nowrap',
       // each hook line stays on one line: shrink below 52 px for long lines (Montserrat 800 ~0.62 em per char, emoji ~1.2 em)
@@ -142,11 +148,11 @@ export const BarClip: React.FC<{clip: string}> = ({clip}) => {
         filter: 'drop-shadow(0 10px 22px rgba(0,0,0,.55))',
         WebkitMaskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', maskImage: 'linear-gradient(180deg, #000 82%, transparent 100%)', ...st,
         transform: `${st.transform} rotate(${rot ?? 0}deg)`}} />; })}
-    {ok && !P.dz && <Captions d={d} />}
+    {ok && !P.dz && !P.panel && <Captions d={d} />}
     {ok && (P.dz ?? []).map(([t0, t1, txt, st, acc, y, b0, b1], i) => s >= t0 && s < t1 &&
       <DzText key={'dz' + i} id={`c${i}`} text={txt} style={st} accent={acc ?? undefined} t={s - (b0 ?? t0)} dur={(b1 ?? t1) - (b0 ?? t0)} y={y} />)}
     {P.logo && <Img src={staticFile(P.logo)} style={P.logo_pos ? {position: 'absolute', left: P.logo_pos[0], top: P.logo_pos[1], width: P.logo_pos[2], opacity: 0.9} : {position: 'absolute', left: (WD - 300) / 2, top: 1580, width: 300}} />}
-    {ok && tOn && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.foot_y ?? (P.logo ? 1700 : 1560), textAlign: 'center', color: P.white ? '#000' : '#fff', whiteSpace: 'pre-line',
+    {ok && tOn && !P.panel && P.foot && s >= (P.foot_t ?? 0) && <div style={{position: 'absolute', left: 30, right: 30, top: P.foot_y ?? (P.logo ? 1700 : 1560), textAlign: 'center', color: P.white ? '#000' : '#fff', whiteSpace: 'pre-line',
       textShadow: P.full ? '3px 0px 0 #000, -3px 0px 0 #000, 0px 3px 0 #000, 0px -3px 0 #000, 0 4px 16px rgba(0,0,0,.9)' : undefined,
       opacity: Math.min(1, (s - (P.foot_t ?? 0)) / 0.25),
       fontFamily: 'Montserrat', fontWeight: 800, fontSize: 50, lineHeight: 1.12}}>{P.foot}</div>}

@@ -1,0 +1,84 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_pov",
+ "src": "footage/cg/cg_pov_mix.mkv",
+ "words": [
+  "footage/cg/cg_pov_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   10.3999
+  ]
+ ],
+ "cut_ok": [
+  0,
+  10.3999
+ ],
+ "bar": {
+  "white": true,
+  "dz_y": 1180,
+  "build_up": false,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cut_sfx": 0,
+  "sfx": [],
+  "cam": [
+   [
+    0,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    3.433,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    7.167,
+    458,
+    653,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [],
+  "cuts": [],
+  "hook": [
+   "POV: A kid steps up to the mic",
+   "and becomes the whole character."
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "a kid becomes the character",
+  "foot": "Cloud Girl, in theaters January 8",
+  "retention_ok": true,
+  "panel": [
+   82,
+   350,
+   916,
+   1306
+  ]
+ },
+ "post": {
+  "ig": "one line and she IS the character 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",
+  "tt": "wait for her smile at the end 😭 Cloud Girl, in theaters January 8! #CloudGirl",
+  "yt_title": "POV: A Kid Steps Up to the Mic and BECOMES the Character 😭 Cloud Girl #shorts",
+  "yt_desc": "Faith Delaney voices Providence in the studio. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts"
+ }
+}

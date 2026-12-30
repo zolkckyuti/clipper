@@ -22,7 +22,7 @@ P = json.load(open(f'src/byb/ae/{NAME}.json'))
 # style moves (eased punch-ins with motion blur, zoom-blur cuts, colour flashes) on top of the bar layout
 if not CFG.get('ae_cc') or CFG['ae_cc'][0] not in ('PERFECT_CC', 'QUALITY_CC', 'GOLD_CC'):
     sys.exit(f'{NAME}: cfg "ae_cc" must be ["PERFECT_CC" | "QUALITY_CC" | "GOLD_CC", mix] (user rule: CC every clip)')
-if not (B.get('punch') or any(k[4] == 'punch' for k in P.get('cam', []))) or not (B.get('flash') or B.get('cuts') or P['cuts']):
+if not B.get('panel') and (not (B.get('punch') or any(k[4] == 'punch' for k in P.get('cam', []))) or not (B.get('flash') or B.get('cuts') or P['cuts'])):
     sys.exit(f'{NAME}: AE style needs punch-ins plus flashes or zoom-blur cuts (bar "punch", "flash", "cuts")')
 FPS = 60
 CYCLE = B.get('cap_cycle', ['white', 'yellow', 'green', 'cyan'])   # ["white"] when a brief asks for white captions (Nana Hats)
@@ -87,7 +87,7 @@ if _R and not B.get('retention_ok'): sys.exit(f'{NAME}: retention rules failed (
 out = dict(name=NAME, dur=P['dur'], src_wh=P['src_wh'], cuts=P['cuts'], cam=cam, hook=B['hook'], emoji=B.get('emoji'),
            flash=B.get('flash', []), sfx=B.get('sfx', []), music=B.get('music'), music_gain=B.get('music_gain'),
            cut_sfx=B.get('cut_sfx'), logo=B.get('logo'), logo_pos=B.get('logo_pos'), foot=B.get('foot'), foot_t=B.get('foot_t'), foot_y=B.get('foot_y'), full=B.get('full'), hook_y=B.get('hook_y'), text_off=B.get('text_off'), bw=B.get('bw'),
-           hook_sub=B.get('hook_sub'), hook2=B.get('hook2'), glitch=B.get('glitch'), wflash=B.get('wflash'), white=B.get('white'),   # TJR reference style (2026-12-12)
+           hook_sub=B.get('hook_sub'), hook2=B.get('hook2'), glitch=B.get('glitch'), wflash=B.get('wflash'), white=B.get('white'), panel=B.get('panel'),   # TJR reference style (2026-12-12)
            cap=dict(caps=caps, capY=B.get('cap_y', 912), capStyle=dict(A7.CAP_STYLE)))
 # image pop-ups: explicit [[t0, t1, path, x, y, w]] and/or "pop_words": {"YOUTUBE": "pops/youtube.png"} placed on the
 # first time each word is said (1.3 s on screen, centred in the upper half of the video panel, 520 px wide)

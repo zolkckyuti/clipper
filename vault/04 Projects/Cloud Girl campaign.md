@@ -22,3 +22,8 @@ Back to [[START HERE]]
   s3 `1LM91rClLKP0jowTAXymwgIeAXv1n7hfl`, sing `1ts9e0KmW51HEnN1MI3BX53wlXF-L__Cz`, fly `1cE8n9-JAIh8kKApT2VCz69PHQ28OcFfQ`,
   trailer `1y1bOZUI1guCgwZxoGyqlQd3OngRReGg-`, meet `1s6aIlyX26aQ-0IV2egFspNCMBQ1NnDDc`, making-of `1kXusu7vmTL-0N5bwhRe9Au6sLAa0LHom`.
 - **Clips:** cg_hands (2026-12-30, booth recording 4: her hands copy the character's).
+  cg_pov (same recording as cg_hands in the page layout: post only one of the two).
+- **Page layout (user's second reference, 2026-12-30, "POV: You're watching a talented kid nail the first take 😭"):** off-white page, tall portrait
+  video (82, 350, 916x1306), left-aligned medium-weight "POV:" hook with one emoji, **no captions**, hard cuts: her close-up, the studio screen, her
+  again, end on her smile or the control room. Cfg `"page": True` in `kreek/cg_build.py` (bar cfg `panel`). The reference uses the close-up booth
+  footage (b1 / b2, still blocked): **use this layout for the next clips once those download**, with new "POV:" hooks.
