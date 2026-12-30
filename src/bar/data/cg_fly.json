@@ -1,0 +1,203 @@
+{
+ "name": "cg_fly",
+ "dur": 11.2,
+ "src_wh": [
+  916,
+  1306
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   2.199,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   3.399,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   5.4657,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   6.6323,
+   458,
+   653,
+   1.0,
+   "cut"
+  ]
+ ],
+ "hook": [
+  "How do you record a scene",
+  "where you are FLYING?"
+ ],
+ "emoji": "1f633",
+ "flash": [],
+ "sfx": [],
+ "cut_sfx": 0,
+ "foot": "Cloud Girl, in theaters January 8",
+ "white": true,
+ "panel": [
+  82,
+  350,
+  916,
+  1306
+ ],
+ "cap": {
+  "caps": [
+   {
+    "f0": 207,
+    "f1": 261,
+    "lines": [
+     [
+      {
+       "t": "I'M",
+       "f": 207,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 262,
+    "f1": 316,
+    "lines": [
+     [
+      {
+       "t": "FLYING!",
+       "f": 262,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 336,
+    "f1": 354,
+    "lines": [
+     [
+      {
+       "t": "I'M",
+       "f": 336,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 354,
+    "f1": 401,
+    "lines": [
+     [
+      {
+       "t": "FLYING!",
+       "f": 354,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 401,
+    "f1": 455,
+    "lines": [
+     [
+      {
+       "t": "WOOHOO!",
+       "f": 401,
+       "c": "white"
+      }
+     ]
+    ]
+   }
+  ],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "dz": [
+  [
+   2.25,
+   3.35,
+   "*THE DIRECTORS*",
+   "money_lime",
+   null,
+   1480
+  ],
+  [
+   3.45,
+   4.35,
+   "I'M",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   4.367,
+   5.267,
+   "FLYING!",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   5.5,
+   6.55,
+   "*STILL WATCHING*",
+   "money_lime",
+   null,
+   1480
+  ],
+  [
+   5.6,
+   5.9,
+   "I'M",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   5.9,
+   6.683,
+   "FLYING!",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   6.683,
+   7.583,
+   "WOOHOO!",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   8.4,
+   10.95,
+   "*NO WIRES. JUST A MIC*",
+   "money_lime",
+   null,
+   1480
+  ]
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "name": "cg_voice",
+ "dur": 11.767,
+ "src_wh": [
+  916,
+  1306
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   4.6323,
+   458,
+   653,
+   1.0,
+   "cut"
+  ],
+  [
+   7.8323,
+   458,
+   653,
+   1.0,
+   "cut"
+  ]
+ ],
+ "hook": [
+  "Director: \"It sounds like someone",
+  "reading from a play.\" Her next take:"
+ ],
+ "emoji": "1f62d",
+ "flash": [],
+ "sfx": [],
+ "cut_sfx": 0,
+ "foot": "Cloud Girl, in theaters January 8",
+ "white": true,
+ "panel": [
+  82,
+  350,
+  916,
+  1306
+ ],
+ "cap": {
+  "caps": [
+   {
+    "f0": 4,
+    "f1": 8,
+    "lines": [
+     [
+      {
+       "t": "IT",
+       "f": 4,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 8,
+    "f1": 22,
+    "lines": [
+     [
+      {
+       "t": "SOUNDS",
+       "f": 8,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 22,
+    "f1": 33,
+    "lines": [
+     [
+      {
+       "t": "LIKE",
+       "f": 22,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 33,
+    "f1": 50,
+    "lines": [
+     [
+      {
+       "t": "SOMEONE",
+       "f": 33,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 50,
+    "f1": 68,
+    "lines": [
+     [
+      {
+       "t": "READING",
+       "f": 50,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 68,
+    "f1": 83,
+    "lines": [
+     [
+      {
+       "t": "FROM",
+       "f": 68,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 83,
+    "f1": 91,
+    "lines": [
+     [
+      {
+       "t": "A",
+       "f": 83,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 91,
+    "f1": 135,
+    "lines": [
+     [
+      {
+       "t": "PLAY.",
+       "f": 91,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 135,
+    "f1": 151,
+    "lines": [
+     [
+      {
+       "t": "OH",
+       "f": 135,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 151,
+    "f1": 195,
+    "lines": [
+     [
+      {
+       "t": "NO",
+       "f": 151,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 195,
+    "f1": 236,
+    "lines": [
+     [
+      {
+       "t": "NO.",
+       "f": 195,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 236,
+    "f1": 255,
+    "lines": [
+     [
+      {
+       "t": "LIKE",
+       "f": 236,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 255,
+    "f1": 284,
+    "lines": [
+     [
+      {
+       "t": "THAT.",
+       "f": 255,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 284,
+    "f1": 305,
+    "lines": [
+     [
+      {
+       "t": "OH",
+       "f": 284,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 305,
+    "f1": 348,
+    "lines": [
+     [
+      {
+       "t": "NO",
+       "f": 305,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 348,
+    "f1": 371,
+    "lines": [
+     [
+      {
+       "t": "NO",
+       "f": 348,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 371,
+    "f1": 395,
+    "lines": [
+     [
+      {
+       "t": "PLEASE",
+       "f": 371,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 395,
+    "f1": 421,
+    "lines": [
+     [
+      {
+       "t": "NOT",
+       "f": 395,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 421,
+    "f1": 475,
+    "lines": [
+     [
+      {
+       "t": "THAT!",
+       "f": 421,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 623,
+    "f1": 661,
+    "lines": [
+     [
+      {
+       "t": "FANTASTIC.",
+       "f": 623,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 661,
+    "f1": 678,
+    "lines": [
+     [
+      {
+       "t": "REALLY",
+       "f": 661,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 678,
+    "f1": 706,
+    "lines": [
+     [
+      {
+       "t": "FUN.",
+       "f": 678,
+       "c": "yellow"
+      }
+     ]
+    ]
+   }
+  ],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "dz": [
+  [
+   0.067,
+   0.133,
+   "IT",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   0.1,
+   4.5,
+   "*THE DIRECTOR'S NOTE*",
+   "money_lime",
+   null,
+   460
+  ],
+  [
+   0.133,
+   0.367,
+   "SOUNDS",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   0.367,
+   0.55,
+   "LIKE",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   0.55,
+   0.833,
+   "SOMEONE",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   0.833,
+   1.133,
+   "READING",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   1.133,
+   1.383,
+   "FROM",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   1.383,
+   1.517,
+   "A",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   1.517,
+   2.25,
+   "PLAY.",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   2.25,
+   2.517,
+   "OH",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   2.517,
+   3.25,
+   "NO",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   3.25,
+   3.933,
+   "NO.",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   3.933,
+   4.25,
+   "LIKE",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   4.25,
+   4.733,
+   "THAT.",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   4.733,
+   5.083,
+   "OH",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   4.75,
+   7.75,
+   "*HER NEXT TAKE*",
+   "money_lime",
+   null,
+   460
+  ],
+  [
+   5.083,
+   5.8,
+   "NO",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   5.8,
+   6.183,
+   "NO",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   6.183,
+   6.583,
+   "PLEASE",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   6.583,
+   7.017,
+   "NOT",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   7.017,
+   7.917,
+   "THAT!",
+   "yellow_shine",
+   null,
+   1180
+  ],
+  [
+   7.95,
+   11.7,
+   "*THE REACTION*",
+   "money_lime",
+   null,
+   460
+  ],
+  [
+   10.383,
+   11.017,
+   "FANTASTIC.",
+   "cyan_italic",
+   null,
+   1180
+  ],
+  [
+   11.017,
+   11.3,
+   "REALLY",
+   "white_yellow_accent",
+   [],
+   1180
+  ],
+  [
+   11.3,
+   11.767,
+   "FUN.",
+   "yellow_shine",
+   null,
+   1180
+  ]
+ ]
+}

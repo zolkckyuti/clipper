@@ -9,3 +9,5 @@ The game's name comes from the cover files and the sign in the game's lobby. No 
 - **na_giant**: turning into the Colossus, first / double / triple KO, a 360 headshot, a katana triple KO. acido-iii from its second drop (64.1 s). 143 credits.
 - Unused material: 9 weapon skins, 3 crate openings, bomb mode, a team duel, movement runs, night and storm rifts, minigun, mega cannon.
 - The opponents have bot-like names, so the clip never says "real players".
+- Rendering a full 9:16 clip near 20 s fails when the disk has under about 10 GB free (Chrome caches every frame). Use `kreek/rend_split.sh <name>`: two parts with
+  lossless sound, then joined. Never run two `prep_ae.py` at once: they share a temp file and one clip gets the other's picture.
