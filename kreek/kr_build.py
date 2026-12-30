@@ -89,8 +89,8 @@ POST={
 'kr_revenge':('they killed him in 7 seconds… so he came back for them 😡','7 seconds in and it was already PERSONAL 😡','He Got KILLED In 7 Seconds… Then This 😡 Knife Rivals','One Deathmatch, one rival, three kills back, and first place.'),
 'kr_39':('5 minutes, 1 knife, and he got HOW many?? 💀','5 minutes and 1 knife… he got HOW many 💀','5 Minutes, 1 Knife… How Many KILLS? 💀 Knife Rivals','One full Deathmatch from the first kill to first place: 39 kills with a knife.'),
 'kr_tuff':('this new Roblox game is tuff 🔥 wait for the purple screen','this new roblox game is tuff 🔥','This New Roblox Game Is TUFF 🔥 Knife Rivals','Gravestones, DELETED, black holes and a purple screen: these are the kill effects in Knife Rivals.'),
-'kr_cold':('this new Roblox game is cold 💀 they climbed the roof to get him back','this new roblox game is actually cold 💀 wait till they climb up','This New Roblox Game Is COLD 💀 Knife Rivals','He throws knives from the roof until one of them climbs up for a duel. All from one Deathmatch.'),
-'kr_intense':('this new Roblox game is way too intense 😳 every kill here is on half health','this new roblox game is way too intense 😳 one more hit and he is out','This New Roblox Game Is Way Too INTENSE 😳 Knife Rivals','Seven kills, every one of them on 50 HP, when one more hit would end it.'),
+'kr_cold':('this new Roblox game is cold 💀 one of them climbed the roof for revenge','this new roblox game is actually cold 💀 wait till one of them climbs up 👀','This New Roblox Game Is COLD 💀 Knife Rivals','Throwing knives from the roof… until one of them climbs up for a duel.'),
+'kr_intense':('this new Roblox game is way too intense 😳 7 kills on half health','this new roblox game is way too intense 😳 one more hit and it’s over 💀','This New Roblox Game Is Way Too INTENSE 😳 Knife Rivals','Seven kills on 50 HP, when one more hit would end it.'),
 'kr_crate':('a 1.64% drop… and it actually dropped 😳','1.64% chance and it DROPPED 😳','This 1.64% Knife ACTUALLY Dropped 😳 Knife Rivals','Four crates, one Pearl Current (a 1.64% drop in the Advanced Crate), and the match played with it: 39 kills.'),
 }
 def postf(p):
