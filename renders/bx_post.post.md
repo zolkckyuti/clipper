@@ -2,7 +2,7 @@
 
 Instagram caption:
 ```
-Post Malone on the BOXABL Casita: "so easy to set up… it's like you just order it on Amazon" 😳 @boxabl #Boxabl #FoldableHome #TinyHome
+Post Malone on the BOXABL houses: “so cool” 😳 and his friend says it’s like ordering a house on Amazon @boxabl #Boxabl #FoldableHome #TinyHome
 ```
 Tiktok caption:
 ```

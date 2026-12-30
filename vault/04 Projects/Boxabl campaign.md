@@ -79,3 +79,11 @@ Back to [[START HERE]]
   Files called "Speed" are about install speed. Their own videos are not approved, so do not use them, and never suggest that they back BOXABL.
 - Stars who are in the approved footage: Elon Musk, FaZe Rug, Post Malone, Airrack, Joe Rogan, Graham Stephan, Enes Yilmazer.
 - The newer brief (PDF in the Drive) says that a Casita unfolding on top of a clip from a most viewed video tends to go viral.
+
+## Batch 2026-12-30 (FaZe Rug and Post Malone, in place of Speed and MrBeast)
+- **bx_secret** (`rug13.mp4` + `sh23.mp4` = short 23 of the Drive): the top-secret owner; BOXABL's founder jokes about a satellite laser beam; answer: Elon Musk.
+  Song: sigilo. FaZe Rug's files have burned-in subtitles: `bx_build.py` crops an 810 px square above them.
+- **bx_malone** (`malone.mp4` + `sh43.mp4` = short 43): "those BOXABL houses are so cool", then the box arrives, unfolds, kitchen and bed. Song: taktak.
+- **Who says what in `malone.mp4`:** Post Malone says "those BOXABL houses are so cool" (0-2.1 s) and is on screen for "it's so cool" (5.6 s). The line "so easy to set
+  up… like you just order it on Amazon" (2.4-5 s) is said by the man in the beanie. The captions of the older bx_post give that line to Post Malone: that is wrong.
+- Rug's "how many tries did it take to break it? Two" (`rug11.mp4` 31-38 s) is still unused.

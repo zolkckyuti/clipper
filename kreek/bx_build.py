@@ -80,6 +80,21 @@ CL={
   ('elon-guest',0.0,2.44,[(1.95,None,0,1,540),(None,'elon-guest',2.0,1,540)]),
   ('elon-hot',1.76,6.2,[(1.5,None,0,1,540),(1.2,'elon-deliver',32.0,1,960),(1.0,'elon-deliver',35.0,1,960),(None,'elon-deliver',20.6,.6,960)])],
  say=[(3,0.05,1.2,'*WAIT… WHAT??*','money_lime')],emo={'PROTOTYPE':'1f680','STAY':'1f92f'},acc=['PROTOTYPE','GUEST','HOUSE.','FRIEND'],end='*ELON\'S GUEST HOUSE*'),
+ 'bx_secret':dict(music='sigilo',gain=.06,hook=['FaZe Rug asked who owns this','TOP SECRET folding house… who is it??'],emoji='1f440',stake='top secret house owner',foot='BOXABL foldable homes',lines=[
+  ('rug13',8.6,10.6,[(1.25,None,0,1,900),(None,'ep6',37.0,.8,1150)]),
+  ('rug13',11.7,14.44,[(1.6,None,0,1,740),(None,None,0,1,840)]),
+  ('sh23',8.98,10.14,[(None,'top/07',.05,1.3,540)]),
+  ('sh23',11.62,16.3,[(1.5,None,0,1,0),(1.2,'elon-deliver',0.2,1,700),(1.3,'inside',127.1,1,960),(None,'ep6',24.2,1,520)]),
+  ('rug13',15.62,16.76,[(.72,'rug13',15.95,.7,1000),(None,'elon-hot',3.0,1,540)]),
+  ('rug13',17.22,18.58,[(.75,'elon-deliver',14.6,1.6,960),(None,'elon-deliver',20.6,.6,960)])],
+ say=[(3,1.9,1.4,'*HE IS JOKING… RIGHT??*','money_lime')],emo={'TOP-SECRET':'1f440','BEAM':'1f480','MUSK.':'1f680'},acc=['TOP','TOP-SECRET','NDA.','LASER','ELON','MUSK.'],end='*SECRET OWNER: ELON*'),
+'bx_malone':dict(music='taktak',gain=.06,hook=['Post Malone says this house is SO COOL','but it arrives in a BOX??'],emoji='1f633',stake='Post Malone house in a box',foot='BOXABL foldable homes',lines=[
+  ('malone',0.0,1.76,[(1.1,None,0,1,540),(None,'inside',790.45,.8,1150)]),
+  ('malone',2.38,4.74,[(1.6,'malone',2.8,.71,540),(None,'ep6',37.0,.6,1150)]),
+  ('sh43',2.0,6.96,[(1.35,'ep6',54.0,1,620),(1.3,'top/07',.05,1.25,540),(1.3,'top/07',1.7,.95,540),(None,'top/07',2.95,.9,540)]),
+  ('tour24',78.88,80.92,[(1.1,'inside',896.3,1,960),(None,'inside',812.5,.55,960)]),
+  ('malone',5.42,6.68,[(.85,'malone',5.62,1,540),(None,'inside',790.45,.6,1150)])],
+ say=[(2,1.45,1.2,'*UNBOXING A HOME*','money_lime')],emo={'COOL.':'1f525','AMAZON.':'1f602','HOUR.':'1f92f'},acc=['COOL.','AMAZON.','DELIVERED,','HOUR.'],end='*SO COOL*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -106,6 +121,12 @@ POST={
 'bx_elon':('Elon Musk owns a BOXABL home but he doesn’t even stay in it 😳 it’s his GUEST house @boxabl #Boxabl #ElonMusk #FoldableHome',
   'who actually sleeps in Elon Musk’s folding house?? 😳 BOXABL Casita @boxabl #Boxabl #ElonMusk #FoldableHome','Elon Musk Owns This FOLDING House… So Who Sleeps in It?? 😳 #shorts',
   'Elon Musk says he has a prototype BOXABL in South Texas, but he doesn’t stay in it: he uses it as his guest house. With BOXABL’s own footage of the delivery and the unfold. Interview: Full Send Podcast. @boxabl'),
+'bx_secret':('FaZe Rug asked about the TOP SECRET owner of this folding house… and it was Elon Musk 😳 BOXABL had to keep it quiet @boxabl #Boxabl #FaZeRug #FoldableHome',
+  'this folding house had a TOP SECRET owner 😳 FaZe Rug got the answer @boxabl #Boxabl #FaZeRug #FoldableHome','FaZe Rug Asked Who Owns This TOP SECRET House… 😳 #shorts',
+  'For a while BOXABL could not say who bought one of its early foldable homes. On FaZe Rug’s factory tour they finally tell the story: the top-secret owner was Elon Musk. (The laser beam part is a joke.) @boxabl'),
+'bx_malone':('Post Malone: “those BOXABL houses are so cool” 😳 it shows up folded, then opens into a whole home @boxabl #Boxabl #PostMalone #FoldableHome',
+  'Post Malone thinks this house is so cool… and it comes in a BOX 😳 @boxabl #Boxabl #PostMalone #FoldableHome','Post Malone Says This House Is SO COOL… and It Comes in a BOX 😳 #shorts',
+  'Post Malone and friends talk about BOXABL’s foldable homes: delivered, unpacked and unfolded on site, with a full kitchen and a queen-size bed inside the Casita. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
@@ -128,7 +149,7 @@ def build(n):
             q=round(d-p,4) if sd is None or i==len(shots)-1 else round(round(min(sd,d-p)*30)/30,4)
             v,t,sp=(v,t,sp) if v else (s,a0+p,1)
             inp+=['-ss',f'{t:.3f}','-t',f'{q*sp+.3:.3f}','-i',F+v+'.mp4']
-            crop='crop=1080:1080:0:450' if v.startswith('top/') else 'crop=1080:1080:0:300' if v in ('elon-guest','elon-hot') else f'scale=1920:1080,crop=1080:1080:{min(840,max(0,cx-540))}:0'
+            crop=f'crop=810:810:{min(918,max(0,cx-405))}:52,scale=1080:1080:flags=lanczos' if v.startswith('rug') else 'crop=250:250:235:322,scale=1080:1080:flags=lanczos' if v=='sh23' else 'crop=1080:1080:0:0' if v=='malone' else 'crop=1080:1080:0:450' if v.startswith('top/') else 'crop=1080:1080:0:300' if v in ('elon-guest','elon-hot') else f'scale=1920:1080,crop=1080:1080:{min(840,max(0,cx-540))}:0'
             vf.append(f"[{k}:v]{crop},setsar=1,setpts=(PTS-STARTPTS)/{sp},fps=30,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={round(q*30)},setpts=PTS-STARTPTS[v{len(vf)+1}]"); k+=1
             if T+p>0: cuts.append(round(T+p,3))
             p=round(p+q,4)

@@ -1,0 +1,189 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_malone",
+ "src": "footage/boxabl/bx_malone_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_malone_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.1667
+  ]
+ ],
+ "cut_ok": [
+  0,
+  15.1667
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "taktak",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ]
+  ],
+  "cuts": [
+   1.1,
+   2.133,
+   3.733,
+   5.1,
+   6.433,
+   7.733,
+   9.033,
+   10.533,
+   11.633,
+   13.2,
+   14.067
+  ],
+  "hook": [
+   "Post Malone says this house is SO COOL",
+   "but it arrives in a BOX??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Post Malone house in a box",
+  "foot": "BOXABL foldable homes",
+  "accent": [
+   "COOL.",
+   "AMAZON.",
+   "DELIVERED,",
+   "HOUR."
+  ],
+  "emoji_words": {
+   "COOL.": "1f525",
+   "AMAZON.": "1f602",
+   "HOUR.": "1f92f"
+  },
+  "pop_words": {},
+  "flash": [
+   [
+    5.1,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   13.2
+  ],
+  "sfx": [
+   [
+    6.55,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    6.55,
+    7.75,
+    "*UNBOXING A HOME*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 14.52,
+   "words": [
+    [
+     "COOL",
+     "green"
+    ]
+   ],
+   "text": "*SO COOL*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Post Malone: “those BOXABL houses are so cool” 😳 it shows up folded, then opens into a whole home @boxabl #Boxabl #PostMalone #FoldableHome",
+  "tt": "Post Malone thinks this house is so cool… and it comes in a BOX 😳 @boxabl #Boxabl #PostMalone #FoldableHome",
+  "yt_title": "Post Malone Says This House Is SO COOL… and It Comes in a BOX 😳 #shorts",
+  "yt_desc": "Post Malone and friends talk about BOXABL’s foldable homes: delivered, unpacked and unfolded on site, with a full kitchen and a queen-size bed inside the Casita. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
