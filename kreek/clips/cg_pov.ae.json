@@ -17,15 +17,16 @@
   [
    "clip",
    0,
-   10.2666
+   10.9666
   ]
  ],
  "cut_ok": [
   0,
-  10.2666
+  10.9666
  ],
  "bar": {
   "white": true,
+  "text": "dz",
   "dz_y": 1180,
   "build_up": false,
   "dz_cycle": [
@@ -61,12 +62,50 @@
   "hook_stake": "a kid becomes the character",
   "foot": "Cloud Girl, in theaters January 8",
   "retention_ok": true,
+  "callouts": [
+   [
+    3.6,
+    6.0,
+    "*DIRECTOR'S NOTE*",
+    "money_lime",
+    560
+   ],
+   [
+    3.95,
+    6.0,
+    "\"IT SOUNDS LIKE",
+    "white_yellow_accent",
+    680
+   ],
+   [
+    4.25,
+    6.0,
+    "SOMEONE READING",
+    "white_yellow_accent",
+    770
+   ],
+   [
+    4.6,
+    6.0,
+    "FROM A PLAY\"",
+    "white_yellow_accent",
+    860
+   ],
+   [
+    9.6,
+    10.85,
+    "*NAILED IT*",
+    "money_lime",
+    1480
+   ]
+  ],
   "panel": [
    82,
    350,
    916,
    1306
-  ]
+  ],
+  "no_caps": true
  },
  "post": {
   "ig": "one line and she IS the character 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",

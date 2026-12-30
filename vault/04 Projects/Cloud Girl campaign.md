@@ -38,3 +38,5 @@ Back to [[START HERE]]
   10.4 s). Find the same take in our own download by its audio (reference copy `.work/cg/reel_ref.mp4`, for study only: **never cut from the reel**,
   the brief refuses other people's edits). Our version: page layout, new POV hook, hold the directors longer and go back to her for "I'm flying!"
   instead of staying on the screen (user wants directors and voice actor, not animation).
+- cg_pov also shows the director's note as text ("It sounds like someone reading from a play", his real words, heard in the user's first sample edit). The spoken
+  note is not in recording 4 (only laughter after the line); it is probably in b3 "Faith recording 2": use his real voice there once it downloads.

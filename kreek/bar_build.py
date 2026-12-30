@@ -151,6 +151,7 @@ if B.get('text') == 'dz':
                 if ak: dz.append([a, b, ' '.join(toks[:j + 1]), 'white_yellow_accent', ak, cy, p0, p1]); continue
                 dz.append([a, b, ' '.join(toks[:j + 1]), st, [] if st == 'white_yellow_accent' else None, cy, p0, p1])
         dz += ec
+    if B.get('no_caps'): dz = []   # page layout: labels only, no speech captions
     for t0, t1, txt, st, *y in B.get('callouts', []):
         dz.append([t0, t1, txt, st, None, y[0] if y else 845])
         if st == 'checking_orange_type': out['sfx'] = out.get('sfx', []) + [[t0, 'sfx/keyboard-typing.mp3', 0.35, 0.06 * len(txt) + 0.1]]

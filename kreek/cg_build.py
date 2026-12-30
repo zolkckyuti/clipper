@@ -6,8 +6,8 @@ Usage: python3 kreek/cg_build.py [name ...]"""
 import json,subprocess,sys
 F='footage/cg/'
 CR={'room':'crop=1080:1080:840:0','face':'crop=620:620:1290:400,scale=1080:1080:flags=lanczos',
-    'pface':'crop=460:656:1400:400,scale=916:1306:flags=lanczos',# director at the desk, then an eased pan to Faith (1.8-2.9 s into the shot)
-    'ppan':"crop=560:798:'660+630*pow(clip((t-1.8)/1.1,0,1),2)*(3-2*clip((t-1.8)/1.1,0,1))':282,scale=916:1306:flags=lanczos",'pscreen':'crop=450:642:0:92,scale=916:1306:flags=lanczos'}   # portrait, for the page layout
+    'pface':'crop=460:656:1400:400,scale=916:1306:flags=lanczos',# director at the desk, then an eased pan to Faith (2.5-3.6 s into the shot)
+    'ppan':"crop=560:798:'660+630*pow(clip((t-2.5)/1.1,0,1),2)*(3-2*clip((t-2.5)/1.1,0,1))':282,scale=916:1306:flags=lanczos",'pscreen':'crop=450:642:0:92,scale=916:1306:flags=lanczos'}   # portrait, for the page layout
 SPLIT='split=2[l{k}][r{k}];[l{k}]crop=320:640:0:110,scale=540:1080:flags=lanczos[L{k}];[r{k}]crop=320:640:1500:420,scale=540:1080:flags=lanczos[R{k}];[L{k}][R{k}]hstack'
 B4=[(5.34,5.80,'Oh,'),(5.85,6.22,'no,'),(6.27,6.78,'no!'),(6.83,7.2,'Please,'),(7.25,7.6,'not'),(7.85,8.42,'that!')]
 CL={
@@ -20,7 +20,9 @@ CL={
         'Faith Delaney records Providence in the booth and acts out every move. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts')),
 # page layout after the user's second reference (POV hook, portrait video, no captions, her, then the director listening, then a pan back to her)
 'cg_pov':dict(gain=5,page=True,hook=['POV: A kid steps up to the mic','and becomes the whole character.'],emoji='1f62d',stake='a kid becomes the character',W={'b4':B4},
-  shots=[('b4',5.26,8.7,'pface'),('b4',4.12,10.95,'ppan')],say=[],
+  shots=[('b4',5.26,8.7,'pface'),('b4',3.4,10.95,'ppan')],
+  # the director's own words about this line (heard in the user's first sample edit; the source booth video is still blocked), text only
+  say=[(3.6,6.0,"*DIRECTOR'S NOTE*",560),(3.95,6.0,'"IT SOUNDS LIKE',680,'white_yellow_accent'),(4.25,6.0,'SOMEONE READING',770,'white_yellow_accent'),(4.6,6.0,'FROM A PLAY"',860,'white_yellow_accent'),(9.6,10.85,'*NAILED IT*',1480)],
   post=('one line and she IS the character 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl',
         'wait for her smile at the end 😭 Cloud Girl, in theaters January 8! #CloudGirl',
         'POV: A Kid Steps Up to the Mic and BECOMES the Character 😭 Cloud Girl #shorts',
@@ -49,8 +51,8 @@ def build(n):
     # no music, no sfx, silent cuts (cut_sfx 0), no overlay: the brief only allows what is in the Drive
     bar=dict(white=True,text='dz',dz_y=1180,build_up=False,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'],cut_sfx=0,sfx=[],cam=cam,punch=pu,cuts=cuts,
         hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot='Cloud Girl, in theaters January 8',retention_ok=True,
-        callouts=[[a,b,x,'money_lime',y] for a,b,x,y in c['say']])
-    if c.get('page'): bar.update(panel=[82,350,916,1306],cuts=[],punch=[]); bar.pop('text'); bar.pop('callouts')
+        callouts=[[a,b,x,(st or ['money_lime'])[0],y] for a,b,x,y,*st in c['say']])
+    if c.get('page'): bar.update(panel=[82,350,916,1306],cuts=[],punch=[]); bar['no_caps']=True
     p=c['post']
     json.dump(dict(fix={},merge=[],sharpen=True,cc_fallback='poori_cc1',fps=30,name=n,src=out,words=[f'{F}{n}_mix.words.json'],ae_cc=['QUALITY_CC',.35],pieces=[['clip',0,T]],cut_ok=[0,T],bar=bar,
         post=dict(ig=p[0],tt=p[1],yt_title=p[2],yt_desc=p[3])),open(f'kreek/clips/{n}.ae.json','w'),indent=1,ensure_ascii=False)
