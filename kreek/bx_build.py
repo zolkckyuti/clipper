@@ -65,6 +65,13 @@ CL={
   ('inside',477.62,480.24,[(1.1,'ep6',24.0,1,520),(1.1,'inside',159.4,1,900),(None,'ep6',10.0,1,1000)]),
   ('inside',481.04,482.7,[(1.3,None,0,1,1200),(None,'ep6',57.8,.6,1000)])],
  say=[(2,1.6,1.0,'*THE FIRST HOUSE*','money_lime')],emo={'HOUSING?':'1f633','WEEKS':'1f62d','90':'1f92f'},acc=['CAR','MINUTE','HOUSING?','WEEKS','90','15'],end='*THE GOAL: 15 MINUTES*'),
+'bx_press':dict(music='montagem-alquimia',gain=.06,hook=['They CRUSH these walls with','250,000 POUNDS… but why??'],emoji='1f633',stake='250,000 pounds on a wall',foot='BOXABL foldable homes',lines=[
+  ('inside',221.3,224.78,[(1.1,None,0,1,1000),(1.1,'inside',223.2,1,760),(None,'inside',213.12,1,1180)]),
+  ('inside',218.1,220.6,[(1.2,'inside',252.0,1,1100),(None,'inside',215.86,1,1100)]),
+  ('inside',406.42,409.06,[(1.3,None,0,1,560),(None,'inside',396.6,1,900)]),
+  ('inside',226.86,230.04,[(1.2,'top/07',2.95,.9,540),(None,'inside',780.4,1,1250)]),
+  ('inside',230.4,233.14,[(1.3,'inside',885.7,1,800),(None,'inside',790.45,.6,1150)])],
+ say=[(1,0.05,1.0,'*INSIDE THE WALL*','money_lime')],emo={'HOT':'1f525','NASTY,':'1f922','POUNDS':'1f92f','THERMOS':'1f62e'},acc=['250','POUNDS','NASTY,','THERMOS','IGLOO'],end='*YOU LIVE IN A THERMOS*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -85,6 +92,9 @@ POST={
 'bx_minute':('a car gets built every minute… so why not a house?? 😳 BOXABL builds the foldable Casita in a factory, and the goal is one home every 15 minutes @boxabl #Boxabl #FoldableHome #TinyHome',
   'the first house took 3 weeks… the goal is 15 MINUTES 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','A Car Gets Built Every MINUTE… So Why Not a HOUSE?? 😳 #shorts',
   'Inside the BOXABL factory: the first Casita took about three weeks to make. At full production the plan is a foldable home every 90 minutes, and one day every 15. From BOXABL’s factory update and Enes Yilmazer’s factory tour (the numbers are the ones spoken in the tour). @boxabl'),
+'bx_press':('they crush these walls with 250,000 POUNDS of pressure 😳 so living in a BOXABL home is basically living in a thermos @boxabl #Boxabl #FoldableHome #TinyHome',
+  'why do they crush the walls with 250,000 pounds?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','They Crush These Walls With 250,000 POUNDS… Why?? 😳 #shorts',
+  'Inside the BOXABL factory: steel, concrete and insulation get pressed together with about 250,000 pounds of pressure, then become the walls of a foldable home. The tour guide compares it to living in a thermos. From Enes Yilmazer’s BOXABL factory tour. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
@@ -99,6 +109,7 @@ def build(n):
         if last: W[-1]=(*W[-1][:2],W[-1][2].rstrip(',.')+'.')
         a0=round(max(a-.06,0),3); nx=min([x[0] for x in WD[s] if x[0]>z+.2],default=1e9); e=round(W[-1][1]+min(.14,max(.02,nx-W[-1][1])),3); sp0=round(e-a0,3); d=round(round((sp0+(.4 if last else 0))*30)/30,4); st.append(T)
         if W[-1][2][-1].isalnum() and W[-1][2]!='article': W[-1]=(*W[-1][:2],W[-1][2]+'.')   # a line end closes its caption
+        W=[x for i,x in enumerate(W) if not (x[2]=='a' and i+1<len(W) and W[i+1][2]=='250')]   # misheard 'about a 250'
         for x in W: words.append([round(T+x[0]-a0,3),round(T+x[1]-a0,3),re.sub('(?i)boxab(le|l)','BOXABL',FIX.get(x[2],x[2]))])
         inp+=['-ss',str(a0),'-t',str(sp0),'-i',F+s+'.mp4']; af.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2,aresample=48000,afade=t=in:d=0.02,afade=t=out:st={sp0-.06:.3f}:d=0.06,apad,atrim=0:{d}[a{len(st)}]"); k+=1
         p=0.
@@ -119,7 +130,7 @@ def build(n):
     while t<T-.3: pu.append([round(t,2),m[i%4]]); t+=.95; i+=1
     L=c['lines']; ec=words[-1][0]
     bar=dict(text='dz',dz_y=1180,build_up=True,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'],music=c['music'],music_gain=c['gain'],cam=[[0,540,540,1.0,'cut']],punch=pu,cuts=cuts,
-        hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot=c.get('foot','The BOXABL Casita'),accent=c['acc'],emoji_words=c['emo'],flash=[[round(x,2),'#ffffff'] for x in st[2:-1:3]],wflash=[round(st[-1],2)],
+        hook=c['hook'],emoji=c['emoji'],hook_stake=c['stake'],foot=c.get('foot','The BOXABL Casita'),accent=c['acc'],emoji_words=c['emo'],pop_words=c.get('pops',{}),flash=[[round(x,2),'#ffffff'] for x in st[2:-1:3]],wflash=[round(st[-1],2)],
         sfx=[[round(st[c['say'][0][0]]+c['say'][0][1],2),'sfx/bass-boosted-vine-boom.mp3',.2]],
         callouts=[[round(st[i]+o,2),round(st[i]+o+d,2),x,y,560] for i,o,d,x,y in c['say']],
         endcard=dict(t=round(ec,2),words=[[c['end'].strip('*').split()[-1],'green']],text=c['end'],style='ending_gold_sweep',y=640))

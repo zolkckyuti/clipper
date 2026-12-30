@@ -61,3 +61,10 @@ Back to [[START HERE]]
   tour, so the clip keeps the conditions in the speech and the end card says THE GOAL; never state them as today's speed.
 - With this, "a house every 90 minutes" is used. Still unused: "250,000 pounds of pressure" panels (`inside.mp4` 218-234 s, thermos and igloo line),
   "stack them up to five stories" (560-575 s), the giant window and back yard door (`tour24.mp4` 207-291 s).
+
+## Batch 2026-12-30 (third clip)
+- **bx_press** (`inside.mp4` 214-234 s and 406-409 s, Enes Yilmazer's factory tour): wall panels pressed with about 250,000 pounds, then "you're living in a
+  thermos / an igloo cooler", ending on the finished home. Song: montagem-alquimia. The press itself is at 221.2-225.2 s; the finished home with the
+  brand's flag at 790.4 s. Still unused: "stack them up to five stories" (560-575 s), the forklift pockets (259-285 s), the giant window and back yard door.
+- Audience rule, rechecked in the brief: 40 % T1 (US, UK, CA, AUS); no age or gender rule.
+- `tools/popup_img.py` hung on Wikimedia's rate limit (429); emoji from the repo were used instead.

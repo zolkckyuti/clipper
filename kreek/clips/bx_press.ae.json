@@ -1,0 +1,202 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_press",
+ "src": "footage/boxabl/bx_press_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_press_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.9333
+  ]
+ ],
+ "cut_ok": [
+  0,
+  17.9333
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "montagem-alquimia",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   1.1,
+   2.2,
+   4.033,
+   5.233,
+   7.3,
+   8.6,
+   10.567,
+   11.767,
+   14.2,
+   15.5
+  ],
+  "hook": [
+   "They CRUSH these walls with",
+   "250,000 POUNDS… but why??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "250,000 pounds on a wall",
+  "foot": "BOXABL foldable homes",
+  "accent": [
+   "250",
+   "POUNDS",
+   "NASTY,",
+   "THERMOS",
+   "IGLOO"
+  ],
+  "emoji_words": {
+   "HOT": "1f525",
+   "NASTY,": "1f922",
+   "POUNDS": "1f92f",
+   "THERMOS": "1f62e"
+  },
+  "pop_words": {},
+  "flash": [
+   [
+    7.3,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   14.2
+  ],
+  "sfx": [
+   [
+    4.08,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    4.08,
+    5.08,
+    "*INSIDE THE WALL*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 17.0,
+   "words": [
+    [
+     "THERMOS",
+     "green"
+    ]
+   ],
+   "text": "*YOU LIVE IN A THERMOS*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "they crush these walls with 250,000 POUNDS of pressure 😳 so living in a BOXABL home is basically living in a thermos @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "why do they crush the walls with 250,000 pounds?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "They Crush These Walls With 250,000 POUNDS… Why?? 😳 #shorts",
+  "yt_desc": "Inside the BOXABL factory: steel, concrete and insulation get pressed together with about 250,000 pounds of pressure, then become the walls of a foldable home. The tour guide compares it to living in a thermos. From Enes Yilmazer’s BOXABL factory tour. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
