@@ -1,0 +1,313 @@
+{
+ "name": "kr_intense_bars",
+ "src": "footage/kr/kr_intense_bars_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.2
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_intense.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1065,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.2,
+    902,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.1,
+    1094,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.0,
+    1267,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.667,
+    1075,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.4,
+    845,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.5,
+    1114,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.167,
+    931,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.867,
+    979,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.667,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.767,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.867,
+    1162,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.39,
+    1.12
+   ],
+   [
+    2.72,
+    1.06
+   ],
+   [
+    4.32,
+    1.08
+   ],
+   [
+    5.22,
+    1.12
+   ],
+   [
+    6.12,
+    1.06
+   ],
+   [
+    8.14,
+    1.16
+   ],
+   [
+    8.91,
+    1.16
+   ],
+   [
+    9.75,
+    1.16
+   ],
+   [
+    10.46,
+    1.16
+   ],
+   [
+    11.17,
+    1.16
+   ],
+   [
+    11.62,
+    1.06
+   ],
+   [
+    13.4,
+    1.16
+   ],
+   [
+    14.15,
+    1.16
+   ],
+   [
+    14.79,
+    1.06
+   ],
+   [
+    15.89,
+    1.08
+   ],
+   [
+    16.99,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.267,
+   2.6,
+   4.2,
+   5.1,
+   6.0,
+   7.667,
+   8.6,
+   9.4,
+   10.1,
+   10.9,
+   11.5,
+   13.167,
+   13.867,
+   14.667,
+   15.767,
+   16.867
+  ],
+  "flash": [
+   [
+    7.667,
+    "#ffffff"
+   ],
+   [
+    8.6,
+    "#ff2a2a"
+   ],
+   [
+    9.4,
+    "#ffd400"
+   ],
+   [
+    10.1,
+    "#ffffff"
+   ],
+   [
+    10.9,
+    "#ff2a2a"
+   ],
+   [
+    13.167,
+    "#ffd400"
+   ],
+   [
+    13.867,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   10.1
+  ],
+  "callouts": [
+   [
+    3.54,
+    5.04,
+    "*50 HP LEFT*",
+    "aura_crimson_bevel",
+    560
+   ]
+  ],
+  "hook": [
+   "this new Roblox game",
+   "is way too INTENSE"
+  ],
+  "emoji": "1f633",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "one more hit and he is out",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "build_up": false,
+  "dz_words": {
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime",
+   "INTENSE": "yellow_shine",
+   "OUT": "aura_crimson_bevel",
+   "ONE": "yellow_shine",
+   "TWO": "yellow_shine",
+   "THREE": "yellow_shine",
+   "FOUR": "yellow_shine",
+   "FIVE": "yellow_shine",
+   "SIX": "aura_crimson_bevel",
+   "SEVEN": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "this new Roblox game is way too intense 😳 7 kills on half health\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "this new roblox game is way too intense 😳 one more hit and it’s over 💀 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This New Roblox Game Is Way Too INTENSE 😳 Knife Rivals",
+  "yt_desc": "Seven kills on 50 HP, when one more hit would end it.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

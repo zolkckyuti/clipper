@@ -1,6 +1,7 @@
 """Knife Rivals (BloxClips) clips, on the montage builder of aero_build.py. Usage: python3 kreek/kr_build.py [name ...], then prep_ae.py, bar_build.py, rend.sh.
 Every number on screen was read off the game: 999 = headshot, the horizontal knife icon = thrown, 1.64 % = Pearl Current in the Advanced Crate, 39 kills at 0:03."""
 import sys; sys.path.insert(0,'kreek')
+import copy
 import aero_build as ab
 from aero_build import sh,bt,fs,FULL
 ab.A='footage/kr/'; ab.FOOT='Search KNIFE RIVALS on Roblox'
@@ -81,6 +82,14 @@ CL['kr_intense']=dict(FULL,m=('eclipser',21.04),vo='kreek/clips/kr_intense.vo',
  hook=['this new Roblox game','is way too INTENSE'],emoji='1f633',stake='one more hit and he is out')
 CAP=dict(dz_y=1065,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'])   # above the game's kill tag; pink is unreadable in the dark lobby
 CL['kr_boys']['bar']=CL['kr_good']['bar']=CAP
+# black-bar versions (user 2026-12-30: "for the cold and intense one can u add back the black bars"): same cut, framed for the 1080x1080 panel
+def bars(n,cx={}):
+    c=copy.deepcopy(CL[n]); c.pop('full')
+    for i,s in enumerate(c['seg']):
+        P=[x for _,x in (s['px'] or [(0,.5)])]; f=cx.get(i,(min(P)+max(P))/2)
+        s.update(px=None,k='z' if s.get('zm') else 'l',cx=960 if s.get('zm') else round(min(1380,max(540,f*1920)))); s.pop('zm',None)
+    c.update(say_y=560,end_y=560,bar=dict(CAP,build_up=False)); return c
+CL['kr_cold_bars']=bars('kr_cold'); CL['kr_intense_bars']=bars('kr_intense')
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
 POST={
 'kr_boys':('Roblox games to play with the boys 🔥','Roblox games to play with the boys 🔥','Roblox Games To Play With THE BOYS 🔥 Knife Rivals','1v1 your best friend, team up all the way to 4v4, or fight everyone in Deathmatch.'),
@@ -93,6 +102,7 @@ POST={
 'kr_intense':('this new Roblox game is way too intense 😳 7 kills on half health','this new roblox game is way too intense 😳 one more hit and it’s over 💀','This New Roblox Game Is Way Too INTENSE 😳 Knife Rivals','Seven kills on 50 HP, when one more hit would end it.'),
 'kr_crate':('a 1.64% drop… and it actually dropped 😳','1.64% chance and it DROPPED 😳','This 1.64% Knife ACTUALLY Dropped 😳 Knife Rivals','Four crates, one Pearl Current (a 1.64% drop in the Advanced Crate), and the match played with it: 39 kills.'),
 }
+POST['kr_cold_bars']=POST['kr_cold']; POST['kr_intense_bars']=POST['kr_intense']
 def postf(p):
     return dict(ig=f'{p[0]}\n\nKnife Rivals is out now 🔪 Search "Knife Rivals" on Roblox and play it free\n\n{TAG}',tt=f'{p[1]} Knife Rivals is out now, search it on Roblox and play it free 🔪 {TAG}',yt_title=p[2],
         yt_desc=f'{p[3]}\n\nKnife Rivals is out now. Search "Knife Rivals" on Roblox and play it free:\n{URL}\n\n{TAG}')

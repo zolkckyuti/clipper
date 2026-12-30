@@ -36,3 +36,5 @@ The user asked for three more with a hook like "This new roblox game is tuff". F
   The climb onto a roof (`982f`) is from 2:01 of the same match. The closing KNIFE RIVALS wagon (`caad`) is from another match. montagem-uranium.
 - **kr_intense** ("is way too INTENSE"): seven kills, each with exactly 50 HP on the health bar (a slash takes 50): `caad` 5.3 and 8.05, `5683` 7.4 and 9.67, `6d8d` 3.0, then the 2v1 in `c88d` 1.78 and 2.98. eclipser.
 - `aero_build.py` full-frame segments take `zm` (zoom on the crosshair) for long throws where the target is tiny.
+- **Black bars back on cold and intense (user 2026-12-30):** `kr_cold_bars` and `kr_intense_bars` replace the full-screen versions (`bars()` in `kr_build.py`: same cut, voice and song, framed for the
+  1080x1080 panel). kr_tuff stays full screen. Post only one version of each.
