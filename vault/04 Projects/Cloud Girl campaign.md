@@ -32,3 +32,9 @@ Back to [[START HERE]]
 - **Second copies in the same Drive** (folder "05 In-Booth Recordings", also "quota exceeded" on 2026-12-30): b1 `13i3aphbsiOFjXlc_vub7GBL24qWEp4CE`,
   b2 `1koPGzI5BLPV2qjw6G96zg6sKGwnW_bCt`, b3 `1nvt0dM_r5KYx4VxUOV4UjDvR6ysltIJv`. Folder "07 Renderings" holds the character turntables.
 - **User (2026-12-30): show the directors and the voice actor more, do not focus on the animation.** Applies to every next Cloud Girl clip.
+- **NEXT CLIP, user's clip selection (2026-12-30, reel DhfP-erqS7a, "POV: you're the director watching a kid nail the takeoff in one take"):** the
+  "I'M FLYING!!!" take from the close-up booth video (b1 or b2). In the reel (12.1 s, one uncut take): 0-6.2 s her build-up "ohh, ohh, ahh", 6.2-7.2 s the
+  camera swings right, 7.2-8.4 s the directors behind the glass with their faces, 8.4-12 s the studio screen while she shouts "I'm flying!" (about 8.6 and
+  10.4 s). Find the same take in our own download by its audio (reference copy `.work/cg/reel_ref.mp4`, for study only: **never cut from the reel**,
+  the brief refuses other people's edits). Our version: page layout, new POV hook, hold the directors longer and go back to her for "I'm flying!"
+  instead of staying on the screen (user wants directors and voice actor, not animation).
