@@ -3,7 +3,7 @@ Everything said or shown was read off the game: FIRST TO 40 (free for all), the 
 import sys; sys.path.insert(0,'kreek')
 import aero_build as ab
 from aero_build import sh
-ab.A='footage/lo/'; ab.FOOT='LOADOUT is out now! Join the Discord:\ndiscord.gg/xEZvqu5sxR'   # the invite code is case-sensitive: the foot font keeps the case
+ab.A='footage/lo/'; ab.FOOT='LOADOUT is out now on Roblox\nJoin: discord.gg/xEZvqu5sxR'   # the invite code is case-sensitive: the foot font keeps the case
 ab.C.update(t='2304:1296:0:0',q='2304:1296:0:0')   # t: keeps the score row and FIRST TO 40; q: same for the play menu, without the big punch-in
 def c(x,a,d,s=1.0,cx=960,k='l'): return sh(x,a,round(a+d*s,3),s,cx,k)
 KW={'LOADOUT':'money_lime','DISCORD':'cyan_italic'}
