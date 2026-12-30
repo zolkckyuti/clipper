@@ -1,0 +1,317 @@
+{
+ "name": "na_giant",
+ "src": "footage/show/na_giant_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.367
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/na_giant.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.4,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.333,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.233,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.967,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.1,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.133,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.833,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.4,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.967,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    17.867,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.55,
+    1.12
+   ],
+   [
+    3.39,
+    1.06
+   ],
+   [
+    4.52,
+    1.08
+   ],
+   [
+    5.35,
+    1.16
+   ],
+   [
+    6.35,
+    1.06
+   ],
+   [
+    8.19,
+    1.08
+   ],
+   [
+    9.52,
+    1.16
+   ],
+   [
+    10.52,
+    1.16
+   ],
+   [
+    11.72,
+    1.16
+   ],
+   [
+    12.49,
+    1.06
+   ],
+   [
+    13.22,
+    1.08
+   ],
+   [
+    14.15,
+    1.16
+   ],
+   [
+    14.95,
+    1.06
+   ],
+   [
+    15.75,
+    1.16
+   ],
+   [
+    17.09,
+    1.06
+   ],
+   [
+    17.99,
+    1.08
+   ]
+  ],
+  "cuts": [
+   1.433,
+   3.267,
+   4.4,
+   5.333,
+   6.233,
+   8.067,
+   8.967,
+   9.5,
+   10.367,
+   11.2,
+   12.367,
+   13.1,
+   14.133,
+   14.833,
+   15.733,
+   16.4,
+   16.967,
+   17.867
+  ],
+  "flash": [
+   [
+    5.333,
+    "#ffffff"
+   ],
+   [
+    9.5,
+    "#ff2a2a"
+   ],
+   [
+    10.367,
+    "#ffd400"
+   ],
+   [
+    11.2,
+    "#ffffff"
+   ],
+   [
+    14.133,
+    "#ff2a2a"
+   ],
+   [
+    15.733,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   11.2
+  ],
+  "callouts": [],
+  "hook": [
+   "What happens if you become",
+   "a GIANT in this Roblox game?"
+  ],
+  "emoji": "1f631",
+  "foot": "Search NEON ARENA on Roblox",
+  "pops": [],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "turning into a giant",
+  "dz_words": {
+   "GIANT": "aura_crimson_bevel",
+   "TINY": "money_lime",
+   "SLAM": "aura_crimson_bevel",
+   "DOUBLE": "yellow_shine",
+   "TRIPLE": "aura_crimson_bevel",
+   "HEADSHOT": "aura_crimson_bevel",
+   "KATANA": "cyan_italic",
+   "NEON": "money_lime",
+   "ARENA": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "you can turn into a GIANT in this Roblox game 😱\n\nGame name: Neon Arena\nSearch it on Roblox 🎮\n\n#roblox #robloxfps #neonarena #robloxgames",
+  "tt": "bro just turned into a GIANT 😱 Game name: Neon Arena, search it on Roblox 🎮 #roblox #robloxfps #neonarena #robloxgames",
+  "yt_title": "You Can Turn Into a GIANT in This Roblox Game 😱 Neon Arena",
+  "yt_desc": "Turn into the Colossus and smash everyone, hit 360 headshots, or slice through the arena with a katana.\n\nGame name: Neon Arena\nSearch it on Roblox.\n\n#roblox #robloxfps #neonarena #robloxgames #shorts"
+ }
+}

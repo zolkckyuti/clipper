@@ -46,3 +46,13 @@ Back to [[START HERE]]
 - **User (2026-12-30, after cg_note): next clip must use new footage ("new clip selection").** At 13:25 UTC every other Drive video was still "quota exceeded",
   also the 9:16 files trailer9 `1BL40gPD6fk-syAbEoEQZBAaBsYmDOZyl` and meet9 `1WdqXw6xfCSPe9ELNp2gg1OW0vrUnE8dk`. Order of preference: b3 (director talks),
   b2 / b1 (close-ups, "I'M FLYING!"), then the song recordings s3 and s1. Do not cut recording 4 again.
+
+## New booth footage (2026-12-30, sent by the user)
+The user uploaded b1, b2 and b3 directly, so the Drive limit no longer blocks them (`footage/cg/b1.mp4` etc. link to the uploads; a new container needs them again).
+- **b1** "Faith Delaney GIRL", vertical 1080x1920, 115.7 s: close-up at the mic. 80.5-92.5 s is exactly the user's reference reel. 87.5-88.9 and 94-95.2 s: the directors
+  behind the glass. "I'm flying!" 88.9 and 91.0 s, "Woohoo!" 96.4 s with arms out. Dialogue with the uncle and Airbag at 14-60 s.
+- **b2** "Faith GIRL", 64.9 s: control room. The director's real note at 44.9-49.4 s ("It sounds like someone reading from a play. Oh, no, no. Like that."), her next take
+  56.7-59.7 s, his reaction "Fantastic. Really fun." 62.4-63.6 s while she smiles. His voice is about 20 dB quieter than her mic. 41.4-44.6 s is unclear, not captioned.
+- **b3** "Faith recording 2", 14.8 s: control room, she sings the flying song ("Never ever thought I would fly up in the clouds"). **Unused so far.**
+- **cg_fly** (b1): "How do you record a scene where you are FLYING?" Her line plays over the directors' faces for the second "I'm flying!".
+- **cg_voice** (b2): the note, the next take, the reaction, all original sound.

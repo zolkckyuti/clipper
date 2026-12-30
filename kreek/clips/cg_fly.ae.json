@@ -1,0 +1,123 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_fly",
+ "src": "footage/cg/cg_fly_mix.mkv",
+ "words": [
+  "footage/cg/cg_fly_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   11.2001
+  ]
+ ],
+ "cut_ok": [
+  0,
+  11.2001
+ ],
+ "bar": {
+  "white": true,
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": false,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cut_sfx": 0,
+  "sfx": [],
+  "cam": [
+   [
+    0,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    2.2,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    3.4,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    5.467,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    6.633,
+    458,
+    653,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [],
+  "cuts": [],
+  "hook": [
+   "How do you record a scene",
+   "where you are FLYING?"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "recording a flying scene",
+  "foot": "Cloud Girl, in theaters January 8",
+  "retention_ok": true,
+  "callouts": [
+   [
+    2.25,
+    3.35,
+    "*THE DIRECTORS*",
+    "money_lime",
+    1480
+   ],
+   [
+    5.5,
+    6.55,
+    "*STILL WATCHING*",
+    "money_lime",
+    1480
+   ],
+   [
+    8.4,
+    10.95,
+    "*NO WIRES. JUST A MIC*",
+    "money_lime",
+    1480
+   ]
+  ],
+  "panel": [
+   82,
+   350,
+   916,
+   1306
+  ],
+  "no_caps": false
+ },
+ "post": {
+  "ig": "no wires, no green screen, just a kid and a mic 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",
+  "tt": "she really went “I’M FLYING” in the booth 😭 Cloud Girl, in theaters January 8! #CloudGirl",
+  "yt_title": "How Do You Record a FLYING Scene? 😳 Cloud Girl #shorts",
+  "yt_desc": "Faith Delaney records the flying scene as Providence, with the directors behind the glass. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts"
+ }
+}

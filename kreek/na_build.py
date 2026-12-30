@@ -1,0 +1,24 @@
+"""Neon Arena (Roblox) showcase clips, full 9:16 with a voiceover, on the montage builder of aero_build.py.
+Source: the user's DuelStory_clips.zip (finished clips in footage/show/). KO moments were read off the game's HUD. Usage: python3 kreek/na_build.py [name ...]"""
+import glob,os,sys; sys.path.insert(0,'kreek')
+import aero_build as ab
+from aero_build import fs,FULL
+ab.A='footage/show/'; ab.FOOT='Search NEON ARENA on Roblox'
+for f in glob.glob('footage/show/[0-9]*_*.mp4'):   # short names: 21.mp4 -> 21_COLOSSUS_smash_run.mp4
+    l=f'footage/show/{os.path.basename(f).split("_")[0]}.mp4'
+    if not os.path.exists(l): os.symlink(os.path.basename(f),l)
+CL={}
+# voice line times in na_giant.vo.words.json; transform = 22 at 1.38, first KO = 20 at 5.4, double KO = 21 at 10.35, triple KO = 21 at 13.7, 360 headshot = 01 at 2.55, katana triple = 12b at 6.1
+CL['na_giant']=dict(FULL,m=('acido-iii',64.1),vo='kreek/clips/na_giant.vo',
+ seg=[fs('22',12.3,13.8,1.45),fs('22',5.5,7.2,1.8),fs('22',0,1.0,1.14),fs('22',.9,1.38,.95),fs('22',1.38,2.3,.9),fs('21',0,1.75,1.82),fs('20',4.1,4.95,.89),fs('20',4.95,5.4,.55),fs('20',5.4,6.2,.85),
+  fs('21',10.2,11.05,.85),fs('21',13.2,14.3,1.15),fs('51',2.1,2.9,.75),fs('01',1.8,2.55,1.05),fs('01',2.55,3.2,.68),fs('12b',5.15,6.1,.92),fs('12b',6.1,6.85,.65),fs('22',6.0,6.6,.55),fs('64',5.35,5.79,.92,[(5.35,.15),(5.55,.175),(5.79,.24)]),fs('15',7.3,8.8,1.5)],
+ kills=[(4,1.4),(8,5.42),(9,10.35),(10,13.7),(13,2.57),(15,6.12)],drop=(4,1.38),flash_cuts=[3,7,8,9,12,14],
+ dz_words={'GIANT':'aura_crimson_bevel','TINY':'money_lime','SLAM':'aura_crimson_bevel','DOUBLE':'yellow_shine','TRIPLE':'aura_crimson_bevel','HEADSHOT':'aura_crimson_bevel','KATANA':'cyan_italic','NEON':'money_lime','ARENA':'money_lime'},
+ hook=['What happens if you become','a GIANT in this Roblox game?'],emoji='1f631',stake='turning into a giant')
+TAG='#roblox #robloxfps #neonarena #robloxgames'
+POST={'na_giant':('you can turn into a GIANT in this Roblox game 😱','bro just turned into a GIANT 😱','You Can Turn Into a GIANT in This Roblox Game 😱 Neon Arena','Turn into the Colossus and smash everyone, hit 360 headshots, or slice through the arena with a katana.')}
+def postf(p):
+    return dict(ig=f'{p[0]}\n\nGame name: Neon Arena\nSearch it on Roblox 🎮\n\n{TAG}',tt=f'{p[1]} Game name: Neon Arena, search it on Roblox 🎮 {TAG}',yt_title=p[2],yt_desc=f'{p[3]}\n\nGame name: Neon Arena\nSearch it on Roblox.\n\n{TAG} #shorts')
+ab.POST=POST; ab.postf=postf; ab.CL=CL
+if __name__=='__main__':
+    for n in sys.argv[1:] or CL: ab.build(n)

@@ -1,0 +1,11 @@
+# Neon Arena showcase (Roblox)
+
+User request 2026-12-30: "make a showcase vid for this" + a Drive zip `DuelStory_clips.zip` (id `19dMW-f9DQzjy6iMsCDMaK7tj4oxIP4jW`, 13.5 GB). No written brief.
+The game's name comes from the cover files and the sign in the game's lobby. No Roblox page was found by search (2026-12-30), so no link, "free" or "out now" claim is used.
+
+- **Do not download the whole zip** (it fills the disk). Read parts through HTTP ranges: the finished clips (`clips/`, `Covers/`) are the last 1.4 GB, from byte 12121820958.
+  Locally in `footage/show/` (not committed). `raw/notes.json` in the zip logs every KO with its time and weapon.
+- Builder: `kreek/na_build.py` (full 9:16 like Aero and Knife Rivals, ElevenLabs voice E, pauses shortened to 0.12 s).
+- **na_giant**: turning into the Colossus, first / double / triple KO, a 360 headshot, a katana triple KO. acido-iii from its second drop (64.1 s). 143 credits.
+- Unused material: 9 weapon skins, 3 crate openings, bomb mode, a team duel, movement runs, night and storm rifts, minigun, mega cannon.
+- The opponents have bot-like names, so the clip never says "real players".

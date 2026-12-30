@@ -1,0 +1,109 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_voice",
+ "src": "footage/cg/cg_voice_mix.mkv",
+ "words": [
+  "footage/cg/cg_voice_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   11.7666
+  ]
+ ],
+ "cut_ok": [
+  0,
+  11.7666
+ ],
+ "bar": {
+  "white": true,
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": false,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cut_sfx": 0,
+  "sfx": [],
+  "cam": [
+   [
+    0,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    4.633,
+    458,
+    653,
+    1.0,
+    "cut"
+   ],
+   [
+    7.833,
+    458,
+    653,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [],
+  "cuts": [],
+  "hook": [
+   "Director: \"It sounds like someone",
+   "reading from a play.\" Her next take:"
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "the note, then her next take",
+  "foot": "Cloud Girl, in theaters January 8",
+  "retention_ok": true,
+  "callouts": [
+   [
+    0.1,
+    4.5,
+    "*THE DIRECTOR'S NOTE*",
+    "money_lime",
+    460
+   ],
+   [
+    4.75,
+    7.75,
+    "*HER NEXT TAKE*",
+    "money_lime",
+    460
+   ],
+   [
+    7.95,
+    11.7,
+    "*THE REACTION*",
+    "money_lime",
+    460
+   ]
+  ],
+  "panel": [
+   82,
+   350,
+   916,
+   1306
+  ],
+  "no_caps": false
+ },
+ "post": {
+  "ig": "he gave her ONE note and her next take was fantastic 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",
+  "tt": "the way she fixed it on the very next take 😭 Cloud Girl, in theaters January 8! #CloudGirl",
+  "yt_title": "\"It Sounds Like Someone Reading From a Play\"… Her NEXT Take 😭 Cloud Girl #shorts",
+  "yt_desc": "A real note from the control room, and what Faith Delaney did with it. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts"
+ }
+}
