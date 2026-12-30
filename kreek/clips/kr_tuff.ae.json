@@ -1,0 +1,265 @@
+{
+ "name": "kr_tuff",
+ "src": "footage/kr/kr_tuff_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.267
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_tuff.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.567,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.9,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.467,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.233,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.533,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.233,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.567,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    17.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.69,
+    1.16
+   ],
+   [
+    1.39,
+    1.12
+   ],
+   [
+    2.69,
+    1.06
+   ],
+   [
+    4.02,
+    1.08
+   ],
+   [
+    4.82,
+    1.12
+   ],
+   [
+    5.59,
+    1.06
+   ],
+   [
+    7.35,
+    1.08
+   ],
+   [
+    9.35,
+    1.06
+   ],
+   [
+    10.69,
+    1.08
+   ],
+   [
+    12.46,
+    1.16
+   ],
+   [
+    14.19,
+    1.06
+   ],
+   [
+    15.19,
+    1.08
+   ],
+   [
+    16.19,
+    1.12
+   ],
+   [
+    17.19,
+    1.06
+   ]
+  ],
+  "cuts": [
+   1.267,
+   2.567,
+   3.9,
+   4.7,
+   5.467,
+   7.233,
+   8.533,
+   9.233,
+   10.567,
+   12.0,
+   14.067,
+   15.067,
+   16.067,
+   17.067
+  ],
+  "flash": [
+   [
+    5.467,
+    "#ffffff"
+   ],
+   [
+    7.233,
+    "#ff2a2a"
+   ],
+   [
+    8.533,
+    "#ffd400"
+   ],
+   [
+    10.567,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   9.233
+  ],
+  "callouts": [],
+  "hook": [
+   "this new Roblox game",
+   "is TUFF"
+  ],
+  "emoji": "1f525",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "what a kill looks like in this game",
+  "dz_words": {
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime",
+   "TUFF": "yellow_shine",
+   "GRAVESTONE": "aura_crimson_bevel",
+   "DELETED": "cyan_italic",
+   "BLACK": "aura_crimson_bevel",
+   "HOLE": "aura_crimson_bevel",
+   "PURPLE": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "this new Roblox game is tuff 🔥 wait for the purple screen\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "this new roblox game is tuff 🔥 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This New Roblox Game Is TUFF 🔥 Knife Rivals",
+  "yt_desc": "Gravestones, DELETED, black holes and a purple screen: these are the kill effects in Knife Rivals.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

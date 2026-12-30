@@ -1,0 +1,297 @@
+{
+ "name": "kr_cold",
+ "src": "footage/kr/kr_cold_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.767
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_cold.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.233,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.533,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.467,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.4,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.767,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.7,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.667,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.667,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.6,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    15.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.067,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.79,
+    1.16
+   ],
+   [
+    1.79,
+    1.16
+   ],
+   [
+    2.65,
+    1.06
+   ],
+   [
+    3.59,
+    1.08
+   ],
+   [
+    4.85,
+    1.16
+   ],
+   [
+    6.13,
+    1.16
+   ],
+   [
+    6.88,
+    1.16
+   ],
+   [
+    7.39,
+    1.12
+   ],
+   [
+    8.12,
+    1.06
+   ],
+   [
+    8.89,
+    1.08
+   ],
+   [
+    9.82,
+    1.12
+   ],
+   [
+    10.79,
+    1.06
+   ],
+   [
+    11.79,
+    1.08
+   ],
+   [
+    13.39,
+    1.16
+   ],
+   [
+    14.19,
+    1.06
+   ],
+   [
+    15.19,
+    1.08
+   ],
+   [
+    16.19,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.233,
+   2.533,
+   3.467,
+   4.4,
+   5.733,
+   6.5,
+   7.267,
+   8.0,
+   8.767,
+   9.7,
+   10.667,
+   11.667,
+   12.6,
+   14.067,
+   15.067,
+   16.067
+  ],
+  "flash": [
+   [
+    1.233,
+    "#ffffff"
+   ],
+   [
+    5.733,
+    "#ff2a2a"
+   ],
+   [
+    6.5,
+    "#ffd400"
+   ],
+   [
+    7.267,
+    "#ffffff"
+   ],
+   [
+    14.067,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   8.767
+  ],
+  "callouts": [],
+  "hook": [
+   "this new Roblox game",
+   "is actually COLD"
+  ],
+  "emoji": "1f480",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "sniping from a roof until someone climbs up",
+  "dz_words": {
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime",
+   "COLD": "cyan_italic",
+   "ONE": "yellow_shine",
+   "TWO": "yellow_shine",
+   "THREE": "yellow_shine",
+   "CLIMBS": "aura_crimson_bevel",
+   "WIN": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "this new Roblox game is cold 💀 they climbed the roof to get him back\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "this new roblox game is actually cold 💀 wait till they climb up Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This New Roblox Game Is COLD 💀 Knife Rivals",
+  "yt_desc": "He throws knives from the roof until one of them climbs up for a duel. All from one Deathmatch.\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

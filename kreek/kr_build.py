@@ -50,6 +50,35 @@ CL['kr_39']=dict(FULL,m=('tipo-insta-buzeira',20.0),vo='kreek/clips/kr_39.vo',
  bar=dict(text_off=[[11.33,12.53]]),kills=[(2,13.65),(4,1.4),(5,4.0),(8,9.8)],flash_cuts=[2,4,5,8],
  dz_words={'TEN':'yellow_shine','TWENTY':'yellow_shine','THIRTY':'aura_crimson_bevel','NINE':'aura_crimson_bevel','FIRST':'money_lime','PLACE':'money_lime','KNIFE':'money_lime','RIVALS':'money_lime','FREE':'money_lime'},
  hook=['5 minutes, 1 KNIFE…','how many KILLS?'],emoji='1f480',stake='a whole 5 minute match')
+# "this new Roblox game is tuff" set (user 2026-12-30: "similar to this hook"): three reasons, one per clip
+KW={'KNIFE':'money_lime','RIVALS':'money_lime','FREE':'money_lime'}
+def kz(x,a,b,d,px=None,eq=W,zm=1.7,zy=.5): return dict(kf(x,a,b,d,px,eq),zm=zm,zy=zy)
+# the kill effects: gravestone, DELETED, black hole, and the purple screen when he gets hit
+CL['kr_tuff']=dict(FULL,m=('funk-abnormal',18.42),vo='kreek/clips/kr_tuff.vo',
+ seg=[kf('c1a4',4.2,5.2,1.25),kf('6d8d',0,1.1,1.33,[(0,.6),(.6,.55)]),kf('18be',.3,1.15,1.32,None,W),kf('6678',13.45,14.25,.8,None,W),kf('6d8d',5.2,5.9,.75,[(5.2,.49),(5.33,.37),(5.45,.28),(5.7,.33),(5.85,.36)]),
+  kf('581f',5.2,6.2,1.8,[(5.3,.5),(5.42,.5),(5.53,.44),(5.65,.47),(5.78,.55),(5.9,.57),(6.03,.66),(6.15,.8)],W),kf('8488',4.35,5.0,1.27,[(4.4,.5),(4.65,.52),(4.78,.4),(4.9,.35),(5.0,.39)]),
+  kf('8726',4.92,5.25,.73,[(4.9,.6),(5.05,.6),(5.18,.68)],W),kf('d951',9.9,10.85,1.33,[(9.9,.55),(10.0,.56),(10.13,.5),(10.25,.62),(10.38,.74),(10.5,.65),(10.63,.62),(10.75,.72)]),
+  kf('c88d',6.9,7.62,1.42,[(6.9,.7),(7.0,.76),(7.2,.45),(7.4,.24),(7.6,.5)]),kf('c88d',7.62,9.1,2.08),kf('6678',1.95,2.6,1.0,None,W),kf('22e9',3.85,4.7,1.0),kf('492d',5.7,6.45,1.0),kf('13e1',10.72,11.15,1.2,[(10.72,.57),(10.94,.6),(11.15,.64)])],
+ kills=[(0,4.75),(10,7.95)],flash_cuts=[4,5,6,8],
+ dz_words=dict(KW,TUFF='yellow_shine',GRAVESTONE='aura_crimson_bevel',DELETED='cyan_italic',BLACK='aura_crimson_bevel',HOLE='aura_crimson_bevel',PURPLE='aura_crimson_bevel'),
+ hook=['this new Roblox game','is TUFF'],emoji='1f525',stake='what a kill looks like in this game')
+# one Deathmatch, one roof: 3:22, 3:19, 3:16 (xXDarkWolfXx), 3:15, 3:11, then xXDarkWolfXx climbs up at 2:27 and loses the duel at 2:23
+CL['kr_cold']=dict(FULL,m=('montagem-uranium',9.06),vo='kreek/clips/kr_cold.vo',
+ seg=[kz('1b6e',2.6,3.55,1.25),kz('68f9',7.65,8.6,1.27),kf('982f',1.0,3.3,.95,None,W),kz('8de5',2.35,3.2,.92),kz('8de5',7.55,8.3,1.35),
+  kz('8de5',10.4,11.1,.75),kz('3025',.5,1.25,.77),kz('3025',2.4,3.2,.75),kz('3025',6.2,7.0,.75),
+  kf('1bd5',7.4,8.05,.95,None,W),kf('1bd5',8.05,8.62,.95,[(8.1,.62),(8.25,.6),(8.5,.5)],W),kf('1bd5',8.65,9.8,1.0,[(8.65,.52),(8.75,.56),(9.0,.5),(9.25,.63),(9.5,.45),(9.75,.48)],W),kf('1bd5',10.3,11.1,.95,[(10.3,.6),(10.5,.67),(10.75,.36),(11.0,.38)],W),kf('1bd5',11.1,12.2,1.45,[(11.1,.45),(11.25,.63),(11.5,.68),(11.65,.7),(11.8,.55)],W),kf('982f',8.9,9.9,1.0,None,W),kf('bdea',7.0,7.9,1.0,None,W),kf('caad',8.55,9.1,1.7,[(8.55,.46),(8.75,.53)],W)],
+ kills=[(0,3.2),(1,8.07),(4,7.8),(5,10.77),(6,.87),(13,11.7)],flash_cuts=[0,4,5,6,13],
+ dz_words=dict(KW,COLD='cyan_italic',ONE='yellow_shine',TWO='yellow_shine',THREE='yellow_shine',CLIMBS='aura_crimson_bevel',WIN='money_lime'),
+ hook=['this new Roblox game','is actually COLD'],emoji='1f480',stake='sniping from a roof until someone climbs up')
+# seven kills, every one on exactly 50 HP (read off the health bar); a slash takes 50, so one more hit ends it
+CL['kr_intense']=dict(FULL,m=('eclipser',21.04),vo='kreek/clips/kr_intense.vo',
+ seg=[kf('a640',.55,1.55,1.25),kf('8488',2.1,3.1,1.35),kf('caad',4.15,5.0,1.6,None,W),kf('5683',8.4,9.05,.9,[(8.4,.44),(8.7,.46),(9.0,.5)],W),kf('caad',10.68,10.98,.9,[(10.68,.52),(10.75,.55),(10.88,.62)],W),kf('6d8d',10.7,11.9,1.65,[(10.7,.72),(11.0,.62),(11.5,.6),(11.75,.72),(11.9,.68)]),
+  kf('caad',5.0,5.6,.95,[(5.0,.62),(5.2,.55),(5.35,.5)],W),kf('caad',7.8,8.45,.8,None,W),kf('5683',7.05,7.75,.7,[(7.05,.38),(7.3,.5)],W),kf('5683',9.4,10.0,.8,None,W),kf('6d8d',2.75,3.3,.6),
+  kf('c88d',.35,1.55,1.65,[(.35,.58),(.8,.52),(1.0,.68),(1.2,.66),(1.4,.48),(1.55,.55)]),kf('c88d',1.55,2.25,.7,[(1.55,.55),(1.8,.49),(2.2,.42)]),kf('c88d',2.75,3.4,.8,[(2.75,.62),(3.0,.4),(3.2,.55)]),kf('492d',2.0,2.9,1.1),kf('6eff',7.55,8.5,1.1,None,W),kf('13e1',10.72,11.15,1.35,[(10.72,.57),(10.94,.6),(11.15,.64)])],
+ kills=[(6,5.3),(7,8.05),(8,7.4),(9,9.67),(10,3.0),(12,1.78),(13,2.98)],flash_cuts=[5,6,7,8,9,11,12],
+ say=[(2,4.65,1.5,'*50 HP LEFT*','aura_crimson_bevel')],say_y=700,end_y=700,
+ dz_words=dict(KW,INTENSE='yellow_shine',OUT='aura_crimson_bevel',ONE='yellow_shine',TWO='yellow_shine',THREE='yellow_shine',FOUR='yellow_shine',FIVE='yellow_shine',SIX='aura_crimson_bevel',SEVEN='aura_crimson_bevel'),
+ hook=['this new Roblox game','is way too INTENSE'],emoji='1f633',stake='one more hit and he is out')
 CAP=dict(dz_y=1065,dz_cycle=['yellow_shine','cyan_italic','white_yellow_accent'])   # above the game's kill tag; pink is unreadable in the dark lobby
 CL['kr_boys']['bar']=CL['kr_good']['bar']=CAP
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
@@ -59,6 +88,9 @@ POST={
 'kr_throw':('you can throw your knife across the whole map 😳','bro got them from across the MAP 😳','You Can THROW Your Knife Across The Map 😳 Knife Rivals','Every kill in this video is a thrown knife.'),
 'kr_revenge':('they killed him in 7 seconds… so he came back for them 😡','7 seconds in and it was already PERSONAL 😡','He Got KILLED In 7 Seconds… Then This 😡 Knife Rivals','One Deathmatch, one rival, three kills back, and first place.'),
 'kr_39':('5 minutes, 1 knife, and he got HOW many?? 💀','5 minutes and 1 knife… he got HOW many 💀','5 Minutes, 1 Knife… How Many KILLS? 💀 Knife Rivals','One full Deathmatch from the first kill to first place: 39 kills with a knife.'),
+'kr_tuff':('this new Roblox game is tuff 🔥 wait for the purple screen','this new roblox game is tuff 🔥','This New Roblox Game Is TUFF 🔥 Knife Rivals','Gravestones, DELETED, black holes and a purple screen: these are the kill effects in Knife Rivals.'),
+'kr_cold':('this new Roblox game is cold 💀 they climbed the roof to get him back','this new roblox game is actually cold 💀 wait till they climb up','This New Roblox Game Is COLD 💀 Knife Rivals','He throws knives from the roof until one of them climbs up for a duel. All from one Deathmatch.'),
+'kr_intense':('this new Roblox game is way too intense 😳 every kill here is on half health','this new roblox game is way too intense 😳 one more hit and he is out','This New Roblox Game Is Way Too INTENSE 😳 Knife Rivals','Seven kills, every one of them on 50 HP, when one more hit would end it.'),
 'kr_crate':('a 1.64% drop… and it actually dropped 😳','1.64% chance and it DROPPED 😳','This 1.64% Knife ACTUALLY Dropped 😳 Knife Rivals','Four crates, one Pearl Current (a 1.64% drop in the Advanced Crate), and the match played with it: 39 kills.'),
 }
 def postf(p):

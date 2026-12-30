@@ -28,3 +28,11 @@ Whole Deathmatches were mapped by reading the clock, kill counter and kill feed 
 - **kr_revenge**: `tylerk_2009` kills him at 4:53, he gets them back at 2:47, 2:08 and 1:56, they get him again at 0:27, he still finishes #1 with 31 kills
   (`081d`, `6096`, `4c18`, `52d5`, `5d8c`, `6d19`, `088a`). lose-you-adturnup. 135 credits.
 - **kr_39**: one 5 minute match with one knife, kill 10, 20+, 30+ and 39, #1 (`6eff`, `6678`, `5e23`, `5b8b`, `764e`, `0441`). tipo-insta-buzeira. 118 credits.
+
+## "This new Roblox game is tuff" batch 2026-12-30
+The user asked for three more with a hook like "This new roblox game is tuff". Full 9:16, voice E (143 + 131 + 127 credits, tempo 1.1); each clip gives one reason for its hook.
+- **kr_tuff** ("is TUFF"): the kill effects: gravestone (`581f` 5.2), DELETED (`8488` 4.4), black hole (`8726` 4.9, `d951` 9.9), then his own death turns the screen purple (`c88d` 7.6). funk-abnormal.
+- **kr_cold** ("is actually COLD"): roof throws at 3:22, 3:19, 3:16, 3:15 and 3:11 of one Deathmatch; `xXDarkWolfXx`, hit at 3:16, climbs up at 2:27 and loses the duel at 2:23 (`1bd5`).
+  The climb onto a roof (`982f`) is from 2:01 of the same match. The closing KNIFE RIVALS wagon (`caad`) is from another match. montagem-uranium.
+- **kr_intense** ("is way too INTENSE"): seven kills, each with exactly 50 HP on the health bar (a slash takes 50): `caad` 5.3 and 8.05, `5683` 7.4 and 9.67, `6d8d` 3.0, then the 2v1 in `c88d` 1.78 and 2.98. eclipser.
+- `aero_build.py` full-frame segments take `zm` (zoom on the crosshair) for long throws where the target is tiny.

@@ -8,6 +8,7 @@ def tall(s):
     # full 9:16 clips ("full": no black bars, user 2026-12-27): a full-height crop of the native frame; px = [(source second, crop centre 0..1 of the width)] pans it
     P=s['px'] or [(0,.5)]; e=str(P[-1][1])
     for (t0,x0),(t1,x1) in reversed(list(zip(P,P[1:]))): e=f"if(lt(t,{t1-s['a']:.3f}),{x0}+({x1-x0:.4f})*clip((t-{t0-s['a']:.3f})/{t1-t0:.3f},0,1),{e})"
+    if s.get('zm'): return f"crop=floor(ih*9/32/{s['zm']})*2:floor(ih/{s['zm']}/2)*2:x='clip(iw*({e})-ow/2,0,iw-ow)':y='(ih-oh)*{s.get('zy',.5)}',"   # zoomed on the crosshair
     return f"crop=floor(ih*9/32)*2:ih:x='clip(iw*({e})-ow/2,0,iw-ow)':y=0,"
 CL={
 'ae_five':dict(m=('funk-do-balkan',12.0),mv=.55,
