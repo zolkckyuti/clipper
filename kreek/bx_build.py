@@ -1,7 +1,7 @@
 """BOXABL (ClipFarm) clips from the approved videos: real speech lines, own picture or b-roll on top. Usage: python3 kreek/bx_build.py [name ...],
 then prep_ae.py, bar_build.py, rend.sh. A line = (video, start of first word, start of last word, [shots]); a shot = (seconds or None for the rest,
 video or None for the line's own picture, start, speed, x centre)."""
-import json,subprocess,sys,glob
+import json,re,subprocess,sys,glob
 F='footage/boxabl/'
 WD={}
 for p in glob.glob('.work/bx/w_*.json')+glob.glob(F+'w_*.json'):
@@ -45,6 +45,17 @@ CL={
   ('ep6',441.44,442.96,[(1.4,None,0,1,1080),(None,'ep6',445.95,.8,960)]),
   ('ep6',444.08,445.02,[(None,'ep6',447.9,1.35,960)])],
  say=[(2,3.5,1.5,'*ONE BOX, TWO ROOMS*','money_lime')],emo={'MODULES':'1f633','MANSION,':'1f92f'},acc=['THREE','TOGETHER.','KITCHEN','BEDROOMS.','MANSION,','MANSION.'],end='*NOT SO TINY ANYMORE*'),
+'bx_edc':dict(music='midnight-club',gain=.06,hook=['How did they get REAL HOUSES','into a music festival??'],emoji='1f633',stake='real houses inside a music festival',lines=[
+  ('tour24',7.24,8.14,[(.8,'top/edc',1.2,1,540),(None,'top/edc',3.2,.8,540)]),
+  ('tour24',10.72,12.44,[(1.0,'top/edc',5.7,1,540),(None,'top/edc',3.98,.5,540)]),
+  ('tour24',77.82,80.92,[(1.2,'top/edc',16.2,1,540),(1.2,'top/edc',17.46,.75,540),(None,'top/edc',15.25,.6,540)]),
+  ('tour24',144.92,146.46,[O()]),
+  ('tour24',105.1,106.24,[(None,'top/edc',18.42,.5,540)]),
+  ('tour24',226.36,226.78,[(None,'top/edc',11.7,.7,540)]),
+  ('ep6',257.86,259.72,[O(None,1050)]),
+  ('ep6',265.0,266.08,[(None,'top/edc',9.45,1.3,540)]),
+  ('tour24',52.06,52.72,[(None,'top/edc',20.5,1,540)])],
+ say=[(7,0.1,1.3,'*IT UNFOLDS*','money_lime')],emo={'SHOWER,':'1f92f','THIS.':'1f631'},acc=['BED.','SHOWER,','FRIDGE.','PACKS'],end='*CAMPING IN A HOUSE*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -59,6 +70,9 @@ POST={
 'bx_three':('they stuck 3 tiny homes together… and it stopped being tiny 😳 the BOXABL Casita clicks together like building blocks @boxabl #Boxabl #FoldableHome #TinyHome',
   'what happens if you stick 3 tiny homes together?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','They Stuck 3 TINY Homes Together… 😳 #shorts',
   'BOXABL took three of its 20 by 20 foldable room modules and joined them into one bigger home: living room, kitchen, two extra bedrooms and a patio. From BOXABL’s own factory update. @boxabl'),
+'bx_edc':('how did they get REAL HOUSES into a music festival?? 😳 the BOXABL Casita shows up folded, then opens into a whole home @boxabl #Boxabl #FoldableHome #TinyHome',
+  'real houses at a music festival?? 😳 BOXABL Casitas show up folded in a box @boxabl #Boxabl #FoldableHome #TinyHome','How Did They Get REAL HOUSES Into a Music Festival?? 😳 #shorts',
+  'BOXABL Casitas at Camp EDC: queen-size bed, eight foot tall shower, washer dryer and a full-size fridge, in a home that arrives folded and opens up on site. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
@@ -71,9 +85,9 @@ def build(n):
             else: w2.append(x)
         W=w2; last=(s,a,z,shots)==c['lines'][-1]
         if last: W[-1]=(*W[-1][:2],W[-1][2].rstrip(',.')+'.')
-        a0=round(max(a-.06,0),3); e=round(W[-1][1]+.14,3); sp0=round(e-a0,3); d=round(round((sp0+(.4 if last else 0))*30)/30,4); st.append(T)
+        a0=round(max(a-.06,0),3); nx=min([x[0] for x in WD[s] if x[0]>z+.2],default=1e9); e=round(W[-1][1]+min(.14,max(.02,nx-W[-1][1])),3); sp0=round(e-a0,3); d=round(round((sp0+(.4 if last else 0))*30)/30,4); st.append(T)
         if W[-1][2][-1].isalnum() and W[-1][2]!='article': W[-1]=(*W[-1][:2],W[-1][2]+'.')   # a line end closes its caption
-        for x in W: words.append([round(T+x[0]-a0,3),round(T+x[1]-a0,3),FIX.get(x[2],x[2])])
+        for x in W: words.append([round(T+x[0]-a0,3),round(T+x[1]-a0,3),re.sub('(?i)boxab(le|l)','BOXABL',FIX.get(x[2],x[2]))])
         inp+=['-ss',str(a0),'-t',str(sp0),'-i',F+s+'.mp4']; af.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2,aresample=48000,afade=t=in:d=0.02,afade=t=out:st={sp0-.06:.3f}:d=0.06,apad,atrim=0:{d}[a{len(st)}]"); k+=1
         p=0.
         for i,(sd,v,t,sp,cx) in enumerate(shots):

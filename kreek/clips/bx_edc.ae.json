@@ -1,0 +1,204 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_edc",
+ "src": "footage/boxabl/bx_edc_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_edc_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.3333
+  ]
+ ],
+ "cut_ok": [
+  0,
+  18.3333
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "midnight-club",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   0.8,
+   1.533,
+   2.533,
+   3.867,
+   5.067,
+   6.267,
+   7.6,
+   9.8,
+   11.8,
+   12.667,
+   15.1,
+   16.667
+  ],
+  "hook": [
+   "How did they get REAL HOUSES",
+   "into a music festival??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "real houses inside a music festival",
+  "foot": "The BOXABL Casita",
+  "accent": [
+   "BED.",
+   "SHOWER,",
+   "FRIDGE.",
+   "PACKS"
+  ],
+  "emoji_words": {
+   "SHOWER,": "1f92f",
+   "THIS.": "1f631"
+  },
+  "flash": [
+   [
+    3.87,
+    "#ffffff"
+   ],
+   [
+    11.8,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   16.67
+  ],
+  "sfx": [
+   [
+    15.2,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    15.2,
+    16.5,
+    "*IT UNFOLDS*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 17.39,
+   "words": [
+    [
+     "HOUSE",
+     "green"
+    ]
+   ],
+   "text": "*CAMPING IN A HOUSE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "how did they get REAL HOUSES into a music festival?? 😳 the BOXABL Casita shows up folded, then opens into a whole home @boxabl #Boxabl #FoldableHome #TinyHome",
+  "tt": "real houses at a music festival?? 😳 BOXABL Casitas show up folded in a box @boxabl #Boxabl #FoldableHome #TinyHome",
+  "yt_title": "How Did They Get REAL HOUSES Into a Music Festival?? 😳 #shorts",
+  "yt_desc": "BOXABL Casitas at Camp EDC: queen-size bed, eight foot tall shower, washer dryer and a full-size fridge, in a home that arrives folded and opens up on site. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}

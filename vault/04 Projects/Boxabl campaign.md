@@ -47,3 +47,10 @@ Back to [[START HERE]]
 - Good clean shots: joined home outside 73.5 s, living room 75 s, bedroom 81.6 s, bunk room 83.25 s, patio 68.4 s (right side), three different
   unfolds at 9.0, 10.0 and 11.0 s, building render 447.9 s.
 - Still unused: Casitas at the EDC festival, "a house every 90 minutes".
+
+## Batch 2026-12-30 (one clip)
+- **bx_edc** (`top/edc.mp4`, BOXABL's own Camp EDC reel, with the founder's voice from `tour24.mp4` and `ep6.mp4`): real houses next to the dome tents,
+  the tour inside, then the answer: they arrive folded. Song: midnight-club. The reel has no speech; its unfold (9.45-11.5 s) carries a logo at the
+  top that the square crop leaves out. Do not claim that visitors could rent them: no source says so.
+- `bx_build.py` now always writes BOXABL in capitals and stops a line before the next word starts.
+- Still unused: "a house every 90 minutes" (`inside.mp4` 467-477 s; close to bx_hour, so give it a factory angle).
