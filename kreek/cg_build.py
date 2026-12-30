@@ -6,7 +6,8 @@ Usage: python3 kreek/cg_build.py [name ...]"""
 import json,subprocess,sys
 F='footage/cg/'
 CR={'room':'crop=1080:1080:840:0','face':'crop=620:620:1290:400,scale=1080:1080:flags=lanczos',
-    'pface':'crop=460:656:1400:400,scale=916:1306:flags=lanczos','pscreen':'crop=450:642:0:92,scale=916:1306:flags=lanczos'}   # portrait, for the page layout
+    'pface':'crop=460:656:1400:400,scale=916:1306:flags=lanczos',# director at the desk, then an eased pan to Faith (1.8-2.9 s into the shot)
+    'ppan':"crop=560:798:'660+630*pow(clip((t-1.8)/1.1,0,1),2)*(3-2*clip((t-1.8)/1.1,0,1))':282,scale=916:1306:flags=lanczos",'pscreen':'crop=450:642:0:92,scale=916:1306:flags=lanczos'}   # portrait, for the page layout
 SPLIT='split=2[l{k}][r{k}];[l{k}]crop=320:640:0:110,scale=540:1080:flags=lanczos[L{k}];[r{k}]crop=320:640:1500:420,scale=540:1080:flags=lanczos[R{k}];[L{k}][R{k}]hstack'
 B4=[(5.34,5.80,'Oh,'),(5.85,6.22,'no,'),(6.27,6.78,'no!'),(6.83,7.2,'Please,'),(7.25,7.6,'not'),(7.85,8.42,'that!')]
 CL={
@@ -17,9 +18,9 @@ CL={
         'she’s not just doing the voice, she’s doing the MOVES 😭 Cloud Girl, in theaters January 8! #CloudGirl',
         'Watch Her HANDS When She Voices This Character 🤯 Cloud Girl #shorts',
         'Faith Delaney records Providence in the booth and acts out every move. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts')),
-# page layout after the user's second reference (POV hook, portrait video, no captions, hard cuts: her, the screen, her again)
+# page layout after the user's second reference (POV hook, portrait video, no captions, her, then the director listening, then a pan back to her)
 'cg_pov':dict(gain=5,page=True,hook=['POV: A kid steps up to the mic','and becomes the whole character.'],emoji='1f62d',stake='a kid becomes the character',W={'b4':B4},
-  shots=[('b4',5.26,8.7,'pface'),('b4',3.98,7.7,'pscreen'),('b4',7.7,10.93,'pface')],say=[],
+  shots=[('b4',5.26,8.7,'pface'),('b4',4.12,10.95,'ppan')],say=[],
   post=('one line and she IS the character 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl',
         'wait for her smile at the end 😭 Cloud Girl, in theaters January 8! #CloudGirl',
         'POV: A Kid Steps Up to the Mic and BECOMES the Character 😭 Cloud Girl #shorts',

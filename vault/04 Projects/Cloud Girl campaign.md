@@ -27,3 +27,8 @@ Back to [[START HERE]]
   video (82, 350, 916x1306), left-aligned medium-weight "POV:" hook with one emoji, **no captions**, hard cuts: her close-up, the studio screen, her
   again, end on her smile or the control room. Cfg `"page": True` in `kreek/cg_build.py` (bar cfg `panel`). The reference uses the close-up booth
   footage (b1 / b2, still blocked): **use this layout for the next clips once those download**, with new "POV:" hooks.
+- **User correction (2026-12-30):** in the POV layout cut to the **directors**, not to the movie animation. cg_pov now shows the director at the desk
+  and pans to Faith; their faces are only in the blocked files.
+- **Second copies in the same Drive** (folder "05 In-Booth Recordings", also "quota exceeded" on 2026-12-30): b1 `13i3aphbsiOFjXlc_vub7GBL24qWEp4CE`,
+  b2 `1koPGzI5BLPV2qjw6G96zg6sKGwnW_bCt`, b3 `1nvt0dM_r5KYx4VxUOV4UjDvR6ysltIJv`. Folder "07 Renderings" holds the character turntables.
+- **User (2026-12-30): show the directors and the voice actor more, do not focus on the animation.** Applies to every next Cloud Girl clip.
