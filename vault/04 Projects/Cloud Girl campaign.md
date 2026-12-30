@@ -40,3 +40,6 @@ Back to [[START HERE]]
   instead of staying on the screen (user wants directors and voice actor, not animation).
 - cg_pov also shows the director's note as text ("It sounds like someone reading from a play", his real words, heard in the user's first sample edit). The spoken
   note is not in recording 4 (only laughter after the line); it is probably in b3 "Faith recording 2": use his real voice there once it downloads.
+- **cg_note** (2026-12-30, user's hook "The directors gave her one instruction and she NAILED it"): recording 4 again, 916x1100 page panel with director and Faith in one
+  frame while his real note is on screen, then her take. Third clip from the same take (cg_hands, cg_pov, cg_note): space them out or post one per
+  account, and make no fourth. When b3 downloads, remake this hook with his real voice.

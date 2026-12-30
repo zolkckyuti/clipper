@@ -1,0 +1,218 @@
+{
+ "name": "cg_note",
+ "dur": 10.167,
+ "src_wh": [
+  916,
+  1100
+ ],
+ "cuts": [],
+ "cam": [
+  [
+   0,
+   458,
+   550,
+   1.0,
+   "cut"
+  ],
+  [
+   1.399,
+   458,
+   550,
+   1.0,
+   "cut"
+  ],
+  [
+   4.4657,
+   458,
+   550,
+   1.0,
+   "cut"
+  ],
+  [
+   7.9657,
+   458,
+   550,
+   1.0,
+   "cut"
+  ],
+  [
+   8.699,
+   458,
+   550,
+   1.0,
+   "cut"
+  ]
+ ],
+ "hook": [
+  "The directors gave her one instruction",
+  "and she NAILED it."
+ ],
+ "emoji": "1f62d",
+ "flash": [],
+ "sfx": [],
+ "cut_sfx": 0,
+ "foot": "Cloud Girl, in theaters January 8",
+ "white": true,
+ "panel": [
+  82,
+  350,
+  916,
+  1100
+ ],
+ "cap": {
+  "caps": [
+   {
+    "f0": 3,
+    "f1": 39,
+    "lines": [
+     [
+      {
+       "t": "NOT",
+       "f": 3,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 39,
+    "f1": 93,
+    "lines": [
+     [
+      {
+       "t": "THAT!",
+       "f": 39,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 273,
+    "f1": 303,
+    "lines": [
+     [
+      {
+       "t": "OH",
+       "f": 273,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 303,
+    "f1": 329,
+    "lines": [
+     [
+      {
+       "t": "NO",
+       "f": 303,
+       "c": "cyan"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 329,
+    "f1": 362,
+    "lines": [
+     [
+      {
+       "t": "NO!",
+       "f": 329,
+       "c": "white"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 362,
+    "f1": 387,
+    "lines": [
+     [
+      {
+       "t": "PLEASE",
+       "f": 362,
+       "c": "yellow"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 387,
+    "f1": 423,
+    "lines": [
+     [
+      {
+       "t": "NOT",
+       "f": 387,
+       "c": "green"
+      }
+     ]
+    ]
+   },
+   {
+    "f0": 423,
+    "f1": 477,
+    "lines": [
+     [
+      {
+       "t": "THAT!",
+       "f": 423,
+       "c": "cyan"
+      }
+     ]
+    ]
+   }
+  ],
+  "capY": 912,
+  "capStyle": {
+   "preset": "vipfx_text",
+   "size": 76,
+   "font": "montserrat"
+  }
+ },
+ "dz": [
+  [
+   1.5,
+   4.4,
+   "*THE INSTRUCTION*",
+   "money_lime",
+   null,
+   470
+  ],
+  [
+   1.9,
+   4.4,
+   "\"IT SOUNDS LIKE",
+   "white_yellow_accent",
+   null,
+   580
+  ],
+  [
+   2.2,
+   4.4,
+   "SOMEONE READING",
+   "white_yellow_accent",
+   null,
+   670
+  ],
+  [
+   2.6,
+   4.4,
+   "FROM A PLAY\"",
+   "white_yellow_accent",
+   null,
+   760
+  ],
+  [
+   8.85,
+   10.05,
+   "*NAILED IT*",
+   "money_lime",
+   null,
+   1290
+  ]
+ ]
+}

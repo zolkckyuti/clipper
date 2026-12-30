@@ -1,0 +1,137 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "cg_note",
+ "src": "footage/cg/cg_note_mix.mkv",
+ "words": [
+  "footage/cg/cg_note_mix.words.json"
+ ],
+ "ae_cc": [
+  "QUALITY_CC",
+  0.35
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   10.1667
+  ]
+ ],
+ "cut_ok": [
+  0,
+  10.1667
+ ],
+ "bar": {
+  "white": true,
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": false,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cut_sfx": 0,
+  "sfx": [],
+  "cam": [
+   [
+    0,
+    458,
+    550,
+    1.0,
+    "cut"
+   ],
+   [
+    1.4,
+    458,
+    550,
+    1.0,
+    "cut"
+   ],
+   [
+    4.467,
+    458,
+    550,
+    1.0,
+    "cut"
+   ],
+   [
+    7.967,
+    458,
+    550,
+    1.0,
+    "cut"
+   ],
+   [
+    8.7,
+    458,
+    550,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [],
+  "cuts": [],
+  "hook": [
+   "The directors gave her one instruction",
+   "and she NAILED it."
+  ],
+  "emoji": "1f62d",
+  "hook_stake": "one instruction, nailed",
+  "foot": "Cloud Girl, in theaters January 8",
+  "retention_ok": true,
+  "callouts": [
+   [
+    1.5,
+    4.4,
+    "*THE INSTRUCTION*",
+    "money_lime",
+    470
+   ],
+   [
+    1.9,
+    4.4,
+    "\"IT SOUNDS LIKE",
+    "white_yellow_accent",
+    580
+   ],
+   [
+    2.2,
+    4.4,
+    "SOMEONE READING",
+    "white_yellow_accent",
+    670
+   ],
+   [
+    2.6,
+    4.4,
+    "FROM A PLAY\"",
+    "white_yellow_accent",
+    760
+   ],
+   [
+    8.85,
+    10.05,
+    "*NAILED IT*",
+    "money_lime",
+    1290
+   ]
+  ],
+  "panel": [
+   82,
+   350,
+   916,
+   1100
+  ],
+  "no_caps": true
+ },
+ "post": {
+  "ig": "one instruction from the directors… and then she does THIS 😭 Faith Delaney voices Providence in Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl",
+  "tt": "the directors said ONE thing and she nailed it 😭 Cloud Girl, in theaters January 8! #CloudGirl",
+  "yt_title": "The Directors Gave Her ONE Instruction… and She NAILED It 😭 Cloud Girl #shorts",
+  "yt_desc": "Faith Delaney in the recording booth as Providence, with the directors watching behind the glass. Cloud Girl, in theaters January 8, 2027.\n\n#CloudGirl #shorts"
+ }
+}
