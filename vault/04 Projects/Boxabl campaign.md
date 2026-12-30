@@ -68,3 +68,14 @@ Back to [[START HERE]]
   brand's flag at 790.4 s. Still unused: "stack them up to five stories" (560-575 s), the forklift pockets (259-285 s), the giant window and back yard door.
 - Audience rule, rechecked in the brief: 40 % T1 (US, UK, CA, AUS); no age or gender rule.
 - `tools/popup_img.py` hung on Wikimedia's rate limit (429); emoji from the repo were used instead.
+
+## Batch 2026-12-30 (Elon Musk clip; Speed and MrBeast asked for)
+- **bx_elon**: Elon Musk on the Full Send Podcast ("I actually have a BOXABL", "I don't actually stay in the BOXABL", "I use the BOXABL as my guest house")
+  over the brand's own film of the delivery to SpaceX. Song: lose-you-adturnup. Files in `footage/boxabl/elon/`: `clip` (640x352, whole talk), `guest` and
+  `hot` (1080x1920, sharp), `deliver` (the delivery and unfold; a QR code shows at 26-28 s, leave it out). Avoid the "hot boxing" line and the talk about
+  his other small house: that one is not a BOXABL.
+- **IShowSpeed and MrBeast are not in the approved footage** (checked 2026-12-30): no file name in the brand's Drive (every subfolder, about 14,000 entries)
+  or in the content doc names them, none of the 50 numbered "Most Viewed Shorts" shows or mentions them, and a web search found no BOXABL video with either.
+  Files called "Speed" are about install speed. Their own videos are not approved, so do not use them, and never suggest that they back BOXABL.
+- Stars who are in the approved footage: Elon Musk, FaZe Rug, Post Malone, Airrack, Joe Rogan, Graham Stephan, Enes Yilmazer.
+- The newer brief (PDF in the Drive) says that a Casita unfolding on top of a clip from a most viewed video tends to go viral.

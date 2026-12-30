@@ -72,6 +72,14 @@ CL={
   ('inside',226.86,230.04,[(1.2,'top/07',2.95,.9,540),(None,'inside',780.4,1,1250)]),
   ('inside',230.4,233.14,[(1.3,'inside',885.7,1,800),(None,'inside',790.45,.6,1150)])],
  say=[(1,0.05,1.0,'*INSIDE THE WALL*','money_lime')],emo={'HOT':'1f525','NASTY,':'1f922','POUNDS':'1f92f','THERMOS':'1f62e'},acc=['250','POUNDS','NASTY,','THERMOS','IGLOO'],end='*YOU LIVE IN A THERMOS*'),
+ 'bx_elon':dict(music='lose-you-adturnup',gain=.06,hook=['Elon Musk owns this FOLDING house','so who actually SLEEPS in it??'],emoji='1f633',stake='Elon Musk folding house',foot='BOXABL foldable homes',lines=[
+  ('elon-clip',9.1,12.84,[(1.35,'elon-clip',9.32,.8,1240),(1.2,'elon-deliver',2.2,1,1000),(None,'elon-deliver',12.3,1.5,960)]),
+  ('elon-clip',60.74,61.56,[(None,'elon-deliver',14.6,1.5,960)]),
+  ('elon-clip',63.14,63.72,[(None,'elon-clip',63.33,.81,1240)]),
+  ('elon-clip',68.66,69.68,[(None,'elon-deliver',19.0,.7,960)]),
+  ('elon-guest',0.0,2.44,[(1.95,None,0,1,540),(None,'elon-guest',2.0,1,540)]),
+  ('elon-hot',1.76,6.2,[(1.5,None,0,1,540),(1.2,'elon-deliver',32.0,1,960),(1.0,'elon-deliver',35.0,1,960),(None,'elon-deliver',20.6,.6,960)])],
+ say=[(3,0.05,1.2,'*WAIT… WHAT??*','money_lime')],emo={'PROTOTYPE':'1f680','STAY':'1f92f'},acc=['PROTOTYPE','GUEST','HOUSE.','FRIEND'],end='*ELON\'S GUEST HOUSE*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -95,6 +103,9 @@ POST={
 'bx_press':('they crush these walls with 250,000 POUNDS of pressure 😳 so living in a BOXABL home is basically living in a thermos @boxabl #Boxabl #FoldableHome #TinyHome',
   'why do they crush the walls with 250,000 pounds?? 😳 BOXABL foldable homes @boxabl #Boxabl #FoldableHome #TinyHome','They Crush These Walls With 250,000 POUNDS… Why?? 😳 #shorts',
   'Inside the BOXABL factory: steel, concrete and insulation get pressed together with about 250,000 pounds of pressure, then become the walls of a foldable home. The tour guide compares it to living in a thermos. From Enes Yilmazer’s BOXABL factory tour. @boxabl'),
+'bx_elon':('Elon Musk owns a BOXABL home but he doesn’t even stay in it 😳 it’s his GUEST house @boxabl #Boxabl #ElonMusk #FoldableHome',
+  'who actually sleeps in Elon Musk’s folding house?? 😳 BOXABL Casita @boxabl #Boxabl #ElonMusk #FoldableHome','Elon Musk Owns This FOLDING House… So Who Sleeps in It?? 😳 #shorts',
+  'Elon Musk says he has a prototype BOXABL in South Texas, but he doesn’t stay in it: he uses it as his guest house. With BOXABL’s own footage of the delivery and the unfold. Interview: Full Send Podcast. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0
@@ -117,7 +128,7 @@ def build(n):
             q=round(d-p,4) if sd is None or i==len(shots)-1 else round(round(min(sd,d-p)*30)/30,4)
             v,t,sp=(v,t,sp) if v else (s,a0+p,1)
             inp+=['-ss',f'{t:.3f}','-t',f'{q*sp+.3:.3f}','-i',F+v+'.mp4']
-            crop='crop=1080:1080:0:450' if v.startswith('top/') else f'scale=1920:1080,crop=1080:1080:{min(840,max(0,cx-540))}:0'
+            crop='crop=1080:1080:0:450' if v.startswith('top/') else 'crop=1080:1080:0:300' if v in ('elon-guest','elon-hot') else f'scale=1920:1080,crop=1080:1080:{min(840,max(0,cx-540))}:0'
             vf.append(f"[{k}:v]{crop},setsar=1,setpts=(PTS-STARTPTS)/{sp},fps=30,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={round(q*30)},setpts=PTS-STARTPTS[v{len(vf)+1}]"); k+=1
             if T+p>0: cuts.append(round(T+p,3))
             p=round(p+q,4)

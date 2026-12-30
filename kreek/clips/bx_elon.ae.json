@@ -1,0 +1,192 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_elon",
+ "src": "footage/boxabl/bx_elon_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_elon_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   16.3667
+  ]
+ ],
+ "cut_ok": [
+  0,
+  16.3667
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "lose-you-adturnup",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ]
+  ],
+  "cuts": [
+   1.333,
+   2.533,
+   4.3,
+   5.7,
+   6.967,
+   8.433,
+   10.367,
+   11.133,
+   12.633,
+   13.833,
+   14.833
+  ],
+  "hook": [
+   "Elon Musk owns this FOLDING house",
+   "so who actually SLEEPS in it??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "Elon Musk folding house",
+  "foot": "BOXABL foldable homes",
+  "accent": [
+   "PROTOTYPE",
+   "GUEST",
+   "HOUSE.",
+   "FRIEND"
+  ],
+  "emoji_words": {
+   "PROTOTYPE": "1f680",
+   "STAY": "1f92f"
+  },
+  "pop_words": {},
+  "flash": [
+   [
+    5.7,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   11.13
+  ],
+  "sfx": [
+   [
+    7.02,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    7.02,
+    8.22,
+    "*WAIT… WHAT??*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 15.63,
+   "words": [
+    [
+     "HOUSE",
+     "green"
+    ]
+   ],
+   "text": "*ELON'S GUEST HOUSE*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "Elon Musk owns a BOXABL home but he doesn’t even stay in it 😳 it’s his GUEST house @boxabl #Boxabl #ElonMusk #FoldableHome",
+  "tt": "who actually sleeps in Elon Musk’s folding house?? 😳 BOXABL Casita @boxabl #Boxabl #ElonMusk #FoldableHome",
+  "yt_title": "Elon Musk Owns This FOLDING House… So Who Sleeps in It?? 😳 #shorts",
+  "yt_desc": "Elon Musk says he has a prototype BOXABL in South Texas, but he doesn’t stay in it: he uses it as his guest house. With BOXABL’s own footage of the delivery and the unfold. Interview: Full Send Podcast. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
