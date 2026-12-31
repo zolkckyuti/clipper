@@ -11,3 +11,5 @@ The game's name comes from the cover files and the sign in the game's lobby. No 
 - The opponents have bot-like names, so the clip never says "real players".
 - Rendering a full 9:16 clip near 20 s fails when the disk has under about 10 GB free (Chrome caches every frame). Use `kreek/rend_split.sh <name>`: two parts with
   lossless sound, then joined. Never run two `prep_ae.py` at once: they share a temp file and one clip gets the other's picture.
+- **na_crazy** (New Year batch 2026-12-31, "just keeps getting CRAZIER"): shotgun, minigun, mega cannon, NIGHT RIFT (`30`), METEOR (`32`), then HAPPY NEW YEAR. funk-do-balkan. 128 credits.
+  A "gravity turns off" line was cut from the voice: `07` is named low gravity, but nothing on screen says so.

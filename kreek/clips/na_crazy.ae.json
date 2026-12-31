@@ -1,0 +1,289 @@
+{
+ "name": "na_crazy",
+ "src": "footage/show/na_crazy_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   15.1
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/na_crazy.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1050,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    0.933,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.9,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.833,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.6,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.867,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.467,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    6.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.1,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.6,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.1,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.133,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.433,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.68,
+    1.16
+   ],
+   [
+    2.02,
+    1.06
+   ],
+   [
+    3.28,
+    1.16
+   ],
+   [
+    3.93,
+    1.16
+   ],
+   [
+    4.68,
+    1.16
+   ],
+   [
+    5.23,
+    1.16
+   ],
+   [
+    5.59,
+    1.12
+   ],
+   [
+    6.72,
+    1.16
+   ],
+   [
+    7.22,
+    1.08
+   ],
+   [
+    8.72,
+    1.12
+   ],
+   [
+    10.84,
+    1.16
+   ],
+   [
+    11.25,
+    1.08
+   ],
+   [
+    12.12,
+    1.12
+   ],
+   [
+    13.55,
+    1.08
+   ]
+  ],
+  "cuts": [
+   0.933,
+   1.9,
+   2.833,
+   3.6,
+   4.267,
+   4.867,
+   5.467,
+   6.267,
+   7.1,
+   8.6,
+   10.1,
+   11.133,
+   12.0,
+   12.733,
+   13.433
+  ],
+  "flash": [
+   [
+    2.833,
+    "#ffffff"
+   ],
+   [
+    4.267,
+    "#ff2a2a"
+   ],
+   [
+    5.467,
+    "#ffd400"
+   ],
+   [
+    7.1,
+    "#ffffff"
+   ],
+   [
+    10.1,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   6.267
+  ],
+  "callouts": [
+   [
+    13.47,
+    15.1,
+    "*HAPPY NEW YEAR*",
+    "ending_gold_sweep",
+    700
+   ]
+  ],
+  "hook": [
+   "this Roblox game just keeps",
+   "getting CRAZIER"
+  ],
+  "emoji": "1f633",
+  "foot": "Search NEON ARENA on Roblox",
+  "pops": [],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "full": true,
+  "hook_y": 400,
+  "foot_y": 1545,
+  "build_up": false,
+  "hook_stake": "what the next weapon is",
+  "dz_words": {
+   "CRAZIER": "yellow_shine",
+   "SHOTGUN": "yellow_shine",
+   "MINIGUN": "yellow_shine",
+   "MEGA": "aura_crimson_bevel",
+   "CANNON": "aura_crimson_bevel",
+   "NIGHT": "cyan_italic",
+   "METEOR": "aura_crimson_bevel",
+   "NEON": "money_lime",
+   "ARENA": "money_lime"
+  }
+ },
+ "post": {
+  "ig": "this Roblox game just keeps getting crazier 😳 Happy New Year! 🎆\n\nGame name: Neon Arena\nSearch it on Roblox 🎮\n\n#roblox #robloxfps #neonarena #robloxgames",
+  "tt": "nah this roblox game keeps getting crazier 😳 happy new year 🎆 Game name: Neon Arena, search it on Roblox 🎮 #roblox #robloxfps #neonarena #robloxgames",
+  "yt_title": "This Roblox Game Keeps Getting CRAZIER 😳 Neon Arena",
+  "yt_desc": "Shotgun, minigun, mega cannon, night rifts and meteors. Happy New Year!\n\nGame name: Neon Arena\nSearch it on Roblox.\n\n#roblox #robloxfps #neonarena #robloxgames #shorts"
+ }
+}

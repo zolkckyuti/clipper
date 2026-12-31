@@ -38,3 +38,7 @@ The user asked for three more with a hook like "This new roblox game is tuff". F
 - `aero_build.py` full-frame segments take `zm` (zoom on the crosshair) for long throws where the target is tiny.
 - **Black bars back on cold and intense (user 2026-12-30):** `kr_cold_bars` and `kr_intense_bars` replace the full-screen versions (`bars()` in `kr_build.py`: same cut, voice and song, framed for the
   1080x1080 panel). kr_tuff stays full screen. Post only one version of each.
+
+## New Year clip 2026-12-31
+- **kr_again** ("is way too ADDICTING"): one kill, another, a death (`c674` 0.95), then "one more" again and again; closes on the game's own logo (`b655` 5.0) with HAPPY NEW YEAR and the search line.
+  Black bars (the user's latest choice for this campaign). montagem-pegadora. 142 credits.

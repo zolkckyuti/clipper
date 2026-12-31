@@ -90,8 +90,17 @@ def bars(n,cx={}):
         s.update(px=None,k='z' if s.get('zm') else 'l',cx=960 if s.get('zm') else round(min(1380,max(540,f*1920)))); s.pop('zm',None)
     c.update(say_y=560,end_y=560,bar=dict(CAP,build_up=False)); return c
 CL['kr_cold_bars']=bars('kr_cold'); CL['kr_intense_bars']=bars('kr_intense')
+# New Year set (user 2026-12-31): "one more" story in the black bars; the death is c674, the respawn card 15b0
+CL['kr_again']=dict(m=('montagem-pegadora',17.1),mv=.2,gv=.4,drop=None,vo='kreek/clips/kr_again.vo',emo=[],
+ seg=[c('f0fb',1.2,.92),c('95cc',7.2,.95),c('22e9',.95,.98),c('15c5',.45,.95),c('15c5',3.0,1.1),w('c674',.05,1.25),w('15b0',3.0,1.05),w('7bcd',4.2,.9),w('ab0c',2.3,.8),w('2e52',11.1,1.0),c('dc52',3.1,1.65,.75),c('492d',2.1,1.0),
+  c('13e1',10.6,1.15),c('14f2',5.7,1.05),c('22e9',2.4,1.25),c('b655',5.0,1.4)],
+ kills=[(1,7.75),(3,1.07),(4,3.73),(7,4.87),(8,2.8),(9,11.9),(10,4.13),(11,2.87)],flash_cuts=[2,4,6,7,8,9,11],
+ say=[(15,5.02,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=620,
+ dz_words=dict(KW,ADDICTING='yellow_shine',DIE='aura_crimson_bevel',MORE='yellow_shine',LAST='aura_crimson_bevel'),
+ hook=['this new Roblox game','is way too ADDICTING'],emoji='1f62d',stake='why nobody can stop at one round',bar=CAP)
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
 POST={
+'kr_again':('this new Roblox game is way too addicting 😭 Happy New Year! 🎆','this new roblox game is way too addicting 😭 okay last one… happy new year 🎆','This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals','“Okay, last one.” It was not the last one. Happy New Year!'),
 'kr_boys':('Roblox games to play with the boys 🔥','Roblox games to play with the boys 🔥','Roblox Games To Play With THE BOYS 🔥 Knife Rivals','1v1 your best friend, team up all the way to 4v4, or fight everyone in Deathmatch.'),
 'kr_good':('this game is so good 🔥','nah this game is so good 🔥','This New Roblox Game Is SO GOOD 🔥 Knife Rivals','It plays like an FPS with only knives: slash up close, throw from range, and a headshot is an instant kill.'),
 'kr_throw':('you can throw your knife across the whole map 😳','bro got them from across the MAP 😳','You Can THROW Your Knife Across The Map 😳 Knife Rivals','Every kill in this video is a thrown knife.'),

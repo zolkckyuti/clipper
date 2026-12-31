@@ -1,0 +1,295 @@
+{
+ "name": "kr_again",
+ "src": "footage/kr/kr_again_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.4
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_again.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1065,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.133,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.567,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.567,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.767,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.48,
+    1.16
+   ],
+   [
+    1.99,
+    1.06
+   ],
+   [
+    3.49,
+    1.16
+   ],
+   [
+    4.53,
+    1.16
+   ],
+   [
+    5.02,
+    1.06
+   ],
+   [
+    6.25,
+    1.08
+   ],
+   [
+    7.87,
+    1.16
+   ],
+   [
+    8.6,
+    1.16
+   ],
+   [
+    9.7,
+    1.16
+   ],
+   [
+    11.27,
+    1.16
+   ],
+   [
+    12.34,
+    1.16
+   ],
+   [
+    12.69,
+    1.08
+   ],
+   [
+    13.82,
+    1.12
+   ],
+   [
+    14.89,
+    1.06
+   ],
+   [
+    16.12,
+    1.08
+   ]
+  ],
+  "cuts": [
+   0.933,
+   1.867,
+   2.867,
+   3.8,
+   4.9,
+   6.133,
+   7.2,
+   8.1,
+   8.9,
+   9.9,
+   11.567,
+   12.567,
+   13.7,
+   14.767,
+   16.0
+  ],
+  "flash": [
+   [
+    2.867,
+    "#ffffff"
+   ],
+   [
+    4.9,
+    "#ff2a2a"
+   ],
+   [
+    7.2,
+    "#ffd400"
+   ],
+   [
+    8.1,
+    "#ffffff"
+   ],
+   [
+    8.9,
+    "#ff2a2a"
+   ],
+   [
+    9.9,
+    "#ffd400"
+   ],
+   [
+    12.567,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   8.1
+  ],
+  "callouts": [
+   [
+    16.02,
+    17.4,
+    "*HAPPY NEW YEAR*",
+    "ending_gold_sweep",
+    620
+   ]
+  ],
+  "hook": [
+   "this new Roblox game",
+   "is way too ADDICTING"
+  ],
+  "emoji": "1f62d",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "why nobody can stop at one round",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "dz_words": {
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime",
+   "ADDICTING": "yellow_shine",
+   "DIE": "aura_crimson_bevel",
+   "MORE": "yellow_shine",
+   "LAST": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "this new Roblox game is way too addicting 😭 Happy New Year! 🎆\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "this new roblox game is way too addicting 😭 okay last one… happy new year 🎆 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals",
+  "yt_desc": "“Okay, last one.” It was not the last one. Happy New Year!\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

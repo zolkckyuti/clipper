@@ -1,0 +1,311 @@
+{
+ "name": "lo_race",
+ "src": "footage/lo/lo_race_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/lo_race.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1390,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.2,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.567,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.533,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.433,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.767,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.5,
+    760,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.45,
+    1.16
+   ],
+   [
+    1.32,
+    1.12
+   ],
+   [
+    2.52,
+    1.06
+   ],
+   [
+    3.92,
+    1.08
+   ],
+   [
+    4.92,
+    1.16
+   ],
+   [
+    6.82,
+    1.06
+   ],
+   [
+    7.82,
+    1.16
+   ],
+   [
+    8.65,
+    1.12
+   ],
+   [
+    10.15,
+    1.06
+   ],
+   [
+    11.58,
+    1.16
+   ],
+   [
+    12.87,
+    1.16
+   ],
+   [
+    13.12,
+    1.06
+   ],
+   [
+    14.02,
+    1.08
+   ],
+   [
+    14.89,
+    1.12
+   ],
+   [
+    15.82,
+    1.06
+   ],
+   [
+    16.72,
+    1.08
+   ],
+   [
+    17.62,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.2,
+   2.4,
+   3.8,
+   4.867,
+   6.7,
+   7.567,
+   8.533,
+   10.033,
+   11.433,
+   12.267,
+   13.0,
+   13.9,
+   14.767,
+   15.7,
+   16.6,
+   17.5
+  ],
+  "flash": [
+   [
+    2.4,
+    "#ffffff"
+   ],
+   [
+    4.867,
+    "#ff2a2a"
+   ],
+   [
+    7.567,
+    "#ffd400"
+   ],
+   [
+    8.533,
+    "#ffffff"
+   ],
+   [
+    11.433,
+    "#ff2a2a"
+   ],
+   [
+    13.0,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   11.433
+  ],
+  "callouts": [
+   [
+    17.52,
+    18.6,
+    "*HAPPY NEW YEAR*",
+    "ending_gold_sweep",
+    600
+   ]
+  ],
+  "hook": [
+   "first to 40 KILLS wins…",
+   "can you do it?"
+  ],
+  "emoji": "1f480",
+  "foot": "LOADOUT is out now on Roblox\nJoin: discord.gg/xEZvqu5sxR",
+  "pops": [],
+  "hook_stake": "a whole match, from 4 kills to 40",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "foot_y": 1545,
+  "build_up": false,
+  "dz_words": {
+   "LOADOUT": "money_lime",
+   "DISCORD": "cyan_italic",
+   "PEAK": "yellow_shine",
+   "FORTY": "aura_crimson_bevel",
+   "FOUR": "money_lime",
+   "ELEVEN": "money_lime",
+   "UNSTOPPABLE": "aura_crimson_bevel",
+   "SIXTEEN": "money_lime",
+   "TWENTYFOUR": "money_lime",
+   "THREE": "aura_crimson_bevel",
+   "KNIFE": "aura_crimson_bevel",
+   "GAME": "yellow_shine",
+   "OVER": "yellow_shine"
+  }
+ },
+ "post": {
+  "ig": "first to 40 kills wins… and nobody else had more than 4 💀 Happy New Year! 🎆\n\nLOADOUT is out now on Roblox 🎮 Join the Discord: discord.gg/xEZvqu5sxR\n\n#loadout #roblox #robloxfps #fps",
+  "tt": "first to 40 kills wins… can you do it? 💀 happy new year 🎆 LOADOUT is out now on Roblox, join the Discord: discord.gg/xEZvqu5sxR #loadout #roblox #robloxfps #fps",
+  "yt_title": "First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT",
+  "yt_desc": "One full free for all, from 4 kills to the winning 40th. Happy New Year!\n\nLOADOUT is out now on Roblox. Join the Discord: https://discord.gg/xEZvqu5sxR\nPlay: https://www.roblox.com/games/133631737605854/LOADOUT\n\n#loadout #roblox #robloxfps #fps"
+ }
+}

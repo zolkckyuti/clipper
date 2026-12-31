@@ -22,3 +22,9 @@ The user asked for three showcase clips with a hook like "This Roblox FPS game i
 - **lo_good** ("is SO GOOD"): weapon shop, first to 40, sniper, UZI, knife, duels menu. montagem-pegadora.
 - **lo_streak** ("is so good, it calls you a CHEATER"): every killstreak name in order, each pop-up on its voice line. midnight-club.
 - **lo_guns** ("is so UNDERRATED"): one weapon per line. tak-tak.
+
+## New Year batch 2026-12-31
+The user asked for two more showcases that make people want to play, ending on "HAPPY NEW YEAR". Black bars, voice E (153 + 138 credits).
+- **lo_race** ("first to 40 KILLS wins… can you do it?"): one real free for all, numbers read off its scoreboard: 4 (`ba46`), 11 (`f522`), 16 (`419d` 11.4), 24 with the next best on 3 (`f2c5`),
+  knife (`2496`), 39 CHEATING (`f7bb`), GAME OVER (`f873` 7.7). vem-pere-reka. A second full match is unused: `6ffd` 0 kills to `4166` 40.
+- **lo_scout** ("the SNIPER is so SATISFYING"): Scout kills the game labels HEADSHOT (`322e` 11.3, `6dc4` 14.45, `fb65` 8.4), then the 5 streak (`917a`). blue-yung-kai.

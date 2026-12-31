@@ -413,3 +413,4 @@
 - Batch 2026-12-30 (Knife Rivals, tuff): This New Roblox Game Is TUFF 🔥 · This New Roblox Game Is COLD 💀 · This New Roblox Game Is Way Too INTENSE 😳
 - Batch 2026-12-30 (LOADOUT): This Roblox FPS Game Is SO GOOD 🔥 · This Roblox FPS Game Calls You a CHEATER 💀 · This Roblox FPS Game Is So UNDERRATED 😳
 - Batch 2026-12-31 (Boxabl, Elon): Elon Musk Got This GIANT BOX at SpaceX… What’s Inside?? 😳
+- Batch 2026-12-31 (New Year): This Roblox Game Keeps Getting CRAZIER 😳 Neon Arena · This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals · First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT · The SNIPER in This Roblox FPS Is So SATISFYING 🤯 LOADOUT
