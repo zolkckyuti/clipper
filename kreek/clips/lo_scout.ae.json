@@ -238,6 +238,12 @@
   ],
   "foot_y": 1545,
   "build_up": false,
+  "cap_off": [
+   [
+    15.7,
+    99
+   ]
+  ],
   "dz_words": {
    "LOADOUT": "money_lime",
    "DISCORD": "cyan_italic",

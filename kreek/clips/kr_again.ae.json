@@ -276,6 +276,12 @@
    "cyan_italic",
    "white_yellow_accent"
   ],
+  "cap_off": [
+   [
+    15.95,
+    99
+   ]
+  ],
   "dz_words": {
    "KNIFE": "money_lime",
    "RIVALS": "money_lime",

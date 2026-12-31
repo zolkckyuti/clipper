@@ -31,14 +31,14 @@ CL['lo_guns']=dict(VO,m=('tak-tak',10.0),vo='kreek/clips/lo_guns.vo',
  hook=['this Roblox FPS game','is so UNDERRATED'],emoji='1f633',stake='every weapon in one video')
 # New Year set (user 2026-12-31). lo_race: one free for all to 40, every number read off its scoreboard (4, 11, 16, 24 with the next best on 3, 39, GAME OVER). lo_scout: kills the game itself labels HEADSHOT
 ab.C.update(b='1760:990:272:0')   # the score row, close up
-CL['lo_race']=dict(VO,m=('vem-pere-reka',21.3),vo='kreek/clips/lo_race.vo',
+CL['lo_race']=dict(dict(VO,bar=dict(BAR,cap_off=[[17.45,99]])),m=('vem-pere-reka',21.3),vo='kreek/clips/lo_race.vo',
  seg=[c('2496',5.5,1.2),c('2e6c',2.7,1.2),c('9b67',6.5,1.4,1,960,'t'),c('ba46',10.6,1.05,1,960,'t'),c('f522',0,1.85,1,960,'t'),c('419d',10.95,.87,1,960,'t'),c('f2c5',10.4,.95,1,960,'t'),c('f2c5',11.35,1.5,1,960,'b'),c('2496',2.95,1.4),
   c('f7bb',.35,.85,1,960,'t'),c('f873',6.85,.73,1,960,'t'),c('f873',7.6,.9,1,960,'t'),c('9b67',9.3,.85),c('2496',7.8,.95),c('f522',11.5,.9),c('419d',5.8,.9),c('ec0b',6.0,1.1,1,760)],
  kills=[(0,5.95),(4,.05),(6,10.65),(9,.5),(10,7.45)],flash_cuts=[1,3,5,6,8,10],
  say=[(16,6.02,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,
  dz_words=dict(KW,PEAK='yellow_shine',FORTY='aura_crimson_bevel',FOUR='money_lime',ELEVEN='money_lime',UNSTOPPABLE='aura_crimson_bevel',SIXTEEN='money_lime',TWENTYFOUR='money_lime',THREE='aura_crimson_bevel',KNIFE='aura_crimson_bevel',GAME='yellow_shine',OVER='yellow_shine'),
  hook=['first to 40 KILLS wins…','can you do it?'],emoji='1f480',stake='a whole match, from 4 kills to 40')
-CL['lo_scout']=dict(VO,m=('blue-yung-kai',60.0),vo='kreek/clips/lo_scout.vo',
+CL['lo_scout']=dict(dict(VO,bar=dict(BAR,cap_off=[[15.7,99]])),m=('blue-yung-kai',60.0),vo='kreek/clips/lo_scout.vo',
  seg=[c('2ea7',2.45,1.3),c('c9df',5.35,1.35),c('50d4',2.2,1.2),c('322e',10.2,1.85),c('6dc4',13.75,1.4),c('fb65',7.05,2.1),c('3bb3',4.6,.75),c('917a',7.2,1.65),c('a353',8.2,1.0),c('2ea7',6.8,1.0),c('4bd8',9.2,1.05),c('322e',3.2,1.05),c('a3b9',3.6,1.4,.8,760)],
  kills=[(1,6.4),(3,11.32),(4,14.45),(5,8.42),(6,4.95),(7,7.6)],flash_cuts=[1,2,3,4,5,6],
  say=[(12,3.62,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,

@@ -97,7 +97,7 @@ CL['kr_again']=dict(m=('montagem-pegadora',17.1),mv=.2,gv=.4,drop=None,vo='kreek
  kills=[(1,7.75),(3,1.07),(4,3.73),(7,4.87),(8,2.8),(9,11.9),(10,4.13),(11,2.87)],flash_cuts=[2,4,6,7,8,9,11],
  say=[(15,5.02,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=620,
  dz_words=dict(KW,ADDICTING='yellow_shine',DIE='aura_crimson_bevel',MORE='yellow_shine',LAST='aura_crimson_bevel'),
- hook=['this new Roblox game','is way too ADDICTING'],emoji='1f62d',stake='why nobody can stop at one round',bar=CAP)
+ hook=['this new Roblox game','is way too ADDICTING'],emoji='1f62d',stake='why nobody can stop at one round',bar=dict(CAP,cap_off=[[15.95,99]]))
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
 POST={
 'kr_again':('this new Roblox game is way too addicting 😭 Happy New Year! 🎆','this new roblox game is way too addicting 😭 okay last one… happy new year 🎆','This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals','“Okay, last one.” It was not the last one. Happy New Year!'),

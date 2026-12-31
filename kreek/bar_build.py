@@ -33,7 +33,7 @@ _sp = []   # a merged or fixed token with several words ("To the moon") shows wo
 for w in P['words']:
     tk = w['t'].split(); d_ = (w['b'] - w['a']) / max(1, len(tk))
     _sp += [dict(w, t=t, a=round(w['a'] + i * d_, 3), b=round(w['a'] + (i + 1) * d_, 3)) for i, t in enumerate(tk)]
-P['words'] = _sp
+P['words'] = [w for w in _sp if not any(a <= w['a'] < b for a, b in B.get('cap_off', []))]   # cap_off: [[t0, t1]] no speech captions where a callout already shows the line
 words = [(w['a'], w['b'], w['t']) for w in P['words'] if w['t'].strip()]
 caps = build_caps(S, [dict(t0=0.0, dur=P['dur'], words=words, S={})], FPS)
 for i, c in enumerate(caps):   # fill the cycle where no key colour was set

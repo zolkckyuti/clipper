@@ -18,9 +18,9 @@ CL['na_giant']=dict(FULL,m=('acido-iii',64.1),vo='kreek/clips/na_giant.vo',
 # New Year set (user 2026-12-31): weapons, night rift and meteor, each named in the HUD; ends on the greeting
 CL['na_crazy']=dict(FULL,m=('funk-do-balkan',12.0),vo='kreek/clips/na_crazy.vo',
  seg=[fs('15',1.95,2.9,.95),fs('02',1.0,1.95,.95),fs('30',8.3,9.2,.95),fs('10',2.1,3.1,.75),fs('10',9.1,9.8,.65),fs('16',1.95,2.75,.6),fs('16',6.0,6.75,.6),fs('15',4.5,5.4,.8),fs('15',7.75,8.6,.85),fs('30',.2,1.8,1.5),
-  fs('32',.2,1.25,1.5),fs('32',1.25,2.6,1.05),fs('31',4.1,4.9,.85),fs('11',.9,1.75,.75),fs('14',6.95,7.75,.7),fs('15',9.65,10.85,1.65)],
- kills=[(1,1.75),(3,2.7),(4,9.45),(5,2.5),(6,6.45),(8,8.2),(11,2.2)],flash_cuts=[2,4,6,8,10],
- say=[(15,9.68,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],
+  fs('32',.2,1.25,1.5),fs('32',1.25,2.6,1.05),fs('31',4.1,4.9,.85),fs('11',.9,1.75,.75),fs('14',6.95,7.75,.7),fs('30',3.25,4.9,1.65)],
+ bar=dict(cap_off=[[13.2,99]]),kills=[(1,1.75),(3,2.7),(4,9.45),(5,2.5),(6,6.45),(8,8.2),(11,2.2)],flash_cuts=[2,4,6,8,10],
+ say=[(15,3.28,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],
  dz_words={'CRAZIER':'yellow_shine','SHOTGUN':'yellow_shine','MINIGUN':'yellow_shine','MEGA':'aura_crimson_bevel','CANNON':'aura_crimson_bevel','NIGHT':'cyan_italic','METEOR':'aura_crimson_bevel','NEON':'money_lime','ARENA':'money_lime'},
  hook=['this Roblox game just keeps','getting CRAZIER'],emoji='1f633',stake='what the next weapon is')
 TAG='#roblox #robloxfps #neonarena #robloxgames'
