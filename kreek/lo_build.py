@@ -46,7 +46,7 @@ CL['lo_scout']=dict(dict(VO,bar=dict(BAR,cap_off=[[15.7,99]])),m=('blue-yung-kai
  hook=['the SNIPER in this FPS game','is so SATISFYING'],emoji='1f92f',stake='headshots at every range')
 TAG='#loadout #roblox #robloxfps #fps'; URL='https://www.roblox.com/games/133631737605854/LOADOUT'; DC='discord.gg/xEZvqu5sxR'
 POST={
-'lo_race':('first to 40 kills wins… and nobody else had more than 4 💀 Happy New Year! 🎆','first to 40 kills wins… can you do it? 💀 happy new year 🎆','First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT','One full free for all, from 4 kills to the winning 40th. Happy New Year!'),
+'lo_race':('first to 40 kills wins… and nobody else had more than 5 💀 Happy New Year! 🎆','first to 40 kills wins… can you do it? 💀 happy new year 🎆','First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT','One full free for all, from 4 kills to the winning 40th. Happy New Year!'),
 'lo_scout':('the sniper in this Roblox FPS game is so satisfying 🤯 Happy New Year! 🎆','the sniper in this roblox fps game is SO satisfying 🤯 happy new year 🎆','The SNIPER in This Roblox FPS Is So SATISFYING 🤯 LOADOUT','Far away, running, or staring right at you: headshot. Happy New Year!'),
 'lo_good':('this Roblox FPS game is so good 🔥','nah this roblox fps game is so good 🔥','This Roblox FPS Game Is SO GOOD 🔥 LOADOUT','Pick your guns, race to 40 kills, or duel from 1v1 up to 4v4.'),
 'lo_streak':('this Roblox FPS game called him a CHEATER at 15 kills 💀','this roblox fps game calls you a CHEATER at 15 kills 💀 wait for 20','This Roblox FPS Game Calls You a CHEATER 💀 LOADOUT','On a roll, unstoppable, god-like, cheating… and at 20 kills, still a god.'),
