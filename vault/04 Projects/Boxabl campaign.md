@@ -87,3 +87,11 @@ Back to [[START HERE]]
 - **Who says what in `malone.mp4`:** Post Malone says "those BOXABL houses are so cool" (0-2.1 s) and is on screen for "it's so cool" (5.6 s). The line "so easy to set
   up… like you just order it on Amazon" (2.4-5 s) is said by the man in the beanie. The captions of the older bx_post give that line to Post Malone: that is wrong.
 - Rug's "how many tries did it take to break it? Two" (`rug11.mp4` 31-38 s) is still unused.
+
+## Batch 2026-12-31 (Elon Musk again: "use the biggest name")
+- **bx_box**: the giant box on a truck next to a SpaceX rocket, then the wall folds down and becomes the floor. Voice E tells it over the brand's own delivery film
+  (`elon/deliver.mp4`), then Elon Musk ("I actually have a BOXABL, yeah") and the founder ("It's now in his backyard of his main house in SpaceX, Texas",
+  `rug13.mp4` 20.06-23.2 s). Song: uranium. The voice is `kreek/clips/bx_box.vo.mp3`; `footage/boxabl/vobox.mp4` is that audio on black.
+- "What do you think of the BOXABL? Yeah, it seems good" is already in bx_elon: do not offer it as unused.
+- Famous people in the approved footage, most famous first: Elon Musk, Post Malone, Joe Rogan's podcast (Rogan is not on screen, his guest Rick Caruso is, and the talk
+  mentions his campaign, so cut that), FaZe Rug, Airrack, Graham Stephan, Enes Yilmazer, Orkun Isitmak (YouTube only, not downloaded).

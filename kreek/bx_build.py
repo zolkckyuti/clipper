@@ -95,6 +95,16 @@ CL={
   ('tour24',78.88,80.92,[(1.1,'inside',896.3,1,960),(None,'inside',812.5,.55,960)]),
   ('malone',5.42,6.68,[(.85,'malone',5.62,1,540),(None,'inside',790.45,.6,1150)])],
  say=[(2,1.45,1.2,'*UNBOXING A HOME*','money_lime')],emo={'COOL.':'1f525','AMAZON.':'1f602','HOUR.':'1f92f'},acc=['COOL.','AMAZON.','DELIVERED,','HOUR.'],end='*SO COOL*'),
+ # voiceover (voice E, kreek/clips/bx_box.vo.mp3; footage/boxabl/vobox.mp4 is that audio on black) over the brand's film of the delivery to SpaceX
+ 'bx_box':dict(music='uranium',gain=.06,hook=['Elon Musk got this GIANT BOX','at SpaceX… what is inside??'],emoji='1f633',stake='giant box delivered to SpaceX',foot='BOXABL foldable homes',lines=[
+  ('vobox',0.172,3.6,[(.7,'elon-guest',0.0,1,540),(1.5,'elon-deliver',2.95,.9,980),(None,'elon-deliver',0.0,.9,760)]),
+  ('vobox',4.267,4.833,[(None,'elon-deliver',10.6,1.2,900)]),
+  ('vobox',5.627,8.133,[(1.3,'elon-deliver',13.0,.75,900),(None,'elon-deliver',14.0,.6,760)]),
+  ('vobox',10.381,11.4,[(.95,'elon-deliver',16.35,1.7,800),(None,'elon-deliver',20.6,.8,960)]),
+  ('vobox',12.333,14.3,[(.47,'elon-deliver',32.0,1,700),(1.05,'elon-deliver',34.2,.7,900),(None,'elon-deliver',35.0,1,560)]),
+  ('elon-clip',9.1,10.2,[(None,'elon-clip',9.32,.82,1240)]),
+  ('rug13',20.06,22.88,[(1.5,None,0,1,1030),(None,'elon-deliver',21.7,.6,960)])],
+ say=[(3,0.05,1.2,'*IT WAS A HOUSE*','money_lime')],emo={'INSIDE?':'1f440','FLOOR.':'1f92f','BED.':'1f631'},acc=['ROCKET!','FLOOR.','HOUSE!','BED.','BACKYARD'],end='*IN ELON\'S BACKYARD*'),
 }
 POST={
 'bx_night':('he slept in the same tiny house model Elon Musk owns 😳 the BOXABL Casita looks small from outside… then you see the inside @boxabl #Boxabl #TinyHome #FoldableHome',
@@ -127,6 +137,9 @@ POST={
 'bx_malone':('Post Malone: “those BOXABL houses are so cool” 😳 it shows up folded, then opens into a whole home @boxabl #Boxabl #PostMalone #FoldableHome',
   'Post Malone thinks this house is so cool… and it comes in a BOX 😳 @boxabl #Boxabl #PostMalone #FoldableHome','Post Malone Says This House Is SO COOL… and It Comes in a BOX 😳 #shorts',
   'Post Malone and friends talk about BOXABL’s foldable homes: delivered, unpacked and unfolded on site, with a full kitchen and a queen-size bed inside the Casita. @boxabl'),
+'bx_box':('this GIANT BOX showed up at SpaceX for Elon Musk… then it unfolded into a whole house 😳 BOXABL foldable homes @boxabl #Boxabl #ElonMusk #FoldableHome',
+  'what was inside the giant box Elon Musk got at SpaceX?? 😳 wait for the wall… BOXABL @boxabl #Boxabl #ElonMusk #FoldableHome','Elon Musk Got This GIANT BOX at SpaceX… What’s Inside?? 😳 #shorts',
+  'A BOXABL home arrives at SpaceX in South Texas folded inside a box, then unfolds into a whole house with a kitchen, full-size fridge and bed. Elon Musk says he owns a BOXABL, and the founder tells FaZe Rug where it stands now. With BOXABL’s own delivery footage. Interview: Full Send Podcast. @boxabl'),
 }
 def build(n):
     c=CL[n]; T=0; vf=[]; inp=[]; words=[]; cuts=[]; af=[]; st=[]; k=0

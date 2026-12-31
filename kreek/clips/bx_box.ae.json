@@ -1,0 +1,208 @@
+{
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "name": "bx_box",
+ "src": "footage/boxabl/bx_box_mix.mkv",
+ "words": [
+  "footage/boxabl/bx_box_mix.words.json"
+ ],
+ "ae_cc": [
+  "PERFECT_CC",
+  0.45
+ ],
+ "pieces": [
+  [
+   "clip",
+   0,
+   18.1668
+  ]
+ ],
+ "cut_ok": [
+  0,
+  18.1668
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1180,
+  "build_up": true,
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "music": "uranium",
+  "music_gain": 0.06,
+  "cam": [
+   [
+    0,
+    540,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.5,
+    1.05
+   ],
+   [
+    1.45,
+    1.13
+   ],
+   [
+    2.4,
+    1.04
+   ],
+   [
+    3.35,
+    1.1
+   ],
+   [
+    4.3,
+    1.05
+   ],
+   [
+    5.25,
+    1.13
+   ],
+   [
+    6.2,
+    1.04
+   ],
+   [
+    7.15,
+    1.1
+   ],
+   [
+    8.1,
+    1.05
+   ],
+   [
+    9.05,
+    1.13
+   ],
+   [
+    10.0,
+    1.04
+   ],
+   [
+    10.95,
+    1.1
+   ],
+   [
+    11.9,
+    1.05
+   ],
+   [
+    12.85,
+    1.13
+   ],
+   [
+    13.8,
+    1.04
+   ],
+   [
+    14.75,
+    1.1
+   ],
+   [
+    15.7,
+    1.05
+   ],
+   [
+    16.65,
+    1.13
+   ],
+   [
+    17.6,
+    1.04
+   ]
+  ],
+  "cuts": [
+   0.7,
+   2.2,
+   4.167,
+   5.367,
+   6.667,
+   8.533,
+   9.467,
+   10.5,
+   10.967,
+   12.034,
+   13.1,
+   14.5,
+   16.0
+  ],
+  "hook": [
+   "Elon Musk got this GIANT BOX",
+   "at SpaceX… what is inside??"
+  ],
+  "emoji": "1f633",
+  "hook_stake": "giant box delivered to SpaceX",
+  "foot": "BOXABL foldable homes",
+  "accent": [
+   "ROCKET!",
+   "FLOOR.",
+   "HOUSE!",
+   "BED.",
+   "BACKYARD"
+  ],
+  "emoji_words": {
+   "INSIDE?": "1f440",
+   "FLOOR.": "1f92f",
+   "BED.": "1f631"
+  },
+  "pop_words": {},
+  "flash": [
+   [
+    5.37,
+    "#ffffff"
+   ],
+   [
+    13.1,
+    "#ffffff"
+   ]
+  ],
+  "wflash": [
+   14.5
+  ],
+  "sfx": [
+   [
+    8.58,
+    "sfx/bass-boosted-vine-boom.mp3",
+    0.2
+   ]
+  ],
+  "callouts": [
+   [
+    8.58,
+    9.78,
+    "*IT WAS A HOUSE*",
+    "money_lime",
+    560
+   ]
+  ],
+  "endcard": {
+   "t": 17.38,
+   "words": [
+    [
+     "BACKYARD",
+     "green"
+    ]
+   ],
+   "text": "*IN ELON'S BACKYARD*",
+   "style": "ending_gold_sweep",
+   "y": 640
+  }
+ },
+ "post": {
+  "ig": "this GIANT BOX showed up at SpaceX for Elon Musk… then it unfolded into a whole house 😳 BOXABL foldable homes @boxabl #Boxabl #ElonMusk #FoldableHome",
+  "tt": "what was inside the giant box Elon Musk got at SpaceX?? 😳 wait for the wall… BOXABL @boxabl #Boxabl #ElonMusk #FoldableHome",
+  "yt_title": "Elon Musk Got This GIANT BOX at SpaceX… What’s Inside?? 😳 #shorts",
+  "yt_desc": "A BOXABL home arrives at SpaceX in South Texas folded inside a box, then unfolds into a whole house with a kitchen, full-size fridge and bed. Elon Musk says he owns a BOXABL, and the founder tells FaZe Rug where it stands now. With BOXABL’s own delivery footage. Interview: Full Send Podcast. @boxabl\n\n#Boxabl #FoldableHome #TinyHome #shorts"
+ }
+}
