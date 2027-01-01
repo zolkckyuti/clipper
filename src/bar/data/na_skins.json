@@ -291,9 +291,9 @@
  "sfx": [],
  "cut_sfx": 0.05,
  "foot": "Search NEON ARENA on Roblox",
- "foot_y": 1545,
+ "foot_y": 1517,
  "full": true,
- "hook_y": 400,
+ "hook_y": 330,
  "glitch": [
   8.7
  ],
@@ -782,7 +782,7 @@
    "DO",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    0.183,
@@ -790,7 +790,7 @@
    "YOU",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    0.3,
@@ -798,7 +798,7 @@
    "LIKE",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    0.517,
@@ -806,7 +806,7 @@
    "SHOOTER",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    0.817,
@@ -814,7 +814,7 @@
    "GAMES",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    1.333,
@@ -822,7 +822,7 @@
    "WITH",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    1.55,
@@ -830,7 +830,7 @@
    "CRAZY",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    2.0,
@@ -838,7 +838,7 @@
    "GUN",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    2.3,
@@ -846,7 +846,7 @@
    "SKINS?",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    2.967,
@@ -854,7 +854,7 @@
    "THEN",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    3.183,
@@ -862,7 +862,7 @@
    "LOOK",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    3.4,
@@ -870,7 +870,7 @@
    "AT",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    3.7,
@@ -878,7 +878,7 @@
    "THESE!",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    4.367,
@@ -886,7 +886,7 @@
    "VOID",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    4.667,
@@ -894,7 +894,7 @@
    "DRAGON.",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    5.4,
@@ -902,7 +902,7 @@
    "TOXIC",
    "money_lime",
    null,
-   1050
+   1330
   ],
   [
    5.933,
@@ -910,15 +910,15 @@
    "DRIP.",
    "money_lime",
    null,
-   1050
+   1330
   ],
   [
    6.6,
    7.5,
    "INFERNO!",
-   "aura_crimson_bevel",
+   "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    7.7,
@@ -926,7 +926,7 @@
    "STORMCALLER.",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    8.733,
@@ -934,7 +934,7 @@
    "AND",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    8.967,
@@ -942,7 +942,7 @@
    "THIS",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    9.117,
@@ -950,7 +950,7 @@
    "ONE?",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    9.7,
@@ -958,7 +958,7 @@
    "SERAPH.",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    10.517,
@@ -966,7 +966,7 @@
    "NOW",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    10.733,
@@ -974,7 +974,7 @@
    "OPEN",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    10.933,
@@ -982,7 +982,7 @@
    "A",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    11.033,
@@ -990,15 +990,15 @@
    "CRATE...",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    11.883,
    12.65,
    "MYTHIC!",
-   "aura_crimson_bevel",
+   "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    12.65,
@@ -1006,7 +1006,7 @@
    "IT'S",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    12.817,
@@ -1014,7 +1014,7 @@
    "CALLED",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    13.117,
@@ -1022,7 +1022,7 @@
    "NEON",
    "money_lime",
    null,
-   1050
+   1330
   ],
   [
    13.483,
@@ -1030,7 +1030,7 @@
    "ARENA.",
    "money_lime",
    null,
-   1050
+   1330
   ],
   [
    14.217,
@@ -1038,7 +1038,7 @@
    "SEARCH",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    14.483,
@@ -1046,7 +1046,7 @@
    "IT",
    "yellow_shine",
    null,
-   1050
+   1330
   ],
   [
    14.6,
@@ -1054,7 +1054,7 @@
    "ON",
    "cyan_italic",
    null,
-   1050
+   1330
   ],
   [
    14.783,
@@ -1062,7 +1062,7 @@
    "ROBLOX.",
    "white_yellow_accent",
    [],
-   1050
+   1330
   ],
   [
    15.58,
