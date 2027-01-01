@@ -1,11 +1,11 @@
 """Revlords (car card game) clip: 2.5D scenes made from the campaign's own stills (creator zip + revlords.com art), voice E, no music.
 Cars are cut out (rembg, .work/rv/cut), driven over the game's own event locations (receding road, spinning front wheel, engine shake,
 headlight flicker) and cut to the voice's word times. Brief: vault/04 Projects/Revlords campaign.md. The engine sound is the rev at the start of the
-campaign's own trailer. Usage: python3 kreek/rv_build.py render|mix|sheet"""
+campaign's own trailer. The voice is trimmed first by kreek/rv_voice_edit.py. Usage: python3 kreek/rv_build.py render|mix|sheet"""
 import json,math,os,subprocess,sys
 import numpy as np, cv2
 cv2.setNumThreads(1)
-N='rv_duke'; R=1.15; FPS=30; P=1080; W='.work/rv/'; SITE='footage/revlords/site/img/'; ZIP='footage/revlords/zip/Revlords creator pictures/'
+N='rv_duke'; R=1.22; FPS=30; P=1080; W='.work/rv/'; SITE='footage/revlords/site/img/'; ZIP='footage/revlords/zip/Revlords creator pictures/'
 _c={}
 def img(p):
     if p not in _c: _c[p]=cv2.imread(p,cv2.IMREAD_UNCHANGED).astype(np.float32)/255
@@ -158,10 +158,10 @@ if __name__=='__main__':
         k=len(A); inp+=['-i',vo+'.mp3','-i',W+'v.mkv']; fc+=f'[{k}:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=80,loudnorm=I=-15:TP=-1.5,aresample=48000[vo];{tg}[vo]amix=inputs={k+1}:duration=longest:normalize=0,alimiter=limit=0.9:level=disabled,apad,atrim=duration={D:.3f}[a]'
         subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map',f'{k+1}:v','-map','[a]','-c:v','copy','-c:a','pcm_s16le','-t',f'{D:.3f}',f'footage/revlords/{N}_mix.mkv'],check=True)
         cuts=[round(t/FPS,3) for t in T[1:-1]]; c=lambda s:round(T[[x[1] for x in SH].index(s)]/FPS,3)
-        call=[[round(q(15.6),2),round(c(s_du10)-.05,2),'*5+5+1 = 11*','cyan_italic',560],[round(q(17.96),2),round(c(s_short)-.05,2),'*7+3 = 10*','yellow_shine',560],[round(q(22.4),2),round(c(s_pass)-.05,2),'*12 BEATS 11*','aura_crimson_bevel',560],[round(c(s_carn)+.02,2),round(c(s_end)-.05,2),'*COMING LATER*','white_yellow_accent',560]]
+        call=[[round(c(s_on11)+.3,2),round(c(s_du10)-.05,2),'*5+5+1 = 11*','cyan_italic',560],[round(c(s_du10)+.3,2),round(c(s_short)-.05,2),'*7+3 = 10*','yellow_shine',560],[round(c(s_tw)+.02,2),round(c(s_win)-.1,2),'*12 BEATS 11*','aura_crimson_bevel',560],[round(c(s_carn)+.02,2),round(c(s_end)-.05,2),'*COMING LATER*','white_yellow_accent',560]]
         fl=[[c(s),x] for s,x in [(s_onyx0,'#ffffff'),(s_logo,'#ff2a2a'),(s_patrol,'#ff2a2a'),(s_blast,'#ffffff'),(s_tw,'#ffd400'),(s_win,'#ffffff'),(s_end,'#ff2a2a')]]
         bar=dict(text='dz',dz_y=1330,cut_sfx=.05,cam=[[0 if i==0 else ([0]+cuts)[i],960,540,1.0,'cut'] for i in range(len(SH))],punch=[[round(q(t),2),z] for t,z in [(3.3,1.06),(8.72,1.06),(15.62,1.08),(17.98,1.08),(19.12,1.06),(20.66,1.08),(22.42,1.10),(24.74,1.08),(30.64,1.05)]],cuts=cuts,flash=fl,glitch=[c(s_blast)],callouts=call,
-            hook=['Can a JUNKYARD car beat','a car made of DIAMONDS?'],emoji='1f48e',foot='Revlords card game | revlords.com',hook_stake='which car wins',cap_off=[[call[0][0]-.03,call[0][1]],[call[1][0]-.03,call[1][1]],[call[2][0]-.03,call[2][1]]],
+            hook=['Can a JUNKYARD car beat','a car made of DIAMONDS?'],emoji='1f48e',foot='Follow @playrevlords | revlords.com',hook_stake='which car wins',build_up=False,cap_off=[[round(q(x)-.05,2),round(q(y),2)] for x,y in []],
             dz_words={'JUNKYARD':'yellow_shine','RUSTY':'yellow_shine','DUKE':'yellow_shine','DIAMONDS':'cyan_italic','NITROUS':'aura_crimson_bevel','TROPHY':'yellow_shine','REVLORDS':'aura_crimson_bevel','@PLAYREVLORDS':'aura_crimson_bevel','HELICOPTER':'money_lime'})
         tags='#revlords #cardgame #carculture #tcg #cars'
         post=dict(ig=f'#ad Can a junkyard car beat a car made of diamonds? 💎 Who would you pick?\n\nFollow @playrevlords\nReserve free at revlords.com\n\n{tags}',
