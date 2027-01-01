@@ -280,7 +280,7 @@
     17.9,
     "*HAPPY NEW YEAR*",
     "ending_gold_sweep",
-    600
+    1330
    ]
   ],
   "hook": [
@@ -299,6 +299,10 @@
   "foot_y": 1545,
   "build_up": false,
   "cap_off": [
+   [
+    10.1,
+    10.86
+   ],
    [
     16.5,
     99
