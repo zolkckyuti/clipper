@@ -58,7 +58,7 @@ CL['lo_shotgun']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.05,99]])),m=('funk-abnor
  kills=[(5,2.55),(6,10.5),(7,11.25)],flash_cuts=[0,2,4,5,6,8],
  say=[(13,3.95,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,
  dz_words=dict(KW,SHOTGUNS='yellow_shine',GONE='aura_crimson_bevel',RELOAD='yellow_shine'),
- hook=['do you like SHOTGUNS','in FPS games?'],emoji='1f4a5',stake='three shotgun kills in a row')
+ hook=['do you like SHOTGUNS','in FPS games?'],emoji='1f525',stake='three shotgun kills in a row')
 TAG='#loadout #roblox #robloxfps #fps'; URL='https://www.roblox.com/games/133631737605854/LOADOUT'; DC='discord.gg/xEZvqu5sxR'
 POST={
 'lo_lobby':('do you like FPS shooter games and Roblox? 👀 Happy New Year! 🎆','do u like fps shooter games and roblox? 👀 then u need to see this. happy new year 🎆','Do You Like FPS Games And ROBLOX? 👀 LOADOUT','The lobby looks chill. Then you hit play. Happy New Year!'),
