@@ -46,11 +46,11 @@ CL['lo_scout']=dict(dict(VO,bar=dict(BAR,cap_off=[[15.7,99]])),m=('blue-yung-kai
  hook=['the SNIPER in this FPS game','is so SATISFYING'],emoji='1f92f',stake='headshots at every range')
 # "do you like..." openers (user 2027-01-01). lo_lobby: calm lobby against the match; lo_shotgun: three shotgun kills, each read off the kill feed
 ab.C.update(u='1880:1058:212:70')   # the lobby without its button bar: captions sit there
-CL['lo_lobby']=dict(dict(VO,bar=dict(BAR,cap_off=[[10.1,10.86],[16.5,99]])),m=('montagem-uranium',9.06),vo='kreek/clips/lo_lobby.vo',
- seg=[c('e9c6',1.15,1.05),c('32d5',5.5,1.05),c('8132',7.6,1.1),c('a00c',.95,.95),c('8132',2.6,.95),c('a893',1.3,1.35,1,960,'u'),c('44c5',2.2,.87,1,960,'u'),c('b3ef',1.5,.5,1,960,'u'),c('4768',6.9,.53,1,960,'u'),c('0d55',1.5,1.15,1,960,'u'),c('a893',2.7,.6,1,960,'u'),c('da3e',7.15,.78,1,960,'q'),
+CL['lo_lobby']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.5,99]])),m=('montagem-uranium',9.06),vo='kreek/clips/lo_lobby.vo',
+ seg=[c('e9c6',1.15,1.05),c('32d5',5.5,1.05),c('8132',7.6,1.1),c('a00c',.95,.95),c('8132',2.6,.95),c('a893',1.3,1.35,1,960,'u'),c('44c5',2.2,.87,1,960,'u'),c('b3ef',1.5,.5,1,960,'u'),c('4768',6.9,.53,1,960,'u'),c('0d55',1.5,1.15,1,960,'u'),c('a893',2.4,1.38,1,960,'u'),
   c('8132',8.1,.8),c('e9c6',3.0,.82),c('6fcf',5.6,.95),c('5d03',12.9,1.05),c('8132',10.1,1.0),c('e9c6',8.2,1.0),c('4768',9.0,1.4,1,960,'u')],
- kills=[(3,1.1),(4,3.1),(15,13.15)],flash_cuts=[0,2,4,11,12,14],
- say=[(18,9.05,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=1330,
+ kills=[(3,1.1),(4,3.1),(14,13.15)],flash_cuts=[0,2,4,10,11,13],
+ say=[(17,9.05,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=1330,
  dz_words=dict(KW,FPS='yellow_shine',ROBLOX='cyan_italic',LOBBY='cyan_italic',WEAPONS='yellow_shine',CRATES='cyan_italic',PLAY='money_lime',THIS='aura_crimson_bevel'),
  hook=['do you like FPS SHOOTER','games and ROBLOX?'],emoji='1f440',stake='the calm lobby, then the match')
 CL['lo_shotgun']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.05,99]])),m=('funk-abnormal',18.42),vo='kreek/clips/lo_shotgun.vo',
