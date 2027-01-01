@@ -28,3 +28,8 @@ The user asked for two more showcases that make people want to play, ending on "
 - **lo_race** ("first to 40 KILLS wins… can you do it?"): one real free for all, numbers read off its scoreboard: 4 (`ba46`), 11 (`f522`), 16 (`419d` 11.4), 24 with the next best on 3 (`f2c5`),
   knife (`2496`), 39 CHEATING (`f7bb`), GAME OVER (`f873` 7.7). vem-pere-reka. A second full match is unused: `6ffd` 0 kills to `4166` 40.
 - **lo_scout** ("the SNIPER is so SATISFYING"): Scout kills the game labels HEADSHOT (`322e` 11.3, `6dc4` 14.45, `fb65` 8.4), then the 5 streak (`917a`). blue-yung-kai.
+
+## "Do you like…" openers 2027-01-01
+The user asked for the same set again, opening with a question ("do u like fps shooter games and roblox") in place of "this Roblox game". HAPPY NEW YEAR ending kept. Black bars, voice E (341 + 319 credits).
+- **lo_lobby**: the calm lobby (`a893`, `44c5` weapons, `b3ef` and `4768` crates, `da3e` play menu) against the match (`8132`, `e9c6`, `a00c` UNSTOPPABLE, `5d03`). montagem-uranium.
+- **lo_shotgun**: three shotgun kills from the kill feed: up close (`1bd2` 2.55), stairs (`b0ff` 10.5), running (`7670` 11.25), then the reload (`b0ff` 11.2). funk-abnormal.

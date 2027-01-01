@@ -44,8 +44,25 @@ CL['lo_scout']=dict(dict(VO,bar=dict(BAR,cap_off=[[15.7,99]])),m=('blue-yung-kai
  say=[(12,3.62,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,
  dz_words=dict(KW,SNIPER='cyan_italic',SATISFYING='yellow_shine',HEADSHOT='aura_crimson_bevel',FIVE='money_lime',UNSTOPPABLE='yellow_shine'),
  hook=['the SNIPER in this FPS game','is so SATISFYING'],emoji='1f92f',stake='headshots at every range')
+# "do you like..." openers (user 2027-01-01). lo_lobby: calm lobby against the match; lo_shotgun: three shotgun kills, each read off the kill feed
+CL['lo_lobby']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.5,99]])),m=('montagem-uranium',9.06),vo='kreek/clips/lo_lobby.vo',
+ seg=[c('e9c6',1.15,1.05),c('32d5',5.5,1.05),c('8132',7.6,1.1),c('a00c',.95,.95),c('8132',2.6,.95),c('a893',1.3,1.35),c('44c5',2.2,.87),c('b3ef',1.5,.5),c('4768',6.9,.53),c('0d55',1.5,1.15),c('a893',2.7,.6),c('da3e',7.15,.78,1,960,'q'),
+  c('8132',8.1,.8),c('e9c6',3.0,.82),c('6fcf',5.6,.95),c('5d03',12.9,1.05),c('8132',10.1,1.0),c('e9c6',8.2,1.0),c('4768',9.0,1.4)],
+ kills=[(3,1.1),(4,3.1),(15,13.15)],flash_cuts=[0,2,4,11,12,14],
+ say=[(18,9.05,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,
+ dz_words=dict(KW,FPS='yellow_shine',ROBLOX='cyan_italic',LOBBY='cyan_italic',WEAPONS='yellow_shine',CRATES='cyan_italic',PLAY='money_lime',THIS='aura_crimson_bevel'),
+ hook=['do you like FPS SHOOTER','games and ROBLOX?'],emoji='1f440',stake='the calm lobby, then the match')
+CL['lo_shotgun']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.05,99]])),m=('funk-abnormal',18.42),vo='kreek/clips/lo_shotgun.vo',
+ seg=[c('7670',8.0,.9),c('706c',9.95,.85),c('7670',9.5,.85),c('706c',6.6,1.1),c('706c',8.8,1.05),c('1bd2',1.6,1.55),c('b0ff',9.48,1.75),c('7670',10.1,1.95),c('b0ff',11.23,1.85),c('706c',12.6,1.05),c('7670',7.0,1.05),
+  c('b0ff',7.6,1.1),c('1bd2',.3,1.05),c('b3ef',3.9,1.5)],
+ kills=[(5,2.55),(6,10.5),(7,11.25)],flash_cuts=[0,2,4,5,6,8],
+ say=[(13,3.95,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=600,
+ dz_words=dict(KW,SHOTGUNS='yellow_shine',GONE='aura_crimson_bevel',RELOAD='yellow_shine'),
+ hook=['do you like SHOTGUNS','in FPS games?'],emoji='1f4a5',stake='three shotgun kills in a row')
 TAG='#loadout #roblox #robloxfps #fps'; URL='https://www.roblox.com/games/133631737605854/LOADOUT'; DC='discord.gg/xEZvqu5sxR'
 POST={
+'lo_lobby':('do you like FPS shooter games and Roblox? 👀 Happy New Year! 🎆','do u like fps shooter games and roblox? 👀 then u need to see this. happy new year 🎆','Do You Like FPS Games And ROBLOX? 👀 LOADOUT','The lobby looks chill. Then you hit play. Happy New Year!'),
+'lo_shotgun':('do you like shotguns in FPS games? 💥 Happy New Year! 🎆','do u like shotguns in fps games? 💥 then this roblox game is for u. happy new year 🎆','Do You Like SHOTGUNS In FPS Games? 💥 LOADOUT Roblox','Up close, on the stairs, running at you: gone. Just don’t forget to reload. Happy New Year!'),
 'lo_race':('first to 40 kills wins… and nobody else had more than 5 💀 Happy New Year! 🎆','first to 40 kills wins… can you do it? 💀 happy new year 🎆','First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT','One full free for all, from 4 kills to the winning 40th. Happy New Year!'),
 'lo_scout':('the sniper in this Roblox FPS game is so satisfying 🤯 Happy New Year! 🎆','the sniper in this roblox fps game is SO satisfying 🤯 happy new year 🎆','The SNIPER in This Roblox FPS Is So SATISFYING 🤯 LOADOUT','Far away, running, or staring right at you: headshot. Happy New Year!'),
 'lo_good':('this Roblox FPS game is so good 🔥','nah this roblox fps game is so good 🔥','This Roblox FPS Game Is SO GOOD 🔥 LOADOUT','Pick your guns, race to 40 kills, or duel from 1v1 up to 4v4.'),

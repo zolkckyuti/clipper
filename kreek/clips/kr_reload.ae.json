@@ -1,0 +1,276 @@
+{
+ "name": "kr_reload",
+ "src": "footage/kr/kr_reload_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.333
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/kr_reload.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1065,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.8,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.733,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.55,
+    1.16
+   ],
+   [
+    1.12,
+    1.12
+   ],
+   [
+    2.15,
+    1.06
+   ],
+   [
+    3.8,
+    1.16
+   ],
+   [
+    4.73,
+    1.16
+   ],
+   [
+    5.02,
+    1.06
+   ],
+   [
+    5.92,
+    1.08
+   ],
+   [
+    7.95,
+    1.16
+   ],
+   [
+    9.58,
+    1.16
+   ],
+   [
+    11.52,
+    1.16
+   ],
+   [
+    12.77,
+    1.16
+   ],
+   [
+    14.07,
+    1.16
+   ],
+   [
+    14.52,
+    1.08
+   ],
+   [
+    15.99,
+    1.12
+   ]
+  ],
+  "cuts": [
+   1.0,
+   2.033,
+   3.1,
+   4.033,
+   4.9,
+   5.8,
+   6.867,
+   8.733,
+   10.267,
+   12.067,
+   13.267,
+   14.4,
+   15.867
+  ],
+  "flash": [
+   [
+    2.033,
+    "#ffffff"
+   ],
+   [
+    4.033,
+    "#ff2a2a"
+   ],
+   [
+    5.8,
+    "#ffd400"
+   ],
+   [
+    8.733,
+    "#ffffff"
+   ],
+   [
+    10.267,
+    "#ff2a2a"
+   ],
+   [
+    13.267,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   6.867
+  ],
+  "callouts": [
+   [
+    15.92,
+    17.33,
+    "*HAPPY NEW YEAR*",
+    "ending_gold_sweep",
+    690
+   ]
+  ],
+  "hook": [
+   "do you like FPS games",
+   "but HATE reloading?"
+  ],
+  "emoji": "1f62d",
+  "foot": "Search KNIFE RIVALS on Roblox",
+  "pops": [],
+  "hook_stake": "an FPS with no guns",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "cap_off": [
+   [
+    15.84,
+    99
+   ]
+  ],
+  "dz_words": {
+   "KNIFE": "money_lime",
+   "RIVALS": "money_lime",
+   "FREE": "money_lime",
+   "RELOADING": "aura_crimson_bevel",
+   "GUNS": "yellow_shine",
+   "KNIVES": "aura_crimson_bevel",
+   "SLASH": "aura_crimson_bevel",
+   "THROW": "cyan_italic",
+   "HEAD": "yellow_shine",
+   "GONE": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "do you like FPS games but hate reloading? 😭 Happy New Year! 🎆\n\nKnife Rivals is out now 🔪 Search \"Knife Rivals\" on Roblox and play it free\n\n#kniferivals #roblox #robloxpvp #knife",
+  "tt": "do u like fps games but hate reloading? 😭 then try this roblox game. happy new year 🎆 Knife Rivals is out now, search it on Roblox and play it free 🔪 #kniferivals #roblox #robloxpvp #knife",
+  "yt_title": "Do You Like FPS Games But HATE Reloading? 😭 Knife Rivals",
+  "yt_desc": "No guns. Just knives. Slash up close, throw from far. Happy New Year!\n\nKnife Rivals is out now. Search \"Knife Rivals\" on Roblox and play it free:\nhttps://www.roblox.com/games/87547000027165/Knife-Rivals\n\n#kniferivals #roblox #robloxpvp #knife"
+ }
+}

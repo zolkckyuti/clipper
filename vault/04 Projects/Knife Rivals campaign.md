@@ -42,3 +42,7 @@ The user asked for three more with a hook like "This new roblox game is tuff". F
 ## New Year clip 2026-12-31
 - **kr_again** ("is way too ADDICTING"): one kill, another, a death (`c674` 0.95), then "one more" again and again; closes on the game's own logo (`b655` 5.0) with HAPPY NEW YEAR and the search line.
   Black bars (the user's latest choice for this campaign). montagem-pegadora. 142 credits.
+
+## "Do you like…" opener 2027-01-01
+- **kr_reload** ("do you like FPS games but HATE reloading?"): no guns, just knives: slash (`e09f` 5.1), throw (`7e5a` 2.0), headshot 999 (`054d` 2.45), all footage no earlier clip used. Black bars, spooky-phonk-fennecxx, 286 credits.
+  `332c` is a 1728x1080 recording and needs the crop key `s`.

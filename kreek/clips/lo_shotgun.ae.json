@@ -1,0 +1,273 @@
+{
+ "name": "lo_shotgun",
+ "src": "footage/lo/lo_shotgun_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   17.6
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/lo_shotgun.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1390,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.767,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    2.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.767,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    11.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.9,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    13.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.067,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.1,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    1.02,
+    1.12
+   ],
+   [
+    1.89,
+    1.06
+   ],
+   [
+    2.72,
+    1.08
+   ],
+   [
+    3.82,
+    1.12
+   ],
+   [
+    5.72,
+    1.16
+   ],
+   [
+    7.32,
+    1.16
+   ],
+   [
+    9.22,
+    1.16
+   ],
+   [
+    10.12,
+    1.06
+   ],
+   [
+    11.99,
+    1.08
+   ],
+   [
+    13.02,
+    1.12
+   ],
+   [
+    14.09,
+    1.06
+   ],
+   [
+    15.19,
+    1.08
+   ],
+   [
+    16.22,
+    1.12
+   ]
+  ],
+  "cuts": [
+   0.9,
+   1.767,
+   2.6,
+   3.7,
+   4.767,
+   6.3,
+   8.067,
+   10.0,
+   11.867,
+   12.9,
+   13.967,
+   15.067,
+   16.1
+  ],
+  "flash": [
+   [
+    0.9,
+    "#ffffff"
+   ],
+   [
+    2.6,
+    "#ff2a2a"
+   ],
+   [
+    4.767,
+    "#ffd400"
+   ],
+   [
+    6.3,
+    "#ffffff"
+   ],
+   [
+    8.067,
+    "#ff2a2a"
+   ],
+   [
+    11.867,
+    "#ffd400"
+   ]
+  ],
+  "glitch": [
+   8.067
+  ],
+  "callouts": [
+   [
+    16.15,
+    17.6,
+    "*HAPPY NEW YEAR*",
+    "ending_gold_sweep",
+    600
+   ]
+  ],
+  "hook": [
+   "do you like SHOTGUNS",
+   "in FPS games?"
+  ],
+  "emoji": "1f4a5",
+  "foot": "LOADOUT is out now on Roblox\nJoin: discord.gg/xEZvqu5sxR",
+  "pops": [],
+  "hook_stake": "three shotgun kills in a row",
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "foot_y": 1545,
+  "build_up": false,
+  "cap_off": [
+   [
+    16.05,
+    99
+   ]
+  ],
+  "dz_words": {
+   "LOADOUT": "money_lime",
+   "DISCORD": "cyan_italic",
+   "SHOTGUNS": "yellow_shine",
+   "GONE": "aura_crimson_bevel",
+   "RELOAD": "yellow_shine"
+  }
+ },
+ "post": {
+  "ig": "do you like shotguns in FPS games? 💥 Happy New Year! 🎆\n\nLOADOUT is out now on Roblox 🎮 Join the Discord: discord.gg/xEZvqu5sxR\n\n#loadout #roblox #robloxfps #fps",
+  "tt": "do u like shotguns in fps games? 💥 then this roblox game is for u. happy new year 🎆 LOADOUT is out now on Roblox, join the Discord: discord.gg/xEZvqu5sxR #loadout #roblox #robloxfps #fps",
+  "yt_title": "Do You Like SHOTGUNS In FPS Games? 💥 LOADOUT Roblox",
+  "yt_desc": "Up close, on the stairs, running at you: gone. Just don’t forget to reload. Happy New Year!\n\nLOADOUT is out now on Roblox. Join the Discord: https://discord.gg/xEZvqu5sxR\nPlay: https://www.roblox.com/games/133631737605854/LOADOUT\n\n#loadout #roblox #robloxfps #fps"
+ }
+}

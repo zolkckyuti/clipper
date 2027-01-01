@@ -98,8 +98,17 @@ CL['kr_again']=dict(m=('montagem-pegadora',17.1),mv=.2,gv=.4,drop=None,vo='kreek
  say=[(15,5.02,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=620,
  dz_words=dict(KW,ADDICTING='yellow_shine',DIE='aura_crimson_bevel',MORE='yellow_shine',LAST='aura_crimson_bevel'),
  hook=['this new Roblox game','is way too ADDICTING'],emoji='1f62d',stake='why nobody can stop at one round',bar=dict(CAP,cap_off=[[15.95,99]]))
+# "do you like..." opener (user 2027-01-01): footage no earlier clip used; 332c is a 1728x1080 recording (crop s)
+ab.C['s']='1728:972:0:90'
+CL['kr_reload']=dict(m=('spooky-phonk-fennecxx',.1),mv=.2,gv=.4,drop=None,vo='kreek/clips/kr_reload.vo',emo=[],
+ seg=[c('332c',.2,1.0,1,960,'s'),c('5834',6.2,1.05),w('e710',6.9,1.05),c('b348',8.3,.95),w('c49d',3.3,.85),w('054d',.2,.9),w('470d',11.7,1.05),w('e09f',4.02,1.9),c('7e5a',1.15,1.5),w('054d',1.2,1.8),w('bc4d',7.7,1.2),w('55bc',6.6,1.15),w('5673',8.2,1.45),c('9ed5',7.6,1.5)],
+ kills=[(0,.75),(3,9.0),(4,4.0),(7,5.1),(8,2.0),(9,2.45),(10,8.4),(11,7.4)],flash_cuts=[1,3,5,7,8,10],
+ say=[(13,7.65,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=690,
+ dz_words=dict(KW,RELOADING='aura_crimson_bevel',GUNS='yellow_shine',KNIVES='aura_crimson_bevel',SLASH='aura_crimson_bevel',THROW='cyan_italic',HEAD='yellow_shine',GONE='aura_crimson_bevel'),
+ hook=['do you like FPS games','but HATE reloading?'],emoji='1f62d',stake='an FPS with no guns',bar=dict(CAP,cap_off=[[15.84,99]]))
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
 POST={
+'kr_reload':('do you like FPS games but hate reloading? 😭 Happy New Year! 🎆','do u like fps games but hate reloading? 😭 then try this roblox game. happy new year 🎆','Do You Like FPS Games But HATE Reloading? 😭 Knife Rivals','No guns. Just knives. Slash up close, throw from far. Happy New Year!'),
 'kr_again':('this new Roblox game is way too addicting 😭 Happy New Year! 🎆','this new roblox game is way too addicting 😭 okay last one… happy new year 🎆','This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals','“Okay, last one.” It was not the last one. Happy New Year!'),
 'kr_boys':('Roblox games to play with the boys 🔥','Roblox games to play with the boys 🔥','Roblox Games To Play With THE BOYS 🔥 Knife Rivals','1v1 your best friend, team up all the way to 4v4, or fight everyone in Deathmatch.'),
 'kr_good':('this game is so good 🔥','nah this game is so good 🔥','This New Roblox Game Is SO GOOD 🔥 Knife Rivals','It plays like an FPS with only knives: slash up close, throw from range, and a headshot is an instant kill.'),

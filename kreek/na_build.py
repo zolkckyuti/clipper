@@ -23,8 +23,17 @@ CL['na_crazy']=dict(FULL,m=('funk-do-balkan',12.0),vo='kreek/clips/na_crazy.vo',
  say=[(15,3.28,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],
  dz_words={'CRAZIER':'yellow_shine','SHOTGUN':'yellow_shine','MINIGUN':'yellow_shine','MEGA':'aura_crimson_bevel','CANNON':'aura_crimson_bevel','NIGHT':'cyan_italic','METEOR':'aura_crimson_bevel','NEON':'money_lime','ARENA':'money_lime'},
  hook=['this Roblox game just keeps','getting CRAZIER'],emoji='1f633',stake='what the next weapon is')
+# "do you like..." opener (user 2027-01-01): the weapon skins (names from the clip files) and a real crate pull, Galaxy Brain, MYTHIC on screen
+CL['na_skins']=dict(FULL,m=('montagem-alquimia',3.92),vo='kreek/clips/na_skins.vo',
+ seg=[fs('51',.6,1.6,1.0),fs('53',3.0,3.95,.95),fs('56',3.0,4.0,1.0),fs('54',.3,1.0,.7),fs('58',.5,1.2,.7),fs('51',3.1,4.15,1.05),fs('52',.5,1.65,1.15),fs('53',.4,1.5,1.1),fs('57',.5,1.55,1.05),fs('59',0,.95,.95),fs('59',3.2,4.05,.85),
+  fs('60',1.5,4.5,1.33),fs('60',4.52,5.3,.8),fs('13',1.0,1.8,.8),fs('05',1.0,1.8,.8),fs('61',4.9,5.55,.65),fs('52',3.0,3.65,.65),fs('42',.6,2.2,1.6)],
+ bar=dict(cap_off=[[15.5,99]]),kills=[(1,3.3),(10,3.4),(12,4.56)],flash_cuts=[0,2,4,6,8,11],
+ say=[(17,.65,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],
+ dz_words={'CRAZY':'yellow_shine','SKINS':'yellow_shine','VOID':'cyan_italic','DRAGON':'cyan_italic','TOXIC':'money_lime','DRIP':'money_lime','INFERNO':'aura_crimson_bevel','STORMCALLER':'cyan_italic','SERAPH':'yellow_shine','MYTHIC':'aura_crimson_bevel','NEON':'money_lime','ARENA':'money_lime'},
+ hook=['do you like SHOOTER games','with CRAZY gun skins?'],emoji='1f92f',stake='which skin is the craziest')
 TAG='#roblox #robloxfps #neonarena #robloxgames'
 POST={
+'na_skins':('do you like shooter games with crazy gun skins? 🤯 Happy New Year! 🎆','do u like shooter games with CRAZY gun skins? 🤯 which one are u picking? happy new year 🎆','Do You Like Shooters With CRAZY Gun Skins? 🤯 Neon Arena','Void Dragon, Toxic Drip, Inferno, Stormcaller, Seraph and a Mythic from a crate. Happy New Year!'),
 'na_crazy':('this Roblox game just keeps getting crazier 😳 Happy New Year! 🎆','nah this roblox game keeps getting crazier 😳 happy new year 🎆','This Roblox Game Keeps Getting CRAZIER 😳 Neon Arena','Shotgun, minigun, mega cannon, night rifts and meteors. Happy New Year!'),
 'na_giant':('you can turn into a GIANT in this Roblox game 😱','bro just turned into a GIANT 😱','You Can Turn Into a GIANT in This Roblox Game 😱 Neon Arena','Turn into the Colossus and smash everyone, hit 360 headshots, or slice through the arena with a katana.')}
 def postf(p):
