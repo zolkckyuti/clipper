@@ -22,7 +22,7 @@
  ],
  "bar": {
   "text": "dz",
-  "dz_y": 1050,
+  "dz_y": 1330,
   "cut_sfx": 0.05,
   "cam": [
    [
@@ -284,8 +284,8 @@
    "white_yellow_accent"
   ],
   "full": true,
-  "hook_y": 400,
-  "foot_y": 1545,
+  "hook_y": 330,
+  "foot_y": 1517,
   "build_up": false,
   "hook_stake": "which skin is the craziest",
   "cap_off": [
@@ -301,10 +301,10 @@
    "DRAGON": "cyan_italic",
    "TOXIC": "money_lime",
    "DRIP": "money_lime",
-   "INFERNO": "aura_crimson_bevel",
+   "INFERNO": "yellow_shine",
    "STORMCALLER": "cyan_italic",
    "SERAPH": "yellow_shine",
-   "MYTHIC": "aura_crimson_bevel",
+   "MYTHIC": "yellow_shine",
    "NEON": "money_lime",
    "ARENA": "money_lime"
   }
