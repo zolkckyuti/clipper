@@ -50,7 +50,7 @@ def embers(o,t,n=60,a=1.,seed=1):
         x0,y0,vx,vy,ph=rs.rand(5); k=(t*.9+ph)%1; x=540+(x0-.5)*700*(1+1.6*k)+(vx-.5)*500*k; y=800-k*(500+vy*600); L=int(4+18*k); c=(.1,.45,1.)
         cv2.line(o,(int(x),int(y)),(int(x+(x-540)*.02),int(y+L)),tuple(float(v*a*(1-k)+o[min(P-1,max(0,int(y))),min(P-1,max(0,int(x)))][j]*k) for j,v in enumerate(c)),2,cv2.LINE_AA)
 def car(o,n,t,cx,cy,s,flip=1,shake=1.,rev=.5,wheel=26,dim=1.):
-    C=CAR[n]; c=img(f'{W}cut/{n}.png'); c=spin(c,C['wheel'],t*wheel) if wheel else c
+    C=CAR[n]; c=img(f'.work/rv/cut/{n}.png'); c=spin(c,C['wheel'],t*wheel) if wheel else c
     dx=shake*(2.2*math.sin(t*71)+1.6*math.sin(t*113)); dy=shake*(3.5*math.sin(t*23)+2.4*math.sin(t*97)); rot=shake*.0022*math.sin(t*17)
     cx+=dx; cy+=dy; L=place(c,cx,cy,s,flip,rot); a=L[...,3:]
     h,w=c.shape[:2]; fy=cy+(C['foot']-.5)*h*s     # contact line: reflection and shadow sit under it

@@ -1,0 +1,335 @@
+{
+ "name": "rv_nana",
+ "src": "footage/revlords/rv_nana_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.8
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/rv_nana.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1330,
+  "cut_sfx": 0.05,
+  "build_up": false,
+  "cam": [
+   [
+    0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    0.867,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    1.4,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.0,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    3.7,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    4.367,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    5.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    6.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    7.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    8.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.3,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    9.933,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    10.6,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    12.833,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    14.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    15.267,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.033,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    16.967,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    17.467,
+    960,
+    540,
+    1.0,
+    "cut"
+   ],
+   [
+    18.333,
+    960,
+    540,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.91,
+    1.06
+   ],
+   [
+    4.5,
+    1.06
+   ],
+   [
+    7.52,
+    1.06
+   ],
+   [
+    10.13,
+    1.08
+   ],
+   [
+    12.08,
+    1.06
+   ],
+   [
+    14.65,
+    1.08
+   ],
+   [
+    15.32,
+    1.1
+   ],
+   [
+    17.02,
+    1.07
+   ],
+   [
+    18.84,
+    1.05
+   ]
+  ],
+  "cuts": [
+   0.867,
+   1.4,
+   3.0,
+   3.7,
+   4.367,
+   5.6,
+   6.833,
+   7.467,
+   8.6,
+   9.3,
+   9.933,
+   10.6,
+   12.033,
+   12.833,
+   14.333,
+   15.267,
+   16.033,
+   16.967,
+   17.467,
+   18.333
+  ],
+  "flash": [
+   [
+    0.867,
+    "#ffffff"
+   ],
+   [
+    4.367,
+    "#ff2a2a"
+   ],
+   [
+    5.6,
+    "#ffffff"
+   ],
+   [
+    12.033,
+    "#ff2a2a"
+   ],
+   [
+    14.333,
+    "#ffffff"
+   ],
+   [
+    15.267,
+    "#ffd400"
+   ],
+   [
+    18.333,
+    "#ff2a2a"
+   ]
+  ],
+  "glitch": [
+   14.333
+  ],
+  "callouts": [
+   [
+    7.55,
+    8.59,
+    "*12 VS 16*",
+    "cyan_italic",
+    560
+   ],
+   [
+    10.66,
+    11.96,
+    "*16 VS 16*",
+    "yellow_shine",
+    560
+   ],
+   [
+    15.3,
+    16.92,
+    "*17 BEATS 16*",
+    "aura_crimson_bevel",
+    560
+   ]
+  ],
+  "pops": [
+   [
+    3.2,
+    3.66,
+    "emoji-ios/1f9f6.png",
+    800,
+    620,
+    230
+   ],
+   [
+    3.91,
+    4.34,
+    "emoji-ios/1f36a.png",
+    800,
+    620,
+    230
+   ]
+  ],
+  "hook": [
+   "Why should you be SCARED",
+   "of this GRANDMA?"
+  ],
+  "emoji": "1f475",
+  "foot": "Follow @playrevlords | revlords.com",
+  "hook_stake": "how the grandma wins",
+  "dz_words": {
+   "GRANDMA": "yellow_shine",
+   "NANA": "yellow_shine",
+   "NITRO": "yellow_shine",
+   "FIVE": "aura_crimson_bevel",
+   "SEVENTEEN": "aura_crimson_bevel",
+   "PINK": "split_green_red",
+   "LOSING": "cyan_italic",
+   "REVLORDS": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "#ad Would you race this grandma? 👵💨\n\nFollow @playrevlords\nReserve free at revlords.com\n\n#revlords #cardgame #carculture #tcg #cars",
+  "tt": "#ad nobody is beating this grandma 😭👵 Follow @playrevlords | revlords.com #revlords #cardgame #carculture #tcg #cars",
+  "yt_title": "Never Race This GRANDMA 👵 Revlords",
+  "yt_desc": "#ad Nitro Nana makes every nitrous card stronger in the Revlords card game.\n\nFollow @playrevlords\nReserve free at revlords.com\n\n#revlords #cardgame #carculture #tcg #cars #shorts"
+ }
+}
