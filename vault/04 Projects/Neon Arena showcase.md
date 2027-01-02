@@ -15,3 +15,5 @@ The game's name comes from the cover files and the sign in the game's lobby. No 
   A "gravity turns off" line was cut from the voice: `07` is named low gravity, but nothing on screen says so.
 - **na_skins** (2027-01-01, "do you like SHOOTER games with CRAZY gun skins?"): the skin clips `51` to `59` named one by one, then a real Royal Crate pull (`60`, Galaxy Brain, MYTHIC on screen), HAPPY NEW YEAR over the snowy map (`42`). montagem-alquimia, 278 credits.
 - Low disk: Remotion copies all of `public/` into each bundle. Move the other clips' `public/byb3/*_src.mp4` out while rendering and back afterwards; the bundle drops from 4 GB to about 1 GB.
+- **na_flow** (2027-01-02, "how FAST can you go in this Roblox game?"): the flow meter read off one run, x1 to x45 in 30 seconds (`65`); other movement from `40` and `41`. tipo-insta-buzeira, 313 credits.
+  Full-frame crop centred at .535 so the flow number stays in the picture. Bomb mode (`66`) ends before the defuse, so it has no payoff to tell.

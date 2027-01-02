@@ -106,8 +106,17 @@ CL['kr_reload']=dict(m=('spooky-phonk-fennecxx',.1),mv=.2,gv=.4,drop=None,vo='kr
  say=[(13,7.65,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=690,
  dz_words=dict(KW,RELOADING='aura_crimson_bevel',GUNS='yellow_shine',KNIVES='aura_crimson_bevel',SLASH='aura_crimson_bevel',THROW='cyan_italic',HEAD='yellow_shine',GONE='aura_crimson_bevel'),
  hook=['do you like FPS games','but HATE reloading?'],emoji='1f62d',stake='an FPS with no guns',bar=dict(CAP,cap_off=[[15.84,99]]))
+# three tips (2027-01-02): opens on his own deaths; 50 and 999 are the damage numbers on screen, 904d is one hit of 50 and then a slash of 50
+V=1.12   # voice tempo; times below are in the recording
+def vt(x,a,t0,t1,s=1.0,cx=960,k='l',q=W): return sh(x,a,round(a+(t1-t0)/V*s,3),s,cx,k,0,q)
+CL['kr_tips']=dict(m=('acido',20.0),mv=.2,gv=.4,drop=None,vo='kreek/clips/kr_tips.vo',emo=[],say=[],
+ seg=[vt('4aae',1.45,0,1.4,q=None),vt('3e7e',7.35,1.4,2.44),vt('fc13',5.3,2.44,3.6),vt('904d',2.6,3.6,4.62,q=None),vt('f7a3',11.0,4.62,6.42,q=None),vt('904d',4.25,6.42,8.2,q=None),vt('6761',7.83,8.2,10.6),vt('3e7e',1.6,10.6,11.56),
+  vt('b535',10.75,11.56,12.44),vt('a35c',8.2,12.44,13.34),vt('65d5',8.62,13.34,15.48,.6,960,'z'),vt('c256',0,15.48,16.3),vt('fe0e',.49,16.3,18.5),vt('e46c',6.8,18.5,19.7,q=None),vt('1c0c',7.0,19.7,20.85,q=None),vt('1ce9',7.3,20.85,22.05,q=None)],
+ kills=[(0,2.2),(5,4.4),(5,5.68),(6,9.35),(7,1.83),(8,11.2),(9,8.6),(10,9.38),(12,1.65)],flash_cuts=[2,5,6,8,10,12],
+ dz_words=dict(KW,DYING='aura_crimson_bevel',ONE='yellow_shine',TWO='yellow_shine',THREE='yellow_shine',FIFTY='aura_crimson_bevel',TWICE='aura_crimson_bevel',HEAD='aura_crimson_bevel',ROOF='cyan_italic'),
+ hook=['why do you keep DYING','in this Roblox game?'],emoji='1f480',stake='three tips that stop the dying',bar=dict(CAP,build_up=False))
 TAG='#kniferivals #roblox #robloxpvp #knife'; URL='https://www.roblox.com/games/87547000027165/Knife-Rivals'
-POST={
+POST={'kr_tips':('3 tips so you stop dying in Knife Rivals 💀 which one did you not know?','why do u keep dying in this roblox game? 💀 3 tips, save this','Why You Keep DYING In This Roblox Game 💀 Knife Rivals','A slash takes 50, a thrown headshot is an instant kill, and the roof is your best friend.'),
 'kr_reload':('do you like FPS games but hate reloading? 😭 Happy New Year! 🎆','do u like fps games but hate reloading? 😭 then try this roblox game. happy new year 🎆','Do You Like FPS Games But HATE Reloading? 😭 Knife Rivals','No guns. Just knives. Slash up close, throw from far. Happy New Year!'),
 'kr_again':('this new Roblox game is way too addicting 😭 Happy New Year! 🎆','this new roblox game is way too addicting 😭 okay last one… happy new year 🎆','This New Roblox Game Is Way Too ADDICTING 😭 Knife Rivals','“Okay, last one.” It was not the last one. Happy New Year!'),
 'kr_boys':('Roblox games to play with the boys 🔥','Roblox games to play with the boys 🔥','Roblox Games To Play With THE BOYS 🔥 Knife Rivals','1v1 your best friend, team up all the way to 4v4, or fight everyone in Deathmatch.'),

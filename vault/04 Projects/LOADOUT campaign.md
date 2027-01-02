@@ -33,3 +33,7 @@ The user asked for two more showcases that make people want to play, ending on "
 The user asked for the same set again, opening with a question ("do u like fps shooter games and roblox") in place of "this Roblox game". HAPPY NEW YEAR ending kept. Black bars, voice E (341 + 319 credits).
 - **lo_lobby**: the calm lobby (`a893`, `44c5` weapons, `b3ef` and `4768` crates) against the match (`8132`, `e9c6`, `a00c` UNSTOPPABLE, `5d03`). montagem-uranium.
 - **lo_shotgun**: three shotgun kills from the kill feed: up close (`1bd2` 2.55), stairs (`b0ff` 10.5), running (`7670` 11.25), then the reload (`b0ff` 11.2). funk-abnormal.
+
+## Knife in a gunfight 2027-01-02
+- **lo_knife** ("what happens if you bring a KNIFE to a GUNFIGHT?"): knife kills `94e6` 3.2 and 9.7, `2496` 6.2, then `9690` 10.5, where the game pops up CHEATING (15 killstreak).
+  The voice never says all 15 were knife kills. Black bars, eclipser, 332 credits.

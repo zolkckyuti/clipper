@@ -31,8 +31,16 @@ CL['na_skins']=dict(FULL,m=('montagem-alquimia',3.92),vo='kreek/clips/na_skins.v
  say=[(17,.65,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],
  dz_words={'CRAZY':'yellow_shine','SKINS':'yellow_shine','VOID':'cyan_italic','DRAGON':'cyan_italic','TOXIC':'money_lime','DRIP':'money_lime','INFERNO':'yellow_shine','STORMCALLER':'cyan_italic','SERAPH':'yellow_shine','MYTHIC':'yellow_shine','NEON':'money_lime','ARENA':'money_lime'},
  hook=['do you like SHOOTER games','with CRAZY gun skins?'],emoji='1f92f',stake='which skin is the craziest')
+# the flow meter (2027-01-02): every number is read off one run (65), x1 to x45 in 30 seconds; the question near the end is over another run (40)
+def vt(x,a,t0,t1,s=1.0,**k): return dict(fs(x,a,round(a+(t1-t0)/1.12*s,3),(t1-t0)/1.12,[(0,.535)]),**k)   # .535: keeps the flow number in the frame
+CL['na_flow']=dict(FULL,m=('tipo-insta-buzeira',20.0),vo='kreek/clips/na_flow.vo',
+ seg=[vt('65',17.5,0,1.3,1.1),vt('40',4.0,1.3,2.6,1.1),vt('65',1.9,2.6,3.8,zm=2.0,zy=.9,px=[(0,.575)]),vt('65',2.95,3.8,5.0),vt('65',.8,5.0,5.7),vt('65',2.85,5.7,6.5),vt('65',7.95,6.5,7.36),vt('65',3.6,7.36,9.1),vt('65',5.3,9.1,10.06),vt('65',13.4,10.06,11.1),vt('65',14.8,11.1,12.5),
+  vt('65',17.6,12.5,13.54),vt('65',21.0,13.54,15.48),vt('65',24.8,15.48,16.12),vt('65',29.6,16.12,17.5),vt('40',24.0,17.5,19.08),vt('41',7.0,19.08,20.3),vt('64',4.2,20.3,21.6)],
+ bar=dict(dz_y=1190,foot_y=1345),kills=[(8,5.95),(9,13.7),(11,18.0),(14,30.0)],flash_cuts=[1,4,5,6,8,9,11,13],
+ dz_words={'FAST':'yellow_shine','FLOW':'cyan_italic','DASH':'cyan_italic','SLIDE':'cyan_italic','TEN':'money_lime','TWENTY':'yellow_shine','THIRTY':'yellow_shine','FORTY':'aura_crimson_bevel','FIVE':'aura_crimson_bevel','NEON':'money_lime','ARENA':'money_lime'},
+ hook=['how FAST can you go','in this Roblox game?'],emoji='1f633',stake='how high the flow number gets')
 TAG='#roblox #robloxfps #neonarena #robloxgames'
-POST={
+POST={'na_flow':('how fast can you go in this Roblox game? 😳 x45 flow without stopping','how fast can u go in this roblox game? 😳 he hit x45 and never stopped moving','How FAST Can You Go In This Roblox Game? 😳 Neon Arena','Dash, wall run, slide, repeat. One run from x1 to x45 flow.'),
 'na_skins':('do you like shooter games with crazy gun skins? 🤯 Happy New Year! 🎆','do u like shooter games with CRAZY gun skins? 🤯 which one are u picking? happy new year 🎆','Do You Like Shooters With CRAZY Gun Skins? 🤯 Neon Arena','Void Dragon, Toxic Drip, Inferno, Stormcaller, Seraph and a Mythic from a crate. Happy New Year!'),
 'na_crazy':('this Roblox game just keeps getting crazier 😳 Happy New Year! 🎆','nah this roblox game keeps getting crazier 😳 happy new year 🎆','This Roblox Game Keeps Getting CRAZIER 😳 Neon Arena','Shotgun, minigun, mega cannon, night rifts and meteors. Happy New Year!'),
 'na_giant':('you can turn into a GIANT in this Roblox game 😱','bro just turned into a GIANT 😱','You Can Turn Into a GIANT in This Roblox Game 😱 Neon Arena','Turn into the Colossus and smash everyone, hit 360 headshots, or slice through the arena with a katana.')}

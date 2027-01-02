@@ -46,3 +46,7 @@ The user asked for three more with a hook like "This new roblox game is tuff". F
 ## "Do you like…" opener 2027-01-01
 - **kr_reload** ("do you like FPS games but HATE reloading?"): no guns, just knives: slash (`e09f` 5.1), throw (`7e5a` 2.0), headshot 999 (`054d` 2.45), all footage no earlier clip used. Black bars, spooky-phonk-fennecxx, 286 credits.
   `332c` is a 1728x1080 recording and needs the crop key `s`.
+
+## Three tips 2027-01-02
+- **kr_tips** ("why do you keep DYING in this Roblox game?"): opens on three of his own deaths (`4aae` 2.2, `3e7e` 7.7, `fc13` 5.7), then a slash takes 50 (training dummy `f7a3`, real fight `904d`),
+  a headshot is 999 (`6761`, `3e7e`, `b535`, `a35c`, `65d5`), and a roof kill (`fe0e` 1.65). Ends on #1 (`e46c`) and the game's logo (`1ce9` 7.3). Black bars, acido, 292 credits.

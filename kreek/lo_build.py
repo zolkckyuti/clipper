@@ -60,8 +60,17 @@ CL['lo_shotgun']=dict(dict(VO,bar=dict(BAR,cap_off=[[16.05,99]])),m=('funk-abnor
  say=[(13,3.95,99,'*HAPPY NEW YEAR*','ending_gold_sweep')],end_y=1330,
  dz_words=dict(KW,SHOTGUNS='yellow_shine',GONE='aura_crimson_bevel',RELOAD='yellow_shine'),
  hook=['do you like SHOTGUNS','in FPS games?'],emoji='1f525',stake='three shotgun kills in a row')
+# knife against guns (2027-01-02): real knife kills, and the CHEATING pop-up (15 killstreak) the game gives on the last one (9690 10.5)
+V=1.1   # voice tempo; times below are in the recording
+def vt(x,a,t0,t1,s=1.0,cx=960,k='l'): return sh(x,a,round(a+(t1-t0)/V*s,3),s,cx,k)
+CL['lo_knife']=dict(VO,m=('eclipser',21.04),vo='kreek/clips/lo_knife.vo',
+ seg=[vt('9690',.95,0,1.48),vt('7fad',12.4,1.48,2.28),vt('2496',1.9,2.28,3.4),vt('7fad',9.5,3.4,4.34),vt('7fad',10.5,4.34,5.48),vt('94e6',5.0,5.48,6.92),vt('94e6',2.95,6.92,7.84),vt('94e6',9.35,7.84,8.44),vt('9690',5.9,8.44,10.6),
+  vt('2496',5.95,10.6,11.32),vt('9690',9.07,11.32,12.85),vt('9690',10.46,12.85,14.3,.4),vt('2496',8.3,14.3,15.72),vt('9690',3.3,15.72,16.9),vt('94e6',8.5,16.9,17.9),vt('a99d',6.9,17.9,20.12),vt('da3e',13.4,20.12,21.35)],
+ kills=[(6,3.2),(7,9.7),(9,6.2),(11,10.5)],flash_cuts=[1,3,5,6,8,10],
+ dz_words=dict(KW,GUN='yellow_shine',KNIFE='aura_crimson_bevel',ONE='yellow_shine',TWO='yellow_shine',THREE='yellow_shine',CHEATING='aura_crimson_bevel',FIFTEEN='money_lime',GUNFIGHT='yellow_shine'),
+ hook=['what happens if you bring','a KNIFE to a GUNFIGHT?'],emoji='1f480',stake='one knife against a lobby full of guns')
 TAG='#loadout #roblox #robloxfps #fps'; URL='https://www.roblox.com/games/133631737605854/LOADOUT'; DC='discord.gg/xEZvqu5sxR'
-POST={
+POST={'lo_knife':('he brought a KNIFE to a gunfight 💀 and the game called it CHEATING','bro brought a knife to a gunfight 💀 wait for what the game calls him','He Brought a KNIFE to a GUNFIGHT 💀 LOADOUT Roblox','Everyone has a gun. He has a knife, and a 15 kill streak.'),
 'lo_lobby':('do you like FPS shooter games and Roblox? 👀 Happy New Year! 🎆','do u like fps shooter games and roblox? 👀 then u need to see this. happy new year 🎆','Do You Like FPS Games And ROBLOX? 👀 LOADOUT','The lobby looks chill. Then you hit play. Happy New Year!'),
 'lo_shotgun':('do you like shotguns in FPS games? 💥 Happy New Year! 🎆','do u like shotguns in fps games? 💥 then this roblox game is for u. happy new year 🎆','Do You Like SHOTGUNS In FPS Games? 💥 LOADOUT Roblox','Up close, on the stairs, running at you: gone. Just don’t forget to reload. Happy New Year!'),
 'lo_race':('first to 40 kills wins… and nobody else had more than 5 💀 Happy New Year! 🎆','first to 40 kills wins… can you do it? 💀 happy new year 🎆','First to 40 KILLS Wins… Can You Do It? 💀 LOADOUT','One full free for all, from 4 kills to the winning 40th. Happy New Year!'),
