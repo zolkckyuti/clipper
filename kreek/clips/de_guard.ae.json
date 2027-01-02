@@ -1,0 +1,322 @@
+{
+ "name": "de_guard",
+ "src": "footage/de/de_guard_mix.mkv",
+ "pieces": [
+  [
+   "clip",
+   0,
+   19.433
+  ]
+ ],
+ "fix": {},
+ "merge": [],
+ "sharpen": true,
+ "ae_cc": [
+  "QUALITY_CC",
+  0.4
+ ],
+ "cc_fallback": "poori_cc1",
+ "fps": 30,
+ "words": [
+  "kreek/clips/de_guard.vo.words.json"
+ ],
+ "bar": {
+  "text": "dz",
+  "dz_y": 1290,
+  "cut_sfx": 0.05,
+  "cam": [
+   [
+    0,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    0.933,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    1.6,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.3,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    2.967,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    3.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    4.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    5.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.033,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    7.667,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    8.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    9.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    10.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    11.2,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    12.267,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    13.733,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    14.633,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    16.367,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    17.4,
+    540,
+    960,
+    1.0,
+    "cut"
+   ],
+   [
+    18.5,
+    540,
+    960,
+    1.0,
+    "cut"
+   ]
+  ],
+  "punch": [
+   [
+    0.12,
+    1.08
+   ],
+   [
+    3.62,
+    1.06
+   ],
+   [
+    4.85,
+    1.08
+   ],
+   [
+    5.85,
+    1.12
+   ],
+   [
+    7.77,
+    1.16
+   ],
+   [
+    8.32,
+    1.12
+   ],
+   [
+    9.39,
+    1.06
+   ],
+   [
+    10.39,
+    1.08
+   ],
+   [
+    11.32,
+    1.12
+   ],
+   [
+    12.39,
+    1.06
+   ],
+   [
+    13.79,
+    1.16
+   ],
+   [
+    14.75,
+    1.12
+   ],
+   [
+    16.49,
+    1.06
+   ],
+   [
+    17.52,
+    1.08
+   ],
+   [
+    18.62,
+    1.12
+   ]
+  ],
+  "cuts": [
+   0.933,
+   1.6,
+   2.3,
+   2.967,
+   3.5,
+   4.733,
+   5.733,
+   7.033,
+   7.667,
+   8.2,
+   9.267,
+   10.267,
+   11.2,
+   12.267,
+   13.733,
+   14.633,
+   16.367,
+   17.4,
+   18.5
+  ],
+  "flash": [
+   [
+    0.933,
+    "#ffffff"
+   ],
+   [
+    2.967,
+    "#ff2a2a"
+   ],
+   [
+    5.733,
+    "#ffd400"
+   ],
+   [
+    8.2,
+    "#ffffff"
+   ],
+   [
+    9.267,
+    "#ff2a2a"
+   ],
+   [
+    12.267,
+    "#ffd400"
+   ],
+   [
+    14.633,
+    "#ffffff"
+   ]
+  ],
+  "glitch": [
+   8.2
+  ],
+  "callouts": [],
+  "hook": [
+   "what happens if you STEAL",
+   "a guardian's egg?"
+  ],
+  "emoji": "1f62d",
+  "foot": "Search DRAGON EGG ESCAPE on Roblox",
+  "pops": [],
+  "dz_cycle": [
+   "yellow_shine",
+   "cyan_italic",
+   "white_yellow_accent"
+  ],
+  "full": true,
+  "hook_y": 530,
+  "foot_y": 1560,
+  "build_up": false,
+  "hook_stake": "the guardian wakes up and the egg hatches",
+  "dz_words": {
+   "DRAGON": "money_lime",
+   "EGG": "yellow_shine",
+   "ESCAPE": "money_lime",
+   "GUARDIAN": "aura_crimson_bevel",
+   "ROBLOX": "money_lime",
+   "GIANT": "yellow_shine",
+   "BILLION": "yellow_shine",
+   "BACK": "aura_crimson_bevel",
+   "HATCH": "cyan_italic",
+   "STEAL": "aura_crimson_bevel"
+  }
+ },
+ "post": {
+  "ig": "I stole the GIANT egg and the guardian woke up 😭\n\nGame name: Dragon Egg Escape\nOut now, play it on Roblox 🐉\n\n#dragoneggescape #roblox #robloxgames #robloxfyp",
+  "tt": "who took his egg 😭 not me Game name: Dragon Egg Escape, out now, play it on Roblox 🐉 #dragoneggescape #roblox #robloxgames #robloxfyp",
+  "yt_title": "I STOLE A Guardian's GIANT EGG 😭 Dragon Egg Escape Roblox",
+  "yt_desc": "Fly in, grab the egg, race home while the guardian chases you, then hatch it.\n\nGame name: Dragon Egg Escape\nOut now, play it on Roblox: https://www.roblox.com/games/86451634890003/Dragon-Egg-Escape\n\n#dragoneggescape #roblox #robloxgames #robloxfyp #shorts"
+ }
+}

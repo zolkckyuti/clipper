@@ -418,3 +418,4 @@
 - Batch 2027-01-01 (Revlords): Can a JUNKYARD Car Beat a Car Made of DIAMONDS? 💎 Revlords
 - Batch 2027-01-01 (Revlords 2): Never Race This GRANDMA 👵 Revlords · Don’t LOOK at This Car for Too Long 👀 Revlords
 - Batch 2027-01-02: Why You Keep DYING In This Roblox Game 💀 Knife Rivals · He Brought a KNIFE to a GUNFIGHT 💀 LOADOUT Roblox · How FAST Can You Go In This Roblox Game? 😳 Neon Arena
+- Batch 2027-01-02 (2): You DON'T Know This Roblox Game Yet?! 🥚 Dragon Egg Escape · I STOLE A Guardian's GIANT EGG 😭 Dragon Egg Escape Roblox
