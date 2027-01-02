@@ -22,7 +22,7 @@
  ],
  "bar": {
   "text": "dz",
-  "dz_y": 1290,
+  "dz_y": 1395,
   "cut_sfx": 0.05,
   "cam": [
    [
@@ -276,7 +276,7 @@
    "Roblox game yet?"
   ],
   "emoji": "1f633",
-  "foot": "Search DRAGON EGG ESCAPE on Roblox",
+  "foot": "Search DRAGON EGG ESCAPE\non Roblox",
   "pops": [
    [
     2.27,
@@ -293,8 +293,8 @@
    "white_yellow_accent"
   ],
   "full": true,
-  "hook_y": 530,
-  "foot_y": 1560,
+  "hook_y": 607,
+  "foot_y": 1555,
   "build_up": false,
   "hook_stake": "a game you have not seen, explained to an egg",
   "dz_words": {

@@ -310,10 +310,10 @@
  ],
  "sfx": [],
  "cut_sfx": 0.05,
- "foot": "Search DRAGON EGG ESCAPE on Roblox",
- "foot_y": 1560,
+ "foot": "Search DRAGON EGG ESCAPE\non Roblox",
+ "foot_y": 1555,
  "full": true,
- "hook_y": 530,
+ "hook_y": 607,
  "glitch": [
   8.2
  ],
@@ -1049,7 +1049,7 @@
    "WHO",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    0.333,
@@ -1057,7 +1057,7 @@
    "TOOK",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    0.6,
@@ -1065,7 +1065,7 @@
    "MY",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    0.95,
@@ -1073,7 +1073,7 @@
    "EGG?!",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    1.633,
@@ -1081,7 +1081,7 @@
    "WHAT",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    1.85,
@@ -1089,7 +1089,7 @@
    "EGG?",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    2.367,
@@ -1097,7 +1097,7 @@
    "THE",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    2.6,
@@ -1105,7 +1105,7 @@
    "GIANT",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    3.083,
@@ -1113,7 +1113,7 @@
    "ONE!",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    3.55,
@@ -1121,7 +1121,7 @@
    "OHHH...",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    4.817,
@@ -1129,7 +1129,7 @@
    "THAT",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    5.233,
@@ -1137,7 +1137,7 @@
    "EGG.",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    5.783,
@@ -1145,7 +1145,7 @@
    "SO",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    6.2,
@@ -1153,7 +1153,7 @@
    "YOU",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    6.317,
@@ -1161,7 +1161,7 @@
    "WERE",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    6.45,
@@ -1169,7 +1169,7 @@
    "ASLEEP.",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    7.05,
@@ -1177,7 +1177,7 @@
    "I",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    7.117,
@@ -1185,7 +1185,7 @@
    "FLEW",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    7.4,
@@ -1193,7 +1193,7 @@
    "IN",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    7.683,
@@ -1201,7 +1201,7 @@
    "GRABBED",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    8.0,
@@ -1209,7 +1209,7 @@
    "IT",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    8.2,
@@ -1217,7 +1217,7 @@
    "AND",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    8.317,
@@ -1225,7 +1225,7 @@
    "NOW",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    8.45,
@@ -1233,7 +1233,7 @@
    "YOU'RE",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    8.583,
@@ -1241,7 +1241,7 @@
    "AWAKE.",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    9.283,
@@ -1249,7 +1249,7 @@
    "GIVE",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    9.533,
@@ -1257,7 +1257,7 @@
    "IT",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    9.717,
@@ -1265,7 +1265,7 @@
    "BACK!",
    "aura_crimson_bevel",
    null,
-   1290
+   1395
   ],
   [
    10.533,
@@ -1273,7 +1273,7 @@
    "TOO",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    10.733,
@@ -1281,7 +1281,7 @@
    "LATE!",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    11.233,
@@ -1289,7 +1289,7 @@
    "I'M",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    11.483,
@@ -1297,7 +1297,7 @@
    "HATCHING",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    11.783,
@@ -1305,7 +1305,7 @@
    "IT!",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    12.317,
@@ -1313,7 +1313,7 @@
    "ONE",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    12.533,
@@ -1321,7 +1321,7 @@
    "IN",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    12.817,
@@ -1329,7 +1329,7 @@
    "SEVEN",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    13.083,
@@ -1337,7 +1337,7 @@
    "POINT",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    13.433,
@@ -1345,7 +1345,7 @@
    "FIVE",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    13.8,
@@ -1353,7 +1353,7 @@
    "BILLION?!",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    14.667,
@@ -1361,7 +1361,7 @@
    "THAT",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    14.783,
@@ -1369,7 +1369,7 @@
    "WAS",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    15.067,
@@ -1377,7 +1377,7 @@
    "MY",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    15.45,
@@ -1385,7 +1385,7 @@
    "FAVORITE",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    15.767,
@@ -1393,7 +1393,7 @@
    "ONE...",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    16.4,
@@ -1401,7 +1401,7 @@
    "DRAGON",
    "money_lime",
    null,
-   1290
+   1395
   ],
   [
    16.75,
@@ -1409,7 +1409,7 @@
    "EGG",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    17.0,
@@ -1417,7 +1417,7 @@
    "ESCAPE",
    "money_lime",
    null,
-   1290
+   1395
   ],
   [
    17.233,
@@ -1425,7 +1425,7 @@
    "IS",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    17.383,
@@ -1433,7 +1433,7 @@
    "OUT",
    "yellow_shine",
    null,
-   1290
+   1395
   ],
   [
    17.583,
@@ -1441,7 +1441,7 @@
    "NOW",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    17.733,
@@ -1449,7 +1449,7 @@
    "ON",
    "white_yellow_accent",
    [],
-   1290
+   1395
   ],
   [
    17.867,
@@ -1457,7 +1457,7 @@
    "ROBLOX!",
    "money_lime",
    null,
-   1290
+   1395
   ],
   [
    18.533,
@@ -1465,7 +1465,7 @@
    "GO",
    "cyan_italic",
    null,
-   1290
+   1395
   ],
   [
    18.717,
@@ -1473,7 +1473,7 @@
    "STEAL",
    "aura_crimson_bevel",
    null,
-   1290
+   1395
   ],
   [
    19.033,
@@ -1481,7 +1481,7 @@
    "ONE!",
    "yellow_shine",
    null,
-   1290
+   1395
   ]
  ]
 }
