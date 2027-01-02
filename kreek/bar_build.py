@@ -44,6 +44,7 @@ for i, c in enumerate(caps):   # fill the cycle where no key colour was set
 for i in range(len(caps) - 1):
     gap = caps[i + 1]['f0'] - caps[i]['f1']
     if 0 < gap <= 18: caps[i]['f1'] = caps[i + 1]['f0']
+if B.get('cap_end'): caps = [dict(c, f1=min(c['f1'], round(B['cap_end'] * FPS))) for c in caps if c['f0'] < B['cap_end'] * FPS]   # no caption past this second (a closing logo)
 for c in caps: c['f1'] = min(c['f1'], c['f0'] + 54)   # a word never lingers through a pause (max 0.9 s on screen)
 for t0, t1, y in B.get('cap_y_at', []):   # move words off full-width title cards: [[t0, t1, top px], ...] in output seconds
     for c in caps:

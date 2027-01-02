@@ -49,4 +49,4 @@ The user asked for three more with a hook like "This new roblox game is tuff". F
 
 ## Three tips 2027-01-02
 - **kr_tips** ("why do you keep DYING in this Roblox game?"): opens on three of his own deaths (`4aae` 2.2, `3e7e` 7.7, `fc13` 5.7), then a slash takes 50 (training dummy `f7a3`, real fight `904d`),
-  a headshot is 999 (`6761`, `3e7e`, `b535`, `a35c`, `65d5`), and a roof kill (`fe0e` 1.65). Ends on #1 (`e46c`) and the game's logo (`1ce9` 7.3). Black bars, acido, 292 credits.
+  a headshot is 999 (`6761`, `3e7e`, `b535`, `a35c`, `65d5`), and a roof kill (`fe0e` 1.65). Ends on #1 (`fd31` 6.9; `e46c` shows a "Gameplay Paused" card) and the game's logo (`1ce9` 7.3). Black bars, acido, 292 credits.
